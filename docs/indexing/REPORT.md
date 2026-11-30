@@ -1,4 +1,4 @@
-# Google indexing follow-up — 2026-11-29T13:47:10+00:00
+# Google indexing follow-up — 2026-11-30T05:42:32+00:00
 
 - Eligible URLs: 194
 - Confirmed indexed: 149
@@ -26,7 +26,7 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [الاحتيال والتصيّد phishing في هولندا   دليل هولندا بالعربية](https://gidsnederland.nl/articles/scams-phishing-netherlands.html) | Crawled - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [الحمل والولادة في هولندا وkraamzorg   دليل هولندا بالعربية](https://gidsnederland.nl/articles/pregnancy-newborn-care.html) | Crawled - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [نظام الحالتين للجوء في هولندا 2026: ماذا يتغير؟   دليل هولندا](https://gidsnederland.nl/articles/asylum-two-status-system-2026.html) | Crawled - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [العطل المدرسية في هولندا   دليل هولندا بالعربية](https://gidsnederland.nl/calculators/schoolvakanties.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [العطل المدرسية في هولندا   دليل هولندا بالعربية](https://gidsnederland.nl/calculators/schoolvakanties.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Schoolvakanties per regio   Gids Nederland](https://gidsnederland.nl/nl/calculators/schoolvakanties.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [أرخص ساعات الكهرباء اليوم   دليل هولندا بالعربية](https://gidsnederland.nl/calculators/stroomprijs-vandaag.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Stroomprijs vandaag: goedkoopste uren   Gids Nederland](https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
@@ -50,14 +50,14 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [Beroepschrift tegen afwijzing asiel onbepaalde tijd   Gids Nederland](https://gidsnederland.nl/nl/beroep/) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [ING App: activeren, overzetten naar nieuwe telefoon en pas blokkeren](https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [إلغاء اشتراك الإنترنت أو الهاتف في هولندا: الموعد وإرجاع الراوتر](https://gidsnederland.nl/articles/internet-phone-contract-cancel.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [Internet- of telefoonabonnement opzeggen: opzegtermijn en modem](https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Internet- of telefoonabonnement opzeggen: opzegtermijn en modem](https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [المواصلات في هولندا: تذاكر NS وOV-chipkaart وOVpay والدراجة](https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html) | Crawled - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [Trein en ov: NS-kaartje, OV-chipkaart, OVpay en fiets mee](https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Trein en ov: NS-kaartje, OV-chipkaart, OVpay en fiets mee](https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [الإفصاح عن الروابط الإعلانية   دليل هولندا بالعربية](https://gidsnederland.nl/affiliate-disclosure.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Affiliate-verklaring   Gids Nederland](https://gidsnederland.nl/nl/affiliate-disclosure.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Check permanent verblijf en naturalisatie   Gids Nederland](https://gidsnederland.nl/nl/calculators/permanent-residence-check.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Voorbeeldbrieven in het Nederlands   Gids Nederland](https://gidsnederland.nl/nl/templates.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [الدراسة في HBO والجامعة للقادمين الجدد 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [Hbo of universiteit als nieuwkomer: toelating 2026   Gids Nederland](https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Hbo of universiteit als nieuwkomer: toelating 2026   Gids Nederland](https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [تطبيقات لازم تنزّلها أول ما توصل هولندا](https://gidsnederland.nl/articles/essential-apps-netherlands.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [Handige apps voor nieuwkomers in Nederland](https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Handige apps voor nieuwkomers in Nederland](https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
