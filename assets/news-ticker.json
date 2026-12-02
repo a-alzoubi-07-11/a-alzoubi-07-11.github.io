@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:50:34+01:00",
-  "validUntil": "2026-12-01T18:50:34+01:00",
+  "updatedAt": "2026-12-02T06:52:45+01:00",
+  "validUntil": "2026-12-02T18:52:45+01:00",
   "items": [
     {
-      "source": "STAB",
-      "publishedAt": "2026-11-27",
-      "firstSeen": "2026-11-28",
+      "source": "SZW",
+      "publishedAt": "2026-12-01",
+      "firstSeen": "2026-12-02",
       "category": {
         "ar": "طاقة ودخل",
         "nl": "Energie"
       },
       "status": "confirmed",
       "title": {
-        "ar": "قواعد Noodfonds Energie تسري من 1 ديسمبر 2026 لدعم الأسر الضعيفة ذات فواتير الطاقة المرتفعة",
-        "nl": "Regels voor Noodfonds Energie gaan in op 1 december 2026: steun bij hoge energierekening"
+        "ar": "Noodfonds Energie: مركز الأسئلة مفتوح من 1 ديسمبر، والتقديم من 4 يناير حتى 7 مايو 2027",
+        "nl": "Noodfonds Energie: vragen stellen kan vanaf 1 december, aanvragen van 4 januari t/m 7 mei 2027"
       },
       "summary": {
-        "ar": "مرسوم نُشر في 27 نوفمبر يسري من 1 ديسمبر 2026 لتنفيذ Noodfonds Energie، لدعم الأسر الأكثر ضعفاً ذات فواتير الطاقة المرتفعة في شتاء 2026/2027. خصّصت الحكومة 193 مليون يورو.",
-        "nl": "Besluit van 27 november, in werking op 1 december 2026, voor de uitvoering van het Noodfonds Energie: steun voor de meest kwetsbare huishoudens met een hoge energierekening in winter 2026/2027. Budget € 193 miljoen."
+        "ar": "يمكن التحقق من الأحقية على noodfondsenergie.nl. كل من يستحق ويقدّم يحصل على الدعم، والتقديم الورقي ممكن. احذر الرسائل المزيفة: الصندوق لا يطلب رمز PIN أو بيانات بطاقة.",
+        "nl": "Op noodfondsenergie.nl check je of je in aanmerking komt. Wie recht heeft en aanvraagt, krijgt steun; aanvragen op papier kan ook. Let op nepmails: het fonds vraagt nooit om pincode of creditcard."
       },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-398.html",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/01/vragen-stellen-over-het-noodfonds-kan-vanaf-1-december",
       "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen"
+        "ar": "وزارة الشؤون الاجتماعية (SZW)",
+        "nl": "Ministerie van SZW"
       },
       "tier": "official",
-      "id": "stab-2026-11-27-1488f34d"
+      "id": "szw-2026-12-01-d0b8b264"
     },
     {
-      "source": "NU",
-      "publishedAt": "2026-11-27",
-      "firstSeen": "2026-11-28",
+      "source": "NOS",
+      "publishedAt": "2026-11-30",
+      "firstSeen": "2026-12-02",
       "category": {
         "ar": "رعاية الشباب",
         "nl": "Jeugdzorg"
       },
       "status": "reported",
       "title": {
-        "ar": "وفق NU.nl: الحكومة تقترح مساهمة شخصية من الأهل في تكاليف رعاية الشباب (jeugdzorg)",
-        "nl": "Volgens NU.nl: kabinet komt met plan voor eigen bijdrage van ouders in de jeugdzorg"
+        "ar": "وفق NOS: الحكومة تفكر في مساهمة من الأهل في رعاية الشباب (jeugdzorg) تبدأ من 24,60 يورو شهرياً",
+        "nl": "Volgens NOS: kabinet denkt aan eigen bijdrage jeugdzorg vanaf € 24,60 per maand"
       },
       "summary": {
-        "ar": "وفق NU.nl: مسودة قانون تجعل المساهمة مرتبطة بالدخل، ويمكن للبلديات إعفاء الأهل كلياً، بعائد 260 مليون يورو سنوياً. ليست رسمية بعد: في مرحلة استشارة ثم Raad van State والبرلمان.",
-        "nl": "Volgens NU.nl: conceptwetsvoorstel met een inkomensafhankelijke eigen bijdrage; gemeenten kunnen ouders vrijstellen. Opbrengst € 260 miljoen per jaar. Nog niet officieel: eerst consultatie, Raad van State, Kamer."
+        "ar": "وفق NOS: المبلغ يرتفع مع الدخل إلى مئات اليوروهات، والأسر بوالد واحد تدفع النصف. ليست رسمية بعد: المسودة في استشارة إلكترونية والمبالغ غير نهائية، والبرلمان لم يصوّت.",
+        "nl": "Volgens NOS: bedrag stijgt met inkomen tot enkele honderden euro's; eenoudergezinnen betalen de helft. Nog niet officieel: concept in internetconsultatie, bedragen niet definitief, Kamer moet nog stemmen."
       },
-      "url": "https://www.nu.nl/politiek/6417866/kabinet-komt-ondanks-kritiek-toch-met-plan-voor-eigen-bijdrage-in-de-jeugdzorg.html",
+      "url": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
       "sourceName": {
-        "ar": "NU.nl",
-        "nl": "NU.nl"
+        "ar": "NOS",
+        "nl": "NOS"
       },
       "tier": "media",
-      "id": "nu-2026-11-27-72b7549d"
+      "id": "nos-2026-11-30-fc055a1e"
     },
     {
       "source": "STAB",
@@ -179,31 +179,6 @@
       "id": "nu-2026-11-17-b30c5a46"
     },
     {
-      "source": "SZW",
-      "publishedAt": "2026-11-16",
-      "firstSeen": "2026-11-18",
-      "category": {
-        "ar": "العمل والإقامة",
-        "nl": "Werk en verblijf"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "مشروع قانون: لا تصريح عمل وإقامة لعمال من خارج الاتحاد الأوروبي عبر جهات إعارة بلا ترخيص",
-        "nl": "Internetconsultatie: geen werk- en verblijfsvergunning voor arbeidsmigranten via uitleners zonder toelating"
-      },
-      "summary": {
-        "ar": "وفق المقترح لا يُمنح تصريح العمل والإقامة لعامل من خارج الاتحاد الأوروبي تُعيره جهة بلا ترخيص (toelating)، ويُسحب إذا سُحب الترخيص. قانون Wtta يسري من 1 يناير 2027، والتعليق مفتوح حتى 11 ديسمبر.",
-        "nl": "Geen werk- en verblijfsvergunning voor niet-EU-arbeidsmigranten die een uitlener zonder toelating uitleent; vervalt de toelating, dan ook de vergunning. De Wtta geldt vanaf 1 januari 2027; reageren kan tot 11 december."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/16/internetconsultatie-uitleners-zonder-toelating-krijgen-geen-werk-en-verblijfsvergunning-voor-arbeidsmigranten-van-buiten-de-eu",
-      "sourceName": {
-        "ar": "وزارة الشؤون الاجتماعية (SZW)",
-        "nl": "Ministerie van SZW"
-      },
-      "tier": "official",
-      "id": "szw-2026-11-16-1d9ab2a1"
-    },
-    {
       "source": "IND",
       "publishedAt": "2026-11-16",
       "firstSeen": "2026-11-17",
@@ -252,78 +227,103 @@
       },
       "tier": "official",
       "id": "ind-2026-11-16-6b1b711c"
+    },
+    {
+      "source": "TOESLAGEN",
+      "publishedAt": "2026-10-15",
+      "firstSeen": "2026-12-02",
+      "category": {
+        "ar": "البدلات",
+        "nl": "Toeslagen"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 2027: حدود ثروة أقل لـ zorgtoeslag و kindgebonden budget، والإبلاغ حتى 8 ديسمبر 2026",
+        "nl": "Vanaf 2027 lagere vermogensgrenzen zorgtoeslag en kindgebonden budget; melden uiterlijk 8 december"
+      },
+      "summary": {
+        "ar": "الحد في 2027: 158.748 يورو مع شريك و119.122 يورو بدونه. من يتوقع تجاوزه في 1 يناير 2027 يبلغ في Mijn toeslagen حتى 8 ديسمبر 2026 لتجنب إعادة الدفع.",
+        "nl": "Grens 2027: € 158.748 met en € 119.122 zonder toeslagpartner. Verwacht je op 1 januari 2027 erboven te zitten, meld dit uiterlijk 8 december 2026 in Mijn toeslagen om terugbetalen te voorkomen."
+      },
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/toeslagen/lagere-vermogensgrenzen-zorgtoeslag-kindgebonden-budget-vanaf-1-januari-2027",
+      "sourceName": {
+        "ar": "دائرة البدلات (Toeslagen)",
+        "nl": "Dienst Toeslagen"
+      },
+      "tier": "official",
+      "id": "toeslagen-2026-10-15-4a21e9c2"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-01",
-      "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
+      "checkedAt": "2026-12-02",
+      "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "no-change"
     }
