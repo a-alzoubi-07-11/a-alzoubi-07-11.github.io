@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "576dbb4d12ab7896ebd549ccfa2c7fe58de6a58892fc5a34df4d769fe4ea66d1",
-    "submitted_at": "2026-12-01T06:15:00+00:00",
+    "digest": "63bdb99bc8847703ef323a357be8343cff7fabb49d25cc84f894530823f2940c",
+    "submitted_at": "2026-12-02T06:42:37+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -198,6 +198,8 @@
     "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html": "not_indexed",
     "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html": "not_indexed",
     "https://gidsnederland.nl/articles/essential-apps-netherlands.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "not_indexed"
+    "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "not_indexed",
+    "https://gidsnederland.nl/articles/dental-care-children-adults.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html": "not_indexed"
   }
 }
