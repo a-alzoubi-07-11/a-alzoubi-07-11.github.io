@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T06:50:50+01:00",
-  "validUntil": "2026-12-03T18:50:50+01:00",
+  "updatedAt": "2026-12-04T06:50:51+01:00",
+  "validUntil": "2026-12-04T18:50:51+01:00",
   "items": [
+    {
+      "source": "NOS",
+      "publishedAt": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "category": {
+        "ar": "اللجوء",
+        "nl": "Asiel"
+      },
+      "status": "reported",
+      "title": {
+        "ar": "وفق NOS: محكمة لاهاي تمنع إلغاء غرامات التأخير (dwangsom) على IND في قضايا اللجوء",
+        "nl": "Volgens NOS: rechter verbiedt afschaffen dwangsommen voor IND in asielzaken"
+      },
+      "summary": {
+        "ar": "وفق NOS: الإلغاء الذي أقرّه مجلس الشيوخ في أكتوبر يخالف قواعد الاتحاد الأوروبي، وفي أربع قضايا على الوزير البتّ سريعاً. ليس نهائياً: الوزارة تدرس الحكم وشموله لقضايا أخرى غير واضح.",
+        "nl": "Volgens NOS: de in oktober door de Eerste Kamer gesteunde afschaffing botst met EU-regels; in vier zaken moet de minister snel beslissen. Nog niet definitief: ministerie bestudeert de uitspraak."
+      },
+      "url": "https://nos.nl/artikel/2642116-rechter-verbiedt-afschaffen-dwangsommen-voor-ind-in-asielzaken",
+      "sourceName": {
+        "ar": "NOS",
+        "nl": "NOS"
+      },
+      "tier": "media",
+      "id": "nos-2026-12-03-e12e588b"
+    },
     {
       "source": "SZW",
       "publishedAt": "2026-12-01",
@@ -227,105 +252,80 @@
       },
       "tier": "official",
       "id": "ind-2026-11-16-6b1b711c"
-    },
-    {
-      "source": "TOESLAGEN",
-      "publishedAt": "2026-10-15",
-      "firstSeen": "2026-12-02",
-      "category": {
-        "ar": "البدلات",
-        "nl": "Toeslagen"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "من 2027: حدود ثروة أقل لـ zorgtoeslag و kindgebonden budget، والإبلاغ حتى 8 ديسمبر 2026",
-        "nl": "Vanaf 2027 lagere vermogensgrenzen zorgtoeslag en kindgebonden budget; melden uiterlijk 8 december"
-      },
-      "summary": {
-        "ar": "الحد في 2027: 158.748 يورو مع شريك و119.122 يورو بدونه. من يتوقع تجاوزه في 1 يناير 2027 يبلغ في Mijn toeslagen حتى 8 ديسمبر 2026 لتجنب إعادة الدفع.",
-        "nl": "Grens 2027: € 158.748 met en € 119.122 zonder toeslagpartner. Verwacht je op 1 januari 2027 erboven te zitten, meld dit uiterlijk 8 december 2026 in Mijn toeslagen om terugbetalen te voorkomen."
-      },
-      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/toeslagen/lagere-vermogensgrenzen-zorgtoeslag-kindgebonden-budget-vanaf-1-januari-2027",
-      "sourceName": {
-        "ar": "دائرة البدلات (Toeslagen)",
-        "nl": "Dienst Toeslagen"
-      },
-      "tier": "official",
-      "id": "toeslagen-2026-10-15-4a21e9c2"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
-      "result": "no-change"
+      "result": "error"
     }
   ]
 }
