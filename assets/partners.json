@@ -281,10 +281,10 @@
       },
       "url": "https://www.awin1.com/cread.php?awinmid=123930&awinaffid=3113967&ued=https%3A%2F%2Fwww.joybuy.nl%2Fcampaign%2Factive%2FQhr4XkgtCnQj7ohzcLEHPV9s1PD",
       "start": "2026-11-19",
-      "end": "2026-11-30",
+      "end": "2026-12-24",
       "title": {
-        "ar": "ألعاب الأطفال: اشترِ واحدة والتانية ببلاش على ألعاب مختارة",
-        "nl": "Speelgoed: 1+1 gratis op geselecteerd speelgoed"
+        "ar": "هدايا الميلاد للأطفال: اشترِ لعبة والتانية ببلاش على ألعاب مختارة",
+        "nl": "Kerstcadeaus: 1+1 gratis op geselecteerd speelgoed"
       },
       "topics": [
         "home",
@@ -417,12 +417,81 @@
         "ar": "متجر إلكتروني",
         "nl": "Webshop"
       },
-      "url": "https://www.awin1.com/cread.php?awinmid=123930&awinaffid=3113967&ued=https%3A%2F%2Fwww.joybuy.nl%2Fcampaign%2Factive%2F2b9vs5qaoJmBi2dqEWVVNGdp8Mrq",
-      "start": "2026-12-01",
+      "url": "https://www.awin1.com/cread.php?awinmid=123930&awinaffid=3113967&ued=https%3A%2F%2Fwww.joybuy.nl%2Fcampaign%2Factive%2F3wfua5VssetroBZe5xGkDt31b1RW",
+      "start": "2026-12-02",
       "end": "2026-12-31",
       "title": {
-        "ar": "عروض الميلاد: خصم €10 فوق €59 وخصم €40 فوق €199 على منتجات مختارة",
-        "nl": "Kerstdeals: €10 korting vanaf €59 en €40 vanaf €199 op geselecteerde producten"
+        "ar": "عروض الميلاد: خصم €10 فوق €49 وخصم €49 فوق €199 على منتجات مختارة",
+        "nl": "Kerstdeals: €10 korting vanaf €49 en €49 vanaf €199 op geselecteerde producten"
+      },
+      "topics": [
+        "home",
+        "partners",
+        "links"
+      ]
+    },
+    {
+      "id": "joybuy-ski-2026",
+      "active": true,
+      "network": "awin",
+      "partner": "Joybuy",
+      "partner_nl": "Joybuy",
+      "kind": {
+        "ar": "متجر إلكتروني",
+        "nl": "Webshop"
+      },
+      "url": "https://www.awin1.com/cread.php?awinmid=123930&awinaffid=3113967&ued=https%3A%2F%2Fm.joybuy.nl%2Fcampaign%2Factive%2FzMBNSbauz41VPsmrwpgfgbKWBC3",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
+      "title": {
+        "ar": "ملابس ومعدات التزلج والشتاء: تخفيضات حتى 70% + خصم €10 فوق €49",
+        "nl": "Ski- en winteruitrusting: tot 70% korting + €10 korting vanaf €49"
+      },
+      "topics": [
+        "home",
+        "partners",
+        "links"
+      ]
+    },
+    {
+      "id": "joybuy-nivea-women-2026",
+      "active": true,
+      "network": "awin",
+      "partner": "Joybuy",
+      "partner_nl": "Joybuy",
+      "kind": {
+        "ar": "سعر خاص لمتابعينا",
+        "nl": "Speciale prijs voor onze volgers"
+      },
+      "url": "https://www.awin1.com/cread.php?awinmid=123930&awinaffid=3113967&ued=https%3A%2F%2Fwww.joybuy.nl%2Fdp%2F100024726328472%3FactChannelId%3D100469",
+      "start": "2026-12-04",
+      "end": "2026-12-15",
+      "title": {
+        "ar": "روزنامة NIVEA للنساء (24 منتج عناية) بحوالي €52.09 بدل €62.09 — مرة وحدة لكل زبون",
+        "nl": "NIVEA adventskalender vrouwen (24 producten) voor ca. €52,09 i.p.v. €62,09 — één keer per klant"
+      },
+      "topics": [
+        "home",
+        "partners",
+        "links"
+      ]
+    },
+    {
+      "id": "joybuy-nivea-men-2026",
+      "active": true,
+      "network": "awin",
+      "partner": "Joybuy",
+      "partner_nl": "Joybuy",
+      "kind": {
+        "ar": "سعر خاص لمتابعينا",
+        "nl": "Speciale prijs voor onze volgers"
+      },
+      "url": "https://www.awin1.com/cread.php?awinmid=123930&awinaffid=3113967&ued=https%3A%2F%2Fwww.joybuy.nl%2Fdp%2F100024726329544%3FactChannelId%3D100469",
+      "start": "2026-12-04",
+      "end": "2026-12-15",
+      "title": {
+        "ar": "روزنامة NIVEA MEN للرجال (24 يوم) بحوالي €52.06 بدل €62.06 — مرة وحدة لكل زبون",
+        "nl": "NIVEA MEN adventskalender (24 dagen) voor ca. €52,06 i.p.v. €62,06 — één keer per klant"
       },
       "topics": [
         "home",
@@ -472,6 +541,29 @@
         "nl": "Black Friday: tot €350 voordeel met code op geselecteerde Galaxy S26, plus 10% extra op geselecteerde Tabs, Watches, huishoudapparaten en monitoren"
       },
       "code": "BF26",
+      "topics": [
+        "home",
+        "partners",
+        "links"
+      ]
+    },
+    {
+      "id": "samsung-holiday-2026",
+      "active": true,
+      "network": "awin",
+      "partner": "Samsung",
+      "partner_nl": "Samsung",
+      "kind": {
+        "ar": "موبايلات وإلكترونيات",
+        "nl": "Telefoons en elektronica"
+      },
+      "url": "https://www.awin1.com/cread.php?awinmid=8330&awinaffid=3113967&ued=https%3A%2F%2Fwww.samsung.com%2Fnl%2Foffer%2Fholiday%2F",
+      "start": "2026-12-01",
+      "end": "2027-01-01",
+      "title": {
+        "ar": "عروض الأعياد: خصم 10% لما تشتري منتجين و15% لما تشتري 3 (أجهزة Galaxy والأجهزة المنزلية المختارة، بدون تلفزيونات وشاشات)",
+        "nl": "Holiday: 10% bundelvoordeel bij 2 en 15% bij 3 aankopen (geselecteerde Galaxy & huishoudelijke apparaten, excl. TV/audio/monitoren)"
+      },
       "topics": [
         "home",
         "partners",
