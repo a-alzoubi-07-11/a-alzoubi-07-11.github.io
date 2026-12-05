@@ -1,32 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:50:51+01:00",
-  "validUntil": "2026-12-04T18:50:51+01:00",
+  "updatedAt": "2026-12-05T06:51:20+01:00",
+  "validUntil": "2026-12-05T18:51:20+01:00",
   "items": [
     {
+      "source": "BZK",
+      "publishedAt": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "category": {
+        "ar": "السكن والإيجار",
+        "nl": "Wonen en huur"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "حدود 2027: الحد الأقصى لإيجار السكن الاجتماعي يصبح 959,71 يورو شهرياً من 1 يناير",
+        "nl": "Grensbedragen 2027: maximale huur sociale huurwoning wordt € 959,71 per maand vanaf 1 januari"
+      },
+      "summary": {
+        "ar": "الحد الأعلى لسكن الفئة المتوسطة (middensegment) في 2027 هو 1.263,32 يورو شهرياً (186 نقطة). عُدّلت أيضاً حدود الدخل لتخصيص المساكن ومعايير huurtoeslag، والأرقام على volkshuisvestingnederland.nl.",
+        "nl": "De bovengrens voor een woning in het middensegment wordt in 2027 € 1.263,32 per maand (186 punten). Ook inkomensgrenzen voor toewijzing en huurtoeslagparameters zijn aangepast; cijfers op volkshuisvestingnederland.nl."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/grensbedragen-voor-woningtoewijzing-huurprijzen-en-huurtoeslag-voor-2027-bekend",
+      "sourceName": {
+        "ar": "وزارة الداخلية (BZK)",
+        "nl": "Ministerie van BZK"
+      },
+      "tier": "official",
+      "id": "bzk-2026-12-04-010d5677"
+    },
+    {
       "source": "NOS",
-      "publishedAt": "2026-12-03",
-      "firstSeen": "2026-12-04",
+      "publishedAt": "2026-12-04",
+      "firstSeen": "2026-12-05",
       "category": {
         "ar": "اللجوء",
         "nl": "Asiel"
       },
       "status": "reported",
       "title": {
-        "ar": "وفق NOS: محكمة لاهاي تمنع إلغاء غرامات التأخير (dwangsom) على IND في قضايا اللجوء",
-        "nl": "Volgens NOS: rechter verbiedt afschaffen dwangsommen voor IND in asielzaken"
+        "ar": "وفق NOS: الحكومة تستأنف حكم منع إلغاء غرامات التأخير (dwangsom) على IND في قضايا اللجوء",
+        "nl": "Volgens NOS: kabinet in hoger beroep tegen uitspraak dat dwangsommen in asielzaken blijven"
       },
       "summary": {
-        "ar": "وفق NOS: الإلغاء الذي أقرّه مجلس الشيوخ في أكتوبر يخالف قواعد الاتحاد الأوروبي، وفي أربع قضايا على الوزير البتّ سريعاً. ليس نهائياً: الوزارة تدرس الحكم وشموله لقضايا أخرى غير واضح.",
-        "nl": "Volgens NOS: de in oktober door de Eerste Kamer gesteunde afschaffing botst met EU-regels; in vier zaken moet de minister snel beslissen. Nog niet definitief: ministerie bestudeert de uitspraak."
+        "ar": "وفق NOS: قضت المحكمة بأن على IND مواصلة دفع الـdwangsom عند الشكوى من تأخر القرار، لأن إلغاءها يخالف القواعد الأوروبية. ليس نهائياً: الحكومة استأنفت أمام مجلس الدولة (Raad van State).",
+        "nl": "Volgens NOS: de rechter oordeelde dat de IND dwangsommen bij te late asielbeslissingen moet blijven betalen (EU-regels). Nog niet definitief: het kabinet gaat in hoger beroep bij de Raad van State."
       },
-      "url": "https://nos.nl/artikel/2642116-rechter-verbiedt-afschaffen-dwangsommen-voor-ind-in-asielzaken",
+      "url": "https://nos.nl/artikel/2642216-dwangsommen-asielzoekers-mogen-van-rechter-niet-afgeschaft-kabinet-in-hoger-beroep",
       "sourceName": {
         "ar": "NOS",
         "nl": "NOS"
       },
       "tier": "media",
-      "id": "nos-2026-12-03-e12e588b"
+      "id": "nos-2026-12-04-dbee5cc4"
     },
     {
       "source": "SZW",
@@ -211,31 +236,6 @@
         "ar": "اللجوء",
         "nl": "Asiel"
       },
-      "status": "confirmed",
-      "title": {
-        "ar": "IND تستأنف معالجة طلبات اللجوء المقدَّمة من إيرانيين",
-        "nl": "IND hervat behandeling asielaanvragen van Iraniërs"
-      },
-      "summary": {
-        "ar": "لم يُمدَّد وقف القرارات والترحيل (besluit- en vertrekmoratorium) لإيران. السياسة الجديدة تسري فوراً على كل الطلبات الجارية والجديدة، والطلبات المقدَّمة قبل 12 يونيو 2026 تُعالج وفق خطة العمل الخاصة.",
-        "nl": "Het besluit- en vertrekmoratorium voor Iran is niet verlengd. Het nieuwe landenbeleid geldt direct voor alle lopende en nieuwe aanvragen; aanvragen van vóór 12 juni 2026 volgen het plan van aanpak."
-      },
-      "url": "https://ind.nl/nl/nieuws/ind-hervat-behandeling-asielaanvragen-iran",
-      "sourceName": {
-        "ar": "دائرة الهجرة IND",
-        "nl": "IND"
-      },
-      "tier": "official",
-      "id": "ind-2026-11-16-e81158ce"
-    },
-    {
-      "source": "IND",
-      "publishedAt": "2026-11-16",
-      "firstSeen": "2026-11-17",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel"
-      },
       "status": "announced",
       "title": {
         "ar": "IND: أصحاب طلبات اللجوء المقدَّمة قبل 12 يونيو يتلقون شرحاً للخطوات التالية حتى 12 ديسمبر",
@@ -257,73 +257,73 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "new"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
