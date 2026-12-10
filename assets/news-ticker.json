@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T06:56:06+01:00",
-  "validUntil": "2026-12-06T18:56:06+01:00",
+  "updatedAt": "2026-12-10T06:50:38+01:00",
+  "validUntil": "2026-12-10T18:50:38+01:00",
   "items": [
+    {
+      "source": "SZW",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-10",
+      "category": {
+        "ar": "الاندماج",
+        "nl": "Inburgering"
+      },
+      "status": "announced",
+      "title": {
+        "ar": "البلديات تحصل على 93 مليون يورو إضافية مؤقتاً حتى 2029 لتنفيذ برنامج الاندماج (inburgering)",
+        "nl": "Gemeenten krijgen tot 2029 tijdelijk € 93 miljoen extra voor inburgering"
+      },
+      "summary": {
+        "ar": "وقّع الوزير Aartsen ورابطة البلديات VNG إعلان نوايا في 7 ديسمبر، ودُفع 31 مليون يورو منها للبلديات في 2026. هدف الوزير: 75.000 قادم جديد إضافي في العمل خلال 4 سنوات.",
+        "nl": "Minister Aartsen en de VNG tekenden op 7 december een intentieverklaring; € 31 miljoen is in 2026 al aan gemeenten betaald. Doel: 75.000 extra nieuwkomers aan het werk binnen 4 jaar."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/gemeenten-krijgen-tijdelijke-aanvulling-op-budget-voor-inburgering",
+      "sourceName": {
+        "ar": "وزارة الشؤون الاجتماعية (SZW)",
+        "nl": "Ministerie van SZW"
+      },
+      "tier": "official",
+      "id": "szw-2026-12-07-34862094"
+    },
     {
       "source": "BZK",
       "publishedAt": "2026-12-04",
@@ -179,31 +204,6 @@
       "id": "tk-2026-11-24-5a102b85"
     },
     {
-      "source": "SZW",
-      "publishedAt": "2026-11-20",
-      "firstSeen": "2026-11-21",
-      "category": {
-        "ar": "عمل ومساعدات",
-        "nl": "Werk en bijstand"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "الحكومة تريد جعل العمل والمشاركة محور قانون المساعدة الاجتماعية (Participatiewet)",
-        "nl": "Kabinet zet werk en meedoen centraal in de Participatiewet (bijstand)"
-      },
-      "summary": {
-        "ar": "خطة في رسالة إلى البرلمان: الشباب الحاصلون على الإقامة يشكّلون 30% من الشباب في الـbijstand، وعبر برنامج Werk en Meedoen Nieuwkomers ستُقدَّم مساعدة أكبر نحو الدراسة أو العمل.",
-        "nl": "Plan in een Kamerbrief: jonge statushouders zijn 30% van de jongeren in de bijstand. Via de aanpak Werk en Meedoen Nieuwkomers komt meer steun richting opleiding of werk."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/20/kabinet-zet-werk-en-meedoen-centraal-in-de-participatiewet",
-      "sourceName": {
-        "ar": "وزارة الشؤون الاجتماعية (SZW)",
-        "nl": "Ministerie van SZW"
-      },
-      "tier": "official",
-      "id": "szw-2026-11-20-2f5c1460"
-    },
-    {
       "source": "NU",
       "publishedAt": "2026-11-17",
       "firstSeen": "2026-11-19",
@@ -257,73 +257,73 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
