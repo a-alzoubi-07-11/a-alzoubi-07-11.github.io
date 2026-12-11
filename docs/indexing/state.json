@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "eaf43116fbe4ae17d86ada8a6051d96ad23f8f8216609a533bd2546e3d2c32c9",
-    "submitted_at": "2026-11-26T16:57:56+00:00",
+    "digest": "63bdb99bc8847703ef323a357be8343cff7fabb49d25cc84f894530823f2940c",
+    "submitted_at": "2026-12-09T18:48:07+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -13,7 +13,7 @@
     "https://gidsnederland.nl/articles/change-address-netherlands.html": "indexed",
     "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html": "indexed",
     "https://gidsnederland.nl/articles/digid-registration-guide.html": "indexed",
-    "https://gidsnederland.nl/articles/diploma-evaluation-sbb.html": "not_indexed",
+    "https://gidsnederland.nl/articles/diploma-evaluation-sbb.html": "indexed",
     "https://gidsnederland.nl/articles/dutch-naturalisation-guide.html": "indexed",
     "https://gidsnederland.nl/articles/dutch-payslip-explained.html": "indexed",
     "https://gidsnederland.nl/articles/dutch-school-system-basisschool.html": "indexed",
@@ -191,13 +191,15 @@
     "https://gidsnederland.nl/affiliate-disclosure.html": "not_indexed",
     "https://gidsnederland.nl/nl/affiliate-disclosure.html": "not_indexed",
     "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html": "not_indexed",
-    "https://gidsnederland.nl/templates.html": "not_indexed",
+    "https://gidsnederland.nl/templates.html": "indexed",
     "https://gidsnederland.nl/nl/templates.html": "not_indexed",
     "https://gidsnederland.nl/knm-oefenen.html": "indexed",
     "https://gidsnederland.nl/nl/knm-oefenen.html": "indexed",
     "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html": "not_indexed",
     "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html": "not_indexed",
     "https://gidsnederland.nl/articles/essential-apps-netherlands.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "not_indexed"
+    "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "not_indexed",
+    "https://gidsnederland.nl/articles/dental-care-children-adults.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html": "not_indexed"
   }
 }

@@ -42,6 +42,7 @@ TOPIC_LABEL = {
  'nl': {'housing':'Wonen en dagelijks leven','residence':'Verblijf en gezinshereniging','work':'Werk en salaris','education':'Studie en onderwijs','benefits':'Toeslagen en uitkeringen','money':'Geld en belastingen'},
 }
 TOPIC_ALIASES = {
+ 'dental-care-children-adults':'طبيب الاسنان طبيب أسنان دكتور اسنان دكتور الأسنان الاسنان أسنان الأطفال اسنان ولادي سني بيوجعني ضرسي بيوجعني حشوة حشوات تلبيس اسنان تاج جسر زراعة اسنان زرعة طقم اسنان طقم أسنان سنان صناعية تقويم تقويم الاسنان تقويم ولادي سلك اسنان خلع ضرس ضرس العقل تنظيف الاسنان تنظيف الجير هل التأمين بيغطي الاسنان التأمين ما بيغطي الاسنان تأمين الاسنان تامين اسنان كم سعر طبيب الاسنان اسعار الاسنان tandarts tandartsverzekering aanvullende tandartsverzekering mondzorg kunstgebit gebitsprothese klikgebit beugel orthodontie orthodontist kaakchirurg verstandskies vulling kroon brug implantaat tandsteen mondhygiënist gebitsreiniging tandartskosten tandarts vergoeding tandarts kinderen tandarts gratis offerte tandarts NZa tarieven bijzondere tandheelkunde gemeentepolis',
  'housing':'سكن بيت بلدية gemeente wonen بداية وصول جديد قادم',
  'residence':'اقامة إقامة هجرة IND verblijf لجوء',
  'work':'شغل عمل وظيفة راتب معاش werk baan salaris',
@@ -113,7 +114,7 @@ ALIASES = {
  'dutch-school-system-basisschool':'مدرسة الأطفال ابتدائي بازيس سخول basisschool تسجيل الطفل في المدرسة مدرسة ابتدائية تسجيل الأولاد بالمدرسة المدرسة الإلزامية صف مدرسة الأطفال روضة leerplicht groep 1 schoolkeuze VO middelbare school',
  'bsn-municipality-registration':'رقم بي اس ان BSN البلدية خيمينته gemeente تسجيل العنوان inschrijven',
  'digid-registration-guide':'ديجي دي ديجيد ديجد DigiD دجي دي كلمة السر الحكومية رمز التفعيل رسالة التفعيل تطبيق ديجيد ID check ديجي دي ما وصلني activeringscode DigiD app sms-controle inloggen',
- 'health-insurance-newcomers':'تأمين صحي تامين صحي zorgverzekering eigen risico الإيجار الذاتي تأمين تأمين للقادمين الجدد غرامة التأمين أربعة أشهر basisverzekering CAK boete zorgverzekeraar verplicht verzekeren',
+ 'health-insurance-newcomers':'تأمين صحي تامين صحي zorgverzekering eigen risico الإيجار الذاتي تأمين تأمين للقادمين الجدد غرامة التأمين أربعة أشهر basisverzekering CAK boete zorgverzekeraar verplicht verzekeren تأمين بأثر رجعي الإقامة الجديدة تأمين بعد الإقامة حامل الإقامة تأمين صحي للاجئين تغيير التأمين تغيير شركة التأمين قبل 1 يناير ما دفعت التأمين متأخرات التأمين ديون التأمين الصحي تأمين البلدية رسالة CAK غرامة CAK statushouder terugwerkende kracht overstappen zorgverzekering premieachterstand wanbetaler bestuursrechtelijke premie gemeentepolis vrijwillig eigen risico eigen risico 2027',
  'health-insurance-2027':'تأمين 2027 تغيير التأمين zorgverzekering 2027 ارخص تأمين تأمين السنة الجديدة قسط التأمين التحمل الذاتي 2027 premie 2027 overstappen basispakket aanvullende verzekering',
  'huisarts-registration':'طبيب العائلة الدكتور طبيب هاوس ارتس huisarts دكتور',
  'change-address-netherlands':'تغيير العنوان انتقال نقل السكن verhuizen adres نقل العنوان تغيير البيت الانتقال لبيت جديد تسجيل العنوان الجديد verhuizing doorgeven adreswijziging gemeente',

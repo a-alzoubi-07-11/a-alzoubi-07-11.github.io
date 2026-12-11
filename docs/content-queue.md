@@ -7,7 +7,7 @@
 - [x] traffic-fines-cjib — المخالفات المرورية وCJIB: الدفع، الاعتراض، التقسيط
 - [x] liability-home-insurance — تأمين المسؤولية (aansprakelijkheid) وتأمين المحتويات والبيت
 - [x] hbo-wo-university-newcomers — الدراسة في HBO وWO للقادمين الجدد (Studielink, toelating, taaleis, UAF)
-- [ ] dental-care-children-adults — العلاج السنّي: ما يغطيه التأمين للأطفال والكبار
+- [x] dental-care-children-adults — العلاج السنّي: ما يغطيه التأمين للأطفال والكبار
 - [ ] enschede-twente-guide — دليل إنسخيده وTwente: السكن، البلدية، الدعم المحلي، جهات المساعدة
 - [ ] job-search-uwv-werkfit — البحث عن عمل: UWV، werk.nl، وكالات التشغيل، السيرة الذاتية الهولندية
 - [ ] childcare-gastouder-bso — الحضانة: kinderdagverblijf، gastouder، BSO والتكاليف

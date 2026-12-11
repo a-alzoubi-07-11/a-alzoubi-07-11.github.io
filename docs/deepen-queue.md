@@ -20,7 +20,7 @@
 - [ ] dutch-school-system-basisschool | FAQ 5 | examples 0 | tools/articles/modules/a_school.py
 - [ ] essential-apps-netherlands | FAQ 5 | examples 0 | .github/scripts/content_2026_11_apps.py
 - [ ] family-reunification-mvv-ind | FAQ 5 | examples 0 | tools/articles/modules/a_family.py
-- [ ] health-insurance-newcomers | FAQ 5 | examples 0 | tools/articles/modules/a_health_newcomers.py
+- [x] health-insurance-newcomers (2026-12-02)
 - [ ] huisarts-registration | FAQ 5 | examples 0 | tools/articles/modules/a_huisarts.py
 - [ ] ing-bank-app-card-guide | FAQ 5 | examples 0 | .github/scripts/content_2026_11_ing.py
 - [ ] internet-phone-contract-cancel | FAQ 5 | examples 0 | .github/scripts/content_2026_11_telecom.py

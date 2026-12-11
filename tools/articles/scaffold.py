@@ -185,6 +185,13 @@ NEW.update({
    related=['mbo-hbo-wo-comparison', 'diploma-recognition-by-education-level', 'student-finance', 'nt2-b1-exam-guide']),
 })
 
+NEW.update({
+ 'dental-care-children-adults': dict(tpl='health-insurance-2027', cat='housing', listing='life',
+   ar=('طبيب الأسنان: ماذا يغطي التأمين للأطفال والكبار', 'مجاني تقريباً للأطفال دون 18 دون eigen risico، وللكبار فقط جراحة الفك وطقم الأسنان بمساهمة 25%، التقويم، أسعار NZa وعرض السعر فوق 250 يورو، التكميلي وتأمين البلدية، مع أمثلة.'),
+   nl=('Tandarts: wat vergoedt de zorgverzekering?', 'Kinderen onder 18 grotendeels vergoed zonder eigen risico, volwassenen alleen kaakchirurgie en kunstgebit met 25% eigen bijdrage, beugel, NZa-tarieven en offerte boven € 250, aanvullend en gemeentepolis, met voorbeelden.'),
+   related=['health-insurance-newcomers', 'health-insurance-2027', 'zorgtoeslag-guide', 'huisarts-registration']),
+})
+
 def short_titles():
     m = {}
     for lang, pat in (('ar', 'categories/*.html'), ('nl', 'nl/categories/*.html')):
