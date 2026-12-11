@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "d6c0d0b9b45cb035c8d68f58e2df0a70871857bdc159fdea5a728f7cf9979731",
-    "submitted_at": "2026-12-11T18:26:35+00:00",
+    "digest": "91bbd8c14ecf45048af43bcbded9281f835a6ac1840caaae7bb571bdc2e83126",
+    "submitted_at": "2026-12-11T22:11:40+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -155,6 +155,8 @@
     "https://gidsnederland.nl/nl/articles/syrian-documents-legalisation-translation.html": "indexed",
     "https://gidsnederland.nl/articles/asylum-residence-hub.html": "indexed",
     "https://gidsnederland.nl/nl/articles/asylum-residence-hub.html": "indexed",
+    "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html": "not_indexed",
+    "https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html": "not_indexed",
     "https://gidsnederland.nl/calculators/zorgverzekering-2027.html": "not_indexed",
     "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html": "not_indexed",
     "https://gidsnederland.nl/calculators/maandbudget.html": "not_indexed",
