@@ -40,10 +40,10 @@
       hh: [['1', 'شخص واحد'], ['2', 'شخصين'], ['3', '3 أشخاص'], ['4', '4 أو أكتر']],
       pay: [['x', 'ما بعرف / تخطّى']],
       solar: [['no', 'لا'], ['yes', 'نعم']],
-      pref: [['cheap', 'الأرخص هلق', 'بدون ما أربط حالي'], ['fixed', 'سعر ثابت وراحة بال', 'عقد ثابت 1 لـ 3 سنين'], ['flex', 'حرية الإلغاء', 'عقد متغيّر']],
+      pref: [['cheap', 'الأرخص هلق', 'أي نوع عقد'], ['fixed1', 'ثابت سنة واحدة', 'السعر ثابت 12 شهر، وبعدها بتقارن من جديد'], ['fixedlong', 'ثابت سنتين أو 3 سنين', 'سعر ثابت لمدة أطول وراحة بال'], ['flex', 'حرية الإلغاء', 'عقد متغيّر']],
       income: [['low', 'دخل محدود أو مساعدة (bijstand، uitkering)'], ['mid', 'دخل متوسط'], ['ok', 'دخلي منيح']]
     },
-    best: 'أنسب عقد إلك هلق', alt: 'بدائل قريبة', perYear: 'بالسنة تقريباً (كهربا وغاز حسب استهلاكك)',
+    best: 'أنسب عقد إلك هلق', perLen: 'أرخص عقد لكل مدة', allT: 'الكل', alt: 'بدائل قريبة', perYear: 'بالسنة تقريباً (كهربا وغاز حسب استهلاكك)',
     rates: function (k, g) { return 'كهربا ' + k + ' للـ kWh' + (g ? ' · غاز ' + g + ' للـ m³' : ''); },
     save: function (x) { return '💰 بتوفّر تقريباً ' + x + ' بالسنة مقارنة بعقدك الحالي بنفس الشركة.'; },
     noSave: 'عقدك الحالي قريب من الأرخص المناسب. التغيير ما بيوفّر كتير هلق.',
@@ -55,6 +55,7 @@
     reasons: {
       cheapest: function (n) { return 'الأرخص بين ' + n + ' عقد بنفس النوع لاستهلاكك.'; },
       fixed: 'السعر ثابت طول مدة العقد، فما بتتفاجأ بالشتا.',
+      one: 'عقد سنة: ما بتنربط طويل، وبعد 12 شهر بتقارن من جديد وبتاخد أحسن سعر وقتها.',
       flex: 'عقد متغيّر: بتقدر تلغيه بأي وقت بدون غرامة.',
       cheapNow: 'أرخص تكلفة بالسنة حسب استهلاكك من بين كل العقود.'
     },
@@ -97,10 +98,10 @@
       hh: [['1', '1 persoon'], ['2', '2 personen'], ['3', '3 personen'], ['4', '4 of meer']],
       pay: [['x', 'Weet ik niet / overslaan']],
       solar: [['no', 'Nee'], ['yes', 'Ja']],
-      pref: [['cheap', 'Nu het goedkoopst', 'zonder vastzitten'], ['fixed', 'Vaste prijs en zekerheid', '1 tot 3 jaar vast'], ['flex', 'Vrij opzeggen', 'variabel contract']],
+      pref: [['cheap', 'Nu het goedkoopst', 'elk type contract'], ['fixed1', '1 jaar vast', 'prijs 12 maanden vast, daarna opnieuw vergelijken'], ['fixedlong', '2 of 3 jaar vast', 'langer zekerheid over je prijs'], ['flex', 'Vrij opzeggen', 'variabel contract']],
       income: [['low', 'Laag inkomen of uitkering (bijstand, WW…)'], ['mid', 'Middeninkomen'], ['ok', 'Goed inkomen']]
     },
-    best: 'Beste contract voor jou nu', alt: 'Goede alternatieven', perYear: 'per jaar, ongeveer (stroom en gas voor jouw verbruik)',
+    best: 'Beste contract voor jou nu', perLen: 'Goedkoopste per looptijd', allT: 'Alle', alt: 'Goede alternatieven', perYear: 'per jaar, ongeveer (stroom en gas voor jouw verbruik)',
     rates: function (k, g) { return 'stroom ' + k + ' per kWh' + (g ? ' · gas ' + g + ' per m³' : ''); },
     save: function (x) { return '💰 Je bespaart ongeveer ' + x + ' per jaar ten opzichte van je huidige contract bij dezelfde leverancier.'; },
     noSave: 'Je huidige contract ligt dicht bij het goedkoopste passende contract. Overstappen levert nu weinig op.',
@@ -112,6 +113,7 @@
     reasons: {
       cheapest: function (n) { return 'Goedkoopste van ' + n + ' contracten van dit type voor jouw verbruik.'; },
       fixed: 'De prijs staat vast voor de hele looptijd: geen verrassingen in de winter.',
+      one: '1 jaar vast: je zit niet lang vast en vergelijkt na 12 maanden opnieuw.',
       flex: 'Variabel: altijd opzegbaar zonder opzegvergoeding.',
       cheapNow: 'Laagste jaarkosten voor jouw verbruik van alle contracten.'
     },
@@ -180,13 +182,23 @@
   }
   function result(root) {
     var u = use(), pref = A.pref;
-    var pool = D.c.filter(function (c) { return pref === 'fixed' ? c.t !== 'var' : pref === 'flex' ? c.t === 'var' : true; });
+    var pool = D.c.filter(function (c) {
+      return pref === 'fixed1' ? c.t === 'vast1' : pref === 'fixedlong' ? (c.t === 'vast2' || c.t === 'vast3') : pref === 'fixed' ? c.t !== 'var' : pref === 'flex' ? c.t === 'var' : true;
+    });
     pool = pool.slice().sort(function (a, b) { return cost(a, u) - cost(b, u); });
     var best = pool[0], reasons = [];
     reasons.push(pref === 'cheap' ? T.reasons.cheapNow : T.reasons.cheapest(pool.length));
     reasons.push(best.t === 'var' ? T.reasons.flex : T.reasons.fixed);
+    if (best.t === 'vast1') reasons.push(T.reasons.one);
     var h = '<div class="zk-res"><h3>' + T.best + '</h3><p class="zk-fresh">' + T.fresh(D.checked) + '</p>' + card(best, u, true)
       + '<div class="zk-why"><b>' + T.why + '</b><ul>' + reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul></div>';
+    // cheapest contract per length, so every length (1 year included) is one glance away
+    h += '<h4>' + T.perLen + '</h4><div class="zk-len">' + ['var', 'vast1', 'vast2', 'vast3'].map(function (t) {
+      var l = D.c.filter(function (c) { return c.t === t; }).sort(function (a, b) { return cost(a, u) - cost(b, u); })[0];
+      if (!l) return '';
+      var url = D.url[l.s], inner = '<span class="zk-len-t">' + T.type[t] + '</span><b dir="ltr">' + esc(l.s) + '</b><span>' + eur(cost(l, u)) + '</span>';
+      return url ? '<a class="zk-len-i' + (l === best ? ' on' : '') + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div class="zk-len-i' + (l === best ? ' on' : '') + '">' + inner + '</div>';
+    }).join('') + '</div>';
     // saving vs. current supplier's comparable contract
     var mine = D.c.filter(function (c) { return c.s === A.cur && (A.ctype === 'var' ? c.t === 'var' : A.ctype === 'vast' ? c.t !== 'var' : true); });
     if (mine.length) {
@@ -207,12 +219,21 @@
     h += '<h4>' + T.adviceH + '</h4><ul class="zk-adv">' + adv.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
     var alts = pool.filter(function (c) { return c.s !== best.s; }).slice(0, 2);
     if (alts.length) h += '<h4>' + T.alt + '</h4><div class="zk-alts">' + alts.map(function (c) { return card(c, u, false); }).join('') + '</div>';
-    h += '<details class="zk-all"><summary>' + T.allH + '</summary><div class="table-scroll"><table><thead><tr>' + T.th.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr></thead><tbody>'
+    h += '<details class="zk-all"><summary>' + T.allH + '</summary><div class="zk-filt" role="group">' + ['all', 'var', 'vast1', 'vast2', 'vast3'].map(function (t) {
+      return '<button type="button" data-t="' + t + '" aria-pressed="' + (t === 'all') + '">' + (t === 'all' ? T.allT : T.type[t]) + '</button>';
+    }).join('') + '</div><div class="table-scroll"><table><thead><tr>' + T.th.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr></thead><tbody>'
       + D.c.slice().sort(function (a, b) { return cost(a, u) - cost(b, u); }).map(function (c) {
-        return '<tr' + (c === best ? ' class="hl"' : '') + '><td dir="ltr">' + esc(c.s) + '</td><td>' + T.type[c.t] + '</td><td>' + eur(c.kwh, 3) + '</td><td>' + (u.m3 ? eur(c.gas, 3) : '—') + '</td><td><b>' + eur(cost(c, u)) + '</b></td></tr>';
+        return '<tr data-t="' + c.t + '"' + (c === best ? ' class="hl"' : '') + '><td dir="ltr">' + esc(c.s) + '</td><td>' + T.type[c.t] + '</td><td>' + eur(c.kwh, 3) + '</td><td>' + (u.m3 ? eur(c.gas, 3) : '—') + '</td><td><b>' + eur(cost(c, u)) + '</b></td></tr>';
       }).join('') + '</tbody></table></div><p class="zk-small">' + esc(D.tax_basis) + '</p></details>';
     h += '<p class="tool-actions"><button type="button" class="tool-button secondary zk-share">' + T.share + '</button> <button type="button" class="tool-button secondary zk-again">' + T.again + '</button></p></div>';
     root.innerHTML = h;
+    [].forEach.call(root.querySelectorAll('.zk-filt button'), function (b) {
+      b.addEventListener('click', function () {
+        var t = b.getAttribute('data-t');
+        [].forEach.call(root.querySelectorAll('.zk-filt button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        [].forEach.call(root.querySelectorAll('.zk-all tbody tr'), function (r) { r.hidden = t !== 'all' && r.getAttribute('data-t') !== t; });
+      });
+    });
     var msg = T.shareMsg(best.s + ' (' + T.type[best.t] + ')'), url = location.origin + location.pathname;
     if (window.gnShare) window.gnShare.set(msg, url);
     var sh = root.querySelector('.zk-share');

@@ -3,7 +3,7 @@ Questions: assets/knm-questions.js (checked by tests/knm.test.js). Run: python3 
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page  # noqa: E402
-HEAD = '<link rel="stylesheet" href="/assets/knm.css?v=1"><script src="/assets/knm-questions.js?v=1" defer></script><script src="/assets/knm.js?v=1" defer></script>'
+HEAD = '<link rel="stylesheet" href="/assets/knm.css?v=2"><script src="/assets/knm-questions.js?v=1" defer></script><script src="/assets/knm.js?v=1" defer></script>'
 AR = dict(title='تدريب على امتحان KNM: أسئلة عن المجتمع الهولندي', desc='تدرّب مجاناً على أسئلة معرفة المجتمع الهولندي KNM بالعربية والهولندية: الصحة، العمل، التعليم، الدولة، التاريخ والحياة اليومية، مع شرح لكل جواب.',
  main=('<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="مسار التنقل / Kruimelpad"><ol><li><a href="/"><span>الرئيسية</span></a></li><li><a href="/tools.html"><span>الأدوات</span></a></li>'
        '<li aria-current="page"><span>تدريب KNM</span></li></ol></nav><article class="reader"><h1><span>تدريب على امتحان KNM</span></h1><p class="article-sub"><span>أسئلة عن المجتمع الهولندي مع شرح لكل جواب</span></p>'

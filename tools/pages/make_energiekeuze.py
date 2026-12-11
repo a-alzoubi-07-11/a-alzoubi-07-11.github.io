@@ -11,8 +11,8 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'energiecontract-vergelijken'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/zorgkeuze.css?v=3">'
-        '<script src="/assets/energiekeuze.js?v=2" defer></script>')
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/zorgkeuze.css?v=4">'
+        '<script src="/assets/energiekeuze.js?v=3" defer></script>')
 
 SOURCES = [
     ('Energievergelijk.nl · Prijzen per leverancier (dagelijks bijgewerkt)', 'https://www.energievergelijk.nl/energieprijzen'),
@@ -33,7 +33,7 @@ AR = dict(
     lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', tools_t='أدوات عملية للحياة في هولندا',
     title='أنسب عقد كهربا وغاز',
     page_title='قارن عقود الكهربا والغاز بهولندا: أي شركة أرخص إلك هلق؟',
-    desc='قارن أسعار 20 شركة كهربا وغاز بهولندا (عقود ثابتة ومتغيّرة) حسب استهلاكك. بتعرف أنسب شركة وليش، وقديش بتوفّر بالسنة، ونصايح عن غرامة الإلغاء والألواح الشمسية بـ 2027.',
+    desc='قارن أسعار 20 شركة كهربا وغاز بهولندا (عقود ثابتة لسنة أو سنتين أو 3 سنين، ومتغيّرة) حسب استهلاكك. بتعرف أنسب شركة وليش، وقديش بتوفّر بالسنة، ونصايح عن غرامة الإلغاء والألواح الشمسية بـ 2027.',
     summary='جاوب على أسئلة قصيرة: شركتك الحالية، نوع عقدك، استهلاكك (أو عدد الأشخاص بالبيت)، وإذا عندك غاز أو ألواح شمسية. بتطلعلك <b>أنسب شركة وعقد</b> لاستهلاكك، و<b>ليش</b>، و<b>قديش بتوفّر بالسنة</b>، وجدول كل العقود مرتّب حسب تكلفتك.',
     form_h='قارن عقدك',
     noscript='الأداة تحتاج JavaScript.',
@@ -42,7 +42,7 @@ NL = dict(
     lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='Energiecontract vergelijken',
     page_title='Energiecontract vergelijken: welke leverancier is nu het voordeligst voor jou?',
-    desc='Vergelijk de tarieven van 20 energieleveranciers (vast en variabel) op jouw verbruik. Je ziet welke leverancier het beste past en waarom, wat je per jaar bespaart, en tips over opzegvergoeding en zonnepanelen in 2027.',
+    desc='Vergelijk de tarieven van 20 energieleveranciers (1, 2 of 3 jaar vast en variabel) op jouw verbruik. Je ziet welke leverancier het beste past en waarom, wat je per jaar bespaart, en tips over opzegvergoeding en zonnepanelen in 2027.',
     summary='Beantwoord een paar korte vragen: je huidige leverancier, je contract, je verbruik (of het aantal bewoners), gas en zonnepanelen. Je ziet het <b>best passende contract</b> voor jouw verbruik, <b>waarom</b>, <b>wat je per jaar bespaart</b> en alle contracten op jouw jaarkosten.',
     form_h='Vergelijk je contract',
     noscript='Deze tool vraagt JavaScript.',
