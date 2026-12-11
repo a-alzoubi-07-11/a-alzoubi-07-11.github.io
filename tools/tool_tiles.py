@@ -83,6 +83,20 @@ def update_tools_page(path: Path, lang: str) -> None:
     print("updated", path.relative_to(ROOT))
 
 
+def write_menu_json() -> None:
+    """assets/tools-menu.json feeds the header 'Tools' panel (assets/tools-menu.js)."""
+    import json
+    rows = []
+    for ico, col, ah, at, asub, nh, nt, nsub, is_new in TILES:
+        icon = re.search(r"gi-[a-z]+", ico).group(0)
+        rows.append({"i": icon, "c": col, "new": is_new,
+                     "ar": [("/tools.html" + ah) if ah.startswith("#") else ah, at, asub],
+                     "nl": [("/nl/tools.html" + nh) if nh.startswith("#") else nh, nt, nsub]})
+    (ROOT / "assets/tools-menu.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("updated assets/tools-menu.json", len(rows))
+
+
 if __name__ == "__main__":
+    write_menu_json()
     update_tools_page(ROOT / "tools.html", "ar")
     update_tools_page(ROOT / "nl/tools.html", "nl")
