@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:50:38+01:00",
-  "validUntil": "2026-12-10T18:50:38+01:00",
+  "updatedAt": "2026-12-11T06:56:10+01:00",
+  "validUntil": "2026-12-11T18:56:10+01:00",
   "items": [
+    {
+      "source": "NOS",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "category": {
+        "ar": "رعاية الأطفال",
+        "nl": "Kinderopvang"
+      },
+      "status": "reported",
+      "title": {
+        "ar": "وفق NOS: رعاية الأطفال (kinderopvang) ستصبح أغلى في 2027 للأسر ذات الدخل المنخفض",
+        "nl": "Volgens NOS: kinderopvang in 2027 duurder voor gezinnen met lage inkomens"
+      },
+      "summary": {
+        "ar": "وفق NOS: أسعار الساعة ترتفع 4,4 إلى 4,5% والحد الأقصى المغطى بالـtoeslag 3,3% فقط، والأسر حتى 56.412 يورو سنوياً تدفع الفرق. حساب NOS وليس رقماً رسمياً، وتقول SZW إنه غير تمثيلي.",
+        "nl": "Volgens NOS: uurprijzen stijgen 4,4 à 4,5%, de maximale uurprijs voor toeslag maar 3,3%. Gezinnen tot € 56.412 per jaar betalen het verschil. NOS-berekening, niet officieel; SZW noemt het niet representatief."
+      },
+      "url": "https://nos.nl/artikel/2643136-kinderopvang-volgend-jaar-duurder-voor-gezinnen-met-lage-inkomens",
+      "sourceName": {
+        "ar": "NOS",
+        "nl": "NOS"
+      },
+      "tier": "media",
+      "id": "nos-2026-12-10-84a02605"
+    },
     {
       "source": "SZW",
       "publishedAt": "2026-12-07",
@@ -102,31 +127,6 @@
       },
       "tier": "official",
       "id": "szw-2026-12-01-d0b8b264"
-    },
-    {
-      "source": "NOS",
-      "publishedAt": "2026-11-30",
-      "firstSeen": "2026-12-02",
-      "category": {
-        "ar": "رعاية الشباب",
-        "nl": "Jeugdzorg"
-      },
-      "status": "reported",
-      "title": {
-        "ar": "وفق NOS: الحكومة تفكر في مساهمة من الأهل في رعاية الشباب (jeugdzorg) تبدأ من 24,60 يورو شهرياً",
-        "nl": "Volgens NOS: kabinet denkt aan eigen bijdrage jeugdzorg vanaf € 24,60 per maand"
-      },
-      "summary": {
-        "ar": "وفق NOS: المبلغ يرتفع مع الدخل إلى مئات اليوروهات، والأسر بوالد واحد تدفع النصف. ليست رسمية بعد: المسودة في استشارة إلكترونية والمبالغ غير نهائية، والبرلمان لم يصوّت.",
-        "nl": "Volgens NOS: bedrag stijgt met inkomen tot enkele honderden euro's; eenoudergezinnen betalen de helft. Nog niet officieel: concept in internetconsultatie, bedragen niet definitief, Kamer moet nog stemmen."
-      },
-      "url": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-      "sourceName": {
-        "ar": "NOS",
-        "nl": "NOS"
-      },
-      "tier": "media",
-      "id": "nos-2026-11-30-fc055a1e"
     },
     {
       "source": "STAB",
@@ -257,73 +257,73 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "error"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
