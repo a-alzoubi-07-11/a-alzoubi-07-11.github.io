@@ -1,0 +1,41 @@
+/* Zorgverzekering 2027 kiezen */
+#zorgkeuze .zk-top{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;color:var(--muted)}
+#zorgkeuze .zk-bar{height:8px;background:var(--soft,#f2f2f5);border-radius:999px;overflow:hidden;margin:.4rem 0 1rem}
+#zorgkeuze .zk-bar span{display:block;height:100%;background:var(--accent,#0071e3);transition:width .25s}
+#zorgkeuze .zk-q{font-size:1.3rem;line-height:1.4;margin:.2rem 0 .3rem;outline:none}
+#zorgkeuze .zk-h{color:var(--muted);margin:0 0 .8rem}
+.zk-opts{display:grid;gap:.55rem}
+.zk-opts.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.zk-o{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;text-align:start;width:100%;min-height:56px;padding:.75rem 1rem;border:2px solid var(--line);border-radius:16px;background:var(--card,#fff);color:var(--text);font:inherit;font-size:1.05rem;cursor:pointer}
+.zk-o small{font-size:.85rem;color:var(--muted);font-weight:400}
+.zk-o:hover,.zk-o:focus-visible{border-color:var(--accent,#0071e3)}
+.zk-o.on{border-color:var(--accent,#0071e3);background:#eef4fd}
+.zk-none{border-style:dashed}
+.zk-type{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.8rem 0}
+.zk-type input{width:8rem;min-height:46px;font-size:1.05rem;border:1px solid var(--line);border-radius:12px;padding:.4rem .7rem}
+.zk-back{background:none;border:0;color:var(--accent,#0071e3);font:inherit;cursor:pointer;padding:.6rem 0;text-decoration:underline}
+.zk-res h3{font-size:1.3rem;margin:.2rem 0 .7rem}
+.zk-card{border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem;background:var(--card,#fff);margin:.6rem 0}
+.zk-card.best{border:2px solid #16803c;background:#f2fbf5}
+.zk-name{font-size:1.25rem;font-weight:800;margin:0}
+.zk-name small{font-size:.9rem;font-weight:600;color:var(--muted)}
+.zk-tags{display:flex;gap:.35rem;flex-wrap:wrap;margin:.4rem 0}
+.zk-tags span{font-size:.8rem;padding:.15rem .6rem;border-radius:999px;background:#eef4fd;color:#0d3a6b}
+.zk-tags span.warn{background:#fff5dd;color:#8a5200}
+.zk-price{font-size:1.8rem;font-weight:800;margin:.2rem 0}
+.zk-price small,.zk-year small{font-size:.85rem;font-weight:500;color:var(--muted)}
+.zk-year{margin:0 0 .6rem;font-weight:700}
+.zk-cta{display:inline-block;margin-top:.3rem}
+.zk-small{font-size:.78rem;color:var(--muted);margin:.4rem 0 0}
+.zk-save{font-size:1.1rem;font-weight:700;background:#e9f7ee;border-radius:14px;padding:.7rem 1rem}
+.zk-deadline{background:#fff5dd;border-inline-start:6px solid #b26a00;border-radius:14px;padding:.7rem 1rem;margin:.8rem 0}
+.zk-adv li{margin:.45rem 0}
+.zk-alts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.zk-alts .zk-price{font-size:1.35rem}
+.zk-all{margin-top:1rem;border:1px solid var(--line);border-radius:14px;padding:.5rem .9rem}
+.zk-all summary{cursor:pointer;font-weight:700}
+.zk-all tr.hl td{background:#e9f7ee;font-weight:700}
+.zk-eur{white-space:nowrap;unicode-bidi:isolate}
+@media (max-width:560px){.zk-alts{grid-template-columns:1fr}.zk-opts.grid{grid-template-columns:1fr 1fr}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .zk-card.best{background:#132a1d;border-color:#2f8a52}:root:not([data-theme=light]) .zk-o.on{background:#16243a}:root:not([data-theme=light]) .zk-save{background:#132a1d}:root:not([data-theme=light]) .zk-deadline{background:#2c2410}:root:not([data-theme=light]) .zk-tags span{background:#1c2f47;color:#cfe2fb}}
+:root[data-theme=dark] .zk-card.best{background:#132a1d;border-color:#2f8a52}:root[data-theme=dark] .zk-o.on{background:#16243a}:root[data-theme=dark] .zk-save{background:#132a1d}:root[data-theme=dark] .zk-deadline{background:#2c2410}
