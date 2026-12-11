@@ -26,7 +26,9 @@
       needs: ['شو بتحتاج من العلاج بـ 2027؟', 'اختار كل اللي بينطبق عليكم، وبعدين اكبس «التالي».'],
       choice: ['مهم إلك تختار أي مستشفى أو طبيب، حتى لو ما عنده عقد مع شركتك؟', 'البوليصات الأرخص أحياناً ما بتدفع كامل المبلغ إذا رحت لجهة ما عندها عقد معها.'],
       service: ['كيف بتحب تحكي مع شركة التأمين؟', ''],
-      risk: ['إذا احتجت علاج كبير، بتقدر تدفع لحد 900 يورو مرة وحدة؟', 'هاد بيحدد إذا بينفعك ترفع الـ eigen risico مقابل قسط أرخص.']
+      risk: ['إذا احتجت علاج كبير، بتقدر تدفع لحد 900 يورو مرة وحدة؟', 'هاد بيحدد إذا بينفعك ترفع الـ eigen risico مقابل قسط أرخص.'],
+      travel: ['بتسافر لزيارة الأهل أو بالعطلة برا هولندا؟', 'العلاج المستعجل برا مشمول، بس بحدود سعره بهولندا.'],
+      income: ['دخلك محدود أو عم تاخد مساعدة من البلدية (bijstand)؟', 'في بلديات بتعطي تأمين جماعي أرخص أو مساعدة بتكاليف العلاج.']
     },
     o: {
       adults: [['1', 'شخص واحد'], ['2', 'شخصين'], ['3', '3 أشخاص'], ['4', '4 أو أكتر']],
@@ -35,7 +37,9 @@
       needs: [['dental', '🦷 أسنان للكبار', 'فحص، تنظيف، حشوات'], ['physio', '💪 علاج طبيعي (fysio)', ''], ['glasses', '👓 نظارات أو عدسات', ''], ['chronic', '🏥 مرض مزمن أو زيارات منتظمة للمستشفى', 'أخصائي، فحوصات، أدوية دائمة'], ['pregnancy', '🤰 حمل أو ولادة', ''], ['braces', '😁 تقويم أسنان للأولاد', 'beugel']],
       choice: [['yes', 'نعم، بدي حرية الاختيار'], ['no', 'لا، المهم السعر']],
       service: [['online', 'تطبيق وأونلاين بيكفيني'], ['phone', 'بدي تلفون وموظف يرد علي']],
-      risk: [['yes', 'نعم، بقدر'], ['no', 'لا، صعب علي']]
+      risk: [['yes', 'نعم، بقدر'], ['no', 'لا، صعب علي']],
+      travel: [['no', 'لا، أو نادراً'], ['eu', 'نعم، جوّا أوروبا'], ['out', 'نعم، برا أوروبا', 'مثلاً لبلدي بالشرق الأوسط']],
+      income: [['yes', 'نعم'], ['no', 'لا']]
     },
     none: 'ولا شي من هدول', newnl: 'ما عندي تأمين بعد', unsure: 'مش متأكد', typeIt: 'أو اكتب المبلغ:', ok: 'تمام',
     best: 'أنسب خيار إلك بـ 2027', alt: 'بدائل قريبة', perMonth: 'بالشهر للشخص', perYear: 'بالسنة لكل العيلة',
@@ -49,7 +53,7 @@
       kids: function (n) { return 'الأولاد (' + n + ') تحت 18 تأمينهم الأساسي <b>مجاني</b> وما عليهم eigen risico. وأسنانهم (فحص وحشوات) مشمولة بالأساسي. سجّلهم على بوليصة واحد من الأهل.'; },
       braces: 'تقويم الأسنان (beugel) <b>مش مشمول</b> بالأساسي بالعادة. بدك تأمين إضافي فيه orthodontie، وانتبه لفترة الانتظار والحد الأقصى بالسنة.',
       dental: 'أسنان الكبار (من 18 وفوق) <b>مش مشمولة</b> بالأساسي. ضيف تأمين أسنان إضافي (aanvullende tandartsverzekering)، وقارن قديش بيرجعلك مقابل القسط السنوي.',
-      physio: 'العلاج الطبيعي للكبار بالأساسي محدود لحالات معيّنة. إذا بتحتاجه، خود تأمين إضافي فيه عدد جلسات fysiotherapie كافي.',
+      physio: 'العلاج الطبيعي للكبار (فوق 18) بالأساسي بس لحالات معيّنة: إذا مرضك على القائمة الرسمية للأمراض المزمنة، الأساسي بيدفع من الجلسة رقم 21، والـ 20 الأولى عليك. الأولاد تحت 18 بياخدوا لحد 9 جلسات (وممكن 9 كمان). إذا بتحتاجه، خود تأمين إضافي فيه جلسات fysiotherapie كافية.',
       glasses: 'النظارات والعدسات للكبار مش بالأساسي. بعض التأمينات الإضافية بتدفع جزء منها، قارن المبلغ مع القسط.',
       chronic: 'لأنك بتحتاج علاج منتظم، اخترنالك بوليصة <b>بدون تقييد إضافي</b> على الجهات. تأكد إنو مستشفاك وصيدليتك عندهم عقد مع الشركة قبل ما تبدّل، وخلّي الـ eigen risico على 400.',
       pregnancy: 'الحمل والولادة (القابلة والولادة ورعاية ما بعد الولادة kraamzorg) مشمولين بالأساسي بدون eigen risico، بس في مساهمة صغيرة بالساعة للـ kraamzorg. بعض التأمينات الإضافية بتغطيها.',
@@ -59,9 +63,13 @@
       riskNo: 'خلّي الـ eigen risico على الحد الإلزامي 400 يورو، وإذا احتجت، اطلب من شركتك تقسيطه على أشهر.',
       extraCaution: 'لا تلغي تأمينك الإضافي القديم قبل ما الشركة الجديدة تقبلك، لأنو التأمين الإضافي (خصوصاً الأسنان) ممكن يطلب استمارة صحية.',
       toeslag: 'دخلك محدود؟ شوف إذا بتستحق <a href="/calculators/zorgtoeslag.html">بدل الرعاية الصحية zorgtoeslag</a>.',
+      gemeente: 'لأنو دخلك محدود: اسأل بلديتك عن <b>تأمين البلدية الجماعي (gemeentepolis)</b> أو المساعدة بتكاليف العلاج، لأنو أحياناً بيكون أوفر وفيه تغطية أسنان أفضل. وشوف <a href="/calculators/zorgtoeslag.html">zorgtoeslag</a>. الشروط بتختلف من بلدية لبلدية.',
+      travelEu: 'جوّا أوروبا خود معك <b>بطاقة التأمين الأوروبية (EHIC)</b>، بتطلبها مجاناً من شركة تأمينك. بتعطيك العلاج الضروري، وبتنحسب من الـ eigen risico.',
+      travelOut: 'برا أوروبا (مثلاً لما تزور أهلك)، التأمين الأساسي بيدفعلك العلاج المستعجل بس <b>بحدود سعره بهولندا</b>. بمستشفى خاص ممكن تدفع الفرق، وأحياناً آلاف اليوروهات. خود <b>تأمين سفر</b> فيه تكاليف طبية، أو تأمين إضافي بيغطي الخارج.',
       deadline: '<b>المواعيد:</b> بدّل لحد <b>31 ديسمبر 2026</b> (الشركة الجديدة بتلغي القديمة عنك). وإذا لغيت قبل 31 ديسمبر، عندك لحد <b>1 فبراير 2027</b> تسجّل بالجديدة بأثر رجعي من 1 يناير.',
       newcomer: 'جديد بهولندا؟ لازم تسجّل خلال 4 أشهر من تاريخ بدء الإقامة أو الشغل. اقرأ <a href="/articles/health-insurance-newcomers.html">دليل التأمين للقادمين الجدد</a>.'
     },
+    fresh: function (d) { return '✅ أسعار 2027 الرسمية · آخر تحديث ' + d; },
     partner: 'رابط شراكة: إذا سجّلت عن طريقه ممكن ناخد عمولة صغيرة، وما بيغيّر سعرك.',
     share: 'شارك النتيجة', copied: 'انتسخ الرابط', again: 'ابدأ من جديد',
     shareMsg: function (n, p) { return 'أرخص تأمين صحي مناسب إلي بـ 2027: ' + n + ' بـ ' + p + ' بالشهر. جرّب الفحص:'; }
@@ -75,7 +83,9 @@
       needs: ['Welke zorg verwacht je in 2027?', 'Kies alles wat past en tik daarna op «Volgende».'],
       choice: ['Wil je vrij kiezen welk ziekenhuis of welke zorgverlener je bezoekt, ook zonder contract?', 'Goedkope polissen vergoeden soms niet alles bij niet-gecontracteerde zorg.'],
       service: ['Hoe wil je contact met je verzekeraar?', ''],
-      risk: ['Kun je bij veel zorg in één keer tot € 900 betalen?', 'Bepaalt of een hoger vrijwillig eigen risico voor jou slim kan zijn.']
+      risk: ['Kun je bij veel zorg in één keer tot € 900 betalen?', 'Bepaalt of een hoger vrijwillig eigen risico voor jou slim kan zijn.'],
+      travel: ['Reis je voor familiebezoek of vakantie naar het buitenland?', 'Spoedzorg in het buitenland is verzekerd, maar tot het Nederlandse tarief.'],
+      income: ['Heb je een laag inkomen of bijstand?', 'Veel gemeenten hebben een gemeentepolis of hulp bij zorgkosten.']
     },
     o: {
       adults: [['1', '1 persoon'], ['2', '2 personen'], ['3', '3 personen'], ['4', '4 of meer']],
@@ -84,7 +94,9 @@
       needs: [['dental', '🦷 Tandarts volwassenen', 'controle, reiniging, vullingen'], ['physio', '💪 Fysiotherapie', ''], ['glasses', '👓 Bril of lenzen', ''], ['chronic', '🏥 Chronische zorg of vaak naar het ziekenhuis', 'specialist, onderzoek, vaste medicijnen'], ['pregnancy', '🤰 Zwangerschap of bevalling', ''], ['braces', '😁 Beugel voor kinderen', '']],
       choice: [['yes', 'Ja, vrije keuze is belangrijk'], ['no', 'Nee, de prijs telt']],
       service: [['online', 'App en online is genoeg'], ['phone', 'Ik wil iemand aan de telefoon']],
-      risk: [['yes', 'Ja, dat kan'], ['no', 'Nee, dat is lastig']]
+      risk: [['yes', 'Ja, dat kan'], ['no', 'Nee, dat is lastig']],
+      travel: [['no', 'Nee of zelden'], ['eu', 'Ja, binnen Europa'], ['out', 'Ja, buiten Europa', 'bijvoorbeeld naar familie in het Midden-Oosten']],
+      income: [['yes', 'Ja'], ['no', 'Nee']]
     },
     none: 'Geen van deze', newnl: 'Nog niet verzekerd', unsure: 'Weet ik niet', typeIt: 'Of typ het bedrag:', ok: 'Oké',
     best: 'Beste keuze voor jou in 2027', alt: 'Goede alternatieven', perMonth: 'per maand per persoon', perYear: 'per jaar voor het hele huishouden',
@@ -98,7 +110,7 @@
       kids: function (n) { return 'Je kinderen (' + n + ') onder 18 zijn <b>gratis</b> verzekerd voor de basisverzekering en hebben geen eigen risico. Tandarts (controle, vullingen) zit in het basispakket. Schrijf ze in op de polis van een ouder.'; },
       braces: 'Een <b>beugel</b> zit meestal niet in het basispakket. Je hebt een aanvullende verzekering met orthodontie nodig; let op wachttijd en maximum per jaar.',
       dental: 'Tandarts voor volwassenen (18+) zit <b>niet</b> in het basispakket. Neem een aanvullende tandartsverzekering en vergelijk de vergoeding met de jaarpremie.',
-      physio: 'Fysiotherapie voor volwassenen zit maar beperkt in het basispakket. Nodig? Kies een aanvullende verzekering met genoeg behandelingen.',
+      physio: 'Fysiotherapie vanaf 18 zit alleen bij bepaalde aandoeningen in het basispakket: staat je aandoening op de chronische lijst, dan krijg je vanaf de 21e behandeling vergoeding (de eerste 20 betaal je zelf). Kinderen tot 18 krijgen maximaal 9 behandelingen (soms 9 extra). Nodig? Kies een aanvullende verzekering met genoeg behandelingen.',
       glasses: 'Bril en lenzen voor volwassenen zitten niet in het basispakket. Sommige aanvullende verzekeringen vergoeden een deel.',
       chronic: 'Omdat je vaak zorg nodig hebt, kozen we een polis <b>zonder extra beperkingen</b>. Controleer vóór het overstappen of je ziekenhuis en apotheek gecontracteerd zijn, en houd het eigen risico op € 400.',
       pregnancy: 'Verloskundige, bevalling en kraamzorg zitten in het basispakket zonder eigen risico; voor kraamzorg betaal je wel een kleine eigen bijdrage per uur. Sommige aanvullende verzekeringen vergoeden die.',
@@ -108,9 +120,13 @@
       riskNo: 'Houd het verplichte eigen risico van € 400 aan. Nodig? Spreek met je verzekeraar een betalingsregeling af.',
       extraCaution: 'Zeg je oude aanvullende verzekering pas op als de nieuwe je heeft geaccepteerd: voor aanvullend (vooral tandarts) kan een gezondheidsverklaring nodig zijn.',
       toeslag: 'Laag inkomen? Kijk of je <a href="/nl/calculators/zorgtoeslag.html">zorgtoeslag</a> krijgt.',
+      gemeente: 'Met een laag inkomen: vraag je gemeente naar de <b>gemeentepolis</b> of hulp bij zorgkosten; die is soms voordeliger en dekt vaak meer tandarts. Kijk ook naar <a href="/nl/calculators/zorgtoeslag.html">zorgtoeslag</a>. De regels verschillen per gemeente.',
+      travelEu: 'Neem binnen Europa de <b>Europese zorgverzekeringskaart (EHIC)</b> mee; die vraag je gratis aan bij je verzekeraar. Je krijgt medisch noodzakelijke zorg; die valt onder het eigen risico.',
+      travelOut: 'Buiten Europa (bijvoorbeeld bij familiebezoek) vergoedt de basisverzekering spoedzorg <b>tot het Nederlandse tarief</b>. In een privékliniek kun je flink bijbetalen, soms duizenden euro’s. Neem een <b>reisverzekering</b> met medische kosten of een aanvullende verzekering met buitenlanddekking.',
       deadline: '<b>Data:</b> overstappen kan tot en met <b>31 december 2026</b> (de nieuwe verzekeraar zegt je oude op). Heb je vóór 31 december opgezegd, dan kun je tot <b>1 februari 2027</b> een nieuwe polis afsluiten met terugwerkende kracht tot 1 januari.',
       newcomer: 'Nieuw in Nederland? Sluit binnen 4 maanden een zorgverzekering af. Lees de <a href="/nl/articles/health-insurance-newcomers.html">gids zorgverzekering voor nieuwkomers</a>.'
     },
+    fresh: function (d) { return '✅ Officiële premies 2027 · bijgewerkt ' + d; },
     partner: 'Partnerlink: sluit je via deze link af, dan kunnen wij een kleine vergoeding krijgen. Jouw prijs verandert niet.',
     share: 'Deel de uitkomst', copied: 'Link gekopieerd', again: 'Opnieuw beginnen',
     shareMsg: function (n, p) { return 'Goedkoopste passende zorgverzekering voor mij in 2027: ' + n + ' voor ' + p + ' per maand. Doe de check:'; }
@@ -119,7 +135,7 @@
   var FLOW = [
     { k: 'adults' }, { k: 'kids' }, { k: 'cur' },
     { k: 'prem', when: function () { return A.cur && A.cur !== 'new'; } },
-    { k: 'needs', multi: true }, { k: 'choice' }, { k: 'service' }, { k: 'risk' }
+    { k: 'needs', multi: true }, { k: 'choice' }, { k: 'service' }, { k: 'risk' }, { k: 'travel' }, { k: 'income' }
   ];
   function active(i) { return !FLOW[i].when || FLOW[i].when(); }
   function total() { var n = 0; FLOW.forEach(function (f, i) { if (active(i)) n++; }); return n; }
@@ -197,7 +213,7 @@
   }
   function result(root) {
     var list = pick(), best = list[0], adults = +A.adults || 1, kids = +A.kids || 0, needs = A.needs || [];
-    var h = '<div class="zk-res"><h3>' + T.best + '</h3>' + card(best, true);
+    var h = '<div class="zk-res"><h3>' + T.best + '</h3><p class="zk-fresh">' + T.fresh(DATA.checked) + '</p>' + card(best, true);
     var cur = A.prem && A.prem !== 'x' ? parseFloat(A.prem) : null;
     if (cur) { var s = (cur - best.p27) * 12 * adults; h += '<p class="zk-save">' + (s > 30 ? T.save(eur(s, 0)) : T.noSave) + '</p>'; }
     var adv = [T.adv.basis];
@@ -207,8 +223,10 @@
     needs.forEach(function (k) { if (T.adv[k]) adv.push(T.adv[k]); });
     if (needs.indexOf('dental') >= 0 || needs.indexOf('braces') >= 0 || needs.indexOf('physio') >= 0 || needs.indexOf('glasses') >= 0) adv.push(T.adv.extraCaution);
     adv.push(A.risk === 'yes' && needs.indexOf('chronic') < 0 && needs.indexOf('pregnancy') < 0 ? T.adv.riskYes : T.adv.riskNo);
+    if (A.travel === 'eu') adv.push(T.adv.travelEu);
+    if (A.travel === 'out') adv.push(T.adv.travelOut);
     if (A.cur === 'new') adv.push(T.adv.newcomer);
-    adv.push(T.adv.toeslag);
+    adv.push(A.income === 'yes' ? T.adv.gemeente : T.adv.toeslag);
     h += '<div class="zk-deadline">⏰ ' + T.adv.deadline + '</div>';
     h += '<h4>' + T.adviceH + '</h4><ul class="zk-adv">' + adv.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
     var alts = list.filter(function (p) { return p.ins !== best.ins; }).slice(0, 2);

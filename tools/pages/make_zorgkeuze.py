@@ -11,13 +11,17 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'zorgverzekering-2027'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/zorgkeuze.css?v=1">'
-        '<script src="/assets/zorgkeuze.js?v=1" defer></script>')
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/zorgkeuze.css?v=2">'
+        '<script src="/assets/zorgkeuze.js?v=2" defer></script>')
 
 SOURCES = [
     ('Consumentenbond · Zorgpremies 2027: totaal premieoverzicht', 'https://www.consumentenbond.nl/zorgverzekering/premieoverzicht-basisverzekering'),
     ('Radar (AVROTROS) · Overzicht van de zorgpremies in 2027', 'https://radar.avrotros.nl/artikel/zorgverzekering-wordt-duurder-een-overzicht-van-de-zorgpremies-in-2027-63184'),
     ('Rijksoverheid · Zorgverzekering', 'https://www.rijksoverheid.nl/onderwerpen/zorgverzekering'),
+    ('Rijksoverheid · Premie zorgverzekering (gemiddeld 2027)', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/premie-zorgverzekering'),
+    ('Rijksoverheid · Zorg op vakantie in het buitenland', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/hoe-ben-ik-voor-zorg-verzekerd-als-ik-op-vakantie-ben-in-het-buitenland'),
+    ('Rijksoverheid · Fysiotherapie in het basispakket', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/is-fysiotherapie-opgenomen-in-het-basispakket'),
+    ('Rijksoverheid · Tandartskosten vergoed?', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/krijg-ik-tandartskosten-vergoed'),
     ('Rijksoverheid · Eigen risico zorgverzekering', 'https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering'),
     ('Gids Nederland · Zorgverzekering 2027 (premies, data en zorgtoeslag)', 'https://gidsnederland.nl/articles/health-insurance-2027.html'),
 ]
@@ -32,7 +36,7 @@ def form(L):
 AR = dict(
     lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', tools_t='أدوات عملية للحياة في هولندا',
     title='أنسب تأمين صحي إلك بـ 2027',
-    page_title='أرخص وأنسب تأمين صحي في هولندا 2027: جاوب على 8 أسئلة وشوف أي شركة بتناسبك',
+    page_title='أرخص وأنسب تأمين صحي في هولندا 2027: جاوب على 10 أسئلة وشوف أي شركة بتناسبك',
     desc='قارن كل أسعار التأمين الصحي الأساسي في هولندا لسنة 2027 حسب حالتك: عدد الأولاد، الأسنان، العلاج الطبيعي، الأمراض المزمنة وحرية اختيار المستشفى. النتيجة: الشركة الأنسب وقديش بتوفّر بالسنة.',
     summary='كل الشركات بهولندا بتعطي نفس <b>التأمين الأساسي</b> بالقانون، بس الأسعار بـ 2027 بتختلف لحد <b>54 يورو بالشهر</b> للشخص. جاوب على أسئلة قصيرة بكبسة وحدة، وبتطلعلك البوليصة الأرخص اللي بتناسب حالتك فعلاً، وقديش بتوفّر، ونصايح عن الأسنان والعلاج الطبيعي والأولاد، والمواعيد المهمة.',
     form_h='افحص حالتك',
@@ -41,7 +45,7 @@ AR = dict(
 NL = dict(
     lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='Zorgverzekering 2027 kiezen',
-    page_title='Goedkoopste passende zorgverzekering 2027: beantwoord 8 vragen en zie welke verzekeraar bij je past',
+    page_title='Goedkoopste passende zorgverzekering 2027: beantwoord 10 vragen en zie welke verzekeraar bij je past',
     desc='Vergelijk alle basispremies 2027 op jouw situatie: kinderen, tandarts, fysio, chronische zorg en vrije ziekenhuiskeuze. Je ziet de best passende polis en wat je per jaar bespaart.',
     summary='De <b>basisverzekering</b> is bij elke verzekeraar wettelijk gelijk, maar de premies 2027 verschillen tot <b>€ 54 per maand</b> per persoon. Beantwoord een paar korte vragen en je ziet de goedkoopste polis die echt bij je past, wat je bespaart, tips over tandarts, fysio en kinderen, en de belangrijke data.',
     form_h='Check jouw situatie',
@@ -52,10 +56,20 @@ AR_BODY = '''
 <div class="table-scroll"><table><thead><tr><th>البند</th><th>2027</th></tr></thead><tbody>
 <tr><td>التحمّل الذاتي الإلزامي (eigen risico)</td><td>400 يورو بالسنة (كان 385)</td></tr>
 <tr><td>أرخص بوليصة أساسية</td><td>VinkVink: 148.40 يورو بالشهر</td></tr>
+<tr><td>معدّل القسط حسب الحكومة</td><td>169.83 يورو بالشهر</td></tr>
 <tr><td>أغلى بوليصة أساسية</td><td>CZ Zorgvariatiepolis: 202.50 يورو بالشهر</td></tr>
 <tr><td>الأولاد تحت 18</td><td>التأمين الأساسي مجاني، وبدون eigen risico</td></tr>
 <tr><td>آخر موعد للتبديل</td><td>31 ديسمبر 2026 (ولحد 1 فبراير 2027 إذا لغيت قبل 31 ديسمبر)</td></tr>
 </tbody></table></div>
+</section>
+<section><h2>ليش هالأداة مناسبة للجالية العربية؟</h2>
+<ul>
+<li><b>العائلات الكبيرة:</b> بتحسب الكبار بس، لأنو الأولاد تحت 18 تأمينهم مجاني، وبتنبهك على تقويم الأسنان للأولاد.</li>
+<li><b>زيارة الأهل برا أوروبا:</b> بتشرحلك شو بيدفع التأمين بالخارج، وليش بدك تأمين سفر.</li>
+<li><b>الأسنان:</b> أسنان الكبار مش بالأساسي، فبتقلّك شو تضيف وكيف ما تخسر تغطيتك.</li>
+<li><b>الدخل المحدود:</b> بتدلّك على تأمين البلدية (gemeentepolis) والـ zorgtoeslag.</li>
+<li><b>بلغة بسيطة:</b> كل شي بالعربي، وبدون كلمات تأمين معقدة.</li>
+</ul>
 </section>
 <section><h2>كيف بنختار إلك؟</h2>
 <ul>
@@ -72,10 +86,19 @@ NL_BODY = '''
 <div class="table-scroll"><table><thead><tr><th>Onderdeel</th><th>2027</th></tr></thead><tbody>
 <tr><td>Verplicht eigen risico</td><td>€ 400 per jaar (was € 385)</td></tr>
 <tr><td>Goedkoopste basispolis</td><td>VinkVink: € 148,40 per maand</td></tr>
+<tr><td>Gemiddelde premie (Rijksoverheid)</td><td>€ 169,83 per maand</td></tr>
 <tr><td>Duurste basispolis</td><td>CZ Zorgvariatiepolis: € 202,50 per maand</td></tr>
 <tr><td>Kinderen onder 18</td><td>Gratis basisverzekering, geen eigen risico</td></tr>
 <tr><td>Uiterste overstapdatum</td><td>31 december 2026 (tot 1 februari 2027 als je vóór 31 december opzegt)</td></tr>
 </tbody></table></div>
+</section>
+<section><h2>Waarom deze tool?</h2>
+<ul>
+<li><b>Grote gezinnen:</b> alleen volwassenen betalen premie; kinderen onder 18 zijn gratis verzekerd. De tool wijst ook op de beugel.</li>
+<li><b>Familiebezoek buiten Europa:</b> wat de basisverzekering daar vergoedt en waarom een reisverzekering slim is.</li>
+<li><b>Tandarts:</b> zit voor volwassenen niet in het basispakket; de tool zegt wat je kunt toevoegen.</li>
+<li><b>Laag inkomen:</b> verwijzing naar de gemeentepolis en zorgtoeslag.</li>
+</ul>
 </section>
 <section><h2>Hoe kiezen we voor je?</h2>
 <ul>
