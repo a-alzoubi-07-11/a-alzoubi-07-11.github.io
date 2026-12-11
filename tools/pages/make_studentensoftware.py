@@ -12,7 +12,7 @@ SLUG = 'studentensoftware'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/studentensoftware.css?v=3">'
-        '<script src="/assets/studentensoftware.js?v=4" defer></script>')
+        '<script src="/assets/studentensoftware.js?v=5" defer></script>')
 
 SOURCES = [
     ('SURFspot · Software met onderwijskorting (mbo, hbo, wo)', 'https://www.surfspot.nl/software.html'),
