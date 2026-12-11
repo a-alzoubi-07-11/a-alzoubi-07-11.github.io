@@ -16,6 +16,8 @@ TILES = [
      "/nl/calculators/zorgverzekering-2027.html", "Zorgverzekering 2027 kiezen", "10 vragen: goedkoopste passende polis", True),
     ("<i class=gi-euro aria-hidden=true></i>", "blue", "/calculators/maandbudget.html", "مخطط الميزانية الشهرية", "الفائض أو العجز ونصايح للتوفير",
      "/nl/calculators/maandbudget.html", "Maandbudget planner", "Overschot of tekort en bespaartips", True),
+    ("<i class=gi-grad aria-hidden=true></i>", "green", "/calculators/studentensoftware.html", "عدّة الطالب", "البرامج اللي بتلزمك لاختصاصك ومن وين تاخدها ببلاش",
+     "/nl/calculators/studentensoftware.html", "Studentensoftware per studie", "Welke programma's je nodig hebt en waar gratis", True),
     ("<i class=gi-calendar aria-hidden=true></i>", "blue", "/calculators/schoolvakanties.html", "العطل المدرسية", "العطلة الجاية بمنطقتك وكل المواعيد حتى 2030",
      "/nl/calculators/schoolvakanties.html", "Schoolvakanties", "Volgende vakantie in jouw regio, tot 2030", True),
     ("<i class=gi-euro aria-hidden=true></i>", "orange", "/calculators/stroomprijs-vandaag.html", "أرخص ساعات الكهرباء", "سعر الكهرباء كل ساعة اليوم وبكرا",
