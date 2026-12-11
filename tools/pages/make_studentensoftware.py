@@ -11,8 +11,8 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'studentensoftware'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/studentensoftware.css?v=2">'
-        '<script src="/assets/studentensoftware.js?v=3" defer></script>')
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/studentensoftware.css?v=3">'
+        '<script src="/assets/studentensoftware.js?v=4" defer></script>')
 
 SOURCES = [
     ('SURFspot · Software met onderwijskorting (mbo, hbo, wo)', 'https://www.surfspot.nl/software.html'),

@@ -1,6 +1,6 @@
 /* Studentensoftware per studie */
 .ss-q{margin:.6rem 0 1.1rem}
-.ss-ql{font-weight:700;margin:0 0 .55rem}
+.ss-ql{font-weight:600;margin:0 0 .55rem}
 .ss-chips{display:flex;flex-wrap:wrap;gap:.5rem}
 .ss-chip{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:var(--card,#fff);color:var(--text);border-radius:999px;min-height:44px;padding:.35rem .95rem;font:inherit;font-size:.95rem;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
 .ss-chip i{font-size:1.1em;color:#0071e3}
@@ -8,7 +8,7 @@
 .ss-chip[aria-pressed=true]{background:#0071e3;border-color:#0071e3;color:#fff}
 .ss-chip[aria-pressed=true] i{color:#fff}
 .ss-os{display:inline-flex;background:var(--soft,#f2f2f5);border-radius:12px;padding:3px;gap:3px}
-.ss-os button{border:0;background:transparent;border-radius:9px;min-height:40px;min-width:6.5rem;font:inherit;font-weight:700;color:var(--muted);cursor:pointer}
+.ss-os button{border:0;background:transparent;border-radius:9px;min-height:40px;min-width:6.5rem;font:inherit;font-weight:600;color:var(--muted);cursor:pointer}
 .ss-os button.on{background:var(--card,#fff);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .ss-sum{border:1px solid var(--line);border-radius:18px;padding:.9rem 1.1rem;background:var(--card,#fff);margin:.4rem 0 1rem}
 .ss-big{margin:0;font-size:1.05rem;line-height:1.7}
@@ -32,8 +32,8 @@
 .ss-box h3{margin:0 0 .35rem;font-size:1rem}
 .ss-box p{margin:0;line-height:1.6}
 .ss-warnb{border-color:#f3c3cf;background:#fdf3f6}
-.ss-help{text-align:center;background:linear-gradient(120deg,#eef5ff,#f3ecff);border:0}
-.ss-btn{display:inline-block;margin-top:.7rem;background:#0071e3;color:#fff!important;text-decoration:none!important;font-weight:700;border-radius:999px;padding:.6rem 1.3rem}
+.ss-help{text-align:center;background:#f2f5fa;border:0}
+.ss-btn{display:inline-block;margin-top:.7rem;background:#0071e3;color:#fff!important;text-decoration:none!important;font-weight:600;border-radius:999px;padding:.6rem 1.3rem}
 .ss-btn:hover{background:#0062c4}
 @media (max-width:420px){.ss-chip{font-size:.9rem;padding:.3rem .8rem}.ss-list{grid-template-columns:1fr}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ss-item{background:rgba(255,255,255,.06)}:root:not([data-theme=light]) .ss-open{background:rgba(255,255,255,.1)}:root:not([data-theme=light]) .ss-warnb{background:rgba(194,38,75,.12);border-color:rgba(194,38,75,.4)}:root:not([data-theme=light]) .ss-help{background:rgba(0,113,227,.12)}}
@@ -41,13 +41,13 @@
 .ss-search{margin:.2rem 0 1rem}
 .ss-find{width:100%;box-sizing:border-box;min-height:50px;border:1px solid var(--line);border-radius:14px;background:var(--card,#fff);color:var(--text);font:inherit;font-size:1rem;padding:.6rem 1rem;outline:none;transition:border-color .2s,box-shadow .2s}
 .ss-find:focus{border-color:#0071e3;box-shadow:0 0 0 4px rgba(0,113,227,.15)}
-button.ss-btn{border:0;font:inherit;font-weight:700;cursor:pointer}
+button.ss-btn{border:0;font:inherit;font-weight:600;cursor:pointer}
 .ss-btn2{border:1px solid var(--line);background:var(--card,#fff);color:var(--text);font:inherit;font-weight:600;border-radius:999px;padding:.55rem 1.1rem;cursor:pointer;margin-top:.7rem}
 .ss-btn2:hover{border-color:#0071e3}
-.ss-add{justify-self:start;margin-top:.45rem;border:1px dashed var(--c);background:transparent;color:var(--c);font:inherit;font-size:.86rem;font-weight:700;border-radius:999px;min-height:36px;padding:.25rem .85rem;cursor:pointer;transition:background .2s,color .2s}
+.ss-add{justify-self:start;margin-top:.45rem;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);background:transparent;color:var(--c);font:inherit;font-size:.86rem;font-weight:600;border-radius:999px;min-height:36px;padding:.25rem .85rem;cursor:pointer;transition:background .2s,color .2s}
 .ss-add:hover{background:#fff}
-.ss-add.on{border-style:solid;background:var(--c);color:#fff}
-.ss-none{text-align:center;background:linear-gradient(120deg,#eef5ff,#f3ecff);border:0}
+.ss-add.on{border-color:var(--c);background:var(--c);color:#fff}
+.ss-none{text-align:center;background:#f2f5fa;border:0}
 .ss-req{scroll-margin-top:90px;margin:1.6rem 0 .5rem;border:1px solid var(--line);border-radius:22px;padding:1.2rem 1.2rem 1rem;background:var(--card,#fff);box-shadow:0 8px 30px rgba(0,0,0,.05)}
 .ss-req>h3{margin:0 0 .3rem;font-size:1.2rem}
 .ss-reqsub{margin:0 0 .9rem;color:var(--muted);line-height:1.6}
@@ -58,6 +58,7 @@ button.ss-btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .ss-empty{color:var(--muted);font-size:.92rem}
 .ss-f{display:grid;gap:.3rem;margin:0 0 .75rem;font-weight:600;font-size:.92rem}
 .ss-f input,.ss-f textarea{width:100%;box-sizing:border-box;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--bg,#fff);color:var(--text);font:inherit;font-weight:400;padding:.5rem .8rem}
+.ss-f input[name=ct]{direction:ltr;text-align:end}
 .ss-f input:focus,.ss-f textarea:focus{outline:none;border-color:#0071e3;box-shadow:0 0 0 3px rgba(0,113,227,.15)}
 .ss-frow{display:grid;grid-template-columns:1fr 1fr;gap:0 .8rem}
 .ss-need{border:0;margin:0 0 .75rem;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
@@ -74,7 +75,7 @@ button.ss-btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .ss-bar{position:sticky;bottom:12px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:1rem;background:rgba(20,20,24,.92);color:#fff;border-radius:999px;padding:.45rem .5rem .45rem 1.1rem;box-shadow:0 10px 30px rgba(0,0,0,.2);backdrop-filter:blur(8px)}
 [dir=rtl] .ss-bar{padding:.45rem 1.1rem .45rem .5rem}
 .ss-bar[hidden]{display:none}
-.ss-bar span{font-weight:700;font-size:.95rem}
+.ss-bar span{font-weight:600;font-size:.95rem}
 .ss-bar .ss-btn{margin:0;padding:.5rem 1.1rem;white-space:nowrap}
 @media (max-width:640px){.ss-bar{bottom:84px}}
 .ss-bar.ss-off{display:none}
