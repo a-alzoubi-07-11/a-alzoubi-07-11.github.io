@@ -181,6 +181,7 @@
       var i = type === "area" ? document.createElement("textarea") : document.createElement("input");
       if (type !== "area") i.type = type; i.name = name; if (name === "other") i.id = "ssOther";
       if (type === "area") i.rows = 2;
+      if (name !== "ct" && type !== "area") i.dir = "auto";
       if (req) i.required = true;
       l.append(i); return l;
     }
