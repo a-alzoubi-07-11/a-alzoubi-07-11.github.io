@@ -1,0 +1,473 @@
+{
+ "checked": "2026-12-11",
+ "note": "Only official routes. No prices: they change per institution. Each 'u' is the official page; checked on the date above.",
+ "fields": [
+  {
+   "id": "all",
+   "ar": "كل الطلاب",
+   "nl": "Alle studenten",
+   "i": "gi-grad",
+   "sw": [
+    "office",
+    "windows",
+    "zotero",
+    "libre"
+   ]
+  },
+  {
+   "id": "it",
+   "ar": "IT وبرمجة",
+   "nl": "ICT en programmeren",
+   "i": "gi-gear",
+   "sw": [
+    "vscode",
+    "jetbrains",
+    "ghpack",
+    "python"
+   ]
+  },
+  {
+   "id": "tech",
+   "ar": "هندسة وتقنية",
+   "nl": "Techniek en engineering",
+   "i": "gi-calc",
+   "sw": [
+    "autodesk",
+    "matlab",
+    "python",
+    "freecad",
+    "kicad"
+   ]
+  },
+  {
+   "id": "arch",
+   "ar": "عمارة وبناء",
+   "nl": "Bouwkunde en architectuur",
+   "i": "gi-building",
+   "sw": [
+    "autodesk",
+    "sketchup",
+    "rhino",
+    "blender",
+    "freecad"
+   ]
+  },
+  {
+   "id": "design",
+   "ar": "تصميم وميديا",
+   "nl": "Design en media",
+   "i": "gi-camera",
+   "sw": [
+    "adobe",
+    "figma",
+    "blender",
+    "gimp",
+    "inkscape",
+    "resolve"
+   ]
+  },
+  {
+   "id": "biz",
+   "ar": "اقتصاد وإدارة أعمال",
+   "nl": "Economie en bedrijfskunde",
+   "i": "gi-chart",
+   "sw": [
+    "spss",
+    "jasp",
+    "rstudio",
+    "python"
+   ]
+  },
+  {
+   "id": "soc",
+   "ar": "علم نفس وعلوم اجتماعية",
+   "nl": "Psychologie en sociale wetenschappen",
+   "i": "gi-brain",
+   "sw": [
+    "spss",
+    "jasp",
+    "rstudio"
+   ]
+  },
+  {
+   "id": "sci",
+   "ar": "رياضيات وعلوم وبيانات",
+   "nl": "Wiskunde, natuurwetenschappen en data",
+   "i": "gi-flask",
+   "sw": [
+    "matlab",
+    "python",
+    "rstudio",
+    "geogebra"
+   ]
+  },
+  {
+   "id": "geo",
+   "ar": "جغرافيا وبيئة",
+   "nl": "Geografie en milieu",
+   "i": "gi-compass",
+   "sw": [
+    "qgis",
+    "python",
+    "rstudio"
+   ]
+  },
+  {
+   "id": "health",
+   "ar": "صحة وتمريض",
+   "nl": "Zorg en verpleegkunde",
+   "i": "gi-health",
+   "sw": [
+    "jasp"
+   ]
+  },
+  {
+   "id": "law",
+   "ar": "حقوق",
+   "nl": "Rechten",
+   "i": "gi-book",
+   "sw": []
+  }
+ ],
+ "software": {
+  "office": {
+   "n": "Microsoft 365 (Word, Excel, PowerPoint, Teams)",
+   "r": "school",
+   "u": "https://help.surfspot.nl/hc/en-us/articles/23140659558812-Where-is-Microsoft-Office-365-for-4-99",
+   "ar": [
+    "للكتابة والجداول والعروض",
+    "ببلاش من مدرستك أو جامعتك: سجّل دخول بإيميل المدرسة على office.com. من آب 2025 المدارس هي اللي بتعطيه مش SURFspot."
+   ],
+   "nl": [
+    "Schrijven, rekenen en presenteren",
+    "Gratis via je onderwijsinstelling: log in met je schoolmail op office.com. Sinds augustus 2025 regelt je instelling dit, niet meer SURFspot."
+   ]
+  },
+  "windows": {
+   "n": "Windows 11 Home / Pro",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/en/software/operating-systems.html",
+   "ar": [
+    "نظام التشغيل أو ترقيته لـ Pro",
+    "بخصم طلابي من SURFspot، مع حساب مدرستك. لا تشتري مفاتيح رخيصة من الإنترنت ولا برامج تفعيل."
+   ],
+   "nl": [
+    "Besturingssysteem of upgrade naar Pro",
+    "Met onderwijskorting via SURFspot, met je schoolaccount. Koop geen goedkope sleutels online en gebruik geen activatietools."
+   ]
+  },
+  "zotero": {
+   "n": "Zotero",
+   "r": "free",
+   "u": "https://www.zotero.org/",
+   "ar": [
+    "لترتيب المراجع والمصادر بالأبحاث",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Bronnen en literatuurlijst beheren",
+    "Gratis en open source."
+   ]
+  },
+  "libre": {
+   "n": "LibreOffice",
+   "r": "free",
+   "u": "https://www.libreoffice.org/",
+   "ar": [
+    "بديل مجاني لـ Office",
+    "مجاني ومفتوح المصدر، إذا ما بدك تستعمل Microsoft 365."
+   ],
+   "nl": [
+    "Gratis alternatief voor Office",
+    "Gratis en open source, als je geen Microsoft 365 wilt."
+   ]
+  },
+  "vscode": {
+   "n": "Visual Studio Code",
+   "r": "free",
+   "u": "https://code.visualstudio.com/",
+   "ar": [
+    "محرر كود لكل لغات البرمجة",
+    "مجاني."
+   ],
+   "nl": [
+    "Code-editor voor alle programmeertalen",
+    "Gratis."
+   ]
+  },
+  "jetbrains": {
+   "n": "JetBrains Student Pack (IntelliJ, PyCharm…)",
+   "r": "edu",
+   "u": "https://www.jetbrains.com/academy/student-pack/",
+   "ar": [
+    "كل برامج JetBrains للبرمجة",
+    "ببلاش للطلاب بعد التحقق بإيميل المدرسة، وبتجدّده كل سنة."
+   ],
+   "nl": [
+    "Alle JetBrains-IDE's",
+    "Gratis voor studenten na verificatie met je schoolmail; jaarlijks verlengen."
+   ]
+  },
+  "ghpack": {
+   "n": "GitHub Student Developer Pack",
+   "r": "edu",
+   "u": "https://education.github.com/pack",
+   "ar": [
+    "أدوات مطوّرين مع GitHub Copilot",
+    "ببلاش للطلاب بعد التحقق."
+   ],
+   "nl": [
+    "Developer tools, met GitHub Copilot",
+    "Gratis voor geverifieerde studenten."
+   ]
+  },
+  "python": {
+   "n": "Python",
+   "r": "free",
+   "u": "https://www.python.org/",
+   "ar": [
+    "لغة برمجة للبيانات والحساب",
+    "مجانية."
+   ],
+   "nl": [
+    "Programmeertaal voor data en rekenwerk",
+    "Gratis."
+   ]
+  },
+  "autodesk": {
+   "n": "Autodesk (AutoCAD, Revit, Fusion, Inventor)",
+   "r": "edu",
+   "u": "https://www.autodesk.com/education/edu-software/overview",
+   "ar": [
+    "الرسم الهندسي والتصميم ثلاثي الأبعاد",
+    "ببلاش للطلاب لمدة سنة وبتتجدّد طول ما إنت طالب، بعد التحقق. Revit وInventor على ويندوز بس."
+   ],
+   "nl": [
+    "Technisch tekenen en 3D-ontwerp",
+    "Een jaar gratis voor studenten, verlengbaar zolang je student bent, na verificatie. Revit en Inventor alleen op Windows."
+   ],
+   "win": true
+  },
+  "matlab": {
+   "n": "MATLAB",
+   "r": "school",
+   "u": "https://www.mathworks.com/academia/tah-support-program/eligibility.html",
+   "ar": [
+    "حسابات ومحاكاة هندسية",
+    "كتير جامعات عندها رخصة للحرم كله: دوّر بموقع مدرستك عن «MATLAB campus license». إذا ما في، Python بديل مجاني."
+   ],
+   "nl": [
+    "Rekenen en simuleren",
+    "Veel instellingen hebben een campuslicentie: zoek op je schoolsite naar «MATLAB». Zo niet, dan is Python een gratis alternatief."
+   ]
+  },
+  "freecad": {
+   "n": "FreeCAD",
+   "r": "free",
+   "u": "https://www.freecad.org/",
+   "ar": [
+    "تصميم ثلاثي الأبعاد هندسي",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Parametrisch 3D-ontwerp",
+    "Gratis en open source."
+   ]
+  },
+  "kicad": {
+   "n": "KiCad",
+   "r": "free",
+   "u": "https://www.kicad.org/",
+   "ar": [
+    "تصميم الدارات الإلكترونية",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Elektronica en printplaten ontwerpen",
+    "Gratis en open source."
+   ]
+  },
+  "sketchup": {
+   "n": "SketchUp",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/software.html",
+   "ar": [
+    "نمذجة معمارية ثلاثية الأبعاد",
+    "بخصم طلابي من SURFspot."
+   ],
+   "nl": [
+    "3D-modellen voor architectuur",
+    "Met onderwijskorting via SURFspot."
+   ]
+  },
+  "rhino": {
+   "n": "Rhino",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/software.html",
+   "ar": [
+    "نمذجة أشكال حرة للتصميم والعمارة",
+    "بخصم طلابي من SURFspot."
+   ],
+   "nl": [
+    "Vrije-vorm 3D-modellering",
+    "Met onderwijskorting via SURFspot."
+   ]
+  },
+  "blender": {
+   "n": "Blender",
+   "r": "free",
+   "u": "https://www.blender.org/",
+   "ar": [
+    "تصميم وتحريك ثلاثي الأبعاد وعرض",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "3D, animatie en rendering",
+    "Gratis en open source."
+   ]
+  },
+  "adobe": {
+   "n": "Adobe Creative Cloud (Photoshop, Illustrator, Premiere…)",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/software.html",
+   "ar": [
+    "تصميم الصور والفيديو",
+    "بخصم طلابي من SURFspot. شوف أول إذا مدرستك بتعطيه ببلاش."
+   ],
+   "nl": [
+    "Beeld- en videobewerking",
+    "Met onderwijskorting via SURFspot. Check eerst of je school het gratis geeft."
+   ]
+  },
+  "figma": {
+   "n": "Figma",
+   "r": "edu",
+   "u": "https://www.figma.com/education/",
+   "ar": [
+    "تصميم واجهات ونماذج",
+    "ببلاش للطلاب بعد التحقق."
+   ],
+   "nl": [
+    "Interface-ontwerp en prototypes",
+    "Gratis voor geverifieerde studenten."
+   ]
+  },
+  "gimp": {
+   "n": "GIMP",
+   "r": "free",
+   "u": "https://www.gimp.org/",
+   "ar": [
+    "تعديل الصور، بديل Photoshop",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Fotobewerking, alternatief voor Photoshop",
+    "Gratis en open source."
+   ]
+  },
+  "inkscape": {
+   "n": "Inkscape",
+   "r": "free",
+   "u": "https://inkscape.org/",
+   "ar": [
+    "رسم فيكتور، بديل Illustrator",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Vectortekenen, alternatief voor Illustrator",
+    "Gratis en open source."
+   ]
+  },
+  "resolve": {
+   "n": "DaVinci Resolve",
+   "r": "free",
+   "u": "https://www.blackmagicdesign.com/products/davinciresolve",
+   "ar": [
+    "مونتاج فيديو احترافي",
+    "النسخة العادية مجانية."
+   ],
+   "nl": [
+    "Professionele videomontage",
+    "De standaardversie is gratis."
+   ]
+  },
+  "spss": {
+   "n": "IBM SPSS Statistics",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/software.html",
+   "ar": [
+    "تحليل إحصائي للأبحاث",
+    "بخصم طلابي من SURFspot. كتير مدارس بتعطيه ببلاش، اسأل أول."
+   ],
+   "nl": [
+    "Statistische analyse",
+    "Met onderwijskorting via SURFspot. Veel scholen geven het gratis; vraag het eerst na."
+   ]
+  },
+  "jasp": {
+   "n": "JASP",
+   "r": "free",
+   "u": "https://jasp-stats.org/",
+   "ar": [
+    "إحصاء سهل، بديل مجاني لـ SPSS",
+    "مجاني ومفتوح المصدر، من جامعة أمستردام."
+   ],
+   "nl": [
+    "Eenvoudige statistiek, gratis alternatief voor SPSS",
+    "Gratis en open source, van de Universiteit van Amsterdam."
+   ]
+  },
+  "rstudio": {
+   "n": "R + RStudio",
+   "r": "free",
+   "u": "https://posit.co/download/rstudio-desktop/",
+   "ar": [
+    "تحليل بيانات وإحصاء متقدّم",
+    "مجاني."
+   ],
+   "nl": [
+    "Data-analyse en statistiek",
+    "Gratis."
+   ]
+  },
+  "geogebra": {
+   "n": "GeoGebra",
+   "r": "free",
+   "u": "https://www.geogebra.org/",
+   "ar": [
+    "رياضيات ورسوم بيانية",
+    "مجاني."
+   ],
+   "nl": [
+    "Wiskunde en grafieken",
+    "Gratis."
+   ]
+  },
+  "qgis": {
+   "n": "QGIS",
+   "r": "free",
+   "u": "https://qgis.org/",
+   "ar": [
+    "خرائط ونظم معلومات جغرافية",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Kaarten en GIS",
+    "Gratis en open source."
+   ]
+  },
+  "parallels": {
+   "n": "Parallels Desktop",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/en/software/operating-systems.html",
+   "ar": [
+    "لتشغيل برامج ويندوز على الماك",
+    "بخصم طلابي من SURFspot. بتحتاج كمان رخصة Windows."
+   ],
+   "nl": [
+    "Windows-programma's op je Mac",
+    "Met onderwijskorting via SURFspot. Je hebt ook een Windows-licentie nodig."
+   ]
+  }
+ }
+}
