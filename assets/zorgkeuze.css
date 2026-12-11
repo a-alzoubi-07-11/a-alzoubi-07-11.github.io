@@ -39,3 +39,4 @@
 @media (max-width:560px){.zk-alts{grid-template-columns:1fr}.zk-opts.grid{grid-template-columns:1fr 1fr}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .zk-card.best{background:#132a1d;border-color:#2f8a52}:root:not([data-theme=light]) .zk-o.on{background:#16243a}:root:not([data-theme=light]) .zk-save{background:#132a1d}:root:not([data-theme=light]) .zk-deadline{background:#2c2410}:root:not([data-theme=light]) .zk-tags span{background:#1c2f47;color:#cfe2fb}}
 :root[data-theme=dark] .zk-card.best{background:#132a1d;border-color:#2f8a52}:root[data-theme=dark] .zk-o.on{background:#16243a}:root[data-theme=dark] .zk-save{background:#132a1d}:root[data-theme=dark] .zk-deadline{background:#2c2410}
+.zk-fresh{font-size:.85rem;color:#16803c;font-weight:650;margin:-.3rem 0 .4rem}
