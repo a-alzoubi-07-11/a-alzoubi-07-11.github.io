@@ -253,7 +253,7 @@
     render(); renderReq();
   }
 
-  fetch("/assets/student/software.json?v=2").then(function (r) { return r.json(); }).then(function (d) {
+  fetch("/assets/student/software.json?v=3").then(function (r) { return r.json(); }).then(function (d) {
     data = d;
     st.cart = st.cart.filter(function (x) { return d.software[x]; });
     if (h && d.fields.some(function (f) { return f.id === h; })) st.f = h;
