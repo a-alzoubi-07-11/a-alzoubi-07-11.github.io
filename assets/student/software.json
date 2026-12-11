@@ -1,6 +1,10 @@
 {
  "checked": "2026-12-11",
  "note": "Only official routes. No prices: they change per institution. Each 'u' is the official page; checked on the date above.",
+ "contact": {
+  "email": "info@gidsnederland.nl",
+  "whatsapp": ""
+ },
  "fields": [
   {
    "id": "all",
@@ -11,7 +15,8 @@
     "office",
     "windows",
     "zotero",
-    "libre"
+    "libre",
+    "notion"
    ]
   },
   {
@@ -23,47 +28,127 @@
     "vscode",
     "jetbrains",
     "ghpack",
-    "python"
-   ]
-  },
-  {
-   "id": "tech",
-   "ar": "هندسة وتقنية",
-   "nl": "Techniek en engineering",
-   "i": "gi-calc",
-   "sw": [
-    "autodesk",
-    "matlab",
     "python",
-    "freecad",
-    "kicad"
+    "git",
+    "vs",
+    "docker",
+    "android"
    ]
   },
   {
-   "id": "arch",
-   "ar": "عمارة وبناء",
-   "nl": "Bouwkunde en architectuur",
+   "id": "game",
+   "ar": "تطوير ألعاب",
+   "nl": "Game development",
+   "i": "gi-gear",
+   "sw": [
+    "unity",
+    "unreal",
+    "godot",
+    "blender",
+    "vscode",
+    "ghpack",
+    "krita"
+   ]
+  },
+  {
+   "id": "mech",
+   "ar": "هندسة ميكانيك",
+   "nl": "Werktuigbouwkunde",
+   "i": "gi-gear",
+   "sw": [
+    "solidworks",
+    "autodesk",
+    "ansys",
+    "matlab",
+    "freecad",
+    "python",
+    "octave"
+   ]
+  },
+  {
+   "id": "elec",
+   "ar": "كهربا وإلكترونيات",
+   "nl": "Elektrotechniek",
+   "i": "gi-bolt",
+   "sw": [
+    "matlab",
+    "labview",
+    "kicad",
+    "arduino",
+    "python",
+    "octave"
+   ]
+  },
+  {
+   "id": "civil",
+   "ar": "هندسة مدنية وبناء",
+   "nl": "Civiele techniek en bouw",
    "i": "gi-building",
    "sw": [
     "autodesk",
+    "archicad",
     "sketchup",
-    "rhino",
-    "blender",
+    "ansys",
+    "qgis",
     "freecad"
    ]
   },
   {
+   "id": "arch",
+   "ar": "عمارة وتصميم داخلي",
+   "nl": "Architectuur en interieur",
+   "i": "gi-building",
+   "sw": [
+    "autodesk",
+    "archicad",
+    "sketchup",
+    "rhino",
+    "lumion",
+    "chaos",
+    "blender",
+    "adobe"
+   ]
+  },
+  {
    "id": "design",
-   "ar": "تصميم وميديا",
-   "nl": "Design en media",
+   "ar": "تصميم غرافيك",
+   "nl": "Grafisch ontwerp",
+   "i": "gi-pen",
+   "sw": [
+    "adobe",
+    "affinity",
+    "figma",
+    "canva",
+    "gimp",
+    "inkscape",
+    "krita"
+   ]
+  },
+  {
+   "id": "media",
+   "ar": "فيديو وأفلام وتحريك",
+   "nl": "Film, video en animatie",
    "i": "gi-camera",
    "sw": [
     "adobe",
-    "figma",
+    "resolve",
     "blender",
-    "gimp",
-    "inkscape",
-    "resolve"
+    "c4d",
+    "applepro",
+    "obs",
+    "audacity"
+   ]
+  },
+  {
+   "id": "music",
+   "ar": "موسيقى وصوت",
+   "nl": "Muziek en audio",
+   "i": "gi-bulb",
+   "sw": [
+    "ableton",
+    "applepro",
+    "audacity",
+    "musescore"
    ]
   },
   {
@@ -73,9 +158,35 @@
    "i": "gi-chart",
    "sw": [
     "spss",
+    "stata",
+    "tableau",
+    "powerbi",
     "jasp",
     "rstudio",
     "python"
+   ]
+  },
+  {
+   "id": "acc",
+   "ar": "محاسبة ومالية",
+   "nl": "Accountancy en finance",
+   "i": "gi-euro",
+   "sw": [
+    "powerbi",
+    "tableau",
+    "python",
+    "sas"
+   ]
+  },
+  {
+   "id": "log",
+   "ar": "لوجستيك وفندقة وسياحة",
+   "nl": "Logistiek, hotel en toerisme",
+   "i": "gi-cart",
+   "sw": [
+    "powerbi",
+    "tableau",
+    "canva"
    ]
   },
   {
@@ -86,19 +197,45 @@
    "sw": [
     "spss",
     "jasp",
-    "rstudio"
+    "jamovi",
+    "rstudio",
+    "atlas",
+    "nvivo",
+    "mendeley"
+   ]
+  },
+  {
+   "id": "data",
+   "ar": "رياضيات وبيانات وذكاء اصطناعي",
+   "nl": "Wiskunde, data en AI",
+   "i": "gi-flask",
+   "sw": [
+    "python",
+    "rstudio",
+    "matlab",
+    "octave",
+    "mathematica",
+    "geogebra",
+    "desmos",
+    "sas",
+    "tableau",
+    "overleaf",
+    "vscode"
    ]
   },
   {
    "id": "sci",
-   "ar": "رياضيات وعلوم وبيانات",
-   "nl": "Wiskunde, natuurwetenschappen en data",
+   "ar": "علوم (فيزياء، كيمياء، بيولوجيا)",
+   "nl": "Natuurwetenschappen",
    "i": "gi-flask",
    "sw": [
-    "matlab",
     "python",
     "rstudio",
-    "geogebra"
+    "matlab",
+    "octave",
+    "overleaf",
+    "mendeley",
+    "jasp"
    ]
   },
   {
@@ -108,6 +245,7 @@
    "i": "gi-compass",
    "sw": [
     "qgis",
+    "gearth",
     "python",
     "rstudio"
    ]
@@ -118,7 +256,23 @@
    "nl": "Zorg en verpleegkunde",
    "i": "gi-health",
    "sw": [
-    "jasp"
+    "jasp",
+    "mendeley",
+    "anki"
+   ]
+  },
+  {
+   "id": "med",
+   "ar": "طب وعلوم طبية",
+   "nl": "Geneeskunde en biomedisch",
+   "i": "gi-health",
+   "sw": [
+    "anki",
+    "spss",
+    "jasp",
+    "rstudio",
+    "endnote",
+    "mendeley"
    ]
   },
   {
@@ -126,7 +280,33 @@
    "ar": "حقوق",
    "nl": "Rechten",
    "i": "gi-book",
-   "sw": []
+   "sw": [
+    "endnote",
+    "deepl"
+   ]
+  },
+  {
+   "id": "teach",
+   "ar": "تعليم (pabo ومعلّمين)",
+   "nl": "Onderwijs en pabo",
+   "i": "gi-grad",
+   "sw": [
+    "canva",
+    "geogebra",
+    "desmos"
+   ]
+  },
+  {
+   "id": "lang",
+   "ar": "لغات وتواصل",
+   "nl": "Talen en communicatie",
+   "i": "gi-chat",
+   "sw": [
+    "deepl",
+    "anki",
+    "canva",
+    "audacity"
+   ]
   }
  ],
  "software": {
@@ -467,6 +647,557 @@
    "nl": [
     "Windows-programma's op je Mac",
     "Met onderwijskorting via SURFspot. Je hebt ook een Windows-licentie nodig."
+   ]
+  },
+  "vs": {
+   "n": "Visual Studio Community",
+   "r": "free",
+   "u": "https://visualstudio.microsoft.com/vs/community/",
+   "ar": [
+    "بيئة برمجة لـ C# و ‎.NET و C++",
+    "مجاني للطلاب والاستعمال الشخصي. على ويندوز بس."
+   ],
+   "nl": [
+    "Ontwikkelomgeving voor C#, .NET en C++",
+    "Gratis voor studenten en persoonlijk gebruik. Alleen Windows."
+   ],
+   "win": true
+  },
+  "android": {
+   "n": "Android Studio",
+   "r": "free",
+   "u": "https://developer.android.com/studio",
+   "ar": [
+    "برمجة تطبيقات أندرويد",
+    "مجاني."
+   ],
+   "nl": [
+    "Android-apps bouwen",
+    "Gratis."
+   ]
+  },
+  "docker": {
+   "n": "Docker Desktop",
+   "r": "free",
+   "u": "https://www.docker.com/products/personal/",
+   "ar": [
+    "تشغيل الحاويات والسيرفرات على جهازك",
+    "مجاني للتعلّم والطلاب والاستعمال الشخصي."
+   ],
+   "nl": [
+    "Containers draaien op je laptop",
+    "Gratis voor onderwijs, studenten en persoonlijk gebruik."
+   ]
+  },
+  "git": {
+   "n": "Git",
+   "r": "free",
+   "u": "https://git-scm.com/",
+   "ar": [
+    "حفظ نسخ الكود والعمل الجماعي",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Versiebeheer voor code",
+    "Gratis en open source."
+   ]
+  },
+  "unity": {
+   "n": "Unity (Student plan)",
+   "r": "edu",
+   "u": "https://unity.com/products/unity-student",
+   "ar": [
+    "تطوير ألعاب ثنائية وثلاثية الأبعاد",
+    "خطة الطلاب مجانية وبتتجدّد طول ما إنت طالب، بعد التحقق."
+   ],
+   "nl": [
+    "2D- en 3D-games maken",
+    "Het Student plan is gratis en verlengbaar voor geverifieerde studenten."
+   ]
+  },
+  "unreal": {
+   "n": "Unreal Engine",
+   "r": "free",
+   "u": "https://www.unrealengine.com/",
+   "ar": [
+    "تطوير ألعاب وعروض ثلاثية الأبعاد",
+    "مجاني للتعلّم والمشاريع الدراسية."
+   ],
+   "nl": [
+    "Games en real-time 3D",
+    "Gratis om mee te leren en voor studieprojecten."
+   ]
+  },
+  "godot": {
+   "n": "Godot",
+   "r": "free",
+   "u": "https://godotengine.org/",
+   "ar": [
+    "محرك ألعاب خفيف",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Lichte game-engine",
+    "Gratis en open source."
+   ]
+  },
+  "solidworks": {
+   "n": "SOLIDWORKS",
+   "r": "edu",
+   "u": "https://www.solidworks.com/product/students",
+   "ar": [
+    "تصميم ميكانيكي ثلاثي الأبعاد",
+    "صار ببلاش لكل الطلاب بعد التحقق. على ويندوز بس."
+   ],
+   "nl": [
+    "Mechanisch 3D-CAD",
+    "Nu gratis voor studenten na verificatie. Alleen Windows."
+   ],
+   "win": true
+  },
+  "ansys": {
+   "n": "Ansys Student",
+   "r": "edu",
+   "u": "https://ansys.synopsys.com/academic/students",
+   "ar": [
+    "محاكاة هندسية (قوى، حرارة، سوائل)",
+    "نسخة الطلاب ببلاش. على ويندوز 64-بت بس."
+   ],
+   "nl": [
+    "Engineering-simulatie (sterkte, warmte, stroming)",
+    "De studentenversie is gratis. Alleen Windows 64-bit."
+   ],
+   "win": true
+  },
+  "labview": {
+   "n": "LabVIEW Community",
+   "r": "free",
+   "u": "https://www.ni.com/en/shop/labview/select-edition/labview-community-edition.html",
+   "ar": [
+    "قياس وتحكّم وتجارب مخبرية",
+    "نسخة Community مجانية للاستعمال غير التجاري. ومدرستك ممكن تعطيك نسخة أكاديمية."
+   ],
+   "nl": [
+    "Meten, regelen en labopstellingen",
+    "De Community-editie is gratis voor niet-commercieel gebruik; je school heeft mogelijk een academische licentie."
+   ]
+  },
+  "arduino": {
+   "n": "Arduino IDE",
+   "r": "free",
+   "u": "https://www.arduino.cc/en/software",
+   "ar": [
+    "برمجة لوحات Arduino والإلكترونيات",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Arduino-borden programmeren",
+    "Gratis en open source."
+   ]
+  },
+  "octave": {
+   "n": "GNU Octave",
+   "r": "free",
+   "u": "https://octave.org/",
+   "ar": [
+    "بديل مجاني لـ MATLAB",
+    "مجاني ومفتوح المصدر، وأغلب كود MATLAB بيشتغل عليه."
+   ],
+   "nl": [
+    "Gratis alternatief voor MATLAB",
+    "Gratis en open source; de meeste MATLAB-code draait erop."
+   ]
+  },
+  "mathematica": {
+   "n": "Mathematica",
+   "r": "school",
+   "u": "https://www.wolfram.com/mathematica/",
+   "ar": [
+    "رياضيات رمزية وحسابات",
+    "اسأل قسم الـ IT بمدرستك إذا عندهم رخصة. البديل المجاني لأسئلة سريعة: Wolfram|Alpha."
+   ],
+   "nl": [
+    "Symbolische wiskunde",
+    "Vraag de IT-afdeling van je school naar een licentie. Gratis voor snelle vragen: Wolfram|Alpha."
+   ]
+  },
+  "desmos": {
+   "n": "Desmos",
+   "r": "free",
+   "u": "https://www.desmos.com/",
+   "ar": [
+    "رسم الدوال والرياضيات أونلاين",
+    "مجاني."
+   ],
+   "nl": [
+    "Grafieken en wiskunde online",
+    "Gratis."
+   ]
+  },
+  "archicad": {
+   "n": "Archicad",
+   "r": "edu",
+   "u": "https://www.graphisoft.com/en-us/plans-and-products/education/",
+   "ar": [
+    "تصميم معماري BIM",
+    "ببلاش للطلاب لمدة سنة، وبتتجدّد طول ما إنت طالب."
+   ],
+   "nl": [
+    "BIM voor architectuur",
+    "Gratis voor studenten, een jaar per keer, verlengbaar zolang je studeert."
+   ]
+  },
+  "lumion": {
+   "n": "Lumion Student",
+   "r": "edu",
+   "u": "https://lumion.com/product/students",
+   "ar": [
+    "إظهار معماري وصور واقعية",
+    "رخصة طلاب ببلاش لسنة، وبتطلبها من جديد طول ما إنت طالب. للاستعمال الدراسي بس."
+   ],
+   "nl": [
+    "Architectuurvisualisatie",
+    "Een jaar gratis studentenlicentie, opnieuw aan te vragen zolang je studeert. Alleen voor studiegebruik."
+   ]
+  },
+  "chaos": {
+   "n": "V-Ray / Enscape (Chaos)",
+   "r": "disc",
+   "u": "https://www.chaos.com/education/students",
+   "ar": [
+    "رندر وإظهار معماري",
+    "رخص طلاب بسعر مخفّض من Chaos، للاستعمال الدراسي بس."
+   ],
+   "nl": [
+    "Rendering en visualisatie",
+    "Studentenlicenties met korting bij Chaos, alleen voor studiegebruik."
+   ]
+  },
+  "affinity": {
+   "n": "Affinity (Photo, Designer, Publisher)",
+   "r": "free",
+   "u": "https://www.affinity.studio/download",
+   "ar": [
+    "تصميم صور وفيكتور وتنسيق مطبوعات",
+    "صار مجاني للكل."
+   ],
+   "nl": [
+    "Foto, vector en opmaak",
+    "Nu gratis voor iedereen."
+   ]
+  },
+  "canva": {
+   "n": "Canva",
+   "r": "free",
+   "u": "https://www.canva.com/",
+   "ar": [
+    "تصاميم سريعة وعروض وبوسترات",
+    "النسخة المجانية بتكفي لأغلب الشغل."
+   ],
+   "nl": [
+    "Snelle ontwerpen, presentaties en posters",
+    "De gratis versie is genoeg voor het meeste werk."
+   ]
+  },
+  "krita": {
+   "n": "Krita",
+   "r": "free",
+   "u": "https://krita.org/",
+   "ar": [
+    "رسم رقمي وإيلستريشن",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Digitaal tekenen en illustratie",
+    "Gratis en open source."
+   ]
+  },
+  "c4d": {
+   "n": "Cinema 4D (Maxon)",
+   "r": "disc",
+   "u": "https://www.maxon.net/en/educational-licenses",
+   "ar": [
+    "تصميم وتحريك ثلاثي الأبعاد",
+    "رخصة طلاب بسعر مخفّض من Maxon."
+   ],
+   "nl": [
+    "3D-ontwerp en animatie",
+    "Studentenlicentie met korting bij Maxon."
+   ]
+  },
+  "applepro": {
+   "n": "Final Cut Pro / Logic Pro",
+   "r": "disc",
+   "u": "https://support.apple.com/en-us/118586",
+   "ar": [
+    "مونتاج فيديو وإنتاج موسيقى على الماك",
+    "Apple عنده عرض تعليمي لهالبرامج. على الماك بس."
+   ],
+   "nl": [
+    "Video- en muziekproductie op Mac",
+    "Apple heeft een onderwijsaanbod voor deze apps. Alleen Mac."
+   ],
+   "mac": true
+  },
+  "obs": {
+   "n": "OBS Studio",
+   "r": "free",
+   "u": "https://obsproject.com/",
+   "ar": [
+    "تسجيل الشاشة والبث المباشر",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Schermopname en livestreamen",
+    "Gratis en open source."
+   ]
+  },
+  "audacity": {
+   "n": "Audacity",
+   "r": "free",
+   "u": "https://www.audacityteam.org/",
+   "ar": [
+    "تسجيل وتعديل الصوت",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Audio opnemen en bewerken",
+    "Gratis en open source."
+   ]
+  },
+  "musescore": {
+   "n": "MuseScore",
+   "r": "free",
+   "u": "https://musescore.org/",
+   "ar": [
+    "كتابة النوتة الموسيقية",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Bladmuziek schrijven",
+    "Gratis en open source."
+   ]
+  },
+  "ableton": {
+   "n": "Ableton Live",
+   "r": "disc",
+   "u": "https://www.ableton.com/en/shop/education/",
+   "ar": [
+    "إنتاج موسيقى",
+    "خصم للطلاب على الرخصة الجديدة."
+   ],
+   "nl": [
+    "Muziekproductie",
+    "Onderwijskorting op een nieuwe licentie."
+   ]
+  },
+  "tableau": {
+   "n": "Tableau",
+   "r": "edu",
+   "u": "https://www.tableau.com/academic/students",
+   "ar": [
+    "رسوم بيانية ولوحات تحليل",
+    "ببلاش للطلاب عن طريق برنامج Tableau الأكاديمي."
+   ],
+   "nl": [
+    "Datavisualisatie en dashboards",
+    "Gratis voor studenten via het academische programma."
+   ]
+  },
+  "powerbi": {
+   "n": "Power BI Desktop",
+   "r": "free",
+   "u": "https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop",
+   "ar": [
+    "تقارير ولوحات بيانات",
+    "Power BI Desktop مجاني. على ويندوز بس."
+   ],
+   "nl": [
+    "Rapporten en dashboards",
+    "Power BI Desktop is gratis. Alleen Windows."
+   ],
+   "win": true
+  },
+  "sas": {
+   "n": "SAS OnDemand for Academics",
+   "r": "edu",
+   "u": "https://www.sas.com/en_us/software/on-demand-for-academics.html",
+   "ar": [
+    "تحليل إحصائي وبرمجة SAS",
+    "ببلاش للتعلّم، أونلاين بلا تنصيب."
+   ],
+   "nl": [
+    "Statistiek en SAS-programmeren",
+    "Gratis om te leren, online zonder installatie."
+   ]
+  },
+  "stata": {
+   "n": "Stata",
+   "r": "school",
+   "u": "https://www.stata.com/",
+   "ar": [
+    "تحليل إحصائي واقتصاد قياسي",
+    "اسأل مدرستك عن رخصة، أو اشتري رخصة طلاب من Stata."
+   ],
+   "nl": [
+    "Statistiek en econometrie",
+    "Vraag je school naar een licentie of koop een studentenlicentie bij Stata."
+   ]
+  },
+  "jamovi": {
+   "n": "jamovi",
+   "r": "free",
+   "u": "https://www.jamovi.org/",
+   "ar": [
+    "إحصاء سهل بواجهة بسيطة",
+    "مجاني ومفتوح المصدر."
+   ],
+   "nl": [
+    "Eenvoudige statistiek",
+    "Gratis en open source."
+   ]
+  },
+  "atlas": {
+   "n": "ATLAS.ti",
+   "r": "disc",
+   "u": "https://atlasti.com/student-licenses",
+   "ar": [
+    "تحليل المقابلات والبيانات النوعية",
+    "رخصة طلاب بسعر خاص. اسأل مدرستك أول."
+   ],
+   "nl": [
+    "Kwalitatieve data en interviews analyseren",
+    "Speciaal geprijsde studentenlicentie. Vraag eerst je school."
+   ]
+  },
+  "nvivo": {
+   "n": "NVivo",
+   "r": "school",
+   "u": "https://lumivero.com/products/nvivo/",
+   "ar": [
+    "تحليل البيانات النوعية",
+    "كتير مدارس بتعطيه لطلابها، اسأل قسم الـ IT."
+   ],
+   "nl": [
+    "Kwalitatieve analyse",
+    "Vaak via je school; vraag de IT-afdeling."
+   ]
+  },
+  "mendeley": {
+   "n": "Mendeley",
+   "r": "free",
+   "u": "https://www.mendeley.com/",
+   "ar": [
+    "ترتيب المراجع والمقالات",
+    "مجاني."
+   ],
+   "nl": [
+    "Literatuur en bronnen beheren",
+    "Gratis."
+   ]
+  },
+  "endnote": {
+   "n": "EndNote",
+   "r": "school",
+   "u": "https://endnote.com/",
+   "ar": [
+    "ترتيب المراجع للأبحاث الطويلة",
+    "كتير جامعات بتعطيه ببلاش، اسأل مكتبة الجامعة. البديل المجاني: Zotero."
+   ],
+   "nl": [
+    "Referenties voor grote onderzoeken",
+    "Vaak gratis via je universiteitsbibliotheek. Gratis alternatief: Zotero."
+   ]
+  },
+  "overleaf": {
+   "n": "Overleaf (LaTeX)",
+   "r": "free",
+   "u": "https://www.overleaf.com/",
+   "ar": [
+    "كتابة أبحاث ورسائل بـ LaTeX",
+    "النسخة المجانية بتكفي، وبعض الجامعات بتعطي النسخة الكاملة."
+   ],
+   "nl": [
+    "Scripties en papers in LaTeX",
+    "De gratis versie volstaat; sommige universiteiten geven de volledige versie."
+   ]
+  },
+  "notion": {
+   "n": "Notion",
+   "r": "edu",
+   "u": "https://www.notion.com/product/notion-for-education",
+   "ar": [
+    "ملاحظات وتنظيم الدراسة",
+    "خطة التعليم ببلاش للطلاب بإيميل المدرسة."
+   ],
+   "nl": [
+    "Notities en studieplanning",
+    "Gratis Education Plan met je schoolmail."
+   ]
+  },
+  "obsidian": {
+   "n": "Obsidian",
+   "r": "free",
+   "u": "https://obsidian.md/",
+   "ar": [
+    "ملاحظات مرتبطة ببعض",
+    "مجاني للاستعمال الشخصي."
+   ],
+   "nl": [
+    "Gekoppelde notities",
+    "Gratis voor persoonlijk gebruik."
+   ]
+  },
+  "anki": {
+   "n": "Anki",
+   "r": "free",
+   "u": "https://apps.ankiweb.net/",
+   "ar": [
+    "حفظ بالبطاقات (مصطلحات، أدوية، كلمات)",
+    "مجاني على الكمبيوتر."
+   ],
+   "nl": [
+    "Leren met flashcards",
+    "Gratis op de computer."
+   ]
+  },
+  "deepl": {
+   "n": "DeepL",
+   "r": "free",
+   "u": "https://www.deepl.com/",
+   "ar": [
+    "ترجمة دقيقة للنصوص",
+    "النسخة المجانية بتكفي للاستعمال العادي."
+   ],
+   "nl": [
+    "Nauwkeurig vertalen",
+    "De gratis versie is genoeg voor normaal gebruik."
+   ]
+  },
+  "gearth": {
+   "n": "Google Earth Pro",
+   "r": "free",
+   "u": "https://www.google.com/earth/about/versions/",
+   "ar": [
+    "خرائط وصور أقمار صناعية على الكمبيوتر",
+    "مجاني."
+   ],
+   "nl": [
+    "Kaarten en satellietbeelden op de computer",
+    "Gratis."
+   ]
+  },
+  "antivirus": {
+   "n": "Norton / McAfee",
+   "r": "surf",
+   "u": "https://www.surfspot.nl/software.html",
+   "ar": [
+    "حماية من الفيروسات",
+    "بخصم طلابي من SURFspot. وويندوز فيه حماية مدمجة (Windows Security)."
+   ],
+   "nl": [
+    "Virusbescherming",
+    "Met korting via SURFspot. Windows heeft ook ingebouwde bescherming."
    ]
   }
  }
