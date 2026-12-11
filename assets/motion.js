@@ -39,8 +39,8 @@
 .mo-ask span{color:var(--muted,#6e6e73);font-size:.95rem}
 .mo-ask button,.mo-ask a.tool-button{border:0;border-radius:999px;background:#1d1d1f;color:#fff!important;padding:.7rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none!important;white-space:nowrap}
 .hm-hero{position:relative;isolation:isolate}
-.hm-hero::before{content:"";position:absolute;inset:-10% -5% auto;height:120%;z-index:-1;pointer-events:none;background:radial-gradient(40% 45% at 75% 30%,rgba(0,113,227,.10),transparent 70%),radial-gradient(35% 40% at 25% 60%,rgba(22,163,74,.09),transparent 70%);animation:moGlow 18s ease-in-out infinite alternate}
-@keyframes moGlow{from{transform:translate3d(0,0,0)}to{transform:translate3d(3%,2%,0)}}
+.hm-hero::before{content:"";position:absolute;inset:-10% 0 auto;height:120%;z-index:-1;pointer-events:none;background:radial-gradient(40% 45% at 75% 30%,rgba(0,113,227,.10),transparent 70%),radial-gradient(35% 40% at 25% 60%,rgba(22,163,74,.09),transparent 70%);animation:moGlow 18s ease-in-out infinite alternate}
+@keyframes moGlow{from{transform:translate3d(0,0,0);opacity:1}to{transform:translate3d(0,3%,0);opacity:.75}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mo-ask{background:linear-gradient(135deg,#16243a,#132a1d);border-color:rgba(255,255,255,.08)}:root:not([data-theme=light]) .mo-ask button{background:#f5f5f7;color:#1d1d1f!important}}
 @media (prefers-reduced-motion: reduce){.mo{opacity:1!important;transform:none!important;transition:none!important}.zk-q,.prq-q,.zk-h,.prq-h,.zk-opts>*,.prq-opts>*,.zk-res>*,.prq-res>*,.sv-big,.mb-adv li{animation:none!important}.hm-hero::before{animation:none}.tool-button,.zk-o,.prq-o,.sv-r,.adv-card,.hm-tool,.tt-card{transition:none}}
 @media print{.mo{opacity:1!important;transform:none!important}.mo-progress,.mo-ask{display:none}}`;

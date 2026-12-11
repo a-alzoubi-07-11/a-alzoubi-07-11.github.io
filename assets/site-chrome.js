@@ -109,7 +109,8 @@ check();
 void rtl;
 
 /* ---- share + "did this help?" box at the end of guides and tools ---- */
-if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=1";ms.defer=true;document.head.append(ms);}
+if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=1";tm.defer=true;document.head.append(tm);}
+if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=2";ms.defer=true;document.head.append(ms);}
 if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=2";es.defer=true;document.head.append(es);}
 
 /* ---- partner offers bar (only when assets/partners.json has an active offer) ---- */
