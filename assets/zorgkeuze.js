@@ -1,0 +1,243 @@
+/* أنسب تأمين صحي 2027 / Zorgverzekering 2027 kiezen — short tap-only questions, then the cheapest basic policy
+ * that fits the visitor, the yearly saving and practical advice (AR/NL).
+ * Data: assets/zorg/premies-2027.json (published 2027 premiums, eigen risico EUR 400). Nothing is stored or sent.
+ * Partner links: only programmes listed in APPROVED use a tracking link; all other buttons go to the insurer's own site.
+ */
+(function () {
+  'use strict';
+  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+  var AWIN_ID = '3113967';
+  var APPROVED = [];          // Awin advertiser ids (awinmid) whose programme accepted gidsnederland.nl
+  var DATA = null, A = {}, hist = [];
+  var AR = LANG === 'ar';
+  function eur(x, d) {
+    var n = Number(x), s = n.toFixed(d === 0 ? 0 : 2).split('.');
+    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, AR ? ',' : '.');
+    return '<bdi dir="ltr" class="zk-eur">€ ' + s[0] + (s[1] ? (AR ? '.' : ',') + s[1] : '') + '</bdi>';
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+  var T = AR ? {
+    qn: function (a, b) { return 'سؤال ' + a + ' من ' + b; }, back: '→ رجوع', next: 'التالي ←', priv: 'ما منحفظ أجوبتك',
+    q: {
+      adults: ['كم شخص عمره 18 أو أكتر رح يتأمّن؟', 'كل شخص فوق 18 بيدفع قسطه الخاص.'],
+      kids: ['كم ولد عندك تحت 18 سنة؟', 'الأولاد تحت 18 تأمينهم الأساسي مجاني، بس بيأثروا على النصيحة.'],
+      cur: ['مع أي شركة تأمين إنت هلق؟', ''],
+      prem: ['قديش بتدفع هلق بالشهر للشخص الواحد؟', 'مكتوب برسالة شركتك أو بتطبيقها. إذا ما بتعرف، اختار «ما بعرف».'],
+      needs: ['شو بتحتاج من العلاج بـ 2027؟', 'اختار كل اللي بينطبق عليكم، وبعدين اكبس «التالي».'],
+      choice: ['مهم إلك تختار أي مستشفى أو طبيب، حتى لو ما عنده عقد مع شركتك؟', 'البوليصات الأرخص أحياناً ما بتدفع كامل المبلغ إذا رحت لجهة ما عندها عقد معها.'],
+      service: ['كيف بتحب تحكي مع شركة التأمين؟', ''],
+      risk: ['إذا احتجت علاج كبير، بتقدر تدفع لحد 900 يورو مرة وحدة؟', 'هاد بيحدد إذا بينفعك ترفع الـ eigen risico مقابل قسط أرخص.']
+    },
+    o: {
+      adults: [['1', 'شخص واحد'], ['2', 'شخصين'], ['3', '3 أشخاص'], ['4', '4 أو أكتر']],
+      kids: [['0', 'ولا ولد'], ['1', 'ولد واحد'], ['2', 'ولدين'], ['3', '3 أو أكتر']],
+      prem: [['145', 'أقل من 150 يورو'], ['158', '150 لـ 165 يورو'], ['172', '165 لـ 180 يورو'], ['190', '180 لـ 200 يورو'], ['205', 'أكتر من 200 يورو'], ['x', 'ما بعرف']],
+      needs: [['dental', '🦷 أسنان للكبار', 'فحص، تنظيف، حشوات'], ['physio', '💪 علاج طبيعي (fysio)', ''], ['glasses', '👓 نظارات أو عدسات', ''], ['chronic', '🏥 مرض مزمن أو زيارات منتظمة للمستشفى', 'أخصائي، فحوصات، أدوية دائمة'], ['pregnancy', '🤰 حمل أو ولادة', ''], ['braces', '😁 تقويم أسنان للأولاد', 'beugel']],
+      choice: [['yes', 'نعم، بدي حرية الاختيار'], ['no', 'لا، المهم السعر']],
+      service: [['online', 'تطبيق وأونلاين بيكفيني'], ['phone', 'بدي تلفون وموظف يرد علي']],
+      risk: [['yes', 'نعم، بقدر'], ['no', 'لا، صعب علي']]
+    },
+    none: 'ولا شي من هدول', newnl: 'ما عندي تأمين بعد', unsure: 'مش متأكد', typeIt: 'أو اكتب المبلغ:', ok: 'تمام',
+    best: 'أنسب خيار إلك بـ 2027', alt: 'بدائل قريبة', perMonth: 'بالشهر للشخص', perYear: 'بالسنة لكل العيلة',
+    save: function (x) { return '💰 بتوفّر تقريباً ' + x + ' بالسنة مقارنة بقسطك الحالي.'; },
+    noSave: 'قسطك الحالي قريب من الأرخص المناسب إلك. التغيير ما بيوفّر كتير، فقرارك حسب الخدمة والتغطية الإضافية.',
+    cta: 'شوف السعر وسجّل ←', adviceH: 'نصايح على قد حالتك', allH: 'شوف كل البوليصات 2027 (مرتبة حسب السعر)',
+    tag: { natura: 'natura: الجهات المتعاقدة', combinatie: 'combinatie: حرية أوسع', restricted: 'تقييد إضافي على الجهات', online: 'أونلاين بس' },
+    th: ['الشركة والبوليصة', 'النوع', '2026', '2027'],
+    adv: {
+      basis: 'التأمين الأساسي (basisverzekering) نفسه بالقانون عند كل الشركات. الفرق بالسعر، وبالجهات اللي عندها عقد معها، وبالخدمة.',
+      kids: function (n) { return 'الأولاد (' + n + ') تحت 18 تأمينهم الأساسي <b>مجاني</b> وما عليهم eigen risico. وأسنانهم (فحص وحشوات) مشمولة بالأساسي. سجّلهم على بوليصة واحد من الأهل.'; },
+      braces: 'تقويم الأسنان (beugel) <b>مش مشمول</b> بالأساسي بالعادة. بدك تأمين إضافي فيه orthodontie، وانتبه لفترة الانتظار والحد الأقصى بالسنة.',
+      dental: 'أسنان الكبار (من 18 وفوق) <b>مش مشمولة</b> بالأساسي. ضيف تأمين أسنان إضافي (aanvullende tandartsverzekering)، وقارن قديش بيرجعلك مقابل القسط السنوي.',
+      physio: 'العلاج الطبيعي للكبار بالأساسي محدود لحالات معيّنة. إذا بتحتاجه، خود تأمين إضافي فيه عدد جلسات fysiotherapie كافي.',
+      glasses: 'النظارات والعدسات للكبار مش بالأساسي. بعض التأمينات الإضافية بتدفع جزء منها، قارن المبلغ مع القسط.',
+      chronic: 'لأنك بتحتاج علاج منتظم، اخترنالك بوليصة <b>بدون تقييد إضافي</b> على الجهات. تأكد إنو مستشفاك وصيدليتك عندهم عقد مع الشركة قبل ما تبدّل، وخلّي الـ eigen risico على 400.',
+      pregnancy: 'الحمل والولادة (القابلة والولادة ورعاية ما بعد الولادة kraamzorg) مشمولين بالأساسي بدون eigen risico، بس في مساهمة صغيرة بالساعة للـ kraamzorg. بعض التأمينات الإضافية بتغطيها.',
+      choiceYes: 'اخترت حرية الاختيار، فرشّحنالك بوليصة combinatie أو natura بدون تقييد. هدول أغلى شوي بس بيدفعوا أكتر إذا رحت لجهة ما عندها عقد.',
+      onlineNote: 'هالشركة أونلاين بالأساس (تطبيق ودردشة). إذا بدك موظف على التلفون، شوف البدائل.',
+      riskYes: 'إذا صحتكم منيحة ونادراً بتروحوا عالمستشفى، فيك ترفع الـ eigen risico (لحد 500 يورو زيادة) مقابل قسط أرخص. بس انتبه: بسنة فيها علاج كبير بتدفع لحد 900 يورو.',
+      riskNo: 'خلّي الـ eigen risico على الحد الإلزامي 400 يورو، وإذا احتجت، اطلب من شركتك تقسيطه على أشهر.',
+      extraCaution: 'لا تلغي تأمينك الإضافي القديم قبل ما الشركة الجديدة تقبلك، لأنو التأمين الإضافي (خصوصاً الأسنان) ممكن يطلب استمارة صحية.',
+      toeslag: 'دخلك محدود؟ شوف إذا بتستحق <a href="/calculators/zorgtoeslag.html">بدل الرعاية الصحية zorgtoeslag</a>.',
+      deadline: '<b>المواعيد:</b> بدّل لحد <b>31 ديسمبر 2026</b> (الشركة الجديدة بتلغي القديمة عنك). وإذا لغيت قبل 31 ديسمبر، عندك لحد <b>1 فبراير 2027</b> تسجّل بالجديدة بأثر رجعي من 1 يناير.',
+      newcomer: 'جديد بهولندا؟ لازم تسجّل خلال 4 أشهر من تاريخ بدء الإقامة أو الشغل. اقرأ <a href="/articles/health-insurance-newcomers.html">دليل التأمين للقادمين الجدد</a>.'
+    },
+    partner: 'رابط شراكة: إذا سجّلت عن طريقه ممكن ناخد عمولة صغيرة، وما بيغيّر سعرك.',
+    share: 'شارك النتيجة', copied: 'انتسخ الرابط', again: 'ابدأ من جديد',
+    shareMsg: function (n, p) { return 'أرخص تأمين صحي مناسب إلي بـ 2027: ' + n + ' بـ ' + p + ' بالشهر. جرّب الفحص:'; }
+  } : {
+    qn: function (a, b) { return 'Vraag ' + a + ' van ' + b; }, back: '← Terug', next: 'Volgende →', priv: 'We bewaren je antwoorden niet',
+    q: {
+      adults: ['Hoeveel personen van 18 jaar of ouder verzekeren zich?', 'Iedereen vanaf 18 betaalt een eigen premie.'],
+      kids: ['Hoeveel kinderen onder de 18 heb je?', 'Kinderen tot 18 zijn gratis verzekerd, maar ze tellen mee voor het advies.'],
+      cur: ['Bij welke zorgverzekeraar zit je nu?', ''],
+      prem: ['Hoeveel betaal je nu per persoon per maand?', 'Staat in de brief of app van je verzekeraar. Weet je het niet, kies dan «Weet ik niet».'],
+      needs: ['Welke zorg verwacht je in 2027?', 'Kies alles wat past en tik daarna op «Volgende».'],
+      choice: ['Wil je vrij kiezen welk ziekenhuis of welke zorgverlener je bezoekt, ook zonder contract?', 'Goedkope polissen vergoeden soms niet alles bij niet-gecontracteerde zorg.'],
+      service: ['Hoe wil je contact met je verzekeraar?', ''],
+      risk: ['Kun je bij veel zorg in één keer tot € 900 betalen?', 'Bepaalt of een hoger vrijwillig eigen risico voor jou slim kan zijn.']
+    },
+    o: {
+      adults: [['1', '1 persoon'], ['2', '2 personen'], ['3', '3 personen'], ['4', '4 of meer']],
+      kids: [['0', 'Geen'], ['1', '1 kind'], ['2', '2 kinderen'], ['3', '3 of meer']],
+      prem: [['145', 'Minder dan € 150'], ['158', '€ 150 – € 165'], ['172', '€ 165 – € 180'], ['190', '€ 180 – € 200'], ['205', 'Meer dan € 200'], ['x', 'Weet ik niet']],
+      needs: [['dental', '🦷 Tandarts volwassenen', 'controle, reiniging, vullingen'], ['physio', '💪 Fysiotherapie', ''], ['glasses', '👓 Bril of lenzen', ''], ['chronic', '🏥 Chronische zorg of vaak naar het ziekenhuis', 'specialist, onderzoek, vaste medicijnen'], ['pregnancy', '🤰 Zwangerschap of bevalling', ''], ['braces', '😁 Beugel voor kinderen', '']],
+      choice: [['yes', 'Ja, vrije keuze is belangrijk'], ['no', 'Nee, de prijs telt']],
+      service: [['online', 'App en online is genoeg'], ['phone', 'Ik wil iemand aan de telefoon']],
+      risk: [['yes', 'Ja, dat kan'], ['no', 'Nee, dat is lastig']]
+    },
+    none: 'Geen van deze', newnl: 'Nog niet verzekerd', unsure: 'Weet ik niet', typeIt: 'Of typ het bedrag:', ok: 'Oké',
+    best: 'Beste keuze voor jou in 2027', alt: 'Goede alternatieven', perMonth: 'per maand per persoon', perYear: 'per jaar voor het hele huishouden',
+    save: function (x) { return '💰 Je bespaart ongeveer ' + x + ' per jaar ten opzichte van je huidige premie.'; },
+    noSave: 'Je huidige premie ligt dicht bij de goedkoopste passende polis. Overstappen levert weinig op; kies op service en aanvullende dekking.',
+    cta: 'Bekijk premie en sluit af →', adviceH: 'Tips voor jouw situatie', allH: 'Alle basispolissen 2027 (op prijs)',
+    tag: { natura: 'natura: gecontracteerde zorg', combinatie: 'combinatie: meer vrijheid', restricted: 'extra beperkingen', online: 'alleen online' },
+    th: ['Verzekeraar en polis', 'Soort', '2026', '2027'],
+    adv: {
+      basis: 'De basisverzekering is bij elke verzekeraar wettelijk hetzelfde. Het verschil zit in prijs, gecontracteerde zorg en service.',
+      kids: function (n) { return 'Je kinderen (' + n + ') onder 18 zijn <b>gratis</b> verzekerd voor de basisverzekering en hebben geen eigen risico. Tandarts (controle, vullingen) zit in het basispakket. Schrijf ze in op de polis van een ouder.'; },
+      braces: 'Een <b>beugel</b> zit meestal niet in het basispakket. Je hebt een aanvullende verzekering met orthodontie nodig; let op wachttijd en maximum per jaar.',
+      dental: 'Tandarts voor volwassenen (18+) zit <b>niet</b> in het basispakket. Neem een aanvullende tandartsverzekering en vergelijk de vergoeding met de jaarpremie.',
+      physio: 'Fysiotherapie voor volwassenen zit maar beperkt in het basispakket. Nodig? Kies een aanvullende verzekering met genoeg behandelingen.',
+      glasses: 'Bril en lenzen voor volwassenen zitten niet in het basispakket. Sommige aanvullende verzekeringen vergoeden een deel.',
+      chronic: 'Omdat je vaak zorg nodig hebt, kozen we een polis <b>zonder extra beperkingen</b>. Controleer vóór het overstappen of je ziekenhuis en apotheek gecontracteerd zijn, en houd het eigen risico op € 400.',
+      pregnancy: 'Verloskundige, bevalling en kraamzorg zitten in het basispakket zonder eigen risico; voor kraamzorg betaal je wel een kleine eigen bijdrage per uur. Sommige aanvullende verzekeringen vergoeden die.',
+      choiceYes: 'Je wilt vrije keuze, dus we tonen een combinatie- of naturapolis zonder extra beperkingen. Iets duurder, maar je krijgt meer vergoed bij niet-gecontracteerde zorg.',
+      onlineNote: 'Deze verzekeraar werkt vooral online (app en chat). Wil je iemand aan de telefoon, kijk dan bij de alternatieven.',
+      riskYes: 'Ben je gezond en zelden bij het ziekenhuis, dan kun je het eigen risico tot € 500 verhogen voor een lagere premie. In een jaar met veel zorg betaal je dan tot € 900.',
+      riskNo: 'Houd het verplichte eigen risico van € 400 aan. Nodig? Spreek met je verzekeraar een betalingsregeling af.',
+      extraCaution: 'Zeg je oude aanvullende verzekering pas op als de nieuwe je heeft geaccepteerd: voor aanvullend (vooral tandarts) kan een gezondheidsverklaring nodig zijn.',
+      toeslag: 'Laag inkomen? Kijk of je <a href="/nl/calculators/zorgtoeslag.html">zorgtoeslag</a> krijgt.',
+      deadline: '<b>Data:</b> overstappen kan tot en met <b>31 december 2026</b> (de nieuwe verzekeraar zegt je oude op). Heb je vóór 31 december opgezegd, dan kun je tot <b>1 februari 2027</b> een nieuwe polis afsluiten met terugwerkende kracht tot 1 januari.',
+      newcomer: 'Nieuw in Nederland? Sluit binnen 4 maanden een zorgverzekering af. Lees de <a href="/nl/articles/health-insurance-newcomers.html">gids zorgverzekering voor nieuwkomers</a>.'
+    },
+    partner: 'Partnerlink: sluit je via deze link af, dan kunnen wij een kleine vergoeding krijgen. Jouw prijs verandert niet.',
+    share: 'Deel de uitkomst', copied: 'Link gekopieerd', again: 'Opnieuw beginnen',
+    shareMsg: function (n, p) { return 'Goedkoopste passende zorgverzekering voor mij in 2027: ' + n + ' voor ' + p + ' per maand. Doe de check:'; }
+  };
+
+  var FLOW = [
+    { k: 'adults' }, { k: 'kids' }, { k: 'cur' },
+    { k: 'prem', when: function () { return A.cur && A.cur !== 'new'; } },
+    { k: 'needs', multi: true }, { k: 'choice' }, { k: 'service' }, { k: 'risk' }
+  ];
+  function active(i) { return !FLOW[i].when || FLOW[i].when(); }
+  function total() { var n = 0; FLOW.forEach(function (f, i) { if (active(i)) n++; }); return n; }
+  function nextIdx(i) { for (var k = i + 1; k < FLOW.length; k++) if (active(k)) return k; return -1; }
+
+  function link(p) {
+    if (p.awin && APPROVED.indexOf(p.awin) >= 0)
+      return { href: 'https://www.awin1.com/cread.php?awinmid=' + p.awin + '&awinaffid=' + AWIN_ID + '&clickref=zk2027&ued=' + encodeURIComponent(p.url), sp: true };
+    return { href: p.url, sp: false };
+  }
+  function opts(key) {
+    if (key !== 'cur') return T.o[key];
+    var seen = {}, list = [];
+    DATA.p.forEach(function (p) { if (!seen[p.ins]) { seen[p.ins] = 1; list.push([p.ins, p.ins]); } });
+    list.sort(function (a, b) { return a[1].localeCompare(b[1]); });
+    return list.concat([['new', T.newnl], ['x', T.unsure]]);
+  }
+
+  function ask(root, i) {
+    var f = FLOW[i], q = T.q[f.k], n = hist.length + 1, tot = n + Math.max(0, total() - n);
+    var o = opts(f.k), grid = f.k === 'cur' ? ' grid' : '';
+    var h = '<div class="zk-top"><span>' + T.qn(n, tot) + '</span><span>🔒 ' + T.priv + '</span></div>'
+      + '<div class="zk-bar"><span style="width:' + Math.round(n / tot * 100) + '%"></span></div>'
+      + '<h3 class="zk-q" tabindex="-1">' + q[0] + '</h3>' + (q[1] ? '<p class="zk-h">' + q[1] + '</p>' : '')
+      + '<div class="zk-opts' + grid + '">' + o.map(function (x) {
+        var on = f.multi ? (A.needs || []).indexOf(x[0]) >= 0 : A[f.k] === x[0];
+        return '<button type="button" class="zk-o' + (on ? ' on' : '') + '" data-v="' + esc(x[0]) + '" aria-pressed="' + on + '"><b>' + x[1] + '</b>' + (x[2] ? '<small>' + x[2] + '</small>' : '') + '</button>';
+      }).join('') + (f.multi ? '<button type="button" class="zk-o zk-none" data-v="none"><b>' + T.none + '</b></button>' : '') + '</div>';
+    if (f.k === 'prem') h += '<label class="zk-type">' + T.typeIt + ' <input type="number" inputmode="decimal" min="50" max="400" step="0.01" dir="ltr" placeholder="187"><button type="button" class="tool-button secondary zk-ok">' + T.ok + '</button></label>';
+    if (f.multi) h += '<p><button type="button" class="tool-button zk-next">' + T.next + '</button></p>';
+    if (hist.length) h += '<button type="button" class="zk-back">' + T.back + '</button>';
+    root.innerHTML = h;
+    function go() { hist.push(i); var nx = nextIdx(i); if (nx < 0) result(root); else ask(root, nx); }
+    [].forEach.call(root.querySelectorAll('.zk-o'), function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-v');
+        if (!f.multi) { A[f.k] = v; go(); return; }
+        if (v === 'none') { A.needs = []; go(); return; }
+        A.needs = A.needs || [];
+        var ix = A.needs.indexOf(v); if (ix >= 0) A.needs.splice(ix, 1); else A.needs.push(v);
+        b.classList.toggle('on', ix < 0); b.setAttribute('aria-pressed', ix < 0);
+      });
+    });
+    var nb = root.querySelector('.zk-next'); if (nb) nb.addEventListener('click', function () { A.needs = A.needs || []; go(); });
+    var ok = root.querySelector('.zk-ok');
+    if (ok) ok.addEventListener('click', function () { var v = parseFloat(String(root.querySelector('.zk-type input').value).replace(',', '.')); if (v > 50 && v < 400) { A.prem = String(v); go(); } });
+    var bk = root.querySelector('.zk-back'); if (bk) bk.addEventListener('click', function () { ask(root, hist.pop()); });
+    if (hist.length) { var t = root.querySelector('.zk-q'); t.focus({ preventScroll: true }); root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+  }
+
+  function pick() {
+    var needs = A.needs || [], strict = needs.indexOf('chronic') >= 0 || A.choice === 'yes';
+    var list = DATA.p.filter(function (p) {
+      if (strict && p.restricted) return false;
+      if (A.choice === 'yes' && p.type !== 'combinatie' && p.restricted) return false;
+      return true;
+    });
+    if (A.choice === 'yes') {
+      var c = list.filter(function (p) { return p.type === 'combinatie'; });
+      if (c.length) list = c.concat(list.filter(function (p) { return p.type !== 'combinatie'; }));
+    }
+    list = list.slice().sort(function (a, b) { return (A.choice === 'yes' ? (a.type === 'combinatie' ? 0 : 1) - (b.type === 'combinatie' ? 0 : 1) : 0) || a.p27 - b.p27; });
+    if (A.service === 'phone') { var off = list.filter(function (p) { return !p.online; }); if (off.length) list = off; }
+    return list;
+  }
+  function card(p, best) {
+    var l = link(p), adults = +A.adults || 1;
+    return '<div class="zk-card' + (best ? ' best' : '') + '">'
+      + '<p class="zk-name"><span dir="ltr">' + esc(p.ins) + '</span> <small dir="ltr">' + esc(p.pol) + '</small></p>'
+      + '<p class="zk-tags"><span>' + T.tag[p.type] + '</span>' + (p.restricted ? '<span class="warn">' + T.tag.restricted + '</span>' : '') + (p.online ? '<span>' + T.tag.online + '</span>' : '') + '</p>'
+      + '<p class="zk-price">' + eur(p.p27) + ' <small>' + T.perMonth + '</small></p>'
+      + (best ? '<p class="zk-year">' + eur(p.p27 * 12 * adults) + ' <small>' + T.perYear + '</small></p>' : '')
+      + '<a class="tool-button zk-cta" href="' + esc(l.href) + '" target="_blank" rel="' + (l.sp ? 'sponsored ' : '') + 'noopener">' + T.cta + '</a>'
+      + (l.sp ? '<p class="zk-small">' + T.partner + '</p>' : '') + '</div>';
+  }
+  function result(root) {
+    var list = pick(), best = list[0], adults = +A.adults || 1, kids = +A.kids || 0, needs = A.needs || [];
+    var h = '<div class="zk-res"><h3>' + T.best + '</h3>' + card(best, true);
+    var cur = A.prem && A.prem !== 'x' ? parseFloat(A.prem) : null;
+    if (cur) { var s = (cur - best.p27) * 12 * adults; h += '<p class="zk-save">' + (s > 30 ? T.save(eur(s, 0)) : T.noSave) + '</p>'; }
+    var adv = [T.adv.basis];
+    if (A.choice === 'yes') adv.push(T.adv.choiceYes);
+    if (best.online) adv.push(T.adv.onlineNote);
+    if (kids) adv.push(T.adv.kids(kids));
+    needs.forEach(function (k) { if (T.adv[k]) adv.push(T.adv[k]); });
+    if (needs.indexOf('dental') >= 0 || needs.indexOf('braces') >= 0 || needs.indexOf('physio') >= 0 || needs.indexOf('glasses') >= 0) adv.push(T.adv.extraCaution);
+    adv.push(A.risk === 'yes' && needs.indexOf('chronic') < 0 && needs.indexOf('pregnancy') < 0 ? T.adv.riskYes : T.adv.riskNo);
+    if (A.cur === 'new') adv.push(T.adv.newcomer);
+    adv.push(T.adv.toeslag);
+    h += '<div class="zk-deadline">⏰ ' + T.adv.deadline + '</div>';
+    h += '<h4>' + T.adviceH + '</h4><ul class="zk-adv">' + adv.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
+    var alts = list.filter(function (p) { return p.ins !== best.ins; }).slice(0, 2);
+    if (alts.length) h += '<h4>' + T.alt + '</h4><div class="zk-alts">' + alts.map(function (p) { return card(p, false); }).join('') + '</div>';
+    h += '<details class="zk-all"><summary>' + T.allH + '</summary><div class="table-scroll"><table><thead><tr>' + T.th.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr></thead><tbody>'
+      + DATA.p.slice().sort(function (a, b) { return a.p27 - b.p27; }).map(function (p) {
+        return '<tr' + (p === best ? ' class="hl"' : '') + '><td><span dir="ltr">' + esc(p.ins) + ' · ' + esc(p.pol) + '</span>' + (p.restricted ? ' *' : '') + '</td><td>' + p.type + '</td><td>' + eur(p.p26) + '</td><td><b>' + eur(p.p27) + '</b></td></tr>';
+      }).join('') + '</tbody></table></div></details>';
+    h += '<p class="tool-actions"><button type="button" class="tool-button secondary zk-share">' + T.share + '</button> <button type="button" class="tool-button secondary zk-again">' + T.again + '</button></p></div>';
+    root.innerHTML = h;
+    var msg = T.shareMsg(best.ins + ' ' + best.pol, '€' + best.p27.toFixed(2));
+    var url = location.origin + location.pathname;
+    if (window.gnShare) window.gnShare.set(msg, url);
+    var sh = root.querySelector('.zk-share');
+    sh.addEventListener('click', function () {
+      if (navigator.share) { navigator.share({ title: document.title, text: msg, url: url }).catch(function () {}); return; }
+      (navigator.clipboard ? navigator.clipboard.writeText(msg + '\n' + url) : Promise.reject()).then(function () { sh.textContent = '✅ ' + T.copied; }).catch(function () { window.prompt(T.share, url); });
+    });
+    root.querySelector('.zk-again').addEventListener('click', function () { A = {}; hist = []; ask(root, 0); });
+    [].forEach.call(root.querySelectorAll('.zk-cta'), function (a) { a.addEventListener('click', function () { if (window.gtag) window.gtag('event', 'zk_click', { insurer: a.closest('.zk-card').querySelector('.zk-name span').textContent }); }); });
+    root.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    if (window.gtag) window.gtag('event', 'zk_result', { insurer: best.ins });
+  }
+
+  function init() {
+    var root = document.querySelector('#zorgkeuze .zk-app');
+    if (!root) return;
+    fetch('/assets/zorg/premies-2027.json?v=1').then(function (r) { return r.json(); }).then(function (d) { DATA = d; ask(root, 0); })
+      .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات. حاول مرة تانية.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

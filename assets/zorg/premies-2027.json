@@ -1,0 +1,415 @@
+{
+ "v": 1,
+ "year": 2027,
+ "checked": "2026-12-11",
+ "eigen_risico": 400,
+ "vrijwillig_max_extra": 500,
+ "sources": [
+  [
+   "Consumentenbond · Zorgpremies 2027: totaal premieoverzicht",
+   "https://www.consumentenbond.nl/zorgverzekering/premieoverzicht-basisverzekering"
+  ],
+  [
+   "Radar (AVROTROS) · Overzicht van de zorgpremies in 2027",
+   "https://radar.avrotros.nl/artikel/zorgverzekering-wordt-duurder-een-overzicht-van-de-zorgpremies-in-2027-63184"
+  ],
+  [
+   "Rijksoverheid · Zorgverzekering",
+   "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering"
+  ]
+ ],
+ "note": "Monthly premium of the basic insurance with only the mandatory eigen risico (EUR 400), monthly payment, no discounts. restricted = 'extra beperkingen' per Consumentenbond (choice of providers/reimbursement).",
+ "p": [
+  {
+   "id": "vinkvink",
+   "ins": "VinkVink",
+   "pol": "Basisverzekering",
+   "type": "combinatie",
+   "restricted": false,
+   "online": true,
+   "p26": 142.4,
+   "p27": 148.4,
+   "url": "https://www.vinkvink.nl/"
+  },
+  {
+   "id": "fbto-basis",
+   "ins": "FBTO",
+   "pol": "Basis",
+   "type": "natura",
+   "restricted": true,
+   "p26": 148.75,
+   "p27": 154.75,
+   "url": "https://www.fbto.nl/zorgverzekering",
+   "awin": 9845
+  },
+  {
+   "id": "friesland-zb",
+   "ins": "De Friesland",
+   "pol": "Zelf Bewust Polis",
+   "type": "natura",
+   "restricted": true,
+   "p26": 150.75,
+   "p27": 156.75,
+   "url": "https://www.defriesland.nl/",
+   "awin": 8346
+  },
+  {
+   "id": "zk-start",
+   "ins": "Zilveren Kruis",
+   "pol": "Basis Start",
+   "type": "natura",
+   "restricted": true,
+   "p26": 153.95,
+   "p27": 159.45,
+   "url": "https://www.zilverenkruis.nl/",
+   "awin": 8339
+  },
+  {
+   "id": "menzis-voord",
+   "ins": "Menzis",
+   "pol": "Basis Voordelig",
+   "type": "natura",
+   "restricted": true,
+   "p26": 151.25,
+   "p27": 160.75,
+   "url": "https://www.menzis.nl/"
+  },
+  {
+   "id": "dc-principe",
+   "ins": "De christelijke zorgverzekeraar",
+   "pol": "Principe Polis",
+   "type": "natura",
+   "restricted": false,
+   "p26": 155.25,
+   "p27": 160.95,
+   "url": "https://www.dechristelijkezorgverzekeraar.nl/",
+   "awin": 8314
+  },
+  {
+   "id": "nn-voord",
+   "ins": "Nationale-Nederlanden",
+   "pol": "Zorg Voordelig",
+   "type": "natura",
+   "restricted": false,
+   "p26": 142.45,
+   "p27": 164.45,
+   "url": "https://www.nn.nl/Particulier/Zorgverzekering.htm"
+  },
+  {
+   "id": "friesland-av",
+   "ins": "De Friesland",
+   "pol": "Alles Verzorgd Polis",
+   "type": "natura",
+   "restricted": false,
+   "p26": 159.25,
+   "p27": 164.95,
+   "url": "https://www.defriesland.nl/",
+   "awin": 8346
+  },
+  {
+   "id": "fbto-plus",
+   "ins": "FBTO",
+   "pol": "Basis Plus",
+   "type": "natura",
+   "restricted": false,
+   "p26": 159.25,
+   "p27": 164.95,
+   "url": "https://www.fbto.nl/zorgverzekering",
+   "awin": 9845
+  },
+  {
+   "id": "zk-zeker",
+   "ins": "Zilveren Kruis",
+   "pol": "Basis Zeker",
+   "type": "natura",
+   "restricted": false,
+   "p26": 159.25,
+   "p27": 164.95,
+   "url": "https://www.zilverenkruis.nl/",
+   "awin": 8339
+  },
+  {
+   "id": "ziezo",
+   "ins": "ZieZo van Zilveren Kruis",
+   "pol": "Basis",
+   "type": "natura",
+   "restricted": false,
+   "p26": 157.95,
+   "p27": 164.95,
+   "url": "https://www.ziezo.nl/",
+   "awin": 8339
+  },
+  {
+   "id": "interpolis",
+   "ins": "Interpolis",
+   "pol": "ZorgActief",
+   "type": "natura",
+   "restricted": false,
+   "p26": 159.25,
+   "p27": 164.95,
+   "url": "https://www.interpolis.nl/"
+  },
+  {
+   "id": "czdirect",
+   "ins": "CZdirect",
+   "pol": "Basisverzekering",
+   "type": "natura",
+   "restricted": false,
+   "p26": 148.95,
+   "p27": 165.15,
+   "url": "https://www.czdirect.nl/"
+  },
+  {
+   "id": "vgzbewuzt",
+   "ins": "VGZbewuzt",
+   "pol": "Basisverzekering",
+   "type": "natura",
+   "restricted": false,
+   "p26": 147.4,
+   "p27": 165.4,
+   "url": "https://www.vgzbewuzt.nl/"
+  },
+  {
+   "id": "uc-bewust",
+   "ins": "UnitedConsumers",
+   "pol": "Bewust Keuze",
+   "type": "natura",
+   "restricted": true,
+   "p26": 147.4,
+   "p27": 165.4,
+   "url": "https://www.unitedconsumers.com/zorgverzekering",
+   "awin": 8311
+  },
+  {
+   "id": "unive-select",
+   "ins": "Univé",
+   "pol": "Zorg Select",
+   "type": "natura",
+   "restricted": true,
+   "p26": 147.4,
+   "p27": 165.4,
+   "url": "https://www.unive.nl/zorgverzekering",
+   "awin": 9846
+  },
+  {
+   "id": "menzis-basis",
+   "ins": "Menzis",
+   "pol": "Basis",
+   "type": "natura",
+   "restricted": false,
+   "p26": 156.25,
+   "p27": 165.75,
+   "url": "https://www.menzis.nl/"
+  },
+  {
+   "id": "onvz-bewust",
+   "ins": "ONVZ",
+   "pol": "Bewuste Keuze",
+   "type": "natura",
+   "restricted": true,
+   "p26": 156.1,
+   "p27": 167.4,
+   "url": "https://www.onvz.nl/"
+  },
+  {
+   "id": "vgz-basis",
+   "ins": "VGZ",
+   "pol": "Basis Keuze",
+   "type": "natura",
+   "restricted": true,
+   "p26": 149.9,
+   "p27": 167.4,
+   "url": "https://www.vgz.nl/"
+  },
+  {
+   "id": "unive-zorg",
+   "ins": "Univé",
+   "pol": "Basis (natura)",
+   "type": "natura",
+   "restricted": false,
+   "p26": 149.9,
+   "p27": 167.9,
+   "url": "https://www.unive.nl/zorgverzekering",
+   "awin": 9846
+  },
+  {
+   "id": "zz-natura",
+   "ins": "Zorg en Zekerheid",
+   "pol": "Basis (natura)",
+   "type": "natura",
+   "restricted": true,
+   "p26": 150.45,
+   "p27": 169.95,
+   "url": "https://www.zorgenzekerheid.nl/",
+   "awin": 8528
+  },
+  {
+   "id": "vgz-ruim",
+   "ins": "VGZ",
+   "pol": "Ruime Keuze",
+   "type": "natura",
+   "restricted": false,
+   "p26": 154.25,
+   "p27": 170.75,
+   "url": "https://www.vgz.nl/"
+  },
+  {
+   "id": "uc-natura",
+   "ins": "UnitedConsumers",
+   "pol": "Basis (natura)",
+   "type": "natura",
+   "restricted": false,
+   "p26": 154.25,
+   "p27": 170.75,
+   "url": "https://www.unitedconsumers.com/zorgverzekering",
+   "awin": 8311
+  },
+  {
+   "id": "asr-natura",
+   "ins": "a.s.r.",
+   "pol": "Basis (natura)",
+   "type": "natura",
+   "restricted": false,
+   "p26": 154.5,
+   "p27": 172.5,
+   "url": "https://www.asr.nl/zorgverzekering",
+   "awin": 9786
+  },
+  {
+   "id": "dsw",
+   "ins": "DSW",
+   "pol": "Zorgverzekering",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 158.5,
+   "p27": 173.25,
+   "url": "https://www.dsw.nl/"
+  },
+  {
+   "id": "zz-natura2",
+   "ins": "Zorg en Zekerheid",
+   "pol": "Basis (natura, ruim)",
+   "type": "natura",
+   "restricted": false,
+   "p26": 156.75,
+   "p27": 174.5,
+   "url": "https://www.zorgenzekerheid.nl/",
+   "awin": 8528
+  },
+  {
+   "id": "cz-natura",
+   "ins": "CZ",
+   "pol": "Basis (natura)",
+   "type": "natura",
+   "restricted": false,
+   "p26": 159.99,
+   "p27": 177.25,
+   "url": "https://www.cz.nl/"
+  },
+  {
+   "id": "ohra",
+   "ins": "OHRA",
+   "pol": "Basis (combinatie)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 159.55,
+   "p27": 177.35,
+   "url": "https://www.ohra.nl/zorgverzekering"
+  },
+  {
+   "id": "nn-combi",
+   "ins": "Nationale-Nederlanden",
+   "pol": "Basis (combinatie)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 160.95,
+   "p27": 178.85,
+   "url": "https://www.nn.nl/Particulier/Zorgverzekering.htm"
+  },
+  {
+   "id": "fbto-vrij",
+   "ins": "FBTO",
+   "pol": "Basis Vrij",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 167.95,
+   "p27": 179.75,
+   "url": "https://www.fbto.nl/zorgverzekering",
+   "awin": 9845
+  },
+  {
+   "id": "zk-combi",
+   "ins": "Zilveren Kruis",
+   "pol": "Basis (vrije keuze)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 176.45,
+   "p27": 186.95,
+   "url": "https://www.zilverenkruis.nl/",
+   "awin": 8339
+  },
+  {
+   "id": "vgz-combi",
+   "ins": "VGZ",
+   "pol": "Basis (vrije keuze)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 171.65,
+   "p27": 188.15,
+   "url": "https://www.vgz.nl/"
+  },
+  {
+   "id": "menzis-combi",
+   "ins": "Menzis",
+   "pol": "Basis (vrije keuze)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 175.75,
+   "p27": 188.25,
+   "url": "https://www.menzis.nl/"
+  },
+  {
+   "id": "zz-combi",
+   "ins": "Zorg en Zekerheid",
+   "pol": "Basis (vrije keuze)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 166.5,
+   "p27": 188.5,
+   "url": "https://www.zorgenzekerheid.nl/",
+   "awin": 8528
+  },
+  {
+   "id": "unive-combi",
+   "ins": "Univé",
+   "pol": "Basis (vrije keuze)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 173.2,
+   "p27": 189.7,
+   "url": "https://www.unive.nl/zorgverzekering",
+   "awin": 9846
+  },
+  {
+   "id": "asr-combi",
+   "ins": "a.s.r.",
+   "pol": "Basis (vrije keuze)",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 185.0,
+   "p27": 197.5,
+   "url": "https://www.asr.nl/zorgverzekering",
+   "awin": 9786
+  },
+  {
+   "id": "cz-combi",
+   "ins": "CZ",
+   "pol": "Zorgvariatiepolis",
+   "type": "combinatie",
+   "restricted": false,
+   "p26": 177.5,
+   "p27": 202.5,
+   "url": "https://www.cz.nl/"
+  }
+ ]
+}
