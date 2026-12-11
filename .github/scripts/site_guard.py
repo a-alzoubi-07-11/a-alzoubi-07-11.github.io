@@ -119,6 +119,27 @@ def check_html(rel: str) -> None:
             bad("links", rel, f"{attr} points to missing file: {url}")
 
 
+def check_few_clicks(files: list[str]) -> None:
+    """Few-clicks rule (CLAUDE.md): every tool is one click from any page.
+    The header Tools link opens the all-tools panel fed by assets/tools-menu.json."""
+    try:
+        rows = json.loads((ROOT / "assets/tools-menu.json").read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        bad("few-clicks", "assets/tools-menu.json", f"missing or unreadable ({e}); run python3 tools/tool_tiles.py")
+        return
+    listed = {r[k][0].split("#")[0] for r in rows for k in ("ar", "nl")}
+    for f in files:
+        if re.match(r"(nl/)?calculators/[^/]+\.html$", f) and "/" + f not in listed:
+            bad("few-clicks", f, "tool page is not in the header Tools panel; add it to TILES in tools/tool_tiles.py and run it")
+    for f in files:
+        if not f.endswith(".html"):
+            continue
+        text = (ROOT / f).read_text(encoding="utf-8", errors="replace")
+        m = re.search(r'<header class="site-header">.*?</header>', text, re.S)
+        if m and not re.search(r'<a href="(/nl)?/tools\.html">', m.group(0)):
+            bad("few-clicks", f, "header has no Tools link (the one-click way to every tool)")
+
+
 AR_ONLY_BASELINE: set[str] = set()  # every article now has its Dutch twin
 
 
@@ -225,6 +246,7 @@ def main() -> int:
     check_ads_robots()
     check_domain()
     check_secrets(files)
+    check_few_clicks(files)
 
     print(f"Site guard: {len(html)} pages checked, {len(problems)} problem(s).")
     for rule, f, d in problems:
