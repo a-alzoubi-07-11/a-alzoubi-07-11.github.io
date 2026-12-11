@@ -1,0 +1,389 @@
+{
+ "v": 1,
+ "checked": "2026-12-11",
+ "tax_basis": "Tarieven inclusief energiebelasting 2026 en 21% btw, zonder vaste leveringskosten, netbeheerkosten en vermindering energiebelasting.",
+ "source": [
+  "Energievergelijk.nl · Prijzen per leverancier (laatst bijgewerkt 11-12-2026)",
+  "https://www.energievergelijk.nl/energieprijzen"
+ ],
+ "vast_lev_range": [
+  144,
+  240
+ ],
+ "example_use": {
+  "kwh": 2300,
+  "gas": 1000
+ },
+ "url": {
+  "Budget Thuis": "https://www.budgetthuis.nl/",
+  "Coolblue": "https://www.coolblue.nl/energie",
+  "Delta Energie": "https://www.delta.nl/",
+  "Eneco": "https://www.eneco.nl/",
+  "Energie VanOns": "https://www.energievanons.nl/",
+  "Energiedirect": "https://www.energiedirect.nl/",
+  "Energiek": null,
+  "Engie": "https://www.engie.nl/",
+  "Essent": "https://www.essent.nl/",
+  "Gewoon Energie": "https://www.gewoonenergie.nl/",
+  "Greenchoice": "https://www.greenchoice.nl/",
+  "Innova Energie": null,
+  "Mega": "https://www.mega.nl/",
+  "OM": null,
+  "Oxxio": "https://www.oxxio.nl/",
+  "Powerpeers": "https://www.powerpeers.nl/",
+  "Pure Energie": "https://pure-energie.nl/",
+  "UnitedConsumers": "https://www.unitedconsumers.com/energie",
+  "Vandebron": "https://vandebron.nl/",
+  "Vattenfall": "https://www.vattenfall.nl/"
+ },
+ "c": [
+  {
+   "s": "Budget Thuis",
+   "t": "var",
+   "gas": 1.828,
+   "kwh": 0.401
+  },
+  {
+   "s": "Budget Thuis",
+   "t": "vast1",
+   "gas": 1.679,
+   "kwh": 0.32
+  },
+  {
+   "s": "Budget Thuis",
+   "t": "vast3",
+   "gas": 1.562,
+   "kwh": 0.271
+  },
+  {
+   "s": "Coolblue",
+   "t": "vast1",
+   "gas": 1.741,
+   "kwh": 0.333
+  },
+  {
+   "s": "Coolblue",
+   "t": "vast3",
+   "gas": 1.619,
+   "kwh": 0.292
+  },
+  {
+   "s": "Delta Energie",
+   "t": "vast1",
+   "gas": 1.772,
+   "kwh": 0.317
+  },
+  {
+   "s": "Delta Energie",
+   "t": "vast3",
+   "gas": 1.681,
+   "kwh": 0.31
+  },
+  {
+   "s": "Eneco",
+   "t": "var",
+   "gas": 1.955,
+   "kwh": 0.401
+  },
+  {
+   "s": "Eneco",
+   "t": "vast1",
+   "gas": 1.765,
+   "kwh": 0.33
+  },
+  {
+   "s": "Eneco",
+   "t": "vast3",
+   "gas": 1.612,
+   "kwh": 0.283
+  },
+  {
+   "s": "Energie VanOns",
+   "t": "var",
+   "gas": 2.056,
+   "kwh": 0.417
+  },
+  {
+   "s": "Energie VanOns",
+   "t": "vast1",
+   "gas": 1.83,
+   "kwh": 0.319
+  },
+  {
+   "s": "Energie VanOns",
+   "t": "vast3",
+   "gas": 1.65,
+   "kwh": 0.278
+  },
+  {
+   "s": "Energiedirect",
+   "t": "var",
+   "gas": 1.834,
+   "kwh": 0.38
+  },
+  {
+   "s": "Energiedirect",
+   "t": "vast1",
+   "gas": 1.72,
+   "kwh": 0.305
+  },
+  {
+   "s": "Energiedirect",
+   "t": "vast2",
+   "gas": 1.661,
+   "kwh": 0.284
+  },
+  {
+   "s": "Energiedirect",
+   "t": "vast3",
+   "gas": 1.587,
+   "kwh": 0.268
+  },
+  {
+   "s": "Energiek",
+   "t": "var",
+   "gas": 1.876,
+   "kwh": 0.377
+  },
+  {
+   "s": "Energiek",
+   "t": "vast1",
+   "gas": 1.634,
+   "kwh": 0.347
+  },
+  {
+   "s": "Energiek",
+   "t": "vast3",
+   "gas": 1.55,
+   "kwh": 0.286
+  },
+  {
+   "s": "Engie",
+   "t": "vast1",
+   "gas": 1.725,
+   "kwh": 0.306
+  },
+  {
+   "s": "Engie",
+   "t": "vast2",
+   "gas": 1.803,
+   "kwh": 0.292
+  },
+  {
+   "s": "Engie",
+   "t": "vast3",
+   "gas": 1.609,
+   "kwh": 0.264
+  },
+  {
+   "s": "Essent",
+   "t": "var",
+   "gas": 1.852,
+   "kwh": 0.387
+  },
+  {
+   "s": "Essent",
+   "t": "vast1",
+   "gas": 1.741,
+   "kwh": 0.313
+  },
+  {
+   "s": "Essent",
+   "t": "vast3",
+   "gas": 1.606,
+   "kwh": 0.273
+  },
+  {
+   "s": "Gewoon Energie",
+   "t": "vast1",
+   "gas": 1.632,
+   "kwh": 0.322
+  },
+  {
+   "s": "Gewoon Energie",
+   "t": "vast2",
+   "gas": 1.548,
+   "kwh": 0.294
+  },
+  {
+   "s": "Gewoon Energie",
+   "t": "vast3",
+   "gas": 1.489,
+   "kwh": 0.279
+  },
+  {
+   "s": "Greenchoice",
+   "t": "var",
+   "gas": 1.883,
+   "kwh": 0.397
+  },
+  {
+   "s": "Greenchoice",
+   "t": "vast1",
+   "gas": 1.71,
+   "kwh": 0.304
+  },
+  {
+   "s": "Greenchoice",
+   "t": "vast2",
+   "gas": 1.612,
+   "kwh": 0.277
+  },
+  {
+   "s": "Greenchoice",
+   "t": "vast3",
+   "gas": 1.622,
+   "kwh": 0.31
+  },
+  {
+   "s": "Innova Energie",
+   "t": "vast1",
+   "gas": 1.632,
+   "kwh": 0.322
+  },
+  {
+   "s": "Innova Energie",
+   "t": "vast2",
+   "gas": 1.548,
+   "kwh": 0.294
+  },
+  {
+   "s": "Innova Energie",
+   "t": "vast3",
+   "gas": 1.489,
+   "kwh": 0.279
+  },
+  {
+   "s": "Mega",
+   "t": "var",
+   "gas": 1.959,
+   "kwh": 0.43
+  },
+  {
+   "s": "Mega",
+   "t": "vast1",
+   "gas": 1.767,
+   "kwh": 0.325
+  },
+  {
+   "s": "Mega",
+   "t": "vast2",
+   "gas": 1.775,
+   "kwh": 0.332
+  },
+  {
+   "s": "Mega",
+   "t": "vast3",
+   "gas": 1.674,
+   "kwh": 0.313
+  },
+  {
+   "s": "OM",
+   "t": "var",
+   "gas": 2.056,
+   "kwh": 0.417
+  },
+  {
+   "s": "OM",
+   "t": "vast1",
+   "gas": 1.83,
+   "kwh": 0.319
+  },
+  {
+   "s": "OM",
+   "t": "vast3",
+   "gas": 1.65,
+   "kwh": 0.278
+  },
+  {
+   "s": "Oxxio",
+   "t": "vast1",
+   "gas": 1.731,
+   "kwh": 0.317
+  },
+  {
+   "s": "Oxxio",
+   "t": "vast3",
+   "gas": 1.61,
+   "kwh": 0.272
+  },
+  {
+   "s": "Powerpeers",
+   "t": "vast1",
+   "gas": 1.76,
+   "kwh": 0.343
+  },
+  {
+   "s": "Pure Energie",
+   "t": "var",
+   "gas": 1.975,
+   "kwh": 0.367
+  },
+  {
+   "s": "Pure Energie",
+   "t": "vast1",
+   "gas": 1.773,
+   "kwh": 0.341
+  },
+  {
+   "s": "UnitedConsumers",
+   "t": "vast1",
+   "gas": 1.757,
+   "kwh": 0.323
+  },
+  {
+   "s": "UnitedConsumers",
+   "t": "vast3",
+   "gas": 1.639,
+   "kwh": 0.282
+  },
+  {
+   "s": "Vandebron",
+   "t": "var",
+   "gas": 1.825,
+   "kwh": 0.357
+  },
+  {
+   "s": "Vandebron",
+   "t": "vast1",
+   "gas": 1.7,
+   "kwh": 0.303
+  },
+  {
+   "s": "Vandebron",
+   "t": "vast2",
+   "gas": 1.64,
+   "kwh": 0.279
+  },
+  {
+   "s": "Vandebron",
+   "t": "vast3",
+   "gas": 1.603,
+   "kwh": 0.271
+  },
+  {
+   "s": "Vattenfall",
+   "t": "var",
+   "gas": 1.714,
+   "kwh": 0.328
+  },
+  {
+   "s": "Vattenfall",
+   "t": "vast1",
+   "gas": 1.731,
+   "kwh": 0.314
+  },
+  {
+   "s": "Vattenfall",
+   "t": "vast2",
+   "gas": 1.695,
+   "kwh": 0.296
+  },
+  {
+   "s": "Vattenfall",
+   "t": "vast3",
+   "gas": 1.662,
+   "kwh": 0.302
+  }
+ ]
+}
