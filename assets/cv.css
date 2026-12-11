@@ -329,3 +329,4 @@ body.overlay-open{overflow:hidden}
 .mot-pick label{display:flex;gap:8px;align-items:center;font-weight:400;margin:6px 0}
 .mot-pre{white-space:pre-wrap;font:14.5px/1.6 system-ui,sans-serif;border:1px solid #d2d2d7;border-radius:12px;padding:14px;margin:0 0 10px;text-align:left;background:#fafafa}
 @media (max-width:760px){.mot-grid{grid-template-columns:1fr}}
+.actions button[data-action=next]{background:#15803d}.actions button[data-action=next]:hover{background:#116530}

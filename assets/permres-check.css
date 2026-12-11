@@ -116,3 +116,4 @@
 .prq-more summary{cursor:pointer;font-weight:700;padding:.3rem 0}
 @media (max-width:380px){.prq-opts.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{.prq-switch,.prq-res>.tool-actions,.prq-back{display:none}.prq-more{border:0;padding:0}}
+.prc-next{background:#15803d!important;border-color:#15803d!important;color:#fff!important}.prc-next:hover{background:#116530!important}

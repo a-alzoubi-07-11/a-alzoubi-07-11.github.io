@@ -42,3 +42,17 @@
 .zk-fresh{font-size:.85rem;color:#16803c;font-weight:650;margin:-.3rem 0 .4rem}
 .zk-why{background:#eef4fd;border-radius:14px;padding:.6rem 1rem;margin:.6rem 0}.zk-why ul{margin:.3rem 0;padding-inline-start:1.2rem}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .zk-why{background:#16243a}}
+/* next / OK buttons are green: tapping them moves on */
+.zk-ok,.zk-next,.zk-cta{background:#15803d!important;border-color:#15803d!important;color:#fff!important;font-weight:650}
+.zk-ok:hover,.zk-next:hover,.zk-cta:hover{background:#116530!important}
+.zk-len{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem;margin:.4rem 0 1rem}
+.zk-len-i{display:grid;gap:.15rem;border:1px solid var(--line);border-radius:14px;padding:.7rem .85rem;background:var(--card,#fff);color:var(--text)!important;text-decoration:none!important}
+a.zk-len-i:hover{border-color:#15803d}
+.zk-len-i.on{border:2px solid #15803d;background:#f0faf4}
+.zk-len-t{font-size:.85rem;color:var(--muted)}
+.zk-len-i b{font-size:1rem}
+.zk-filt{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}
+.zk-filt button{border:1px solid var(--line);background:var(--card,#fff);color:var(--text);font:inherit;font-size:.9rem;border-radius:999px;min-height:40px;padding:.3rem .9rem;cursor:pointer}
+.zk-filt button[aria-pressed=true]{background:#0071e3;border-color:#0071e3;color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .zk-len-i.on{background:#132a1d}}
+:root[data-theme=dark] .zk-len-i.on{background:#132a1d}
