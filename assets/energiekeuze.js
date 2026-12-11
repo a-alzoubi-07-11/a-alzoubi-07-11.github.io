@@ -27,7 +27,8 @@
       hh: ['قديش شخص ساكن بالبيت؟', 'رح نستعمل تقدير تقريبي.'],
       pay: ['قديش بتدفع هلق بالشهر (termijnbedrag)؟', 'اختياري: بيساعدنا نقارن.'],
       solar: ['عندك ألواح شمسية؟', ''],
-      pref: ['شو أهم شي إلك بالعقد؟', '']
+      pref: ['شو أهم شي إلك بالعقد؟', ''],
+      income: ['وضعك المادي؟', 'بيساعدنا نقلّك عن مساعدات الطاقة.']
     },
     o: {
       ctype: [['var', 'متغيّر (variabel)', 'السعر بيتغيّر، وبتقدر تلغيه بأي وقت'], ['vast', 'ثابت (vast)', 'السعر ثابت لسنة أو أكتر'], ['dyn', 'ديناميكي', 'السعر حسب السوق كل ساعة'], ['x', 'ما بعرف', '']],
@@ -39,7 +40,8 @@
       hh: [['1', 'شخص واحد'], ['2', 'شخصين'], ['3', '3 أشخاص'], ['4', '4 أو أكتر']],
       pay: [['x', 'ما بعرف / تخطّى']],
       solar: [['no', 'لا'], ['yes', 'نعم']],
-      pref: [['cheap', 'الأرخص هلق', 'بدون ما أربط حالي'], ['fixed', 'سعر ثابت وراحة بال', 'عقد ثابت 1 لـ 3 سنين'], ['flex', 'حرية الإلغاء', 'عقد متغيّر']]
+      pref: [['cheap', 'الأرخص هلق', 'بدون ما أربط حالي'], ['fixed', 'سعر ثابت وراحة بال', 'عقد ثابت 1 لـ 3 سنين'], ['flex', 'حرية الإلغاء', 'عقد متغيّر']],
+      income: [['low', 'دخل محدود أو مساعدة (bijstand، uitkering)'], ['mid', 'دخل متوسط'], ['ok', 'دخلي منيح']]
     },
     best: 'أنسب عقد إلك هلق', alt: 'بدائل قريبة', perYear: 'بالسنة تقريباً (كهربا وغاز حسب استهلاكك)',
     rates: function (k, g) { return 'كهربا ' + k + ' للـ kWh' + (g ? ' · غاز ' + g + ' للـ m³' : ''); },
@@ -64,6 +66,7 @@
       dyn: 'العقد الديناميكي بينفع إذا بتقدر تشغّل الغسالة أو تشحن السيارة بالأوقات الأرخص. شوف <a href="' + P + '/calculators/stroomprijs-vandaag.html">أرخص ساعات الكهربا اليوم</a>.',
       switchHow: 'التبديل سهل: بتسجّل بالشركة الجديدة بس، وهي بتلغي القديمة عنك. وعندك 14 يوم تتراجع إذا غيّرت رأيك. لا توقّع على عقد بمكالمة بيع على التلفون.',
       tax: 'الأسعار هون مع ضريبة الطاقة 2026 والـ BTW. ضريبة 2027 بتتغيّر لكل الشركات بنفس الشكل، فترتيب الشركات ما بيتغيّر.',
+      fund: '<b>صندوق الطوارئ للطاقة (Noodfonds Energie):</b> التقديم من <b>4 يناير لحد 7 مايو 2027</b> على noodfondsenergie.nl، للأسر اللي دخلها لحد 200% من الحد الأدنى الاجتماعي وفاتورة الطاقة كبيرة نسبةً لدخلها. المساعدة بين 120 و1,800 يورو. اقرأ <a href="' + P + '/articles/energy-emergency-fund-2027.html">الشروط بالتفصيل</a>. وإذا عندك ديون عند شركة الطاقة، الشركة ما بتقدر تقطع عنك قبل ما تعرض عليك ترتيب دفع.',
       help: 'صعب عليك تدفع الفاتورة؟ اقرأ <a href="' + P + '/articles/energy-contracts-saving-2026.html">دليل التوفير بعقود الطاقة</a> و<a href="' + P + '/articles/energy-emergency-fund-2027.html">صندوق الطوارئ للطاقة</a>.'
     },
     share: 'شارك النتيجة', copied: 'انتسخ الرابط', again: 'ابدأ من جديد',
@@ -81,7 +84,8 @@
       hh: ['Met hoeveel personen woon je?', 'We gebruiken een ruwe schatting.'],
       pay: ['Wat betaal je nu per maand (termijnbedrag)?', 'Optioneel: helpt bij het vergelijken.'],
       solar: ['Heb je zonnepanelen?', ''],
-      pref: ['Wat vind je het belangrijkst?', '']
+      pref: ['Wat vind je het belangrijkst?', ''],
+      income: ['Wat is je financiële situatie?', 'Zo kunnen we je wijzen op hulp bij energiekosten.']
     },
     o: {
       ctype: [['var', 'Variabel', 'prijs wijzigt, altijd opzegbaar'], ['vast', 'Vast', 'prijs vast voor 1 jaar of langer'], ['dyn', 'Dynamisch', 'prijs per uur van de markt'], ['x', 'Weet ik niet', '']],
@@ -93,7 +97,8 @@
       hh: [['1', '1 persoon'], ['2', '2 personen'], ['3', '3 personen'], ['4', '4 of meer']],
       pay: [['x', 'Weet ik niet / overslaan']],
       solar: [['no', 'Nee'], ['yes', 'Ja']],
-      pref: [['cheap', 'Nu het goedkoopst', 'zonder vastzitten'], ['fixed', 'Vaste prijs en zekerheid', '1 tot 3 jaar vast'], ['flex', 'Vrij opzeggen', 'variabel contract']]
+      pref: [['cheap', 'Nu het goedkoopst', 'zonder vastzitten'], ['fixed', 'Vaste prijs en zekerheid', '1 tot 3 jaar vast'], ['flex', 'Vrij opzeggen', 'variabel contract']],
+      income: [['low', 'Laag inkomen of uitkering (bijstand, WW…)'], ['mid', 'Middeninkomen'], ['ok', 'Goed inkomen']]
     },
     best: 'Beste contract voor jou nu', alt: 'Goede alternatieven', perYear: 'per jaar, ongeveer (stroom en gas voor jouw verbruik)',
     rates: function (k, g) { return 'stroom ' + k + ' per kWh' + (g ? ' · gas ' + g + ' per m³' : ''); },
@@ -118,6 +123,7 @@
       dyn: 'Een dynamisch contract loont als je wassen of laden kunt verschuiven. Bekijk <a href="' + P + '/calculators/stroomprijs-vandaag.html">de goedkoopste stroomuren van vandaag</a>.',
       switchHow: 'Overstappen: meld je alleen aan bij de nieuwe leverancier; die zegt je oude contract op. Je hebt 14 dagen bedenktijd. Sluit niets af tijdens een telefonisch verkoopgesprek.',
       tax: 'De tarieven zijn inclusief energiebelasting 2026 en btw. De energiebelasting 2027 verandert voor alle leveranciers gelijk, dus de volgorde blijft.',
+      fund: '<b>Noodfonds Energie:</b> aanvragen van <b>4 januari tot 7 mei 2027</b> via noodfondsenergie.nl, voor huishoudens tot 200% van het sociaal minimum met hoge energiekosten in verhouding tot hun inkomen. Steun tussen € 120 en € 1.800. Lees <a href="' + P + '/articles/energy-emergency-fund-2027.html">de voorwaarden</a>. Betalingsachterstand? De leverancier moet eerst een betalingsregeling aanbieden voordat hij mag afsluiten.',
       help: 'Moeite met betalen? Lees <a href="' + P + '/articles/energy-contracts-saving-2026.html">besparen op je energiecontract</a> en <a href="' + P + '/articles/energy-emergency-fund-2027.html">het Noodfonds Energie</a>.'
     },
     share: 'Deel de uitkomst', copied: 'Link gekopieerd', again: 'Opnieuw beginnen',
@@ -130,7 +136,7 @@
     { k: 'gas' }, { k: 'know' },
     { k: 'kwh', when: function () { return A.know === 'yes'; } }, { k: 'm3', when: function () { return A.know === 'yes' && A.gas === 'yes'; } },
     { k: 'hh', when: function () { return A.know === 'no'; } },
-    { k: 'pay' }, { k: 'solar' }, { k: 'pref' }
+    { k: 'pay' }, { k: 'solar' }, { k: 'pref' }, { k: 'income' }
   ];
   function active(i) { return !FLOW[i].when || FLOW[i].when(); }
   function total() { var n = 0; FLOW.forEach(function (f, i) { if (active(i)) n++; }); return n; }
@@ -195,7 +201,9 @@
     adv.push(T.adv.fixedCost);
     if (A.solar === 'yes') adv.push(T.adv.solar);
     if (A.solar === 'yes' || A.ctype === 'dyn') adv.push(T.adv.dyn);
-    adv.push(T.adv.switchHow, T.adv.tax, T.adv.help);
+    if (A.income === 'low' || A.income === 'mid') adv.unshift(T.adv.fund);
+    adv.push(T.adv.switchHow, T.adv.tax);
+    if (A.income !== 'ok') adv.push(T.adv.help);
     h += '<h4>' + T.adviceH + '</h4><ul class="zk-adv">' + adv.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
     var alts = pool.filter(function (c) { return c.s !== best.s; }).slice(0, 2);
     if (alts.length) h += '<h4>' + T.alt + '</h4><div class="zk-alts">' + alts.map(function (c) { return card(c, u, false); }).join('') + '</div>';
