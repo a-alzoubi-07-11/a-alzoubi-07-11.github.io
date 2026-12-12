@@ -58,3 +58,61 @@ faq=[('Vanaf welke leeftijd gaat mijn kind naar school?','Vanaf 4 mag het, vanaf
 ('Wat is de doorstroomtoets?','Een verplichte toets taal en rekenen in groep 8 die samen met het voorlopig advies het definitieve advies bepaalt.'),
 ('Wanneer komt het definitieve advies in 2027?','Uiterlijk 24 maart 2027.')],
 src_note='Gecontroleerd op Rijksoverheid-pagina’s over leerplicht, kosten, verlof en schooladvies op 5 oktober 2026. Nieuwkomersonderwijs verschilt per gemeente.')
+
+#deepen-2026-12-12 (Rijksoverheid pages re-read 12-12-2026)
+SRC+=[('Rijksoverheid · Wanneer hoeft mijn kind niet naar school?',R+'themas/onderwijs/leerplicht/vraag-en-antwoord/leerplicht/leerplicht-kind-niet-naar-school'),
+('Rijksoverheid · Wanneer hoeft mijn kind geen doorstroomtoets te maken?',R+'themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken')]
+AR['body']+=('<h2 id="absence">الغياب المسموح: المرض والأعياد والطفل في الخامسة</h2><ul>'
+'<li><strong>المرض:</strong> أخبر المدرسة خلال يومين على الأكثر.</li>'
+'<li><strong>الأعياد الدينية</strong> مثل عيد الفطر (Suikerfeest): الغياب لسبب ديني مسموح، لكن أخبر المدرسة <strong>مسبقاً</strong>.</li>'
+'<li><strong>زفاف أو جنازة:</strong> تحتاج موافقة المدير مسبقاً. من يومين إلى 10 أيام يقرر المدير بعد أن تشرح السبب؛ أكثر من 10 أيام يقرره موظف التعليم الإلزامي بالبلدية (leerplichtambtenaar).</li>'
+'<li><strong>طفل عمره 5 ويتعب من الأسبوع الكامل:</strong> يجوز أن يبقى في البيت حتى 5 ساعات أسبوعياً دون إذن، فقط أبلغ المدير. ويمكنك طلب 5 ساعات إضافية بإذن المدير. المجموع لا يزيد على 10 ساعات أسبوعياً، وحتى يبلغ 6 سنوات.</li>'
+'<li><strong>إن رفض المدير الإجازة</strong> ولم توافق على القرار، أبلغه بذلك <strong>كتابياً</strong>.</li></ul>'
+'<h2 id="timeline2027">المجموعة 8 في 2027: التقويم الكامل</h2>'
++T([['النصيحة المؤقتة','10 – 31 يناير 2027'],['اختبار التوجيه (في جزء أو جزأين من اليوم)','25 يناير – 12 فبراير 2027'],['النصيحة النهائية','حتى 24 مارس 2027'],['أسبوع التسجيل المركزي','25 – 31 مارس 2027'],['بدء توزيع الأماكن في الثانوي','من 1 أبريل 2027'],['قرار القبول','خلال 6 أسابيع، حتى 12 مايو 2027؛ وإن تعذّر فحتى 9 يونيو 2027 على الأكثر']],['المرحلة','التاريخ'])
++'<p>بعض المناطق تسمح بالتسجيل قبل 25 مارس، لكن هذا <strong>لا يعطي أفضلية</strong>: كل من سُجّل قبل 1 أبريل 2027 يُعتبر مسجلاً في 31 مارس 2027. وإن انتقلتم أو حدث طارئ بعد 31 مارس، قد تنظّم المدارس فرصة تسجيل ثانية.</p>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p><ul>'
+'<li><strong>طفل في المجموعة 8 وصل إلى هولندا قبل سنتين ولغته الهولندية غير كافية بعد:</strong> لأنه في هولندا 4 سنوات أو أقل، يمكن لإدارة المدرسة أن تقرر <strong>بالتشاور معكم</strong> أنه لا يجري اختبار التوجيه. عندها تعتمد المدرسة الثانوية على نصيحة المدرسة الابتدائية. وإن أردتم أنتم وطفلكم، يحق له إجراء الاختبار.</li>'
+'<li><strong>نصيحة مؤقتة havo ونتيجة الاختبار vwo:</strong> هناك 3 احتمالات بحسب الحكومة: ترفع المدرسة النصيحة إلى vwo، أو إلى havo/vwo، أو تُبقيها havo. الاحتمالان الأخيران فقط إن رأت المدرسة أن الرفع ليس في مصلحة الطفل، وعليها أن تشرح السبب.</li>'
+'<li><strong>أب يعمل في الزراعة بعمل موسمي ولا يستطيع السفر في أي عطلة مدرسية:</strong> يطلب من المدير قبل 8 أسابيع على الأقل، مع إفادة من صاحب العمل. يمكن أن يحصل على 10 أيام كحد أقصى، مرة واحدة في السنة الدراسية، وليس في أول أسبوعين بعد العطلة الصيفية.</li>'
+'<li><strong>عائلة تريد زيارة الأهل في الخارج أسبوعاً قبل العطلة لأن التذاكر أرخص:</strong> هذا ليس سبباً مقبولاً، وقد تأتي غرامة. الحل: السفر في العطلة الرسمية.</li></ul>')
+AR['faq']+=[
+('طفلي مريض، متى أبلغ المدرسة؟','خلال يومين على الأكثر. كثير من المدارس تطلب الإبلاغ قبل بدء اليوم الدراسي، فاقرأ دليل المدرسة.'),
+('هل يمكن أن يغيب طفلي في عيد الفطر؟','نعم، الغياب لسبب ديني مسموح، لكن أخبر المدرسة مسبقاً.'),
+('طفلي عمره 5 ويتعب كثيراً، هل يجب أن يحضر كل الساعات؟','حتى عمر 6 يجوز أن يبقى في البيت 5 ساعات أسبوعياً دون إذن (أبلغ المدير فقط)، و5 ساعات إضافية بإذن المدير، بحد أقصى 10 ساعات أسبوعياً.'),
+('طفلي وصل حديثاً وهو في المجموعة 8، هل يجب أن يجري doorstroomtoets؟','ليس دائماً. إن كان في هولندا 4 سنوات أو أقل ولا يتقن الهولندية بعد، يمكن لإدارة المدرسة بالتشاور معكم أن تعفيه. وتعتمد الثانوية عندها على نصيحة المدرسة.'),
+('رفض المدير طلب الإجازة، ماذا أفعل؟','إن لم توافق على القرار أبلغ المدير بذلك كتابياً. ولا تسافر دون إذن، لأن ذلك قد يؤدي إلى غرامة.'),
+('هل يجوز للمدرسة الثانوية أن تُجري لطفلي اختباراً إضافياً قبل القبول؟','لا، إلا في مدارس تحتاج مهارات خاصة مثل التعليم ثنائي اللغة أو مدارس المواهب الرياضية، وفقط لهذه المهارات. ولا يجوز رفض طفلك لأن نتائج اختبارات المدرسة الابتدائية تبدو منخفضة.'),
+('هل نصيحة praktijkonderwijs تعني القبول تلقائياً؟','لا. للقبول في praktijkonderwijs تحتاج أيضاً «إفادة أهلية» (toelaatbaarheidsverklaring) من شبكة التعاون الإقليمية للمدارس (samenwerkingsverband).'),
+('هل التسجيل المبكر في الثانوي يعطي أفضلية؟','لا. كل التسجيلات قبل 1 أبريل 2027 تُعتبر في يوم واحد: 31 مارس 2027.'),
+('هل يجب أن أشتري حاسوباً أو جهازاً لوحياً لطفلي؟','لا، لا يجوز للمدرسة أن تفرض ذلك. إن استبدلت الكتب بمواد رقمية، فعلى المدرسة توفيرها، وقد تطلب تبرعاً طوعياً لا يلزمك دفعه.'),
+('هل البقاء في المدرسة وقت الغداء (TSO) مجاني؟','لا. يجب على كل مدرسة أن تنظّم TSO إن طلب الأهل ذلك، لكنك تدفع مساهمة عنه.'),
+('متى أعرف هل قُبل طفلي في الثانوي في 2027؟','تقرر المدرسة الثانوية خلال 6 أسابيع، حتى 12 مايو 2027. إن تعذّر ذلك تخبرك، والقرار يأتي حتى 9 يونيو 2027 على الأكثر.')]
+AR['src_note']='راجعنا صفحات Rijksoverheid عن التكاليف والإجازات والغياب المسموح واختبار التوجيه والنصيحة الدراسية وتقويم 2027 وتعليم القادمين الجدد في 12 ديسمبر 2026. تنظيم صفوف القادمين الجدد وفترات التسجيل يختلف بين البلديات والمناطق.'
+NL['body']+=('<h2 id="absence">Geoorloofd verzuim: ziekte, feestdagen en kinderen van 5</h2><ul>'
+'<li><strong>Ziek:</strong> meld het binnen 2 dagen aan school.</li>'
+'<li><strong>Religieuze feestdagen</strong> zoals het Suikerfeest: vrij vanwege het geloof mag, maar meld het <strong>vooraf</strong> aan school.</li>'
+'<li><strong>Huwelijk of begrafenis:</strong> vooraf toestemming van de directeur. Bij 2 tot 10 dagen legt u uit waarom en beslist de directeur; meer dan 10 dagen gaat via de leerplichtambtenaar.</li>'
+'<li><strong>Kind van 5 dat een hele week te zwaar vindt:</strong> het mag tot 5 uur per week thuisblijven zonder toestemming; meld het wel bij de directeur. Met toestemming kunnen er 5 uur bij. In totaal maximaal 10 uur per week, tot het kind 6 is.</li>'
+'<li><strong>Verlof geweigerd</strong> en bent u het er niet mee eens? Meld dat <strong>schriftelijk</strong> aan de directeur.</li></ul>'
+'<h2 id="timeline2027">Groep 8 in 2027: de hele tijdlijn</h2>'
++T([['Voorlopig advies','10 – 31 januari 2027'],['Doorstroomtoets (1 of 2 dagdelen)','25 januari – 12 februari 2027'],['Definitief advies','Uiterlijk 24 maart 2027'],['Centrale aanmeldweek','25 – 31 maart 2027'],['Plaatsing vo start','Vanaf 1 april 2027'],['Besluit toelating','Binnen 6 weken, uiterlijk 12 mei 2027; lukt dat niet, dan uiterlijk 9 juni 2027']],['Stap','Datum'])
++'<p>Sommige regio’s laten aanmelden vóór 25 maart toe, maar dat geeft <strong>geen voorrang</strong>: iedereen die vóór 1 april 2027 is aangemeld, geldt als aangemeld op 31 maart 2027. Verhuisd of een calamiteit na 31 maart? Scholen kunnen een tweede aanmeldmogelijkheid organiseren.</p>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p><ul>'
+'<li><strong>Kind in groep 8, sinds 2 jaar in Nederland, Nederlands nog niet voldoende:</strong> omdat het 4 jaar of korter in Nederland is, kan het schoolbestuur <strong>in overleg met u</strong> besluiten dat het geen doorstroomtoets maakt. De middelbare school gebruikt dan het schooladvies. Willen u en uw kind het wel, dan mag het de toets maken.</li>'
+'<li><strong>Voorlopig advies havo, toetsadvies vwo:</strong> volgens de overheid 3 mogelijkheden: de school stelt bij naar vwo, of naar havo/vwo, of het blijft havo. De laatste twee alleen als de school bijstellen niet in het belang van het kind vindt, en de school moet dat motiveren.</li>'
+'<li><strong>Vader met seizoenswerk in de landbouw, kan in geen enkele schoolvakantie weg:</strong> hij vraagt minimaal 8 weken vooraf toestemming aan de directeur, met een werkgeversverklaring. Maximaal 10 dagen, 1 keer per schooljaar, niet in de eerste 2 weken na de zomervakantie.</li>'
+'<li><strong>Gezin dat een week vóór de vakantie familie in het buitenland wil bezoeken omdat tickets goedkoper zijn:</strong> geen geldige reden, en een boete is mogelijk. Reis in de schoolvakantie.</li></ul>')
+NL['faq']+=[
+('Mijn kind is ziek. Wanneer meld ik dat?','Binnen 2 dagen. Veel scholen vragen om het vóór schooltijd te melden; kijk in de schoolgids.'),
+('Mag mijn kind vrij met het Suikerfeest?','Ja, vrij vanwege het geloof mag, maar meld het vooraf aan school.'),
+('Mijn kind van 5 is erg moe. Moet het alle uren naar school?','Tot 6 jaar mag het 5 uur per week thuisblijven zonder toestemming (wel melden bij de directeur), en met toestemming nog 5 uur extra, maximaal 10 uur per week.'),
+('Mijn kind is net in Nederland en zit in groep 8. Moet het de doorstroomtoets maken?','Niet altijd. Is het 4 jaar of korter in Nederland en beheerst het Nederlands nog niet voldoende, dan kan het schoolbestuur in overleg met u besluiten dat het de toets niet maakt. Het schooladvies is dan leidend.'),
+('De directeur weigert mijn verlofaanvraag. Wat nu?','Bent u het niet eens met de beslissing, meld dat dan schriftelijk aan de directeur. Ga niet zonder toestemming, want dan riskeert u een boete.'),
+('Mag de middelbare school mijn kind extra toetsen bij de toelating?','Nee, behalve scholen waarvoor bijzondere vaardigheden nodig zijn, zoals tweetalig onderwijs of een Topsport Talentenschool, en alleen voor die vaardigheden. Weigeren omdat toetsscores van de basisschool te laag lijken mag niet.'),
+('Is een advies praktijkonderwijs automatisch toelating?','Nee. Voor het praktijkonderwijs is naast het schooladvies ook een toelaatbaarheidsverklaring van het samenwerkingsverband nodig.'),
+('Geeft vroeg aanmelden bij het vo voorrang?','Nee. Alle aanmeldingen vóór 1 april 2027 gelden als gelijktijdig, op 31 maart 2027.'),
+('Moet ik een laptop of tablet kopen?','Nee, dat mag de school niet eisen. Vervangt de school boeken door digitaal lesmateriaal, dan zorgt de school daarvoor; een vrijwillige bijdrage hoeft u niet te betalen.'),
+('Is overblijven (tso) gratis?','Nee. Elke school moet tso organiseren als ouders erom vragen, maar u betaalt een bijdrage.'),
+('Wanneer weet ik of mijn kind is toegelaten op de middelbare school in 2027?','De school beslist binnen 6 weken, uiterlijk 12 mei 2027. Lukt dat niet, dan laat de school het weten en volgt het besluit uiterlijk 9 juni 2027.')]
+NL['src_note']='Rijksoverheid-pagina’s over kosten, verlof, geoorloofd verzuim, doorstroomtoets, schooladvies, tijdlijn 2027 en nieuwkomersonderwijs opnieuw geraadpleegd op 12 december 2026. Nieuwkomersonderwijs en aanmeldperiodes verschillen per gemeente en regio.'
