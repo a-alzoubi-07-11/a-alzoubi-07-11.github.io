@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:56:10+01:00",
-  "validUntil": "2026-12-11T18:56:10+01:00",
+  "updatedAt": "2026-12-12T07:00:12+01:00",
+  "validUntil": "2026-12-12T19:00:12+01:00",
   "items": [
+    {
+      "source": "BZK",
+      "publishedAt": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "category": {
+        "ar": "السكن والإيجار",
+        "nl": "Wonen en huur"
+      },
+      "status": "proposed",
+      "title": {
+        "ar": "مقترح حكومي: عقد الإيجار الدائم يبقى القاعدة، والإيجار قصير المدة (short stay) بحد أقصى 30 ليلة",
+        "nl": "Kabinetsplan: vast huurcontract blijft norm, korte-duur-verhuur maximaal 30 nachten"
+      },
+      "summary": {
+        "ar": "المقترح يحمي الطلاب والـexpats والعمال المهاجرين الذين يفقدون حماية الإيجار، مع عقد خاص بكل الطلاب حتى الدوليين. ليس قانوناً بعد: استشارة عبر الإنترنت أوائل 2027.",
+        "nl": "Short stay raakt nu vaak studenten, expats en arbeidsmigranten zonder huurbescherming. Eén doelgroepcontract voor alle studenten, ook internationale. Nog geen wet: internetconsultatie begin 2027."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm",
+      "sourceName": {
+        "ar": "وزارة الداخلية (BZK)",
+        "nl": "Ministerie van BZK"
+      },
+      "tier": "official",
+      "id": "bzk-2026-12-11-19afa0fe"
+    },
     {
       "source": "NOS",
       "publishedAt": "2026-12-10",
@@ -227,105 +252,80 @@
       },
       "tier": "media",
       "id": "nu-2026-11-17-b30c5a46"
-    },
-    {
-      "source": "IND",
-      "publishedAt": "2026-11-16",
-      "firstSeen": "2026-11-17",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel"
-      },
-      "status": "announced",
-      "title": {
-        "ar": "IND: أصحاب طلبات اللجوء المقدَّمة قبل 12 يونيو يتلقون شرحاً للخطوات التالية حتى 12 ديسمبر",
-        "nl": "IND: asielaanvragers van vóór 12 juni krijgen uiterlijk 12 december uitleg over vervolgstappen"
-      },
-      "summary": {
-        "ar": "في 1 نوفمبر بقي نحو 44.000 طلب لجوء مقدَّم قبل 12 يونيو مفتوحاً. يتلقى أصحابها حتى 12 ديسمبر شرحاً للخطوات التالية، وفي بداية 2027 تريد IND توضيح موعد دور كل متقدم تقريباً.",
-        "nl": "Op 1 november stonden nog ca. 44.000 asielaanvragen van vóór 12 juni open. Uiterlijk 12 december krijgen deze aanvragers uitleg over vervolgstappen; begin 2027 wil de IND tonen wanneer zij ongeveer aan de beurt zijn."
-      },
-      "url": "https://ind.nl/nl/nieuws/ind-behandelt-asielaanvragen-sneller-en-zorgvuldiger",
-      "sourceName": {
-        "ar": "دائرة الهجرة IND",
-        "nl": "IND"
-      },
-      "tier": "official",
-      "id": "ind-2026-11-16-6b1b711c"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-11",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
+      "checkedAt": "2026-12-12",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-08&todate=2026-12-11",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "error"
+      "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-11",
-      "listingUrl": "https://www.rtl.nl/nieuws/politiek",
-      "result": "error"
+      "checkedAt": "2026-12-12",
+      "listingUrl": "https://www.rtl.nl/rss.xml",
+      "result": "no-change"
     }
   ]
 }
