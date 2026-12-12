@@ -1,5 +1,5 @@
 # تقرير SEO إرشادي
-وقت الفحص: 2026-12-12 01:05 UTC
+وقت الفحص: 2026-12-12 23:39 UTC
 المستودع: a-alzoubi-07-11/a-alzoubi-07-11.github.io؛ الفرع: main
 
 | الصفحة | الكلمات الظاهرة في HTML | الملاحظات |
@@ -15,7 +15,7 @@
 | `articles/asylum-two-status-system-2026.html` | 2566 | لا ملاحظات آلية |
 | `articles/bezwaar-objection-letter.html` | 3184 | لا ملاحظات آلية |
 | `articles/birth-parental-leave.html` | 1073 | لا ملاحظات آلية |
-| `articles/bol-bbl-comparison.html` | 935 | لا ملاحظات آلية |
+| `articles/bol-bbl-comparison.html` | 1610 | لا ملاحظات آلية |
 | `articles/bsn-municipality-registration.html` | 1006 | لا ملاحظات آلية |
 | `articles/cbr-driving-license-netherlands.html` | 1341 | لا ملاحظات آلية |
 | `articles/change-address-netherlands.html` | 1780 | لا ملاحظات آلية |
@@ -28,7 +28,7 @@
 | `articles/dutch-government-terms-glossary.html` | 4144 | لا ملاحظات آلية |
 | `articles/dutch-naturalisation-guide.html` | 1363 | لا ملاحظات آلية |
 | `articles/dutch-payslip-explained.html` | 1443 | لا ملاحظات آلية |
-| `articles/dutch-school-system-basisschool.html` | 1089 | لا ملاحظات آلية |
+| `articles/dutch-school-system-basisschool.html` | 1785 | لا ملاحظات آلية |
 | `articles/employment-contracts-labor-law-2026.html` | 1875 | لا ملاحظات آلية |
 | `articles/energy-contracts-saving-2026.html` | 1863 | لا ملاحظات آلية |
 | `articles/energy-emergency-fund-2027.html` | 818 | لا ملاحظات آلية |
@@ -116,7 +116,7 @@
 | `nl/articles/asylum-two-status-system-2026.html` | 2807 | لا ملاحظات آلية |
 | `nl/articles/bezwaar-objection-letter.html` | 3334 | لا ملاحظات آلية |
 | `nl/articles/birth-parental-leave.html` | 963 | لا ملاحظات آلية |
-| `nl/articles/bol-bbl-comparison.html` | 1019 | لا ملاحظات آلية |
+| `nl/articles/bol-bbl-comparison.html` | 1729 | لا ملاحظات آلية |
 | `nl/articles/bsn-municipality-registration.html` | 875 | لا ملاحظات آلية |
 | `nl/articles/cbr-driving-license-netherlands.html` | 1174 | لا ملاحظات آلية |
 | `nl/articles/change-address-netherlands.html` | 1843 | لا ملاحظات آلية |
@@ -129,7 +129,7 @@
 | `nl/articles/dutch-government-terms-glossary.html` | 4553 | لا ملاحظات آلية |
 | `nl/articles/dutch-naturalisation-guide.html` | 1180 | لا ملاحظات آلية |
 | `nl/articles/dutch-payslip-explained.html` | 1163 | لا ملاحظات آلية |
-| `nl/articles/dutch-school-system-basisschool.html` | 947 | لا ملاحظات آلية |
+| `nl/articles/dutch-school-system-basisschool.html` | 1700 | لا ملاحظات آلية |
 | `nl/articles/employment-contracts-labor-law-2026.html` | 1533 | لا ملاحظات آلية |
 | `nl/articles/energy-contracts-saving-2026.html` | 1762 | لا ملاحظات آلية |
 | `nl/articles/energy-emergency-fund-2027.html` | 712 | لا ملاحظات آلية |
@@ -272,10 +272,10 @@
 | `https://a-alzoubi-07-11.github.io/categories/work.html` | 386 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/mbo-hbo-wo-comparison.html` | 988 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/mbo-conditions.html` | 989 | لا ملاحظات آلية |
-| `https://a-alzoubi-07-11.github.io/articles/bol-bbl-comparison.html` | 935 | لا ملاحظات آلية |
+| `https://a-alzoubi-07-11.github.io/articles/bol-bbl-comparison.html` | 1610 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/mbo-dutch-language-options.html` | 901 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/diploma-evaluation-sbb.html` | 1954 | لا ملاحظات آلية |
-| `https://a-alzoubi-07-11.github.io/articles/dutch-school-system-basisschool.html` | 1089 | لا ملاحظات آلية |
+| `https://a-alzoubi-07-11.github.io/articles/dutch-school-system-basisschool.html` | 1785 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/` | 13 | وصف الصفحة مفقود؛ نص HTML الظاهر قصير (13 كلمة)؛ قد يكون المحتوى ديناميكياً |
 | `https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/nl.html` | 150 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/editorial-policy.html` | 150 | لا ملاحظات آلية |
