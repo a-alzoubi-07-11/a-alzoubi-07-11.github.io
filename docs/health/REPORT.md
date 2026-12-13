@@ -1,7 +1,8 @@
-# Site health report — 2026-12-12T18:33Z
+# Site health report — 2026-12-13T18:01Z
 
-## External links: 715 checked · 1 broken · 16 redirected · 64 bot-blocked
+## External links: 716 checked · 1 broken · 8 redirected · 57 bot-blocked
 - BROKEN 404 https://www.ebs-ov.nl/waterland/actueel/nieuws/artikel/tarieven2026/  (in calculators/ov-reiskosten.html, nl/calculators/ov-reiskosten.html)
+- MOVED https://ind.nl/nl/verblijfsvergunningen/familie-en-partner/verblijfsvergunning-voor-partner-aanvragen → https://ind.nl/nl/verblijfsvergunningen/familie-en-partner/verblijfsvergunning-voor-partner
 - MOVED https://mijn.belastingdienst.nl/ → https://www.belastingdienst.nl/wps/wcm/connect/nl/home/content/inloggen-mijn-belastingdienst
 - MOVED https://myadcenter.google.com/ → https://myaccount.google.com/not-supported
 - MOVED https://www.belastingdienst.nl → https://www.belastingdienst.nl/wps/wcm/connect/nl/home/home
@@ -9,15 +10,6 @@
 - MOVED https://www.cjib.nl/direct-regelen/ik-wil-graag/bezwaar-maken/ik-ben-het-niet-eens-met-een-verkeersboete → https://www.cjib.nl/bezwaar-maken
 - MOVED https://www.cjib.nl/ik-wil-met-een-brief-bezwaar-maken-tegen-mijn-verkeersboete → https://www.cjib.nl/bezwaar-maken
 - MOVED https://www.cjib.nl/wat-zijn-de-regels-voor-betalen-termijnen → https://www.cjib.nl/betalingsregeling
-- MOVED https://www.rijksoverheid.nl/onderwerpen/basisonderwijs/onderwijs-voor-nieuwkomers → https://www.rijksoverheid.nl/themas/onderwijs/basisonderwijs/onderwijs-voor-nieuwkomers
-- MOVED https://www.rijksoverheid.nl/onderwerpen/basisonderwijs/vraag-en-antwoord/kosten-basisschool-kind → https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/kosten-basisschool-kind
-- MOVED https://www.rijksoverheid.nl/onderwerpen/leerplicht → https://www.rijksoverheid.nl/themas/onderwijs/leerplicht
-- MOVED https://www.rijksoverheid.nl/onderwerpen/zorgverzekering → https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering
-- MOVED https://www.rijksoverheid.nl/vraag-en-antwoord/energie-thuis/opbouw-energierekening → https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/opbouw-energierekening
-- MOVED https://www.rijksoverheid.nl/vraag-en-antwoord/leerplicht/leerplicht-schoolvakanties → https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/leerplicht/leerplicht-schoolvakanties
-- MOVED https://www.rijksoverheid.nl/vraag-en-antwoord/middelbaar-beroepsonderwijs/hoogte-lesgeld-en-cursusgeld-mbo → https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/middelbaar-beroepsonderwijs/hoogte-lesgeld-en-cursusgeld-mbo
-- MOVED https://www.rijksoverheid.nl/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/adviezen-in-groep-8 → https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies
-- MOVED https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering → https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering
 
 ## Buttons & menus: 24 page views · 2 problems · 0 dead menu links
 - / @390px: horizontal overflow 411px
@@ -25,9 +17,9 @@
 
 ## Index status (204 URLs in sitemap)
 - google: 149/204 indexed; 4 unknown/errors
-  - not indexed: https://gidsnederland.nl/articles/aow-aio-pension.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/articles/aow-aio-pension.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/nl/articles/birth-parental-leave.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/articles/adult-learning-finance.html (Crawled - currently not indexed)
   - not indexed: https://gidsnederland.nl/articles/traffic-fines-cjib.html (Crawled - currently not indexed)
   - not indexed: https://gidsnederland.nl/articles/bezwaar-objection-letter.html (Crawled - currently not indexed)
@@ -38,20 +30,20 @@
   - not indexed: https://gidsnederland.nl/calculators/energiecontract-vergelijken.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/calculators/zorgverzekering-2027.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html (URL is unknown to Google)
-  - not indexed: https://gidsnederland.nl/calculators/maandbudget.html (URL is unknown to Google)
-  - not indexed: https://gidsnederland.nl/nl/calculators/maandbudget.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/calculators/studentensoftware.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/calculators/studentensoftware.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/calculators/maandbudget.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/nl/calculators/maandbudget.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/calculators/studentensoftware.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/nl/calculators/studentensoftware.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/calculators/schoolvakanties.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/calculators/schoolvakanties.html (URL is unknown to Google)
-  - not indexed: https://gidsnederland.nl/calculators/stroomprijs-vandaag.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/calculators/stroomprijs-vandaag.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/calculators/mijn-gemeente.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/calculators/mijn-gemeente.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/calculators/kenteken-check.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/nl/calculators/mijn-gemeente.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/calculators/kenteken-check.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/calculators/kenteken-check.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/calculators/ov-reiskosten.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/calculators/ov-reiskosten.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/calculators/ov-reiskosten.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/articles/dutch-government-terms-glossary.html (Crawled - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html (Crawled - currently not indexed)
@@ -60,20 +52,20 @@
   - not indexed: https://gidsnederland.nl/articles/permanent-residence-asylum-route.html (Crawled - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/articles/permanent-residence-regular-route.html (Crawled - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/articles/liability-home-insurance.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/articles/liability-home-insurance.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/nl/articles/liability-home-insurance.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/beroep/ (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/beroep/ (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/nl/beroep/ (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/articles/internet-phone-contract-cancel.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html (Crawled - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/affiliate-disclosure.html (Discovered - currently not indexed)
   - not indexed: https://gidsnederland.nl/nl/affiliate-disclosure.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/calculators/permanent-residence-check.html (Discovered - currently not indexed)
+  - not indexed: https://gidsnederland.nl/nl/calculators/permanent-residence-check.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/nl/templates.html (URL is unknown to Google)
   - not indexed: https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html (Discovered - currently not indexed)
-  - not indexed: https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html (URL is unknown to Google)
+  - not indexed: https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html (Discovered - currently not indexed)
 - bing: not_configured — Add repo secret BING_WEBMASTER_API_KEY (Bing Webmaster Tools > Settings > API access).
