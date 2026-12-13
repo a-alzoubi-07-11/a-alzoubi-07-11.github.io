@@ -56,3 +56,25 @@
 @media print{.st-route,.gn-check-bar button{display:none}.gn-check label{break-inside:avoid}}
 .st-route a,.st-route a:hover{text-decoration:none!important}
 .eur{white-space:nowrap;unicode-bidi:isolate}
+/* reading aid (guide.js): "you are here" bar, section links */
+.gn-now{position:fixed;inset-inline:0;top:0;z-index:290;background:rgba(251,251,253,.94);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-block-end:1px solid rgba(29,29,31,.08);opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .2s ease,transform .2s ease}
+.gn-now.show{opacity:1;transform:none;pointer-events:auto}
+.gn-now-btn{display:flex;align-items:center;gap:12px;width:min(760px,100% - 32px);margin-inline:auto;min-height:44px;padding:0;border:0;background:none;font:inherit;font-size:15px;color:#1d1d1f;cursor:pointer;text-align:start}
+.gn-now-n{flex:none;font-size:13px;color:#6b6b70;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.gn-now-t{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:500}
+.gn-now-c{flex:none;color:#6b6b70;transition:transform .2s ease}
+.gn-now.open .gn-now-c{transform:rotate(180deg)}
+.gn-now-btn:focus-visible{outline:2px solid #0071e3;outline-offset:2px;border-radius:8px}
+.gn-now-list{list-style:none;margin:0 auto;padding:4px 0 12px;width:min(760px,100% - 32px);max-height:min(60vh,480px);overflow-y:auto;overscroll-behavior:contain}
+.gn-now-list a{display:block;padding:10px 12px;border-radius:10px;color:#1d1d1f!important;text-decoration:none!important;font-size:15px;line-height:1.5}
+.gn-now-list a:hover{background:rgba(29,29,31,.05)}
+.gn-now-list .on a{background:#eef6f1;color:#116530!important;font-weight:600}
+.toc a.gn-on{font-weight:600}
+h2[id]{scroll-margin-top:112px}
+.gn-anchor{display:inline-grid;place-items:center;width:32px;height:32px;margin-inline-start:8px;padding:0;border:0;border-radius:8px;background:none;color:#6b6b70;cursor:pointer;vertical-align:middle;opacity:0;transition:opacity .15s ease,background-color .15s ease}
+h2:hover>.gn-anchor,.gn-anchor:focus-visible,.gn-anchor.ok{opacity:1}
+.gn-anchor:hover{background:rgba(29,29,31,.06);color:#1d1d1f}
+.gn-anchor.ok{color:#15803d}
+@media (hover:none){.gn-anchor{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.gn-now,.gn-now-c,.gn-anchor{transition:none}}
+@media print{.gn-now,.gn-anchor{display:none}}
