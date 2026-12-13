@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:00:12+01:00",
-  "validUntil": "2026-12-12T19:00:12+01:00",
+  "updatedAt": "2026-12-13T06:55:48+01:00",
+  "validUntil": "2026-12-13T18:55:48+01:00",
   "items": [
     {
       "source": "BZK",
@@ -27,6 +27,31 @@
       },
       "tier": "official",
       "id": "bzk-2026-12-11-19afa0fe"
+    },
+    {
+      "source": "STAB",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-13",
+      "category": {
+        "ar": "وثائق شخصية",
+        "nl": "Reisdocumenten"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "رسوم جواز السفر الهولندي ترتفع مع المؤشر السنوي (2,2%) ابتداءً من 1 يناير 2027",
+        "nl": "Paspoort duurder: tarieven stijgen per 1 januari 2027 met jaarlijkse indexering van 2,2%"
+      },
+      "summary": {
+        "ar": "مرسوم نُشر في الجريدة الرسمية في 10 ديسمبر: حصة الدولة من سعر الجواز ترتفع من 49,65 إلى 50,80 يورو، والحد الأقصى للرسوم يرتفع بنسبة 2,2%. وبطاقة الهوية ترتفع أيضاً (Stb. 2026, 445).",
+        "nl": "Besluit in het Staatsblad van 10 december: het rijksdeel van de paspoortprijs stijgt van € 49,65 naar € 50,80 en de maximumtarieven met 2,2%. Ook de identiteitskaart wordt duurder (Stb. 2026, 445)."
+      },
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-441.html",
+      "sourceName": {
+        "ar": "الجريدة الرسمية",
+        "nl": "Officiële bekendmakingen"
+      },
+      "tier": "official",
+      "id": "stab-2026-12-10-b0cc99cb"
     },
     {
       "source": "NOS",
@@ -227,103 +252,78 @@
       },
       "tier": "official",
       "id": "tk-2026-11-24-5a102b85"
-    },
-    {
-      "source": "NU",
-      "publishedAt": "2026-11-17",
-      "firstSeen": "2026-11-19",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel"
-      },
-      "status": "reported",
-      "title": {
-        "ar": "وفق NU.nl: وزير اللجوء يعيد تقييم سوريا ويعتبرها آمنة للعودة",
-        "nl": "Volgens NU.nl: asielminister vindt Syrië na nieuwe beoordeling veilig voor terugkeer"
-      },
-      "summary": {
-        "ar": "وفق NU.nl: بعد حكم مجلس الدولة أبقى الوزير Van den Brink في رسالة للبرلمان على تقييم سوريا آمنة. السياسة لا تتغير: الإقامة فقط لمن يثبت خطراً شخصياً. موقف المحاكم من التعليل الجديد غير معروف بعد.",
-        "nl": "Volgens NU.nl: na de uitspraak van de Raad van State houdt minister Van den Brink in een Kamerbrief vast aan 'Syrië veilig'. Alleen bij persoonlijk risico een status. Oordeel van de rechter is nog onbekend."
-      },
-      "url": "https://www.nu.nl/politiek/6416916/asielminister-van-den-brink-vindt-syrie-veilig-voor-terugkeer-in-nieuwe-beoordeling.html",
-      "sourceName": {
-        "ar": "NU.nl",
-        "nl": "NU.nl"
-      },
-      "tier": "media",
-      "id": "nu-2026-11-17-b30c5a46"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-08&todate=2026-12-11",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "listingUrl": "https://www.rtl.nl/rss.xml",
       "result": "no-change"
     }
