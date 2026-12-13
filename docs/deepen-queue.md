@@ -18,8 +18,8 @@
 
 - [x] bol-bbl-comparison (2026-12-12)
 - [x] dutch-school-system-basisschool (2026-12-12)
-- [ ] essential-apps-netherlands | FAQ 5 | examples 0 | .github/scripts/content_2026_11_apps.py
-- [ ] family-reunification-mvv-ind | FAQ 5 | examples 0 | tools/articles/modules/a_family.py
+- [x] essential-apps-netherlands (2026-12-13)
+- [x] family-reunification-mvv-ind (2026-12-13)
 - [x] health-insurance-newcomers (2026-12-02)
 - [ ] huisarts-registration | FAQ 5 | examples 0 | tools/articles/modules/a_huisarts.py
 - [ ] ing-bank-app-card-guide | FAQ 5 | examples 0 | .github/scripts/content_2026_11_ing.py
