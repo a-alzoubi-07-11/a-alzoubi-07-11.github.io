@@ -1,5 +1,5 @@
 # تقرير فحص الكود والروابط
-وقت الفحص: 2026-12-12 01:05 UTC
+وقت الفحص: 2026-12-12 23:39 UTC
 المستودع: a-alzoubi-07-11/a-alzoubi-07-11.github.io؛ الفرع: main
 
 | صفحة المستودع | الحجم بالبايت | الملاحظات |
@@ -15,7 +15,7 @@
 | `articles/asylum-two-status-system-2026.html` | 46385 | 0 |
 | `articles/bezwaar-objection-letter.html` | 54387 | 0 |
 | `articles/birth-parental-leave.html` | 24014 | 0 |
-| `articles/bol-bbl-comparison.html` | 22298 | 0 |
+| `articles/bol-bbl-comparison.html` | 32279 | 0 |
 | `articles/bsn-municipality-registration.html` | 23487 | 0 |
 | `articles/cbr-driving-license-netherlands.html` | 28438 | 0 |
 | `articles/change-address-netherlands.html` | 36694 | 0 |
@@ -28,7 +28,7 @@
 | `articles/dutch-government-terms-glossary.html` | 79253 | 0 |
 | `articles/dutch-naturalisation-guide.html` | 28638 | 0 |
 | `articles/dutch-payslip-explained.html` | 30799 | 0 |
-| `articles/dutch-school-system-basisschool.html` | 25873 | 0 |
+| `articles/dutch-school-system-basisschool.html` | 38014 | 0 |
 | `articles/employment-contracts-labor-law-2026.html` | 34244 | 0 |
 | `articles/energy-contracts-saving-2026.html` | 37000 | 0 |
 | `articles/energy-emergency-fund-2027.html` | 20275 | 0 |
@@ -81,7 +81,7 @@
 | `articles/zorgtoeslag-guide.html` | 25758 | 0 |
 | `articles.html` | 86532 | 0 |
 | `beroep/index.html` | 16024 | 0 |
-| `calculators/energiecontract-vergelijken.html` | 14660 | 0 |
+| `calculators/energiecontract-vergelijken.html` | 14671 | 0 |
 | `calculators/kenteken-check.html` | 15413 | 0 |
 | `calculators/kindgebonden-budget.html` | 21133 | 0 |
 | `calculators/maandbudget.html` | 13210 | 0 |
@@ -92,7 +92,7 @@
 | `calculators/stroomprijs-vandaag.html` | 14563 | 0 |
 | `calculators/studentensoftware.html` | 16697 | 0 |
 | `calculators/zorgtoeslag.html` | 15636 | 0 |
-| `calculators/zorgverzekering-2027.html` | 18274 | 0 |
+| `calculators/zorgverzekering-2027.html` | 18307 | 0 |
 | `categories/benefits.html` | 10323 | 0 |
 | `categories/education.html` | 9925 | 0 |
 | `categories/housing.html` | 13775 | 0 |
@@ -116,7 +116,7 @@
 | `nl/articles/asylum-two-status-system-2026.html` | 37825 | 0 |
 | `nl/articles/bezwaar-objection-letter.html` | 42371 | 0 |
 | `nl/articles/birth-parental-leave.html` | 19374 | 0 |
-| `nl/articles/bol-bbl-comparison.html` | 19599 | 0 |
+| `nl/articles/bol-bbl-comparison.html` | 27646 | 0 |
 | `nl/articles/bsn-municipality-registration.html` | 18739 | 0 |
 | `nl/articles/cbr-driving-license-netherlands.html` | 22094 | 0 |
 | `nl/articles/change-address-netherlands.html` | 30261 | 0 |
@@ -129,7 +129,7 @@
 | `nl/articles/dutch-government-terms-glossary.html` | 65332 | 0 |
 | `nl/articles/dutch-naturalisation-guide.html` | 22289 | 0 |
 | `nl/articles/dutch-payslip-explained.html` | 23351 | 0 |
-| `nl/articles/dutch-school-system-basisschool.html` | 20349 | 0 |
+| `nl/articles/dutch-school-system-basisschool.html` | 29358 | 0 |
 | `nl/articles/employment-contracts-labor-law-2026.html` | 25650 | 0 |
 | `nl/articles/energy-contracts-saving-2026.html` | 29141 | 0 |
 | `nl/articles/energy-emergency-fund-2027.html` | 16336 | 0 |
@@ -182,7 +182,7 @@
 | `nl/articles/zorgtoeslag-guide.html` | 21496 | 0 |
 | `nl/articles.html` | 58618 | 0 |
 | `nl/beroep/index.html` | 13879 | 0 |
-| `nl/calculators/energiecontract-vergelijken.html` | 12357 | 0 |
+| `nl/calculators/energiecontract-vergelijken.html` | 12368 | 0 |
 | `nl/calculators/kenteken-check.html` | 12964 | 0 |
 | `nl/calculators/kindgebonden-budget.html` | 18036 | 0 |
 | `nl/calculators/maandbudget.html` | 11067 | 0 |
@@ -193,7 +193,7 @@
 | `nl/calculators/stroomprijs-vandaag.html` | 12267 | 0 |
 | `nl/calculators/studentensoftware.html` | 14496 | 0 |
 | `nl/calculators/zorgtoeslag.html` | 13681 | 0 |
-| `nl/calculators/zorgverzekering-2027.html` | 14876 | 0 |
+| `nl/calculators/zorgverzekering-2027.html` | 14909 | 0 |
 | `nl/categories/benefits.html` | 8379 | 0 |
 | `nl/categories/education.html` | 7872 | 0 |
 | `nl/categories/housing.html` | 10489 | 0 |
@@ -230,8 +230,8 @@
 - https://a-alzoubi-07-11.github.io/articles/zorgtoeslag-guide.html — HTTP OK؛ 20102 حرف؛ 71 رابط
 - https://a-alzoubi-07-11.github.io/articles/student-finance.html — HTTP OK؛ 25266 حرف؛ 71 رابط
 - https://a-alzoubi-07-11.github.io/articles/health-insurance-newcomers.html — HTTP OK؛ 26530 حرف؛ 86 رابط
-- https://a-alzoubi-07-11.github.io/calculators/energiecontract-vergelijken.html — HTTP OK؛ 11456 حرف؛ 49 رابط
-- https://a-alzoubi-07-11.github.io/calculators/zorgverzekering-2027.html — HTTP OK؛ 14217 حرف؛ 53 رابط
+- https://a-alzoubi-07-11.github.io/calculators/energiecontract-vergelijken.html — HTTP OK؛ 11467 حرف؛ 49 رابط
+- https://a-alzoubi-07-11.github.io/calculators/zorgverzekering-2027.html — HTTP OK؛ 14250 حرف؛ 53 رابط
 - https://a-alzoubi-07-11.github.io/calculators/maandbudget.html — HTTP OK؛ 10341 حرف؛ 47 رابط
 - https://a-alzoubi-07-11.github.io/calculators/permanent-residence-check.html — HTTP OK؛ 30212 حرف؛ 61 رابط
 - https://a-alzoubi-07-11.github.io/calculators/studentensoftware.html — HTTP OK؛ 13322 حرف؛ 61 رابط
@@ -275,10 +275,10 @@
 - https://a-alzoubi-07-11.github.io/categories/work.html — HTTP OK؛ 7008 حرف؛ 43 رابط
 - https://a-alzoubi-07-11.github.io/articles/mbo-hbo-wo-comparison.html — HTTP OK؛ 18851 حرف؛ 74 رابط
 - https://a-alzoubi-07-11.github.io/articles/mbo-conditions.html — HTTP OK؛ 18102 حرف؛ 69 رابط
-- https://a-alzoubi-07-11.github.io/articles/bol-bbl-comparison.html — HTTP OK؛ 18069 حرف؛ 72 رابط
+- https://a-alzoubi-07-11.github.io/articles/bol-bbl-comparison.html — HTTP OK؛ 25046 حرف؛ 77 رابط
 - https://a-alzoubi-07-11.github.io/articles/mbo-dutch-language-options.html — HTTP OK؛ 17461 حرف؛ 70 رابط
 - https://a-alzoubi-07-11.github.io/articles/diploma-evaluation-sbb.html — HTTP OK؛ 28503 حرف؛ 80 رابط
-- https://a-alzoubi-07-11.github.io/articles/dutch-school-system-basisschool.html — HTTP OK؛ 20095 حرف؛ 73 رابط
+- https://a-alzoubi-07-11.github.io/articles/dutch-school-system-basisschool.html — HTTP OK؛ 28188 حرف؛ 77 رابط
 - https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/ — HTTP OK؛ 809 حرف؛ 2 رابط
 - https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/nl.html — HTTP OK؛ 5245 حرف؛ 12 رابط
 - https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/editorial-policy.html — HTTP OK؛ 5373 حرف؛ 10 رابط
