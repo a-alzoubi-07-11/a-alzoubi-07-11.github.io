@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "property_url": "https://gidsnederland.nl/",
-  "updated_at": "2026-11-15T08:10:29.249Z",
+  "updated_at": "2026-12-13T21:34:20.000Z",
   "method": "Google Search Console UI: Request indexing",
   "note": "Accepted requests mean added to Google's priority crawl queue. They do not confirm indexing. The API inspection report remains authoritative for confirmed indexing counts.",
   "accepted_requests": [
@@ -126,6 +126,56 @@
       "result": "Indexing requested — URL added to priority crawl queue",
       "requested_at": "2026-11-15T08:01:17.146Z",
       "accepted_at": "2026-11-15T08:01:38.030Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/calculators/studentensoftware.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/calculators/studentensoftware.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/calculators/stroomprijs-vandaag.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/aow-aio-pension.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/dental-care-children-adults.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-13T21:34:20.000Z"
     }
   ],
   "last_blocker": {
