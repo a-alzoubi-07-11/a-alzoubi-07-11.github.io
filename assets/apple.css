@@ -278,3 +278,5 @@ a,button,summary,[role=tab],[role=button],label,input,select,textarea{touch-acti
 .site-header .nav{min-width:0;overflow-x:auto;scrollbar-width:none}
 .site-header .nav::-webkit-scrollbar{display:none}
 .site-header .nav a{flex:0 0 auto}
+/* phones: keep the header links on one line (they scroll sideways) instead of wrapping into three rows */
+@media(max-width:820px){.site-header .nav{flex-wrap:nowrap!important}}
