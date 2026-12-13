@@ -42,7 +42,7 @@
       income: [['yes', 'نعم'], ['no', 'لا']]
     },
     none: 'ولا شي من هدول', newnl: 'ما عندي تأمين بعد', unsure: 'مش متأكد', typeIt: 'أو اكتب المبلغ:', ok: 'تمام',
-    best: 'أنسب خيار إلك بـ 2027', alt: 'بدائل قريبة', perMonth: 'بالشهر للشخص', perYear: 'بالسنة لكل العيلة',
+    best: 'أنسب خيار إلك بـ 2027', alt: 'بدائل قريبة', top: function (n) { return 'ترتيب أرخص ' + n + ' شركات تأمين بتناسبك'; }, topSub: 'مرتّبة حسب السعر الشهري، بس البوليصات اللي بتناسب أجوبتك. السعر بالسنة لكل العيلة الكبار. الترتيب ما بيتغيّر بسبب أي عمولة.', more: 'أغلى بـ', yr: 'بالسنة', perMonth: 'بالشهر للشخص', perYear: 'بالسنة لكل العيلة',
     save: function (x) { return '💰 بتوفّر تقريباً ' + x + ' بالسنة مقارنة بقسطك الحالي.'; },
     noSave: 'قسطك الحالي قريب من الأرخص المناسب إلك. التغيير ما بيوفّر كتير، فقرارك حسب الخدمة والتغطية الإضافية.',
     cta: 'شوف السعر وسجّل ←', adviceH: 'نصايح على قد حالتك', allH: 'شوف كل البوليصات 2027 (مرتبة حسب السعر)',
@@ -99,7 +99,7 @@
       income: [['yes', 'Ja'], ['no', 'Nee']]
     },
     none: 'Geen van deze', newnl: 'Nog niet verzekerd', unsure: 'Weet ik niet', typeIt: 'Of typ het bedrag:', ok: 'Oké',
-    best: 'Beste keuze voor jou in 2027', alt: 'Goede alternatieven', perMonth: 'per maand per persoon', perYear: 'per jaar voor het hele huishouden',
+    best: 'Beste keuze voor jou in 2027', alt: 'Goede alternatieven', top: function (n) { return 'Top ' + n + ' goedkoopste verzekeraars die bij je passen'; }, topSub: 'Op maandpremie, alleen polissen die bij je antwoorden passen. Jaarbedrag voor alle volwassenen. Commissie verandert de volgorde nooit.', more: 'duurder:', yr: 'per jaar', perMonth: 'per maand per persoon', perYear: 'per jaar voor het hele huishouden',
     save: function (x) { return '💰 Je bespaart ongeveer ' + x + ' per jaar ten opzichte van je huidige premie.'; },
     noSave: 'Je huidige premie ligt dicht bij de goedkoopste passende polis. Overstappen levert weinig op; kies op service en aanvullende dekking.',
     cta: 'Bekijk premie en sluit af →', adviceH: 'Tips voor jouw situatie', allH: 'Alle basispolissen 2027 (op prijs)',
@@ -213,7 +213,14 @@
   }
   function result(root) {
     var list = pick(), best = list[0], adults = +A.adults || 1, kids = +A.kids || 0, needs = A.needs || [];
-    var h = '<div class="zk-res"><h3>' + T.best + '</h3><p class="zk-fresh">' + T.fresh(DATA.checked) + '</p>' + card(best, true);
+    var seen = {}, top = list.filter(function (p) { if (seen[p.ins]) return false; seen[p.ins] = 1; return true; }).slice(0, 5);
+    var rank = '<h4>' + T.top(top.length) + '</h4><p class="zk-small">' + T.topSub + '</p><ol class="zk-rank">' + top.map(function (p, i) {
+      var l = link(p), d = (p.p27 - top[0].p27) * 12 * adults;
+      var inner = '<span class="zk-rank-n">' + (i + 1) + '</span><span class="zk-rank-m"><b dir="ltr">' + esc(p.ins) + ' · ' + esc(p.pol) + '</b><small>' + T.tag[p.type] + (p.restricted ? ' · ' + T.tag.restricted : '') + '</small></span>'
+        + '<span class="zk-rank-p">' + eur(p.p27) + '<small>' + eur(p.p27 * 12 * adults, 0) + ' ' + T.yr + (i && d > 0 ? ' · ' + T.more + ' ' + eur(d, 0) : '') + '</small></span>';
+      return '<li' + (i ? '' : ' class="first"') + '><a href="' + esc(l.href) + '" target="_blank" rel="' + (l.sp ? 'sponsored ' : '') + 'noopener">' + inner + '</a></li>';
+    }).join('') + '</ol>';
+    var h = '<div class="zk-res"><h3>' + T.best + '</h3><p class="zk-fresh">' + T.fresh(DATA.checked) + '</p>' + card(best, true) + rank;
     var cur = A.prem && A.prem !== 'x' ? parseFloat(A.prem) : null;
     if (cur) { var s = (cur - best.p27) * 12 * adults; h += '<p class="zk-save">' + (s > 30 ? T.save(eur(s, 0)) : T.noSave) + '</p>'; }
     var adv = [T.adv.basis];
@@ -229,8 +236,6 @@
     adv.push(A.income === 'yes' ? T.adv.gemeente : T.adv.toeslag);
     h += '<div class="zk-deadline">⏰ ' + T.adv.deadline + '</div>';
     h += '<h4>' + T.adviceH + '</h4><ul class="zk-adv">' + adv.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
-    var alts = list.filter(function (p) { return p.ins !== best.ins; }).slice(0, 2);
-    if (alts.length) h += '<h4>' + T.alt + '</h4><div class="zk-alts">' + alts.map(function (p) { return card(p, false); }).join('') + '</div>';
     h += '<details class="zk-all"><summary>' + T.allH + '</summary><div class="table-scroll"><table><thead><tr>' + T.th.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr></thead><tbody>'
       + DATA.p.slice().sort(function (a, b) { return a.p27 - b.p27; }).map(function (p) {
         return '<tr' + (p === best ? ' class="hl"' : '') + '><td><span dir="ltr">' + esc(p.ins) + ' · ' + esc(p.pol) + '</span>' + (p.restricted ? ' *' : '') + '</td><td>' + p.type + '</td><td>' + eur(p.p26) + '</td><td><b>' + eur(p.p27) + '</b></td></tr>';
