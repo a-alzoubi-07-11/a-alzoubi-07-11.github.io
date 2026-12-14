@@ -2,7 +2,7 @@ from a_student_finance import T
 SLUG='health-insurance-newcomers'
 SRC=[('Rijksoverheid · Moet ik een zorgverzekering afsluiten als ik in Nederland ga werken?','https://www.rijksoverheid.nl/vraag-en-antwoord/immigratie-naar-nederland/moet-ik-een-zorgverzekering-afsluiten-als-ik-in-nederland-ga-werken'),
 ('Rijksoverheid · Wat gebeurt er als ik niet verzekerd ben?','https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/wat-gebeurt-er-als-ik-niet-verzekerd-ben-voor-de-zorgverzekering'),
-('Rijksoverheid · Wanneer betaal ik een eigen risico?','https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering'),
+('Rijksoverheid · Wanneer betaal ik een eigen risico?','https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering'),
 ('Zorginstituut Nederland · Eigen risico (Zvw)','https://www.zorginstituutnederland.nl/verzekerde-zorg/e/eigen-risico-zvw'),
 ('Rijksoverheid · Wat moet ik regelen als ik in Nederland kom wonen?','https://www.rijksoverheid.nl/vraag-en-antwoord/immigratie-naar-nederland/wat-moet-ik-regelen-als-ik-in-nederland-kom-wonen'),
 ('Rijksoverheid · Zorgverzekering voor asielzoekers en na de verblijfsvergunning','https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/kan-ik-een-zorgverzekering-afsluiten-als-ik-nog-geen-verblijfsvergunning-heb'),

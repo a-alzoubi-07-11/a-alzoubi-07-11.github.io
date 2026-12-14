@@ -20,7 +20,7 @@ SOURCES = [
     ('ACM ConsuWijzer · Tips bij het kiezen van een energieleverancier', 'https://consument.acm.nl/elektriciteit-en-gas/overstappen-vergelijken-en-verhuizen/tips-bij-het-kiezen-van-een-energieleverancier'),
     ('ACM ConsuWijzer · Opzegvergoeding en opzegtermijn', 'https://consument.acm.nl/elektriciteit-en-gas/overstappen-vergelijken-en-verhuizen/energiecontract-opzeggen-alles-over-opzegvergoeding-en-opzegtermijn'),
     ('Rijksoverheid · Salderingsregeling stopt in 2027', 'https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling'),
-    ('Rijksoverheid · Opbouw energierekening', 'https://www.rijksoverheid.nl/vraag-en-antwoord/energie-thuis/opbouw-energierekening'),
+    ('Rijksoverheid · Opbouw energierekening', 'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/opbouw-energierekening'),
 ]
 
 
