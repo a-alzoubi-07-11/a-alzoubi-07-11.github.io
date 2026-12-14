@@ -66,3 +66,71 @@ NL = dict(
     ],
     related=[("/nl/articles/scams-phishing-netherlands.html", "Oplichting en phishing in Nederland"), ("/nl/articles/digid-registration-guide.html", "DigiD aanvragen en activeren"), ("/nl/articles/traffic-fines-cjib.html", "Verkeersboetes en het CJIB"), ("/nl/articles/debt-help-schuldhulp.html", "Schuldhulp")],
 )
+
+#deepen-2026-12-14 (ING pages re-read 14-12-2026: limits, lost/stolen card, cash, ID and QR activation)
+_i = [x[0] for x in AR["sections"]].index("checklist")
+AR["sections"][_i:_i] = [
+ ("numbers", "الأرقام كما تذكرها ING اليوم", "<p>هذه الأرقام من صفحات ING في 14 ديسمبر 2026. البنك قد يغيّرها، فراجع الحد الحالي في التطبيق قبل أي مبلغ كبير.</p><div class=\"table-scroll\"><table><thead><tr><th>البند</th><th>القاعدة</th></tr></thead><tbody>"
+  "<tr><td>الدفع بالبطاقة في المحلات</td><td>1,500 يورو يومياً كحد عادي؛ يمكن رفعه مؤقتاً حتى 50,000 يورو</td></tr>"
+  "<tr><td>الدفع بلا تلامس (contactloos)</td><td>فوق 50 يورو يُطلب الرمز دائماً، وكذلك عندما تصل عدة دفعات متتالية إلى 100 يورو</td></tr>"
+  "<tr><td>السحب من الصراف (Geldmaat)</td><td>500 يورو يومياً للبطاقة والهاتف معاً؛ يمكن رفعه حتى 5,000 يورو، وفوق 1,000 يورو لمدة 3 أيام كحد أقصى</td></tr>"
+  "<tr><td>التحويل والدفع الرقمي</td><td>2,000 يورو يومياً كحد عادي (250 يورو للقاصرين). التخفيض فوري، أما <strong>الرفع فيأخذ 4 ساعات</strong>؛ اختر دائماً تاريخ انتهاء</td></tr>"
+  "<tr><td>بطاقة بديلة</td><td>4.50 يورو، تصل بالبريد خلال 5 أيام عمل</td></tr>"
+  "<tr><td>خط الطوارئ (Alarmlijn)</td><td><strong>‎+31 20 22 888 00</strong>، على مدار الساعة</td></tr></tbody></table></div>"
+  "<ul><li><strong>السحب في هولندا وفي دول المنطقة الاقتصادية الأوروبية (EEA)</strong> مجاني عادةً، مع استثناءين: باقة OranjePakket met Korting تدفع 0.80 يورو لكل سحب، وحساب الطالب له 12 سحباً مجانياً في السنة ثم 0.80 يورو لكل سحب. خارج أوروبا تدفع دائماً رسوماً.</li>"
+  "<li><strong>أغلب صرافات Geldmaat</strong> تعمل يومياً من 7:00 إلى 22:00. وفي بعض المحلات (مثل Primera وBruna وThe Readshop) يوجد موظف يساعدك عند الصراف: ابحث عن ملصق «Geldmaat Plus Assistentie».</li>"
+  "<li><strong>الهوية المقبولة لتفعيل التطبيق:</strong> رخصة قيادة هولندية، جواز سفر، بطاقة هوية من EU، إقامة هولندية، أو وثيقة هوية الأجانب (vreemdelingen identiteitsbewijs). إن لم يكن في هاتفك NFC، صوّر الوثيقة من داخل التطبيق.</li></ul>"),
+ ("examples", "أمثلة توضيحية", "<p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> الأرقام من صفحات ING في 14 ديسمبر 2026.</p><ul>"
+  "<li><strong>دفع 8,000 يورو لسيارة مستعملة بالتحويل:</strong> الحد الرقمي العادي 2,000 يورو يومياً. ارفعه في التطبيق قبل الموعد بوقت كافٍ لأن الرفع يأخذ 4 ساعات، واختر تاريخ انتهاء قريباً حتى يعود الحد وحده.</li>"
+  "<li><strong>تحتاج 1,500 يورو نقداً لتأمين شقة:</strong> حد السحب العادي 500 يورو. ارفعه إلى 1,500؛ ولأنه فوق 1,000 يورو يبقى 3 أيام كحد أقصى. بعدها خفّضه.</li>"
+  "<li><strong>أضعت بطاقتك في هولندا:</strong> احظرها فوراً من التطبيق. للفقدان لا تحتاج بلاغاً للشرطة، أما للسرقة فنعم. اطلب بطاقة بديلة (4.50 يورو، خلال 5 أيام عمل). حتى تصل، ادفع بهاتفك أو اسحب بـ«cashcode» من Geldmaat.</li>"
+  "<li><strong>أدخلت الرمز خطأ 3 مرات في جهاز الدفع بالسوبرماركت:</strong> اذهب إلى صراف، أدخل الرمز الصحيح واطلب الرصيد أو اسحب مبلغاً، فتُفتح البطاقة. أما الخطأ 3 مرات في الصراف أو بالدفع بلا تلامس فتُفتح البطاقة وحدها بعد 24 ساعة.</li>"
+  "<li><strong>طالب بحساب طلابي يسحب للمرة الثالثة عشرة هذه السنة:</strong> أول 12 سحباً مجاناً، وهذا السحب يكلّف 0.80 يورو.</li>"
+  "<li><strong>سُرقت بطاقتك في الخارج:</strong> احظرها، ثم اتصل بخط الطوارئ لطلب Emergency Cash: حتى 2,000 يورو لكل حالة طارئة إن كان رصيدك يكفي، مجاناً لصاحب حساب جاري عند ING. لا يتوفر في كل الدول.</li>"
+  "<li><strong>هاتف جديد بشريحتين (dual SIM):</strong> عند نقل التطبيق برمز QR يفحص التطبيق رقم هاتفك. ضع شريحة ذلك الرقم واخترها لشبكة الهاتف، وإلا فشل الفحص وطُلبت منك الهوية.</li></ul>"),
+]
+AR["faq"] += [
+ ("كم أستطيع أن أسحب نقداً في اليوم؟", "500 يورو كحد عادي، للبطاقة والهاتف معاً. يمكنك رفعه في التطبيق حتى 5,000 يورو يومياً، وفوق 1,000 يورو لمدة 3 أيام كحد أقصى."),
+ ("لماذا لا يُرفع حد التحويل فوراً؟", "بحسب ING يأخذ رفع الحد الرقمي 4 ساعات، أما التخفيض فيبدأ فوراً. خطّط للدفعة الكبيرة مسبقاً واختر تاريخ انتهاء للحد الجديد."),
+ ("هل أحتاج بلاغاً للشرطة إن ضاعت بطاقتي؟", "للفقدان لا. للسرقة نعم. وفي الحالتين احظر البطاقة فوراً من التطبيق أو Mijn ING."),
+ ("كم تكلف البطاقة البديلة ومتى تصل؟", "4.50 يورو، وتصل بالبريد إلى عنوان المراسلة خلال 5 أيام عمل. الدفع بلا تلامس يعمل بعد أول عملية بالرمز."),
+ ("أدخلت الرمز خطأ 3 مرات، كيف أفتح البطاقة؟", "في الصراف أو بالدفع بلا تلامس: تُفتح وحدها بعد 24 ساعة. في جهاز دفع بمحل: اذهب إلى صراف وأدخل الرمز الصحيح واطلب الرصيد أو اسحب مبلغاً."),
+ ("ما رقم ING إن رأيت دفعة لا أعرفها؟", "خط الطوارئ ‎+31 20 22 888 00، على مدار الساعة. وإن حظرت ING بطاقتك احتياطياً فاتصل بـ020 22 888 88، ويُفضّل من داخل التطبيق."),
+ ("هل السحب من الصراف مجاني؟", "في هولندا ودول EEA مجاني عادةً، إلا مع باقة OranjePakket met Korting (0.80 يورو لكل سحب)، وحساب الطالب بعد 12 سحباً مجانياً في السنة (0.80 يورو). خارج أوروبا تدفع دائماً."),
+ ("ليس في هاتفي NFC، هل أستطيع تفعيل التطبيق بالهوية؟", "نعم. إن لم يعمل مسح الوثيقة، صوّرها من داخل التطبيق. واستعمل اسم المستخدم وكلمة المرور الخاصين بك أنت، لا بشخص آخر، وإلا فشل التفعيل."),
+ ("وجدت بطاقة بنكية لشخص آخر، ماذا أفعل؟", "بحسب ING: اقطعها، بما في ذلك الشريحة، وارمها."),
+ ("أخذ الصراف المبلغ من حسابي ولم يعطني المال، ماذا أفعل؟", "إن كان صراف Geldmaat في هولندا، قدّم طلب خدمة عبر نموذج ING؛ يُعالَج عادةً خلال 5 أيام عمل. إن كان في الخارج أو صرافاً آخر، استعمل خدمة GeldTerugService للبطاقات."),
+]
+_i = [x[0] for x in NL["sections"]].index("checklist")
+NL["sections"][_i:_i] = [
+ ("numbers", "De bedragen zoals ING ze nu noemt", "<p>Deze bedragen komen van de ING-pagina’s op 14 december 2026. De bank kan ze wijzigen; controleer je actuele limiet in de app voordat je een groot bedrag betaalt.</p><div class=\"table-scroll\"><table><thead><tr><th>Onderdeel</th><th>Regel</th></tr></thead><tbody>"
+  "<tr><td>Betalen met je Betaalpas</td><td>Standaard € 1.500 per dag; tijdelijk te verhogen tot € 50.000</td></tr>"
+  "<tr><td>Contactloos betalen</td><td>Boven € 50 altijd pincode, en ook als opeenvolgende contactloze betalingen samen € 100 of meer zijn</td></tr>"
+  "<tr><td>Geld opnemen (Geldmaat)</td><td>€ 500 per dag voor fysieke en digitale pas samen; te verhogen tot € 5.000, boven € 1.000 maximaal 3 dagen</td></tr>"
+  "<tr><td>Digitaal betalen en overschrijven</td><td>Standaard € 2.000 per dag (minderjarigen € 250). Verlagen gaat direct, <strong>verhogen duurt 4 uur</strong>; kies altijd een einddatum</td></tr>"
+  "<tr><td>Vervangende Betaalpas</td><td>€ 4,50, binnen 5 werkdagen per post</td></tr>"
+  "<tr><td>Alarmlijn</td><td><strong>+31 (0)20 22 888 00</strong>, 24/7</td></tr></tbody></table></div>"
+  "<ul><li><strong>Geld opnemen in Nederland en de EER</strong> is meestal gratis, met twee uitzonderingen: met een OranjePakket met Korting betaal je € 0,80 per opname, met een Studentenrekening 12 keer per kalenderjaar gratis en daarna € 0,80. Buiten Europa betaal je altijd kosten.</li>"
+  "<li><strong>De meeste Geldmaat-automaten</strong> zijn dagelijks open van 7.00 tot 22.00 uur. Bij sommige winkels (zoals Primera, Bruna en The Readshop) helpt een medewerker je: let op de sticker «Geldmaat Plus Assistentie».</li>"
+  "<li><strong>Geldig ID om de app te activeren:</strong> Nederlands rijbewijs, paspoort, ID-kaart uit de EU, Nederlandse verblijfsvergunning of vreemdelingen identiteitsbewijs. Geen NFC op je toestel? Maak dan in de app een foto van je ID.</li></ul>"),
+ ("examples", "Voorbeelden", "<p><strong>Illustratief, geen echte personen.</strong> Bedragen volgens de ING-pagina’s op 14 december 2026.</p><ul>"
+  "<li><strong>€ 8.000 overmaken voor een tweedehands auto:</strong> de standaard digitale daglimiet is € 2.000. Verhoog hem op tijd in de app, want verhogen duurt 4 uur, en kies een korte einddatum zodat de limiet vanzelf terugzakt.</li>"
+  "<li><strong>€ 1.500 contant nodig voor een borg:</strong> de standaard opnamelimiet is € 500. Verhoog naar € 1.500; omdat dat boven € 1.000 is, kan het maximaal 3 dagen. Verlaag daarna weer.</li>"
+  "<li><strong>Pas kwijt in Nederland:</strong> blokkeer direct in de app. Bij verlies hoef je geen aangifte te doen, bij diefstal wel. Vraag een vervangende pas aan (€ 4,50, binnen 5 werkdagen). Tot die er is, betaal je met je telefoon of neem je geld op met een cashcode bij Geldmaat.</li>"
+  "<li><strong>3 keer een verkeerde pincode bij de kassa van de supermarkt:</strong> ga naar een geldautomaat, toets de juiste pincode en doe een saldocheck of neem geld op; dan is je pas weer gedeblokkeerd. Bij 3 keer fout bij een geldautomaat of contactloos wordt je pas na 24 uur vanzelf gedeblokkeerd.</li>"
+  "<li><strong>Student die dit jaar voor de 13e keer geld opneemt:</strong> de eerste 12 opnames zijn gratis, deze kost € 0,80.</li>"
+  "<li><strong>Pas gestolen in het buitenland:</strong> blokkeer de pas en bel de Alarmlijn voor Emergency Cash: tot € 2.000 per noodgeval als je saldo toereikend is, gratis met een ING Betaalrekening. Niet in alle landen mogelijk.</li>"
+  "<li><strong>Nieuwe telefoon met dual SIM:</strong> bij overzetten met een QR-code controleert de app je telefoonnummer. Zorg dat de simkaart van dat nummer erin zit en geselecteerd is voor het mobiele netwerk; anders mislukt de check en vraagt de app om je ID.</li></ul>"),
+]
+NL["faq"] += [
+ ("Hoeveel contant geld kan ik per dag opnemen?", "Standaard € 500, voor fysieke en digitale pas samen. Je kunt dit in de app verhogen tot € 5.000 per dag; boven € 1.000 maximaal 3 dagen."),
+ ("Waarom gaat het verhogen van mijn overboekingslimiet niet direct?", "Volgens ING duurt het verhogen van je digitale daglimiet 4 uur; verlagen gaat direct. Regel een groot bedrag dus op tijd en kies een einddatum."),
+ ("Moet ik aangifte doen als mijn pas kwijt is?", "Bij verlies niet, bij diefstal wel. Blokkeer je pas in beide gevallen direct in de app of Mijn ING."),
+ ("Wat kost een vervangende pas en wanneer komt hij?", "€ 4,50; je ontvangt hem binnen 5 werkdagen op je correspondentieadres. Contactloos betalen werkt pas na één transactie met pincode."),
+ ("Ik heb 3 keer een verkeerde pincode ingetoetst. Hoe deblokkeer ik mijn pas?", "Bij een geldautomaat of contactloos: na 24 uur vanzelf. Bij een betaalautomaat in een winkel: toets bij een geldautomaat de juiste pincode en doe een saldocheck of neem geld op."),
+ ("Welk nummer bel ik bij een onbekende betaling?", "De Alarmlijn: +31 (0)20 22 888 00, 24/7. Is je pas preventief door ING geblokkeerd, bel dan 020 22 888 88, het liefst vanuit de app."),
+ ("Is geld opnemen gratis?", "In Nederland en de EER meestal wel, behalve met een OranjePakket met Korting (€ 0,80 per opname) en met een Studentenrekening na 12 gratis opnames per jaar (€ 0,80). Buiten Europa betaal je altijd."),
+ ("Mijn telefoon heeft geen NFC. Kan ik toch activeren met mijn ID?", "Ja. Lukt scannen niet, maak dan in de app een foto van je ID. Gebruik wel je eigen inloggegevens, niet die van iemand anders, anders mislukt het activeren."),
+ ("Ik heb de pas van iemand anders gevonden. Wat doe ik?", "Volgens ING: knip de pas door (ook de chip) en gooi hem weg."),
+ ("De automaat schreef geld af maar gaf niets. Wat nu?", "Bij een Geldmaat-automaat in Nederland dien je via het ING-formulier een serviceverzoek in; meestal binnen 5 werkdagen behandeld. In het buitenland of bij een andere automaat gebruik je de GeldTerugService voor betaalpassen."),
+]

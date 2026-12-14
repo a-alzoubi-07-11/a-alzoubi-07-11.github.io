@@ -1,9 +1,9 @@
 {
  "v": 1,
- "checked": "2026-12-11",
+ "checked": "2026-12-14",
  "tax_basis": "Tarieven inclusief energiebelasting 2026 en 21% btw, zonder vaste leveringskosten, netbeheerkosten en vermindering energiebelasting.",
  "source": [
-  "Energievergelijk.nl · Prijzen per leverancier (laatst bijgewerkt 11-12-2026)",
+  "Energievergelijk.nl · Prijzen per leverancier (laatst bijgewerkt 14-12-2026)",
   "https://www.energievergelijk.nl/energieprijzen"
  ],
  "vast_lev_range": [
@@ -84,14 +84,14 @@
   {
    "s": "Eneco",
    "t": "var",
-   "gas": 1.955,
-   "kwh": 0.401
+   "gas": 1.86,
+   "kwh": 0.377
   },
   {
    "s": "Eneco",
    "t": "vast1",
-   "gas": 1.765,
-   "kwh": 0.33,
+   "gas": 1.704,
+   "kwh": 0.32,
    "k": 475
   },
   {
@@ -169,8 +169,8 @@
   {
    "s": "Engie",
    "t": "vast1",
-   "gas": 1.725,
-   "kwh": 0.306,
+   "gas": 1.73,
+   "kwh": 0.304,
    "k": 250
   },
   {
@@ -183,8 +183,8 @@
   {
    "s": "Engie",
    "t": "vast3",
-   "gas": 1.609,
-   "kwh": 0.264,
+   "gas": 1.629,
+   "kwh": 0.266,
    "k": 500
   },
   {
@@ -234,8 +234,8 @@
   {
    "s": "Greenchoice",
    "t": "vast1",
-   "gas": 1.71,
-   "kwh": 0.304,
+   "gas": 1.701,
+   "kwh": 0.305,
    "k": 300
   },
   {
@@ -318,8 +318,8 @@
   {
    "s": "Oxxio",
    "t": "vast1",
-   "gas": 1.731,
-   "kwh": 0.317,
+   "gas": 1.669,
+   "kwh": 0.306,
    "k": 350
   },
   {
@@ -370,22 +370,22 @@
   {
    "s": "Vandebron",
    "t": "vast1",
-   "gas": 1.7,
-   "kwh": 0.303,
+   "gas": 1.687,
+   "kwh": 0.301,
    "k": 290
   },
   {
    "s": "Vandebron",
    "t": "vast2",
-   "gas": 1.64,
-   "kwh": 0.279,
+   "gas": 1.674,
+   "kwh": 0.29,
    "k": 460
   },
   {
    "s": "Vandebron",
    "t": "vast3",
-   "gas": 1.603,
-   "kwh": 0.271,
+   "gas": 1.65,
+   "kwh": 0.287,
    "k": 390
   },
   {

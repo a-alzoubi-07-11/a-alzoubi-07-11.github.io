@@ -21,8 +21,8 @@
 - [x] essential-apps-netherlands (2026-12-13)
 - [x] family-reunification-mvv-ind (2026-12-13)
 - [x] health-insurance-newcomers (2026-12-02)
-- [ ] huisarts-registration | FAQ 5 | examples 0 | tools/articles/modules/a_huisarts.py
-- [ ] ing-bank-app-card-guide | FAQ 5 | examples 0 | .github/scripts/content_2026_11_ing.py
+- [x] huisarts-registration (2026-12-14)
+- [x] ing-bank-app-card-guide (2026-12-14)
 - [ ] internet-phone-contract-cancel | FAQ 5 | examples 0 | .github/scripts/content_2026_11_telecom.py
 - [ ] mbo-conditions | FAQ 5 | examples 0 | tools/articles/modules/a_mbo_conditions.py
 - [ ] mbo-dutch-language-options | FAQ 5 | examples 0 | tools/articles/modules/a_mbolang.py
