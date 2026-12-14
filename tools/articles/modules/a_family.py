@@ -1,7 +1,7 @@
 from a_student_finance import T
 SLUG='family-reunification-mvv-ind'
 SRC=[('IND · Civic Integration Exam Abroad (basisexamen inburgering buitenland)','https://ind.nl/en/civic-integration-exam-abroad'),
-('IND · Verblijfsvergunning voor partner aanvragen','https://ind.nl/nl/verblijfsvergunningen/familie-en-partner/verblijfsvergunning-voor-partner-aanvragen'),
+('IND · Verblijfsvergunning voor partner aanvragen','https://ind.nl/nl/verblijfsvergunningen/familie-en-partner/verblijfsvergunning-voor-partner'),
 ('IND · Inkomenseisen normbedragen (required amounts)','https://ind.nl/en/required-amounts-income-requirements'),
 ('IND · Leges: kosten van een aanvraag','https://ind.nl/nl/leges-kosten-van-een-aanvraag'),
 ('IND · Gezinshereniging asiel (voor nareis, niet voor dit reguliere pad)','https://ind.nl/nl/verblijfsvergunningen/asiel/gezinshereniging-asiel'),
