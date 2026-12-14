@@ -249,7 +249,7 @@
   function init() {
     var root = document.querySelector('#energiekeuze .zk-app');
     if (!root) return;
-    fetch('/assets/energie/tarieven.json?v=2').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
+    fetch('/assets/energie/tarieven.json?v=3').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
       .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
