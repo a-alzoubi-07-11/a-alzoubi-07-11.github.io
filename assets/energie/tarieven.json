@@ -47,13 +47,15 @@
    "s": "Budget Thuis",
    "t": "vast1",
    "gas": 1.679,
-   "kwh": 0.32
+   "kwh": 0.32,
+   "k": 400
   },
   {
    "s": "Budget Thuis",
    "t": "vast3",
    "gas": 1.562,
-   "kwh": 0.271
+   "kwh": 0.271,
+   "k": 525
   },
   {
    "s": "Coolblue",
@@ -89,13 +91,15 @@
    "s": "Eneco",
    "t": "vast1",
    "gas": 1.765,
-   "kwh": 0.33
+   "kwh": 0.33,
+   "k": 475
   },
   {
    "s": "Eneco",
    "t": "vast3",
    "gas": 1.612,
-   "kwh": 0.283
+   "kwh": 0.283,
+   "k": 475
   },
   {
    "s": "Energie VanOns",
@@ -125,19 +129,22 @@
    "s": "Energiedirect",
    "t": "vast1",
    "gas": 1.72,
-   "kwh": 0.305
+   "kwh": 0.305,
+   "k": 360
   },
   {
    "s": "Energiedirect",
    "t": "vast2",
    "gas": 1.661,
-   "kwh": 0.284
+   "kwh": 0.284,
+   "k": 300
   },
   {
    "s": "Energiedirect",
    "t": "vast3",
    "gas": 1.587,
-   "kwh": 0.268
+   "kwh": 0.268,
+   "k": 450
   },
   {
    "s": "Energiek",
@@ -149,31 +156,36 @@
    "s": "Energiek",
    "t": "vast1",
    "gas": 1.634,
-   "kwh": 0.347
+   "kwh": 0.347,
+   "k": 0
   },
   {
    "s": "Energiek",
    "t": "vast3",
    "gas": 1.55,
-   "kwh": 0.286
+   "kwh": 0.286,
+   "k": 0
   },
   {
    "s": "Engie",
    "t": "vast1",
    "gas": 1.725,
-   "kwh": 0.306
+   "kwh": 0.306,
+   "k": 250
   },
   {
    "s": "Engie",
    "t": "vast2",
    "gas": 1.803,
-   "kwh": 0.292
+   "kwh": 0.292,
+   "k": 300
   },
   {
    "s": "Engie",
    "t": "vast3",
    "gas": 1.609,
-   "kwh": 0.264
+   "kwh": 0.264,
+   "k": 500
   },
   {
    "s": "Essent",
@@ -185,13 +197,15 @@
    "s": "Essent",
    "t": "vast1",
    "gas": 1.741,
-   "kwh": 0.313
+   "kwh": 0.313,
+   "k": 390
   },
   {
    "s": "Essent",
    "t": "vast3",
    "gas": 1.606,
-   "kwh": 0.273
+   "kwh": 0.273,
+   "k": 200
   },
   {
    "s": "Gewoon Energie",
@@ -221,13 +235,15 @@
    "s": "Greenchoice",
    "t": "vast1",
    "gas": 1.71,
-   "kwh": 0.304
+   "kwh": 0.304,
+   "k": 300
   },
   {
    "s": "Greenchoice",
    "t": "vast2",
    "gas": 1.612,
-   "kwh": 0.277
+   "kwh": 0.277,
+   "k": 300
   },
   {
    "s": "Greenchoice",
@@ -239,19 +255,22 @@
    "s": "Innova Energie",
    "t": "vast1",
    "gas": 1.632,
-   "kwh": 0.322
+   "kwh": 0.322,
+   "k": 15
   },
   {
    "s": "Innova Energie",
    "t": "vast2",
    "gas": 1.548,
-   "kwh": 0.294
+   "kwh": 0.294,
+   "k": 95
   },
   {
    "s": "Innova Energie",
    "t": "vast3",
    "gas": 1.489,
-   "kwh": 0.279
+   "kwh": 0.279,
+   "k": 285
   },
   {
    "s": "Mega",
@@ -269,7 +288,8 @@
    "s": "Mega",
    "t": "vast2",
    "gas": 1.775,
-   "kwh": 0.332
+   "kwh": 0.332,
+   "k": 211
   },
   {
    "s": "Mega",
@@ -299,13 +319,15 @@
    "s": "Oxxio",
    "t": "vast1",
    "gas": 1.731,
-   "kwh": 0.317
+   "kwh": 0.317,
+   "k": 350
   },
   {
    "s": "Oxxio",
    "t": "vast3",
    "gas": 1.61,
-   "kwh": 0.272
+   "kwh": 0.272,
+   "k": 280
   },
   {
    "s": "Powerpeers",
@@ -329,13 +351,15 @@
    "s": "UnitedConsumers",
    "t": "vast1",
    "gas": 1.757,
-   "kwh": 0.323
+   "kwh": 0.323,
+   "k": 475
   },
   {
    "s": "UnitedConsumers",
    "t": "vast3",
    "gas": 1.639,
-   "kwh": 0.282
+   "kwh": 0.282,
+   "k": 600
   },
   {
    "s": "Vandebron",
@@ -347,19 +371,22 @@
    "s": "Vandebron",
    "t": "vast1",
    "gas": 1.7,
-   "kwh": 0.303
+   "kwh": 0.303,
+   "k": 290
   },
   {
    "s": "Vandebron",
    "t": "vast2",
    "gas": 1.64,
-   "kwh": 0.279
+   "kwh": 0.279,
+   "k": 460
   },
   {
    "s": "Vandebron",
    "t": "vast3",
    "gas": 1.603,
-   "kwh": 0.271
+   "kwh": 0.271,
+   "k": 390
   },
   {
    "s": "Vattenfall",
@@ -371,13 +398,15 @@
    "s": "Vattenfall",
    "t": "vast1",
    "gas": 1.731,
-   "kwh": 0.314
+   "kwh": 0.314,
+   "k": 250
   },
   {
    "s": "Vattenfall",
    "t": "vast2",
    "gas": 1.695,
-   "kwh": 0.296
+   "kwh": 0.296,
+   "k": 500
   },
   {
    "s": "Vattenfall",
@@ -385,5 +414,19 @@
    "gas": 1.662,
    "kwh": 0.302
   }
- ]
+ ],
+ "korting": {
+  "checked": "2026-12-13",
+  "basis": "Welkomstkorting (overstapkorting) bij 2.300 kWh en 900 m³, totaal over de hele looptijd; ontbreekt k, dan is de korting niet bekend.",
+  "source": [
+   [
+    "Energievergelijk.nl · De 10 goedkoopste energiecontracten als je de welkomstkorting niet meetelt (stand 11-12-2026)",
+    "https://www.energievergelijk.nl/nieuws/de-10-goedkoopste-energiecontracten-als-je-de-welkomstkorting-niet-meetelt"
+   ],
+   [
+    "Energievergelijk.nl · Top 5 goedkoopste (bijgewerkt 13-12-2026)",
+    "https://www.energievergelijk.nl/#top5"
+   ]
+  ]
+ }
 }

@@ -43,22 +43,25 @@
       pref: [['cheap', 'الأرخص هلق', 'أي نوع عقد'], ['fixed1', 'ثابت سنة واحدة', 'السعر ثابت 12 شهر، وبعدها بتقارن من جديد'], ['fixedlong', 'ثابت سنتين أو 3 سنين', 'سعر ثابت لمدة أطول وراحة بال'], ['flex', 'حرية الإلغاء', 'عقد متغيّر']],
       income: [['low', 'دخل محدود أو مساعدة (bijstand، uitkering)'], ['mid', 'دخل متوسط'], ['ok', 'دخلي منيح']]
     },
-    best: 'أنسب عقد إلك هلق', perLen: 'أرخص عقد لكل مدة', allT: 'الكل', alt: 'بدائل قريبة', top: function (n) { return 'ترتيب أرخص ' + n + ' شركات لاستهلاكك'; }, topSub: 'مرتّبة حسب التكلفة بالسنة، ومن كل شركة أرخص عقد إلها حسب اختيارك. الترتيب ما بيتغيّر بسبب أي عمولة.', more: 'أغلى بـ', yr: 'بالسنة', same: 'نفس السعر', perYear: 'بالسنة تقريباً (كهربا وغاز حسب استهلاكك)',
-    rates: function (k, g) { return 'كهربا ' + k + ' للـ kWh' + (g ? ' · غاز ' + g + ' للـ m³' : ''); },
+    best: 'أرخص العقود لاستهلاكك، حسب مدة العقد', allT: 'الكل',
+    useLine: function (u) { return 'حسبنا على ' + u.kwh.toLocaleString('en') + ' kWh كهربا' + (u.m3 ? ' و' + u.m3.toLocaleString('en') + ' m³ غاز' : '') + ' بالسنة. السعر هو اللي بتدفعه فعلياً بالسنة بعد ما نطرح الكاش باك.'; },
+    durH: function (t, n) { return { var: 'عقود متغيّرة (بتلغيها بأي وقت)', vast1: 'عقود ثابتة سنة', vast2: 'عقود ثابتة سنتين', vast3: 'عقود ثابتة 3 سنين' }[t] + ' · أرخص ' + Math.min(6, n) + ' من ' + n; },
+    tier: { g: 'خيار ممتاز', o: 'خيار متوسط', r: 'أغلى' },
+    cb: function (x, y) { return 'كاش باك ' + x + (y > 1 ? ' على ' + (y === 2 ? 'سنتين' : '3 سنين') : ''); },
+    noCb: 'بلا كاش باك', askCb: 'اسأل عن العرض',
+    pm: function (x) { return 'يعني ' + x + ' بالشهر'; }, without: function (x) { return 'بدون الكاش باك ' + x; },
+    cbH: 'انتبه للكاش باك قبل ما توقّع',
+    cbNote: ['الكاش باك (welkomstkorting) عادةً للزبون الجديد اللي بينقل للشركة، ومش للي هو زبون عندهم أصلاً.',
+      'غالباً بينحسب بآخر العقد أو بالفاتورة السنوية. إذا لغيت العقد قبل وقته ممكن تخسره وتدفع غرامة إلغاء.',
+      'المبلغ بيتغيّر حسب استهلاكك وبيتغيّر من يوم ليوم. قبل ما توقّع، افتح العرض على موقع الشركة وتأكد من المبلغ والشروط.',
+      '«اسأل عن العرض» يعني ما لقينا مبلغ مؤكد من المصدر، فما حسبناه.'],
+    cbSrc: function (a, d) { return 'مصدر الكاش باك: ' + a + ' عند استهلاك 2,300 kWh و900 m³، آخر فحص ' + d + '. الترتيب ما بيتغيّر بسبب أي عمولة.'; },
     save: function (x) { return '💰 بتوفّر تقريباً ' + x + ' بالسنة مقارنة بعقدك الحالي بنفس الشركة.'; },
     noSave: 'عقدك الحالي قريب من الأرخص المناسب. التغيير ما بيوفّر كتير هلق.',
     payCmp: function (now, est) { return 'إنت بتدفع ' + now + ' بالشهر. حسب هالعقد، تكلفة الاستهلاك تقريباً ' + est + ' بالشهر، وفوقها رسوم الشبكة والرسوم الثابتة ناقص خصم الضريبة (نفسها عند كل الشركات).'; },
-    why: 'ليش هاد العقد؟', cta: 'شوف العرض على موقع الشركة ←', noUrl: 'ابحث عن اسم الشركة واطلب العرض من موقعها.',
-    adviceH: 'نصايح على قد حالتك', allH: 'شوف كل العقود (مرتبة حسب تكلفتك بالسنة)', th: ['الشركة', 'العقد', 'كهربا/kWh', 'غاز/m³', 'بالسنة'],
+    adviceH: 'نصايح على قد حالتك', allH: 'شوف كل العقود (مرتبة حسب تكلفتك بالسنة)', th: ['الشركة', 'العقد', 'كهربا/kWh', 'غاز/m³', 'كاش باك', 'بالسنة'],
     fresh: function (d) { return '✅ أسعار الشركات · آخر تحديث ' + d; },
     est: 'قدّرنا الاستهلاك تقريبياً. للنتيجة الأدق، شوف الأرقام على فاتورتك السنوية.',
-    reasons: {
-      cheapest: function (n) { return 'الأرخص بين ' + n + ' عقد بنفس النوع لاستهلاكك.'; },
-      fixed: 'السعر ثابت طول مدة العقد، فما بتتفاجأ بالشتا.',
-      one: 'عقد سنة: ما بتنربط طويل، وبعد 12 شهر بتقارن من جديد وبتاخد أحسن سعر وقتها.',
-      flex: 'عقد متغيّر: بتقدر تلغيه بأي وقت بدون غرامة.',
-      cheapNow: 'أرخص تكلفة بالسنة حسب استهلاكك من بين كل العقود.'
-    },
     adv: {
       vastLater: 'عقدك الثابت لسا مطوّل: إذا لغيته هلق ممكن تدفع <b>غرامة إلغاء (opzegvergoeding)</b>. اطلب من شركتك قديش رح تكون الغرامة، وقارنها بالتوفير. أو استنى لقبل نهاية العقد بشهر لـ 3 أشهر وقارن وقتها.',
       varNow: 'عقدك متغيّر، يعني بتقدر <b>تبدّل هلق بدون غرامة</b>. والشركات المتغيّرة بتغيّر أسعارها عادةً بـ 1 يناير و1 يوليو.',
@@ -101,22 +104,25 @@
       pref: [['cheap', 'Nu het goedkoopst', 'elk type contract'], ['fixed1', '1 jaar vast', 'prijs 12 maanden vast, daarna opnieuw vergelijken'], ['fixedlong', '2 of 3 jaar vast', 'langer zekerheid over je prijs'], ['flex', 'Vrij opzeggen', 'variabel contract']],
       income: [['low', 'Laag inkomen of uitkering (bijstand, WW…)'], ['mid', 'Middeninkomen'], ['ok', 'Goed inkomen']]
     },
-    best: 'Beste contract voor jou nu', perLen: 'Goedkoopste per looptijd', allT: 'Alle', alt: 'Goede alternatieven', top: function (n) { return 'Top ' + n + ' goedkoopste leveranciers voor jouw verbruik'; }, topSub: 'Op jaarkosten, per leverancier het goedkoopste contract dat bij je keuze past. Commissie verandert de volgorde nooit.', more: 'duurder:', yr: 'per jaar', same: 'zelfde prijs', perYear: 'per jaar, ongeveer (stroom en gas voor jouw verbruik)',
-    rates: function (k, g) { return 'stroom ' + k + ' per kWh' + (g ? ' · gas ' + g + ' per m³' : ''); },
+    best: 'Goedkoopste contracten voor jouw verbruik, per looptijd', allT: 'Alle',
+    useLine: function (u) { return 'Berekend voor ' + u.kwh.toLocaleString('nl') + ' kWh stroom' + (u.m3 ? ' en ' + u.m3.toLocaleString('nl') + ' m³ gas' : '') + ' per jaar. De prijs is wat je echt per jaar betaalt, na aftrek van de cashback.'; },
+    durH: function (t, n) { return { var: 'Variabele contracten (altijd opzegbaar)', vast1: '1 jaar vast', vast2: '2 jaar vast', vast3: '3 jaar vast' }[t] + ' · goedkoopste ' + Math.min(6, n) + ' van ' + n; },
+    tier: { g: 'Uitstekende keuze', o: 'Gemiddelde keuze', r: 'Duurder' },
+    cb: function (x, y) { return 'cashback ' + x + (y > 1 ? ' over ' + y + ' jaar' : ''); },
+    noCb: 'geen cashback', askCb: 'vraag naar de actie',
+    pm: function (x) { return 'dus ' + x + ' per maand'; }, without: function (x) { return 'zonder cashback ' + x; },
+    cbH: 'Let op de cashback voordat je tekent',
+    cbNote: ['De cashback (welkomstkorting) is meestal alleen voor nieuwe klanten die overstappen, niet voor wie al klant is.',
+      'Je krijgt hem vaak pas aan het einde van het contract of bij de jaarafrekening. Zeg je eerder op, dan vervalt hij vaak en betaal je mogelijk een opzegvergoeding.',
+      'Het bedrag hangt af van je verbruik en verandert bijna dagelijks. Open het aanbod bij de leverancier en controleer bedrag en voorwaarden voordat je tekent.',
+      '«Vraag naar de actie» betekent dat we geen bevestigd bedrag vonden; we rekenen het dan niet mee.'],
+    cbSrc: function (a, d) { return 'Bron cashback: ' + a + ' bij 2.300 kWh en 900 m³, laatst gecontroleerd ' + d + '. Commissie verandert de volgorde nooit.'; },
     save: function (x) { return '💰 Je bespaart ongeveer ' + x + ' per jaar ten opzichte van je huidige contract bij dezelfde leverancier.'; },
     noSave: 'Je huidige contract ligt dicht bij het goedkoopste passende contract. Overstappen levert nu weinig op.',
     payCmp: function (now, est) { return 'Je betaalt nu ' + now + ' per maand. Met dit contract kost je verbruik ongeveer ' + est + ' per maand, plus netbeheer- en vaste kosten min de belastingvermindering (bij elke leverancier gelijk).'; },
-    why: 'Waarom dit contract?', cta: 'Bekijk het aanbod bij de leverancier →', noUrl: 'Zoek de leverancier op en vraag het aanbod aan op hun site.',
-    adviceH: 'Tips voor jouw situatie', allH: 'Alle contracten (op jouw jaarkosten)', th: ['Leverancier', 'Contract', 'Stroom/kWh', 'Gas/m³', 'Per jaar'],
+    adviceH: 'Tips voor jouw situatie', allH: 'Alle contracten (op jouw jaarkosten)', th: ['Leverancier', 'Contract', 'Stroom/kWh', 'Gas/m³', 'Cashback', 'Per jaar'],
     fresh: function (d) { return '✅ Tarieven leveranciers · bijgewerkt ' + d; },
     est: 'We schatten je verbruik. Voor een preciezere uitkomst: kijk op je jaarafrekening.',
-    reasons: {
-      cheapest: function (n) { return 'Goedkoopste van ' + n + ' contracten van dit type voor jouw verbruik.'; },
-      fixed: 'De prijs staat vast voor de hele looptijd: geen verrassingen in de winter.',
-      one: '1 jaar vast: je zit niet lang vast en vergelijkt na 12 maanden opnieuw.',
-      flex: 'Variabel: altijd opzegbaar zonder opzegvergoeding.',
-      cheapNow: 'Laagste jaarkosten voor jouw verbruik van alle contracten.'
-    },
     adv: {
       vastLater: 'Je vaste contract loopt nog: eerder opzeggen kan een <b>opzegvergoeding</b> kosten. Vraag je leverancier hoe hoog die is en vergelijk met de besparing, of vergelijk 1 tot 3 maanden voor het einde.',
       varNow: 'Je hebt een variabel contract: je kunt <b>nu overstappen zonder opzegvergoeding</b>. Variabele tarieven wijzigen vaak op 1 januari en 1 juli.',
@@ -173,43 +179,33 @@
     return { kwh: k || 2300, m3: g };
   }
   function cost(c, u) { return c.kwh * u.kwh + c.gas * u.m3; }
-  function card(c, u, best, n) {
-    var url = D.url[c.s];
-    return '<div class="zk-card' + (best ? ' best' : '') + '"><p class="zk-name"><span dir="ltr">' + esc(c.s) + '</span> <small>' + T.type[c.t] + '</small></p>'
-      + '<p class="zk-price">' + eur(cost(c, u)) + ' <small>' + T.perYear + '</small></p>'
-      + '<p class="zk-small">' + T.rates(eur(c.kwh, 3), u.m3 ? eur(c.gas, 3) : '') + '</p>'
-      + (url ? '<a class="tool-button zk-cta" href="' + esc(url) + '" target="_blank" rel="noopener">' + T.cta + '</a>' : '<p class="zk-small">' + T.noUrl + '</p>') + '</div>';
-  }
+  function yrs(t) { return t === 'vast2' ? 2 : t === 'vast3' ? 3 : 1; }
+  // what you really pay per year: tariffs minus the cashback spread over the contract years
+  function net(c, u) { return cost(c, u) - (c.k || 0) / yrs(c.t); }
   function result(root) {
     var u = use(), pref = A.pref;
-    var pool = D.c.filter(function (c) {
-      return pref === 'fixed1' ? c.t === 'vast1' : pref === 'fixedlong' ? (c.t === 'vast2' || c.t === 'vast3') : pref === 'fixed' ? c.t !== 'var' : pref === 'flex' ? c.t === 'var' : true;
-    });
-    pool = pool.slice().sort(function (a, b) { return cost(a, u) - cost(b, u); });
-    var best = pool[0], reasons = [];
-    reasons.push(pref === 'cheap' ? T.reasons.cheapNow : T.reasons.cheapest(pool.length));
-    reasons.push(best.t === 'var' ? T.reasons.flex : T.reasons.fixed);
-    if (best.t === 'vast1') reasons.push(T.reasons.one);
-    var seen = {}, top = pool.filter(function (c) { if (seen[c.s]) return false; seen[c.s] = 1; return true; }).slice(0, 6), c0 = cost(top[0], u);
-    var rank = '<h4>' + T.top(top.length) + '</h4><p class="zk-small">' + T.topSub + '</p><ol class="zk-rank">' + top.map(function (c, i) {
-      var url = D.url[c.s], d = cost(c, u) - c0;
-      var inner = '<span class="zk-rank-n">' + (i + 1) + '</span><span class="zk-rank-m"><b dir="ltr">' + esc(c.s) + '</b><small>' + T.type[c.t] + '</small></span>'
-        + '<span class="zk-rank-p">' + eur(cost(c, u)) + '<small>' + (!i ? T.yr : d < 1 ? T.same : T.more + ' ' + eur(d)) + '</small></span>';
-      return '<li' + (i ? '' : ' class="first"') + '>' + (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div>' + inner + '</div>') + '</li>';
-    }).join('') + '</ol>';
-    var h = '<div class="zk-res"><h3>' + T.best + '</h3><p class="zk-fresh">' + T.fresh(D.checked) + '</p>' + card(best, u, true) + rank
-      + '<div class="zk-why"><b>' + T.why + '</b><ul>' + reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul></div>';
-    // cheapest contract per length, so every length (1 year included) is one glance away
-    h += '<h4>' + T.perLen + '</h4><div class="zk-len">' + ['var', 'vast1', 'vast2', 'vast3'].map(function (t) {
-      var l = D.c.filter(function (c) { return c.t === t; }).sort(function (a, b) { return cost(a, u) - cost(b, u); })[0];
-      if (!l) return '';
-      var url = D.url[l.s], inner = '<span class="zk-len-t">' + T.type[t] + '</span><b dir="ltr">' + esc(l.s) + '</b><span>' + eur(cost(l, u)) + '</span>';
-      return url ? '<a class="zk-len-i' + (l === best ? ' on' : '') + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div class="zk-len-i' + (l === best ? ' on' : '') + '">' + inner + '</div>';
-    }).join('') + '</div>';
+    var order = pref === 'flex' ? ['var', 'vast1', 'vast2', 'vast3'] : pref === 'fixedlong' ? ['vast2', 'vast3', 'vast1'] : ['vast1', 'vast2', 'vast3'];
+    var blocks = order.map(function (t) {
+      return { t: t, l: D.c.filter(function (c) { return c.t === t; }).sort(function (a, b) { return net(a, u) - net(b, u); }) };
+    }).filter(function (b) { return b.l.length; });
+    var best = blocks[0].l[0];
+    var h = '<div class="zk-res"><h3>' + T.best + '</h3><p class="zk-fresh">' + T.fresh(D.checked) + '</p><p class="zk-small">' + T.useLine(u) + '</p>'
+      + '<p class="zk-legend"><span class="g">' + T.tier.g + '</span><span class="o">' + T.tier.o + '</span><span class="r">' + T.tier.r + '</span></p>';
+    h += blocks.map(function (b) {
+      var n0 = net(b.l[0], u);
+      return '<section class="zk-dur"><h4>' + T.durH(b.t, b.l.length) + '</h4><ol class="zk-rank">' + b.l.slice(0, 6).map(function (c, i) {
+        var url = D.url[c.s], v = net(c, u), d = v - n0, tr = d <= 30 ? 'g' : d <= 100 ? 'o' : 'r';
+        var cb = c.k > 0 ? '<span class="zk-cb">' + T.cb(eur(c.k), yrs(c.t)) + '</span>' : c.k === 0 ? '<span class="zk-cb no">' + T.noCb + '</span>' : '<span class="zk-cb ask">' + T.askCb + '</span>';
+        var inner = '<span class="zk-rank-n">' + (i + 1) + '</span><span class="zk-rank-m"><b dir="ltr">' + esc(c.s) + '</b>' + cb + '</span>'
+          + '<span class="zk-rank-p">' + eur(v) + '<small>' + T.pm(eur(v / 12)) + '</small><small>' + (c.k > 0 ? T.without(eur(cost(c, u))) : '') + '</small><em>' + T.tier[tr] + (i && d >= 1 ? ' · +' + eur(d) : '') + '</em></span>';
+        return '<li class="zk-t' + tr + '">' + (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div>' + inner + '</div>') + '</li>';
+      }).join('') + '</ol></section>';
+    }).join('');
+    h += '<div class="zk-why"><b>' + T.cbH + '</b><ul>' + T.cbNote.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul><p class="zk-small">' + T.cbSrc(D.korting.source.map(function (x) { return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">Energievergelijk.nl</a>'; }).slice(0, 1).join(''), D.korting.checked) + '</p></div>';
     // saving vs. current supplier's comparable contract
     var mine = D.c.filter(function (c) { return c.s === A.cur && (A.ctype === 'var' ? c.t === 'var' : A.ctype === 'vast' ? c.t !== 'var' : true); });
     if (mine.length) {
-      var curCost = Math.min.apply(null, mine.map(function (c) { return cost(c, u); })), s = curCost - cost(best, u);
+      var curCost = Math.min.apply(null, mine.map(function (c) { return cost(c, u); })), s = curCost - net(best, u);
       h += '<p class="zk-save">' + (s > 40 ? T.save(eur(s)) : T.noSave) + '</p>';
     }
     if (A.pay && A.pay !== 'x') h += '<p class="zk-small">' + T.payCmp(eur(+A.pay), eur(cost(best, u) / 12)) + '</p>';
@@ -227,8 +223,8 @@
     h += '<details class="zk-all"><summary>' + T.allH + '</summary><div class="zk-filt" role="group">' + ['all', 'var', 'vast1', 'vast2', 'vast3'].map(function (t) {
       return '<button type="button" data-t="' + t + '" aria-pressed="' + (t === 'all') + '">' + (t === 'all' ? T.allT : T.type[t]) + '</button>';
     }).join('') + '</div><div class="table-scroll"><table><thead><tr>' + T.th.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr></thead><tbody>'
-      + D.c.slice().sort(function (a, b) { return cost(a, u) - cost(b, u); }).map(function (c) {
-        return '<tr data-t="' + c.t + '"' + (c === best ? ' class="hl"' : '') + '><td dir="ltr">' + esc(c.s) + '</td><td>' + T.type[c.t] + '</td><td>' + eur(c.kwh, 3) + '</td><td>' + (u.m3 ? eur(c.gas, 3) : '—') + '</td><td><b>' + eur(cost(c, u)) + '</b></td></tr>';
+      + D.c.slice().sort(function (a, b) { return net(a, u) - net(b, u); }).map(function (c) {
+        return '<tr data-t="' + c.t + '"' + (c === best ? ' class="hl"' : '') + '><td dir="ltr">' + esc(c.s) + '</td><td>' + T.type[c.t] + '</td><td>' + eur(c.kwh, 3) + '</td><td>' + (u.m3 ? eur(c.gas, 3) : '—') + '</td><td>' + (c.k > 0 ? eur(c.k) : c.k === 0 ? '—' : '?') + '</td><td><b>' + eur(net(c, u)) + '</b></td></tr>';
       }).join('') + '</tbody></table></div><p class="zk-small">' + esc(D.tax_basis) + '</p></details>';
     h += '<p class="tool-actions"><button type="button" class="tool-button secondary zk-share">' + T.share + '</button> <button type="button" class="tool-button secondary zk-again">' + T.again + '</button></p></div>';
     root.innerHTML = h;
@@ -253,7 +249,7 @@
   function init() {
     var root = document.querySelector('#energiekeuze .zk-app');
     if (!root) return;
-    fetch('/assets/energie/tarieven.json?v=1').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
+    fetch('/assets/energie/tarieven.json?v=2').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
       .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
