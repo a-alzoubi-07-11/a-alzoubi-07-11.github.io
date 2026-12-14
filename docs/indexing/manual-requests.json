@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "property_url": "https://gidsnederland.nl/",
-  "updated_at": "2026-12-13T21:34:20.000Z",
+  "updated_at": "2026-12-14T23:00:47.000Z",
   "method": "Google Search Console UI: Request indexing",
   "note": "Accepted requests mean added to Google's priority crawl queue. They do not confirm indexing. The API inspection report remains authoritative for confirmed indexing counts.",
   "accepted_requests": [
@@ -176,6 +176,56 @@
       "url": "https://gidsnederland.nl/articles/dental-care-children-adults.html",
       "result": "Indexing requested — URL added to priority crawl queue",
       "requested_at": "2026-12-13T21:34:20.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/calculators/maandbudget.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/calculators/mijn-gemeente.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/beroep/",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/articles/birth-parental-leave.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/adult-learning-finance.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/traffic-fines-cjib.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-14T23:00:47.000Z"
     }
   ],
   "last_blocker": {
