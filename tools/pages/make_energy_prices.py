@@ -16,7 +16,7 @@ HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="styleshe
 
 SOURCES = [
     ('Energy-Charts (Fraunhofer ISE) · Day-ahead prijzen Nederland (CC BY 4.0, data Bundesnetzagentur | SMARD.de)', 'https://www.energy-charts.info/charts/price_spot_market/chart.htm?l=nl&c=NL'),
-    ('Rijksoverheid · Opbouw energierekening (energiebelasting en btw)', 'https://www.rijksoverheid.nl/vraag-en-antwoord/energie-thuis/opbouw-energierekening'),
+    ('Rijksoverheid · Opbouw energierekening (energiebelasting en btw)', 'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/opbouw-energierekening'),
     ('ACM ConsuWijzer · Tips bij het kiezen van een energieleverancier', 'https://consument.acm.nl/elektriciteit-en-gas/overstappen-vergelijken-en-verhuizen/tips-bij-het-kiezen-van-een-energieleverancier'),
 ]
 

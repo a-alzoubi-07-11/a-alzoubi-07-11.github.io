@@ -17,12 +17,12 @@ HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="styleshe
 SOURCES = [
     ('Consumentenbond · Zorgpremies 2027: totaal premieoverzicht', 'https://www.consumentenbond.nl/zorgverzekering/premieoverzicht-basisverzekering'),
     ('Radar (AVROTROS) · Overzicht van de zorgpremies in 2027', 'https://radar.avrotros.nl/artikel/zorgverzekering-wordt-duurder-een-overzicht-van-de-zorgpremies-in-2027-63184'),
-    ('Rijksoverheid · Zorgverzekering', 'https://www.rijksoverheid.nl/onderwerpen/zorgverzekering'),
+    ('Rijksoverheid · Zorgverzekering', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering'),
     ('Rijksoverheid · Premie zorgverzekering (gemiddeld 2027)', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/premie-zorgverzekering'),
     ('Rijksoverheid · Zorg op vakantie in het buitenland', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/hoe-ben-ik-voor-zorg-verzekerd-als-ik-op-vakantie-ben-in-het-buitenland'),
     ('Rijksoverheid · Fysiotherapie in het basispakket', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/is-fysiotherapie-opgenomen-in-het-basispakket'),
     ('Rijksoverheid · Tandartskosten vergoed?', 'https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/krijg-ik-tandartskosten-vergoed'),
-    ('Rijksoverheid · Eigen risico zorgverzekering', 'https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering'),
+    ('Rijksoverheid · Eigen risico zorgverzekering', 'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering'),
     ('Gids Nederland · Zorgverzekering 2027 (premies, data en zorgtoeslag)', 'https://gidsnederland.nl/articles/health-insurance-2027.html'),
 ]
 

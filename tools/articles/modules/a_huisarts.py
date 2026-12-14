@@ -5,7 +5,7 @@ SRC=[('Thuisarts.nl (NHG) · Inschrijven bij een huisarts','https://www.thuisart
 ('Rijksoverheid · Huisartskosten op de zorgnota','https://www.rijksoverheid.nl/onderwerpen/eerstelijnszorg/vraag-en-antwoord/huisartskosten-op-zorgnota'),
 ('Rijksoverheid · Huisartsenpost en spoedeisende hulp','https://www.rijksoverheid.nl/onderwerpen/eerstelijnszorg/vraag-en-antwoord/huisartsenpost-spoedeisende-hulp'),
 ('Rijksoverheid · Gezondheidszorg asielzoekers','https://rijksoverheid.nl/onderwerpen/asielbeleid/vraag-en-antwoord/gezondheidszorg-asielzoekers'),
-('Rijksoverheid · Eigen risico zorgverzekering','https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering')]
+('Rijksoverheid · Eigen risico zorgverzekering','https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering')]
 
 AR=dict(title='الطبيب العام (Huisarts) في هولندا 2026: كيف تسجّل، إن رفضك الطبيب، الطوارئ ومركز الأطباء الليلي، التكاليف، وكيف تستفيد من الموعد',
 seo_title='الطبيب العام huisarts: التسجيل والطوارئ',

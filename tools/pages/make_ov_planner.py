@@ -23,7 +23,7 @@ SOURCES = [
     ('U-OV · Tarieven 2026 (basistarief en kilometertarief)', 'https://www.u-ov.nl/tarieven'),
     ('HTM · Producten en tarieven 2026', 'https://www.htm.nl/reisproducten/producten-tarieven/'),
     ('allGo · Tarieven 2026 Almere', 'https://www.allgobus.nl/nieuws/tarieven-2026/'),
-    ('EBS · Nieuwe ov-tarieven vanaf 1 januari 2026', 'https://www.ebs-ov.nl/waterland/actueel/nieuws/artikel/tarieven2026/'),
+    ('EBS · Tarieven 2026 per concessie (basistarief, km-tarief Zaanstreek-Waterland)', 'https://www.ebs-ov.nl/contact/algemenevoorwaarden/resellovpay/'),
     ('NL Times · NS raises ticket prices 4.7% from January 2027', 'https://nltimes.nl/2026/10/20/dutch-rail-operator-ns-raise-ticket-prices-47-starting-january-2027'),
     ('OVpay · Betalen met bankpas of telefoon', 'https://www.ovpay.nl/'),
     ('DUO · Studentenreisproduct', 'https://duo.nl/particulier/studentenreisproduct/'),
