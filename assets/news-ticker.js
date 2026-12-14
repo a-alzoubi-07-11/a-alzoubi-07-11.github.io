@@ -40,6 +40,14 @@ function newsItems(data,l){
    +`<p class="us-foot">${src?`<span class="us-src">${esc(src)}</span>`:""}<a class="us-link" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${t.read}${ICON.ext}</a></p>`;
  });
 }
+// "checked today" line from updatedAt, so visitors see the list is current even on days without news
+function checked(data,l){
+ const d=new Date(data&&data.updatedAt||"");if(isNaN(d))return"";
+ const z={timeZone:"Europe/Amsterdam"},day=x=>x.toLocaleDateString("en-CA",z),now=new Date(),y=new Date(now-864e5);
+ const hm=d.toLocaleTimeString("nl-NL",{...z,hour:"2-digit",minute:"2-digit"});
+ const ar=l==="ar",w=day(d)===day(now)?(ar?"تم الفحص اليوم":"Vandaag gecontroleerd"):day(d)===day(y)?(ar?"آخر فحص: أمس":"Laatst gecontroleerd: gisteren"):(ar?"آخر فحص: ":"Laatst gecontroleerd: ")+new Intl.DateTimeFormat(ar?"ar-NL":"nl-NL",{...z,day:"numeric",month:"long"}).format(d);
+ return `<span class="us-chk">${w} · <bdi dir="ltr">${hm}</bdi></span>`;
+}
 function render(news){
  const root=document.getElementById("news-ticker");if(!root)return;clearInterval(timer);
  const l=lang(),t=T[l];
@@ -47,7 +55,7 @@ function render(news){
  if(!items.length){root.hidden=true;return}
  root.className="us";root.hidden=false;root.lang=l;root.dir=l==="ar"?"rtl":"ltr";root.setAttribute("aria-label",t.region);root.removeAttribute("aria-live");
  const multi=items.length>1;
- root.innerHTML=`<div class="us-wrap"><div class="us-card"><div class="us-top"><h2 class="us-h">${t.title}</h2>`
+ root.innerHTML=`<div class="us-wrap"><div class="us-card"><div class="us-top"><div class="us-hw"><h2 class="us-h">${t.title}</h2>${checked(news,l)}</div>`
   +(multi?`<div class="us-ctl"><span class="us-count" aria-live="polite"></span><button type="button" class="us-ic us-prev" aria-label="${t.prev}">${l==="ar"?ICON.next:ICON.prev}</button><button type="button" class="us-ic us-next" aria-label="${t.next}">${l==="ar"?ICON.prev:ICON.next}</button><button type="button" class="us-ic us-pause" aria-pressed="${paused}" aria-label="${paused?t.play:t.pause}">${paused?ICON.play:ICON.pause}</button></div>`:"")
   +`</div><ul class="us-list">${items.map(x=>`<li class="us-item us-${x.k}">${x.h}</li>`).join("")}</ul>`
   +(multi?`<div class="us-dots" aria-hidden="true">${items.map(()=>"<i></i>").join("")}</div>`:"")+`</div></div>`;

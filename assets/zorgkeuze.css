@@ -71,3 +71,23 @@ a.zk-len-i:hover{border-color:#15803d}
 @media (max-width:420px){.zk-rank a,.zk-rank li>div{grid-template-columns:2rem 1fr;gap:.3rem .6rem}.zk-rank-p{grid-column:2;justify-items:start}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .zk-rank .first a,:root:not([data-theme=light]) .zk-rank .first>div{background:#132a1d}}
 :root[data-theme=dark] .zk-rank .first a,:root[data-theme=dark] .zk-rank .first>div{background:#132a1d}
+/* energy: one ranked table per contract length, rows coloured by how far they are from the cheapest */
+.zk-dur{margin:1.4rem 0 .4rem}
+.zk-dur h4{margin:0 0 .4rem}
+.zk-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:.6rem 0 0;font-size:.85rem;color:var(--muted)}
+.zk-legend span::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:3px;margin-inline-end:.35rem;vertical-align:-.05rem}
+.zk-legend .g::before{background:#15803d}.zk-legend .o::before{background:#d97706}.zk-legend .r::before{background:#dc2626}
+.zk-rank li.zk-tg a,.zk-rank li.zk-tg>div{border-inline-start:5px solid #15803d}
+.zk-rank li.zk-to a,.zk-rank li.zk-to>div{border-inline-start:5px solid #d97706}
+.zk-rank li.zk-tr a,.zk-rank li.zk-tr>div{border-inline-start:5px solid #dc2626}
+.zk-rank li.zk-tg:first-child a,.zk-rank li.zk-tg:first-child>div{border:2px solid #15803d;border-inline-start-width:5px;background:#f0faf4}
+.zk-rank li.zk-tg:first-child .zk-rank-n{background:#15803d;color:#fff}
+.zk-rank-p em{font-style:normal;font-size:.8rem;font-weight:600}
+.zk-tg .zk-rank-p em{color:#116530}.zk-to .zk-rank-p em{color:#a14f00}.zk-tr .zk-rank-p em{color:#b91c1c}
+.zk-cb{justify-self:start;display:inline-block;margin-top:.15rem;padding:.1rem .5rem;border-radius:999px;font-size:.78rem;font-weight:600;background:#e9f7ee;color:#116530}
+.zk-cb.no{background:var(--soft,#f2f2f5);color:var(--muted)}
+.zk-cb.ask{background:#fff4e0;color:#8a4b00}
+.zk-rank-p small:empty{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .zk-rank li.zk-tg:first-child a,:root:not([data-theme=light]) .zk-rank li.zk-tg:first-child>div{background:#132a1d}:root:not([data-theme=light]) .zk-cb{background:#173a24;color:#86efac}:root:not([data-theme=light]) .zk-cb.ask{background:#3a2a10;color:#fcd34d}}
+:root[data-theme=dark] .zk-rank li.zk-tg:first-child a,:root[data-theme=dark] .zk-rank li.zk-tg:first-child>div{background:#132a1d}
+@media (max-width:420px){.zk-dur .zk-rank a,.zk-dur .zk-rank li>div{grid-template-columns:1.9rem minmax(0,1fr) auto;gap:.2rem .5rem;padding:.6rem .7rem}.zk-dur .zk-rank-n{width:1.9rem;height:1.9rem}.zk-dur .zk-rank-p{grid-column:auto;justify-items:end;font-size:1rem}.zk-dur .zk-rank-p small{font-size:.74rem}.zk-dur .zk-rank-p em{font-size:.74rem}.zk-dur .zk-rank-m b{font-size:.9rem;overflow-wrap:break-word}}
