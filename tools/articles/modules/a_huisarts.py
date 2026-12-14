@@ -63,3 +63,53 @@ faq=[('Is inschrijven bij een huisarts verplicht?','Niet verplicht, maar wel nod
 ('Wat doe ik ’s nachts?','Bel de huisartsenpost; bij levensgevaar 112.'),
 ('Hoe wissel ik van huisarts?','Inschrijven bij de nieuwe, oude informeren, dossier laten overdragen.')],
 src_note='Gecontroleerd bij Thuisarts.nl (NHG) en Rijksoverheid op 5 oktober 2026. Over vergoeding van tolken in de huisartsenzorg vonden we geen actuele officiële bron.')
+
+#deepen-2026-12-14 (Thuisarts and Rijksoverheid pages re-read 14-12-2026)
+AR['body']+=('<h2 id="costs2027">التكاليف بالأرقام، وما يتغير في 2027</h2>'
++T([['زيارة الطبيب العام','لا مخاطرة ذاتية؛ شركة التأمين تدفع الفاتورة للطبيب مباشرة'],['مركز الأطباء (huisartsenpost)','مغطى بالكامل، ولا يُخصم من المخاطرة الذاتية'],['تحليل الدم أو أدوية يصفها الطبيب','تُخصم من المخاطرة الذاتية'],['الطوارئ بالمستشفى (SEH)','تُخصم من المخاطرة الذاتية'],['المخاطرة الذاتية الإلزامية','<strong>385 يورو في 2026</strong>، و<strong>400 يورو من 2027</strong>'],['الأطفال تحت 18 سنة','لا مخاطرة ذاتية لكل رعاية الحزمة الأساسية']],['الرعاية','ماذا تدفع'])
++'<ul><li><strong>فاتورة الطوارئ في 2027:</strong> من 1 يناير 2027 تأتي فاتورة SEH على جزأين: مبلغ للزيارة نفسها، ومبلغ للعلاج الذي حصلت عليه. قد يكون المجموع أعلى أو أقل من 2026، لكنك <strong>لا تدفع أبداً أكثر من المخاطرة الذاتية المتبقية</strong> عليك.</li>'
+'<li><strong>«رسوم التسجيل» على فاتورتك:</strong> قد ترى مبلغاً للطبيب العام على كشف التأمين (inschrijftarief). هذا تدفعه شركة التأمين للطبيب، وليس عليك.</li>'
+'<li><strong>أمراض مزمنة:</strong> لبعض الأمراض (السكري النوع 2، COPD، وأمراض القلب والأوعية CVR) توجد رعاية منسّقة (ketenzorg) لا تُخصم من المخاطرة الذاتية.</li>'
+'<li>يمكنك دفع المخاطرة الذاتية <strong>بالتقسيط</strong>؛ اسأل شركة تأمينك. وإن كان دخلك منخفضاً ففي <a href="/articles/zorgtoeslag-guide.html">بدل الرعاية zorgtoeslag</a> جزء للمخاطرة الذاتية.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p><ul>'
+'<li><strong>زيارة الطبيب العام ثم تحليل دم في 2026:</strong> الزيارة لا تكلفك شيئاً. تحليل الدم والدواء الذي يصفه يُخصمان من المخاطرة الذاتية (385 يورو في 2026) إن لم تكن استعملتها كلها بعد.</li>'
+'<li><strong>طفل عمره 6 بحرارة مساء السبت:</strong> اتصل بمركز الأطباء. الرعاية هناك مجانية، وللأطفال تحت 18 لا مخاطرة ذاتية أصلاً.</li>'
+'<li><strong>سقطت عن الدراجة في 2027 ولا تحرّك معصمك:</strong> اتصل بمركز الأطباء أولاً (إلا إن كان الخطر على الحياة: 112). إن أرسلك إلى SEH وصُوّر معصمك ووُضع الجبس، تصلك فاتورة بجزأين: الزيارة والعلاج. لن تدفع أكثر من المتبقي من مخاطرتك الذاتية (400 يورو في 2027).</li>'
+'<li><strong>اخترت مخاطرة ذاتية طوعية 500 يورو في 2026:</strong> بحسب الحكومة قد تدفع حتى 885 يورو (500 + 385) مثلاً لعلاج في المستشفى. زيارات الطبيب العام تبقى مجانية.</li>'
+'<li><strong>انتقلت من مركز لجوء (azc) إلى بيت في البلدية:</strong> في المركز كانت الرعاية عبر COA دون مساهمة أو مخاطرة ذاتية. بعد الانتقال اشترك في تأمين صحي هولندي، وسجّل عند طبيب قريب، واطلب نقل ملفك الطبي من طبيب المركز.</li></ul>')
+AR['faq']+=[
+('ما المخاطرة الذاتية في 2027؟','400 يورو، بدلاً من 385 يورو في 2026. وزيارة الطبيب العام ومركز الأطباء لا تُخصم منها.'),
+('هل مركز الأطباء الليلي (huisartsenpost) مجاني؟','نعم. الرعاية فيه مغطاة بالكامل ولا تُخصم من المخاطرة الذاتية. أما الطوارئ بالمستشفى (SEH) فتُخصم منها.'),
+('ما الذي يتغير في فاتورة الطوارئ (SEH) في 2027؟','تأتي الفاتورة على جزأين: الزيارة والعلاج. قد يختلف المجموع عن 2026، لكنك لا تدفع أكثر من المخاطرة الذاتية المتبقية عليك.'),
+('هل يدفع أطفالي مخاطرة ذاتية؟','لا. تحت 18 سنة لا توجد مخاطرة ذاتية لكل رعاية الحزمة الأساسية. عند بلوغ 18 يحتاج الابن تأميناً باسمه، وتبدأ المخاطرة الذاتية.'),
+('رأيت مبلغاً للطبيب العام على كشف التأمين، هل أدفعه؟','لا. هذا مبلغ التسجيل (inschrijftarief) الذي تدفعه شركة التأمين للطبيب مباشرة.'),
+('رفضني الطبيب بلا سبب مقبول، لمن أشتكي؟','تواصل مع شركة تأمينك أو مع Adviespunt Zorgbelang في منطقتك. الأسباب المقبولة للرفض: العيادة ممتلئة، أو تسكن بعيداً، أو اختلاف في رغبات العلاج مثل طلب القتل الرحيم.'),
+('كيف أخبر طبيبي القديم أنني تركته؟','شفهياً أو بالهاتف أو كتابياً، واطلب منه إرسال ملفك إلى الطبيب الجديد. يمكنك أيضاً طلب لقاء مع الطبيب الجديد قبل أن تقرر.'),
+('لا أستطيع دفع المخاطرة الذاتية دفعة واحدة، ماذا أفعل؟','اتفق مع شركة تأمينك على دفعها بالتقسيط. وإن كان دخلك منخفضاً فاطلب zorgtoeslag، ففيه جزء للمخاطرة الذاتية.'),
+('عندي سكري من النوع 2، هل يُخصم علاجي من المخاطرة الذاتية؟','الرعاية المنسّقة (ketenzorg) للسكري النوع 2 وCOPD وأمراض القلب والأوعية لا تُخصم منها. اسأل شركة تأمينك عن الأدوية والفحوص الأخرى.'),
+('أنا طالب لجوء في مركز COA، لمن أتصل ليلاً؟','بخط Praktijklijn التابع لـGZA، وهو متاح 24 ساعة يومياً. ولا تدفع مساهمة ولا مخاطرة ذاتية.')]
+AR['src_note']='راجعنا Thuisarts.nl (جمعية الأطباء العامين NHG) وصفحات Rijksoverheid عن اختيار الطبيب وتكاليفه ومركز الأطباء والطوارئ والمخاطرة الذاتية (385 يورو في 2026 و400 يورو من 2027) ورعاية طالبي اللجوء في 14 ديسمبر 2026. لم نجد مصدراً رسمياً حديثاً عن تمويل المترجمين في الرعاية العامة، لذلك لا نجزم به.'
+NL['body']+=('<h2 id="costs2027">Kosten op een rij, en wat verandert in 2027</h2>'
++T([['Huisartsbezoek','Geen eigen risico; de verzekeraar betaalt de huisarts rechtstreeks'],['Huisartsenpost','Volledig vergoed, geen eigen risico'],['Bloedonderzoek of medicijnen van de huisarts','Vallen onder het eigen risico'],['Spoedeisende hulp (SEH)','Valt onder het eigen risico'],['Verplicht eigen risico','<strong>€ 385 in 2026</strong>, <strong>€ 400 vanaf 2027</strong>'],['Kinderen tot 18 jaar','Geen eigen risico voor alle zorg uit het basispakket']],['Zorg','Wat betaal je'])
++'<ul><li><strong>SEH-rekening in 2027:</strong> vanaf 1 januari 2027 bestaat de rekening uit 2 delen: een bedrag voor het bezoek aan de SEH en een bedrag voor de zorg die je kreeg. Het totaal kan hoger of lager zijn dan in 2026, maar je betaalt <strong>nooit meer dan je nog openstaande eigen risico</strong>.</li>'
+'<li><strong>Inschrijftarief op je zorgnota:</strong> dat bedrag betaalt je verzekeraar aan de huisarts, niet jij.</li>'
+'<li><strong>Chronische ziekten:</strong> voor ketenzorg bij diabetes type 2, COPD en CVR geldt geen eigen risico.</li>'
+'<li>Je kunt het eigen risico <strong>in termijnen</strong> betalen; vraag het je verzekeraar. Laag inkomen? In de <a href="/nl/articles/zorgtoeslag-guide.html">zorgtoeslag</a> zit een tegemoetkoming voor het eigen risico.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p><ul>'
+'<li><strong>Huisartsbezoek en daarna bloedprikken in 2026:</strong> het bezoek kost je niets. Bloedonderzoek en de voorgeschreven medicijnen gaan van je eigen risico af (€ 385 in 2026), als dat nog niet op is.</li>'
+'<li><strong>Kind van 6 met koorts op zaterdagavond:</strong> bel de huisartsenpost. Die zorg is gratis, en voor kinderen tot 18 geldt sowieso geen eigen risico.</li>'
+'<li><strong>Gevallen met de fiets in 2027, pols beweegt niet goed:</strong> bel eerst de huisartsenpost (bij levensgevaar 112). Stuurt die je naar de SEH voor een röntgenfoto en gips, dan krijg je een rekening in 2 delen: bezoek en behandeling. Je betaalt nooit meer dan je openstaande eigen risico (€ 400 in 2027).</li>'
+'<li><strong>Vrijwillig eigen risico van € 500 gekozen in 2026:</strong> volgens de overheid betaal je dan mogelijk tot € 885 (€ 500 + € 385), bijvoorbeeld voor een ziekenhuisbehandeling. De huisarts blijft gratis.</li>'
+'<li><strong>Verhuisd van een azc naar een woning in de gemeente:</strong> in het azc liep de zorg via het COA, zonder eigen bijdrage of eigen risico. Sluit na de verhuizing een Nederlandse zorgverzekering af, schrijf je in bij een huisarts in de buurt en laat je dossier overdragen.</li></ul>')
+NL['faq']+=[
+('Hoe hoog is het eigen risico in 2027?','€ 400, in plaats van € 385 in 2026. Huisarts en huisartsenpost gaan er niet van af.'),
+('Is de huisartsenpost gratis?','Ja. Die zorg wordt volledig vergoed en valt niet onder het eigen risico. De SEH in het ziekenhuis wel.'),
+('Wat verandert er aan de SEH-rekening in 2027?','De rekening komt in 2 delen: het bezoek en de behandeling. Het totaal kan anders zijn dan in 2026, maar je betaalt nooit meer dan je openstaande eigen risico.'),
+('Betalen mijn kinderen eigen risico?','Nee. Tot 18 jaar geldt geen eigen risico voor zorg uit het basispakket. Wordt je kind 18, dan sluit het een eigen zorgverzekering af en geldt het eigen risico.'),
+('Ik zie een bedrag van de huisarts op mijn zorgnota. Moet ik dat betalen?','Nee. Dat is het inschrijftarief, dat je verzekeraar rechtstreeks aan de huisarts betaalt.'),
+('Een huisarts weigert mij zonder goede reden. Waar kan ik terecht?','Bij je zorgverzekeraar of het Adviespunt Zorgbelang in je regio. Geldige redenen zijn: praktijk vol, te ver weg wonen, of verschillende opvattingen over zorg zoals euthanasie.'),
+('Hoe meld ik bij mijn oude huisarts dat ik wissel?','Mondeling, telefonisch of schriftelijk, en vraag je dossier naar de nieuwe huisarts te sturen. Je kunt eerst een kennismakingsgesprek met de nieuwe huisarts vragen.'),
+('Ik kan het eigen risico niet in één keer betalen. Wat nu?','Spreek met je verzekeraar een betalingsregeling in termijnen af. Bij een laag inkomen kun je zorgtoeslag aanvragen; daarin zit een tegemoetkoming voor het eigen risico.'),
+('Ik heb diabetes type 2. Gaat mijn zorg van het eigen risico af?','Voor ketenzorg bij diabetes type 2, COPD en CVR geldt geen eigen risico. Vraag je verzekeraar naar andere medicijnen en onderzoeken.'),
+('Ik ben asielzoeker in een COA-opvang. Wie bel ik ’s nachts?','De Praktijklijn van Gezondheidszorg Asielzoekers (GZA), 24/7 bereikbaar. Je betaalt geen eigen bijdrage of eigen risico.')]
+NL['src_note']='Gecontroleerd bij Thuisarts.nl (NHG) en Rijksoverheid-pagina’s over huisartskeuze, huisartskosten, huisartsenpost en SEH, eigen risico (€ 385 in 2026, € 400 vanaf 2027) en zorg voor asielzoekers op 14 december 2026. Over vergoeding van tolken in de huisartsenzorg vonden we geen actuele officiële bron.'
