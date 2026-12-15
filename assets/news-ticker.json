@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:59:54+01:00",
-  "validUntil": "2026-12-14T18:59:54+01:00",
+  "updatedAt": "2026-12-15T06:53:55+01:00",
+  "validUntil": "2026-12-15T18:53:55+01:00",
   "items": [
+    {
+      "source": "SZW",
+      "publishedAt": "2026-12-14",
+      "firstSeen": "2026-12-15",
+      "category": {
+        "ar": "عمل ومساعدات",
+        "nl": "Werk en uitkeringen"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "الحد الأدنى للأجور يرتفع إلى 15,29 يورو للساعة من 1 يناير 2027، ومعه مبالغ المساعدات الاجتماعية",
+        "nl": "Minimumloon naar € 15,29 per uur op 1 januari 2027; uitkeringen stijgen mee"
+      },
+      "summary": {
+        "ar": "يرتفع الحد الأدنى للأجور من 14,99 إلى 15,29 يورو للساعة، فترتفع معه مبالغ bijstand وAOW وWW وWIA وAnw وWajong وغيرها. والحد الأدنى لأجور الشباب يرتفع أيضاً بشكل ملحوظ.",
+        "nl": "Het minimumloon stijgt van € 14,99 naar € 15,29 per uur. Daardoor stijgen ook bijstand, AOW, WW, WIA, Anw, Wajong en andere uitkeringen. De minimumjeugdlonen gaan flink omhoog."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/uitkeringsbedragen-per-1-januari-2027",
+      "sourceName": {
+        "ar": "وزارة الشؤون الاجتماعية (SZW)",
+        "nl": "Ministerie van SZW"
+      },
+      "tier": "official",
+      "id": "szw-2026-12-14-995642fd"
+    },
     {
       "source": "BZK",
       "publishedAt": "2026-12-11",
@@ -154,31 +179,6 @@
       "id": "nos-2026-12-04-dbee5cc4"
     },
     {
-      "source": "SZW",
-      "publishedAt": "2026-12-01",
-      "firstSeen": "2026-12-02",
-      "category": {
-        "ar": "طاقة ودخل",
-        "nl": "Energie"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "Noodfonds Energie: مركز الأسئلة مفتوح من 1 ديسمبر، والتقديم من 4 يناير حتى 7 مايو 2027",
-        "nl": "Noodfonds Energie: vragen stellen kan vanaf 1 december, aanvragen van 4 januari t/m 7 mei 2027"
-      },
-      "summary": {
-        "ar": "يمكن التحقق من الأحقية على noodfondsenergie.nl. كل من يستحق ويقدّم يحصل على الدعم، والتقديم الورقي ممكن. احذر الرسائل المزيفة: الصندوق لا يطلب رمز PIN أو بيانات بطاقة.",
-        "nl": "Op noodfondsenergie.nl check je of je in aanmerking komt. Wie recht heeft en aanvraagt, krijgt steun; aanvragen op papier kan ook. Let op nepmails: het fonds vraagt nooit om pincode of creditcard."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/01/vragen-stellen-over-het-noodfonds-kan-vanaf-1-december",
-      "sourceName": {
-        "ar": "وزارة الشؤون الاجتماعية (SZW)",
-        "nl": "Ministerie van SZW"
-      },
-      "tier": "official",
-      "id": "szw-2026-12-01-d0b8b264"
-    },
-    {
       "source": "STAB",
       "publishedAt": "2026-11-26",
       "firstSeen": "2026-11-27",
@@ -257,75 +257,75 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-14",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-09&todate=2026-12-12",
+      "checkedAt": "2026-12-15",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-09&todate=2026-12-15",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-14",
-      "listingUrl": "https://www.rtl.nl/rss.xml",
-      "result": "no-change"
+      "checkedAt": "2026-12-15",
+      "listingUrl": "https://www.rtl.nl/nieuws/politiek",
+      "result": "error"
     }
   ]
 }
