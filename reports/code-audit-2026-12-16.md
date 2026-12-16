@@ -1,5 +1,5 @@
 # تقرير فحص الكود والروابط
-وقت الفحص: 2026-12-16 03:25 UTC
+وقت الفحص: 2026-12-16 18:37 UTC
 المستودع: a-alzoubi-07-11/a-alzoubi-07-11.github.io؛ الفرع: main
 
 | صفحة المستودع | الحجم بالبايت | الملاحظات |
@@ -50,8 +50,8 @@
 | `articles/legal-aid-lawyer-toevoeging.html` | 44941 | 0 |
 | `articles/liability-home-insurance.html` | 40795 | 0 |
 | `articles/mbo-conditions.html` | 32683 | 0 |
-| `articles/mbo-dutch-language-options.html` | 21821 | 0 |
-| `articles/mbo-hbo-wo-comparison.html` | 23203 | 0 |
+| `articles/mbo-dutch-language-options.html` | 33691 | 0 |
+| `articles/mbo-hbo-wo-comparison.html` | 33932 | 0 |
 | `articles/minimum-wage-netherlands.html` | 21820 | 0 |
 | `articles/municipal-taxes-exemption-kwijtschelding.html` | 30940 | 0 |
 | `articles/ns-train-ov-chipkaart-ovpay.html` | 25023 | 0 |
@@ -151,8 +151,8 @@
 | `nl/articles/legal-aid-lawyer-toevoeging.html` | 35744 | 0 |
 | `nl/articles/liability-home-insurance.html` | 32779 | 0 |
 | `nl/articles/mbo-conditions.html` | 27613 | 0 |
-| `nl/articles/mbo-dutch-language-options.html` | 17765 | 0 |
-| `nl/articles/mbo-hbo-wo-comparison.html` | 20313 | 0 |
+| `nl/articles/mbo-dutch-language-options.html` | 26871 | 0 |
+| `nl/articles/mbo-hbo-wo-comparison.html` | 28593 | 0 |
 | `nl/articles/minimum-wage-netherlands.html` | 17966 | 0 |
 | `nl/articles/municipal-taxes-exemption-kwijtschelding.html` | 24618 | 0 |
 | `nl/articles/ns-train-ov-chipkaart-ovpay.html` | 20768 | 0 |
@@ -273,10 +273,10 @@
 - https://a-alzoubi-07-11.github.io/articles/sick-pay-ziektewet-wia.html — HTTP OK؛ 29282 حرف؛ 89 رابط
 - https://a-alzoubi-07-11.github.io/articles/birth-parental-leave.html — HTTP OK؛ 18681 حرف؛ 67 رابط
 - https://a-alzoubi-07-11.github.io/categories/work.html — HTTP OK؛ 7008 حرف؛ 43 رابط
-- https://a-alzoubi-07-11.github.io/articles/mbo-hbo-wo-comparison.html — HTTP OK؛ 18851 حرف؛ 74 رابط
+- https://a-alzoubi-07-11.github.io/articles/mbo-hbo-wo-comparison.html — HTTP OK؛ 25939 حرف؛ 77 رابط
 - https://a-alzoubi-07-11.github.io/articles/mbo-conditions.html — HTTP OK؛ 24901 حرف؛ 71 رابط
 - https://a-alzoubi-07-11.github.io/articles/bol-bbl-comparison.html — HTTP OK؛ 25046 حرف؛ 77 رابط
-- https://a-alzoubi-07-11.github.io/articles/mbo-dutch-language-options.html — HTTP OK؛ 17461 حرف؛ 70 رابط
+- https://a-alzoubi-07-11.github.io/articles/mbo-dutch-language-options.html — HTTP OK؛ 25290 حرف؛ 75 رابط
 - https://a-alzoubi-07-11.github.io/articles/diploma-evaluation-sbb.html — HTTP OK؛ 28503 حرف؛ 80 رابط
 - https://a-alzoubi-07-11.github.io/articles/dutch-school-system-basisschool.html — HTTP OK؛ 28188 حرف؛ 77 رابط
 - https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/ — HTTP OK؛ 809 حرف؛ 2 رابط

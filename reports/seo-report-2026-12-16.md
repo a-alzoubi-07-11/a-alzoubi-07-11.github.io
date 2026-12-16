@@ -1,5 +1,5 @@
 # تقرير SEO إرشادي
-وقت الفحص: 2026-12-16 03:25 UTC
+وقت الفحص: 2026-12-16 18:37 UTC
 المستودع: a-alzoubi-07-11/a-alzoubi-07-11.github.io؛ الفرع: main
 
 | الصفحة | الكلمات الظاهرة في HTML | الملاحظات |
@@ -50,8 +50,8 @@
 | `articles/legal-aid-lawyer-toevoeging.html` | 2404 | لا ملاحظات آلية |
 | `articles/liability-home-insurance.html` | 2149 | لا ملاحظات آلية |
 | `articles/mbo-conditions.html` | 1690 | لا ملاحظات آلية |
-| `articles/mbo-dutch-language-options.html` | 901 | لا ملاحظات آلية |
-| `articles/mbo-hbo-wo-comparison.html` | 988 | لا ملاحظات آلية |
+| `articles/mbo-dutch-language-options.html` | 1637 | لا ملاحظات آلية |
+| `articles/mbo-hbo-wo-comparison.html` | 1699 | لا ملاحظات آلية |
 | `articles/minimum-wage-netherlands.html` | 971 | لا ملاحظات آلية |
 | `articles/municipal-taxes-exemption-kwijtschelding.html` | 1498 | لا ملاحظات آلية |
 | `articles/ns-train-ov-chipkaart-ovpay.html` | 1060 | لا ملاحظات آلية |
@@ -151,8 +151,8 @@
 | `nl/articles/legal-aid-lawyer-toevoeging.html` | 2483 | لا ملاحظات آلية |
 | `nl/articles/liability-home-insurance.html` | 2148 | لا ملاحظات آلية |
 | `nl/articles/mbo-conditions.html` | 1871 | لا ملاحظات آلية |
-| `nl/articles/mbo-dutch-language-options.html` | 781 | لا ملاحظات آلية |
-| `nl/articles/mbo-hbo-wo-comparison.html` | 1034 | لا ملاحظات آلية |
+| `nl/articles/mbo-dutch-language-options.html` | 1649 | لا ملاحظات آلية |
+| `nl/articles/mbo-hbo-wo-comparison.html` | 1804 | لا ملاحظات آلية |
 | `nl/articles/minimum-wage-netherlands.html` | 939 | لا ملاحظات آلية |
 | `nl/articles/municipal-taxes-exemption-kwijtschelding.html` | 1397 | لا ملاحظات آلية |
 | `nl/articles/ns-train-ov-chipkaart-ovpay.html` | 1215 | لا ملاحظات آلية |
@@ -270,10 +270,10 @@
 | `https://a-alzoubi-07-11.github.io/articles/sick-pay-ziektewet-wia.html` | 2071 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/birth-parental-leave.html` | 1073 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/categories/work.html` | 386 | لا ملاحظات آلية |
-| `https://a-alzoubi-07-11.github.io/articles/mbo-hbo-wo-comparison.html` | 988 | لا ملاحظات آلية |
+| `https://a-alzoubi-07-11.github.io/articles/mbo-hbo-wo-comparison.html` | 1699 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/mbo-conditions.html` | 1690 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/bol-bbl-comparison.html` | 1610 | لا ملاحظات آلية |
-| `https://a-alzoubi-07-11.github.io/articles/mbo-dutch-language-options.html` | 901 | لا ملاحظات آلية |
+| `https://a-alzoubi-07-11.github.io/articles/mbo-dutch-language-options.html` | 1637 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/diploma-evaluation-sbb.html` | 1954 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/articles/dutch-school-system-basisschool.html` | 1785 | لا ملاحظات آلية |
 | `https://a-alzoubi-07-11.github.io/mbo_netherlands_branches_overview/` | 13 | وصف الصفحة مفقود؛ نص HTML الظاهر قصير (13 كلمة)؛ قد يكون المحتوى ديناميكياً |
