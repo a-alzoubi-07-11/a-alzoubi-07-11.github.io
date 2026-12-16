@@ -63,3 +63,67 @@ NL = dict(
     ],
     related=[("/nl/articles/change-address-netherlands.html", "Adreswijziging: wie moet je informeren?"), ("/nl/articles/energy-contracts-saving-2026.html", "Besparen op energie"), ("/nl/articles/tenant-rights-netherlands.html", "Huurdersrechten in Nederland"), ("/nl/articles/scams-phishing-netherlands.html", "Oplichting en phishing in Nederland")],
 )
+
+#deepen-2026-12-15 (ACM ConsuWijzer pages re-read 15-12-2026)
+_i = [x[0] for x in AR["sections"]].index("checklist")
+AR["sections"][_i:_i] = [
+ ("pricechange", "رفعت الشركة السعر؟ قد تلغي مجاناً حتى أثناء العقد", "<p>بحسب <a href=\"#source-change\">صفحة ACM عن تغيير الأسعار والشروط</a>:</p><ul>"
+  "<li>إذا كان التغيير <strong>في غير صالحك</strong> (مثلاً رفع السعر أو حذف قنوات تلفاز) يحق لك <strong>الإلغاء دون تكلفة</strong>، حتى لو لم تنته مدة العقد. لديك <strong>شهر واحد</strong> بعد أن تخبرك الشركة.</li>"
+  "<li>إذا كان عندك باقة (إنترنت وتلفاز وهاتف) وتغيّرت خدمة واحدة منها، يحق لك إلغاء <strong>الباقة كلها</strong> مجاناً.</li>"
+  "<li>يجب أن تخبرك الشركة <strong>قبل شهر</strong>، وبشكل شخصي قدر الإمكان (رسالة أو بريد إلكتروني أو SMS)؛ الإعلان في الجريدة وحده لا يكفي.</li>"
+  "<li><strong>لا يحق لك الإلغاء المجاني</strong> إذا جاء التغيير بسبب قاعدة أو قانون حكومي (مثل رفع الـBTW)، أو كان رفعاً بنسبة التضخم (inflatiecorrectie) مكتوباً بوضوح في الشروط العامة.</li></ul>"),
+ ("fiber2", "عقد الألياف الضوئية: متى تخرج منه مجاناً؟", "<p>بحسب <a href=\"#source-fiber\">صفحة ACM عن عقود الألياف</a>:</p><ul>"
+  "<li>إذا وقّعت بالهاتف أو عند الباب أو في الشارع أو عبر الإنترنت، لك <strong>14 يوماً مهلة تفكير</strong> تلغي فيها دون سبب ودون تكلفة.</li>"
+  "<li>خلال <strong>سنة</strong> من التوقيع يجب أن تخبرك الشركة شخصياً: هل ستمدّ الكابلات، وهل ستلتزم بتاريخ التسليم المتفق عليه؟ إن لم تلتزم يمكنها اقتراح تاريخ جديد، ولك أن تقبله أو تنهي العقد.</li>"
+  "<li>إن أعطتك الشركة معلومات خاطئة أو ناقصة أو ضغطت عليك، فقد يكون ذلك تضليلاً أو بيعاً عدوانياً، والعقد غير صالح أو يمكنك إبطاله.</li></ul>"),
+ ("examples", "أمثلة توضيحية", "<p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> القواعد من ACM ConsuWijzer.</p><ul>"
+  "<li><strong>عقد إنترنت 12 شهراً، وتريد الإلغاء بعد 8 أشهر:</strong> بحسب ACM يجوز للشركة أن تطالبك بالأشهر الأربعة الباقية. يمكنك الآن أن تخبرهم أنك تريد إنهاء العقد عند نهاية المدة.</li>"
+  "<li><strong>انتهت المدة الثابتة في 1 مارس واستمر العقد تلقائياً، وألغيت في 10 يونيو:</strong> مدة الإشعار شهر واحد كحد أقصى، فينتهي العقد في 10 يوليو على الأكثر. وإن كانت مدة الإشعار في شروطك أقصر (مثلاً 14 يوماً) فالشركة ملزمة بها.</li>"
+  "<li><strong>وصلتك رسالة: سعر الباقة يرتفع الشهر القادم:</strong> تغيير في غير صالحك، فلك شهر واحد بعد الرسالة لإلغاء الباقة كلها مجاناً، حتى أثناء المدة الثابتة.</li>"
+  "<li><strong>ارتفع السعر لأن الحكومة رفعت الـBTW:</strong> ليس قرار الشركة، فلا يحق لك الإلغاء المجاني لهذا السبب.</li>"
+  "<li><strong>وقّعت عقد ألياف عند الباب قبل 5 أيام وندمت:</strong> ما زلت في مهلة التفكير (14 يوماً). ألغِ كتابياً الآن دون تكلفة.</li>"
+  "<li><strong>بحثت عن «KPN opzeggen» ودفعت لموقع إلغاء:</strong> هذه «خدمة إلغاء» (opzegdienst)، وقد تكلّف حتى 50 يورو تقريباً بحسب ACM. لك عادةً 14 يوماً مهلة تفكير لإلغاء هذه الخدمة نفسها. في المرة القادمة ابحث باسم الشركة فقط وألغِ من حسابك.</li></ul>"),
+]
+AR["faq"] += [
+ ("هل يجوز أن يكون عقدي لسنتين؟", "نعم، لكن ليس أكثر من سنتين، ويجب أن يكون للشركة سبب جيد لذلك، مثل تخفيض في السعر."),
+ ("أضفت التلفاز إلى اشتراك الإنترنت، هل تغيّر تاريخ نهاية عقدي؟", "لا. بحسب ACM يبقى تاريخ نهاية العقد الحالي كما هو عند إضافة خدمة من نفس الشركة."),
+ ("رفعت الشركة السعر أثناء العقد، هل ألغي مجاناً؟", "غالباً نعم، إن كان التغيير في غير صالحك. لديك شهر واحد بعد إخبارك. الاستثناء: رفع بسبب قانون حكومي مثل الـBTW، أو تصحيح بنسبة التضخم مكتوب بوضوح في الشروط."),
+ ("تغيّرت خدمة واحدة في باقتي، هل ألغي الباقة كلها؟", "نعم. إن كان التغيير في غير صالحك يحق لك إلغاء الباقة كاملة (الإنترنت والتلفاز والهاتف) دون تكلفة."),
+ ("لا توجد مدة إشعار في الشروط العامة، متى ينتهي الاشتراك؟", "في يوم الإلغاء نفسه، بحسب ACM."),
+ ("كيف أعرف أنني في موقع «خدمة إلغاء» وليس موقع الشركة؟", "عنوان الموقع لا يخص الشركة وغالباً فيه كلمة opzeggen، ويُطلب منك دفع مال أو بياناتك البنكية. ابحث باسم الشركة فقط، وألغِ من حسابك عندها مجاناً."),
+ ("لم تؤكد الشركة إلغائي، ماذا أفعل؟", "أرسل رسالة مسجّلة (aangetekende brief)؛ فهي دليل أنك ألغيت حتى لو لم ترد الشركة."),
+ ("وقّعت عقد ألياف ولم يُمدّ الكابل حتى الآن، هل أنا مقيّد؟", "يجب أن تخبرك الشركة خلال سنة هل ستلتزم بتاريخ التسليم. إن لم تلتزم واقترحت تاريخاً جديداً، فلك أن تقبله أو تنهي العقد."),
+ ("هل لي مهلة تفكير بعد التوقيع عند الباب أو بالهاتف؟", "نعم، 14 يوماً تلغي فيها دون سبب ودون تكلفة، كما تذكر ACM لعقود الألياف المبرمة بالهاتف أو عند الباب أو في الشارع أو عبر الإنترنت."),
+ ("لم تحل الشركة مشكلتي، أين أبلّغ؟", "اكتب للشركة واطلب حلاً حتى تاريخ معقول. إن لم تحلها يمكنك إبلاغ ACM ConsuWijzer، فبلاغك يساعدهم على رؤية الشركات المخالفة. ولذوي الدخل المحدود يقدّم Juridisch Loket نصيحة مجانية."),
+]
+_i = [x[0] for x in NL["sections"]].index("checklist")
+NL["sections"][_i:_i] = [
+ ("pricechange", "Prijsverhoging? Soms gratis opzeggen, ook tijdens het contract", "<p>Volgens <a href=\"#source-change\">ACM ConsuWijzer over wijzigingen in prijs of voorwaarden</a>:</p><ul>"
+  "<li>Is de wijziging <strong>in je nadeel</strong> (bijvoorbeeld een hogere prijs of tv-zenders die verdwijnen), dan mag je <strong>zonder kosten opzeggen</strong>, ook als de looptijd nog niet voorbij is. Je hebt daarvoor <strong>1 maand</strong> nadat de aanbieder je informeerde.</li>"
+  "<li>Heb je een pakket (internet, tv en telefonie) en verandert één dienst, dan mag je het <strong>hele pakket</strong> kosteloos opzeggen.</li>"
+  "<li>De aanbieder moet je <strong>een maand van tevoren</strong> en zo veel mogelijk persoonlijk informeren (brief, e-mail of sms); alleen een advertentie in de krant is niet genoeg.</li>"
+  "<li><strong>Niet gratis opzeggen</strong> kan als de wijziging komt door een nieuwe regel of wet van de overheid (zoals een btw-verhoging), of bij een inflatiecorrectie die duidelijk in de algemene voorwaarden staat.</li></ul>"),
+ ("fiber2", "Glasvezelcontract: wanneer kom je er kosteloos vanaf?", "<p>Volgens <a href=\"#source-fiber\">ACM ConsuWijzer over glasvezel</a>:</p><ul>"
+  "<li>Afgesloten telefonisch, aan de deur, op straat of online? Dan heb je <strong>14 dagen bedenktijd</strong>: zonder reden en kosteloos opzeggen.</li>"
+  "<li>Binnen <strong>een jaar</strong> na ondertekening moet de aanbieder je persoonlijk laten weten of hij aanlegt en of hij de afgesproken leverdatum haalt. Zo niet, dan mag hij een nieuwe datum voorstellen; jij kiest of je akkoord gaat of het contract beëindigt.</li>"
+  "<li>Kreeg je verkeerde of te weinig informatie of voelde je je onder druk gezet? Dan kan het om misleiding of agressieve verkoop gaan: het contract is dan niet geldig of je kunt het ongedaan maken.</li></ul>"),
+ ("examples", "Voorbeelden", "<p><strong>Illustratief, geen echte personen.</strong> De regels komen van ACM ConsuWijzer.</p><ul>"
+  "<li><strong>Internetabonnement van 12 maanden, na 8 maanden opzeggen:</strong> volgens ACM mag de aanbieder je de resterende 4 maanden laten betalen. Je kunt wel alvast laten weten dat je wilt stoppen aan het einde van de looptijd.</li>"
+  "<li><strong>Vaste looptijd afgelopen op 1 maart, abonnement loopt door, opgezegd op 10 juni:</strong> de opzegtermijn is maximaal 1 maand, dus het stopt uiterlijk op 10 juli. Staat er een kortere termijn in je voorwaarden (bijvoorbeeld 14 dagen), dan moet de aanbieder zich daaraan houden.</li>"
+  "<li><strong>Bericht: je pakket wordt volgende maand duurder:</strong> een wijziging in je nadeel, dus je hebt 1 maand na het bericht om het hele pakket kosteloos op te zeggen, ook tijdens de vaste looptijd.</li>"
+  "<li><strong>Prijs omhoog omdat de overheid de btw verhoogt:</strong> geen eigen keuze van de aanbieder, dus daarom kun je niet kosteloos opzeggen.</li>"
+  "<li><strong>5 dagen geleden aan de deur een glasvezelcontract getekend en spijt:</strong> je zit nog in de bedenktijd van 14 dagen. Zeg nu schriftelijk en kosteloos op.</li>"
+  "<li><strong>Gezocht op «KPN opzeggen» en betaald bij een opzegsite:</strong> dat is een opzegdienst; volgens ACM soms wel 50 euro. Meestal heb je 14 dagen bedenktijd om van die dienst af te komen. Zoek voortaan alleen op de naam van het bedrijf en zeg op via je eigen account.</li></ul>"),
+]
+NL["faq"] += [
+ ("Mag een contract 2 jaar duren?", "Ja, maar niet langer dan 2 jaar, en de aanbieder moet er een goede reden voor hebben, zoals een korting."),
+ ("Ik nam tv erbij op mijn internetabonnement. Verandert mijn einddatum?", "Nee. Volgens ACM blijft de einddatum van je huidige contract hetzelfde als je een dienst van dezelfde aanbieder toevoegt."),
+ ("Mijn aanbieder verhoogt de prijs tijdens het contract. Mag ik gratis opzeggen?", "Meestal wel, als de wijziging in je nadeel is; je hebt 1 maand nadat je bent geïnformeerd. Uitzondering: een wijziging door een wet van de overheid, zoals de btw, of een inflatiecorrectie die duidelijk in de voorwaarden staat."),
+ ("Er verandert één dienst in mijn pakket. Mag ik alles opzeggen?", "Ja. Is de wijziging in je nadeel, dan mag je het hele pakket (internet, tv en telefonie) kosteloos opzeggen."),
+ ("Er staat geen opzegtermijn in de voorwaarden. Wanneer stopt het?", "Op de dag dat je opzegt, volgens ACM."),
+ ("Hoe herken ik een opzegdienst?", "Het webadres is niet van het bedrijf en bevat vaak ‘opzeggen’, en je moet betalen of je bankgegevens geven. Zoek alleen op de naam van het bedrijf en zeg gratis op via je account."),
+ ("Ik krijg geen bevestiging van mijn opzegging. Wat nu?", "Stuur een aangetekende brief; dan heb je bewijs dat je hebt opgezegd, ook als de aanbieder niet reageert."),
+ ("Ik tekende voor glasvezel, maar er is nog niets aangelegd. Zit ik vast?", "De aanbieder moet je binnen een jaar laten weten of hij de leverdatum haalt. Zo niet en stelt hij een nieuwe datum voor, dan kies je: akkoord gaan of het contract beëindigen."),
+ ("Heb ik bedenktijd na een contract aan de deur of telefoon?", "Ja, 14 dagen om zonder reden en kosteloos op te zeggen, zoals ACM noemt voor glasvezelcontracten die telefonisch, aan de deur, op straat of online zijn gesloten."),
+ ("De aanbieder lost mijn probleem niet op. Waar meld ik dat?", "Schrijf de aanbieder en vraag een oplossing binnen een redelijke termijn. Lukt het niet, meld het dan bij ACM ConsuWijzer. Met een laag inkomen geeft het Juridisch Loket gratis advies."),
+]

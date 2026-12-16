@@ -51,3 +51,61 @@ faq=[('Welke eisen gelden voor mbo-niveau 3?','Diploma vmbo kader of theoretisch
 ('Mag een school mij weigeren?','Ja, bijvoorbeeld bij meer aanmeldingen dan plekken of lichamelijke eisen.'),
 ('Heb ik diplomawaardering nodig?','Meestal wel; vraag het de school en begin met een officiele waardering.')],
 src_note='Niveaus, kosten en financiering komen van Rijksoverheid, gecontroleerd op 4 oktober 2026. Het advies over buitenlandse diplomas en taal is ons algemene advies; elke school beslist zelf.')
+
+#deepen-2026-12-15 (Rijksoverheid pages re-read 15-12-2026)
+AR['body']+=('<h2 id="deadline">مواعيد مهمة: 1 فبراير و1 أبريل</h2>'
++T([['قبل 1 فبراير','يعلن المعهد إن كانت لدراستك <strong>شروط إضافية</strong> (مثل الشروط البدنية للدراسات الرياضية)، مثلاً على موقعه.'],['حتى 1 أبريل','سجّل في الدراسة. من يسجّل حتى 1 أبريل ويستوفي شروط الشهادة ويشارك في أنشطة القبول الإلزامية (intake) له <strong>حق القبول</strong> مبدئياً، وحق <strong>نصيحة اختيار الدراسة</strong> (studiekeuzeadvies).'],['بعد 1 أبريل','يمكنك التسجيل، لكن <strong>لا يكون لك حق القبول</strong>.'],['1 أغسطس','عمرك في هذا اليوم يحدد هل تدفع lesgeld أو cursusgeld. ولمستوى 1 (entree) يجب أن يكون عمرك 16 سنة على الأقل في 1 أغسطس.']],['التاريخ','ماذا يعني'])
++'<ul><li>نصيحة اختيار الدراسة <strong>غير ملزمة</strong>: المعهد ينظر هل الدراسة تناسب خلفيتك ودوافعك واهتماماتك، ولك أن تتبع النصيحة أو لا.</li>'
+'<li><strong>إن رُفضت</strong> في الدراسة التي اخترتها، فالمعهد <strong>ملزم غالباً بأن يعرض عليك دراسة أخرى</strong>.</li>'
+'<li><strong>تحت 18 سنة لا تدفع lesgeld ولا cursusgeld.</strong> ومن 18 فما فوق يطلب منك المعهد عند التسجيل إثباتاً أنك دفعت أو ستدفع.</li>'
+'<li><strong>مدة الدراسة:</strong> المستوى 1 سنة واحدة، والمستوى 2 من سنة إلى سنتين، والمستوى 3 من سنتين إلى 3 سنوات، والمستوى 4 من 3 إلى 4 سنوات (أو سنة واحدة للدراسة التخصصية بعد المستوى 3).</li>'
+'<li>موقع <strong>Kiesmbo.nl</strong> يعرض كل دراسات MBO، وفيه اختبار ميول مهنية، كما تذكر الحكومة.</li></ul>'
+'<h2 id="after4">بعد المستوى 4: HBO والجامعة</h2><ul><li>بشهادة <strong>MBO المستوى 4</strong> يمكنك الدراسة في <strong>hogeschool (HBO)</strong>.</li><li>للجامعة (WO) تحتاج شهادة vwo أو <strong>السنة الأولى (propedeuse) من HBO</strong>.</li><li>بدون الشهادة المطلوبة قد تقبلك الجامعة أو الـhogeschool بعد <strong>اختبار قبول (colloquium doctum)</strong>، وعادةً يجب أن يكون عمرك <strong>21 سنة أو أكثر</strong>.</li><li>بعض دراسات HBO تطلب أيضاً اختبار قبول أو تجربة أداء أو ملف أعمال (portfolio).</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p><ul>'
+'<li><strong>شاب عمره 17 بشهادة أجنبية، سجّل في 15 مارس:</strong> سجّل قبل 1 أبريل، فله حق القبول إن استوفى الشروط وشارك في الـintake. المعهد يقرر المستوى بعد تقييم الشهادة. كان عمره تحت 18 في 1 أغسطس، فلا يدفع lesgeld تلك السنة.</li>'
+'<li><strong>سجّلت في 20 مايو:</strong> ما زال التسجيل ممكناً، لكن لا حق لك في القبول. قد يقبلك المعهد إن بقيت أماكن.</li>'
+'<li><strong>عمرك 16 في 1 أغسطس وليس معك شهادة تعادل vmbo:</strong> مستوى 1 (entree) يناسبك، ومدته سنة، ثم يمكنك الانتقال إلى المستوى 2.</li>'
+'<li><strong>معك شهادة MBO المستوى 2:</strong> يمكنك دخول المستوى 3 (سنتان إلى 3)، ثم المستوى 4، ثم HBO.</li>'
+'<li><strong>عمرك 24 وتدرس BOL مستوى 4 بدوام كامل:</strong> تدفع lesgeld بقيمة 1,511 يورو في 2026/27. ويحق لك studiefinanciering لأنك بين 18 وأقل من 30، وتكون prestatiebeurs: هبة إن حصلت على الدبلوم خلال 10 سنوات.</li>'
+'<li><strong>دراسة رياضية بشرط بدني أُعلن قبل 1 فبراير، ولم تستوفه:</strong> قد يرفضك المعهد، لكنه غالباً ملزم بأن يعرض عليك دراسة أخرى.</li>'
+'<li><strong>عمرك 22 ومعك MBO المستوى 4 وتريد الجامعة:</strong> MBO 4 يفتح باب HBO مباشرة. للجامعة تحتاج propedeuse من HBO، أو اختبار قبول (colloquium doctum) لأن عمرك فوق 21.</li></ul>')
+AR['faq']+=[
+('متى آخر موعد للتسجيل في MBO؟','سجّل حتى 1 أبريل. حينها لك حق القبول إن استوفيت الشروط وشاركت في الـintake. بعد 1 أبريل يمكنك التسجيل لكن دون حق في القبول.'),
+('رفضني المعهد، ماذا أفعل؟','المعهد ملزم غالباً بأن يعرض عليك دراسة أخرى. اسأل عن البديل، وراجع هل سجّلت قبل 1 أبريل، فهذا يعطيك حق القبول.'),
+('متى أعرف إن كانت هناك شروط إضافية لدراستي؟','يعلنها المعهد قبل 1 فبراير، مثلاً على موقعه. مثال: الشروط البدنية للدراسات الرياضية.'),
+('هل نصيحة اختيار الدراسة (studiekeuzeadvies) ملزمة؟','لا. المعهد ينظر هل الدراسة تناسبك، لكنك غير ملزم باتباع نصيحته.'),
+('ما أقل عمر لدراسة المستوى 1 (entree)؟','16 سنة على الأقل في 1 أغسطس، ولمن لا يستوفي شروط المستويات 2 إلى 4. مدة الدراسة سنة واحدة.'),
+('أنا تحت 18، هل أدفع رسوماً؟','لا lesgeld ولا cursusgeld إن كان عمرك أقل من 18 في 1 أغسطس. لكن رسوم الكتب والمواد قد تُطلب.'),
+('كم مدة كل مستوى؟','المستوى 1 سنة، والمستوى 2 سنة إلى سنتين، والمستوى 3 سنتان إلى 3، والمستوى 4 من 3 إلى 4 سنوات، أو سنة واحدة للدراسة التخصصية بعد المستوى 3.'),
+('هل أستطيع الذهاب إلى الجامعة بعد MBO 4؟','مباشرة إلى HBO نعم. للجامعة تحتاج vwo أو propedeuse من HBO، أو اختبار قبول (colloquium doctum) لمن عمره 21 أو أكثر.'),
+('عمري 31، هل لي studiefinanciering لدراسة MBO؟','لا؛ الشرط أن تكون من 18 إلى أقل من 30، وفي BOL بدوام كامل مدتها سنة على الأقل. راجع دليل تمويل الدراسة للبالغين للخيارات الأخرى.'),
+('ماذا يطلب المعهد عند التسجيل؟','نسخة من شهادتك السابقة، وإن كان عمرك 18 أو أكثر فإثباتاً أنك دفعت أو ستدفع lesgeld أو cursusgeld.')]
+AR['src_note']='راجعنا صفحات Rijksoverheid عن مستويات MBO وشروط القبول (1 فبراير و1 أبريل) وlesgeld وcursusgeld وstudiefinanciering والانتقال إلى HBO والجامعة في 15 ديسمبر 2026. وضع الشهادة الأجنبية واللغة نصيحة عامة منا ويقررها كل معهد.'
+NL['body']+=('<h2 id="deadline">Belangrijke data: 1 februari en 1 april</h2>'
++T([['Uiterlijk 1 februari','De school maakt bekend of er <strong>aanvullende eisen</strong> gelden voor je opleiding (zoals lichamelijke eisen bij sportopleidingen), bijvoorbeeld op de website.'],['Uiterlijk 1 april','Meld je aan. Wie zich uiterlijk 1 april aanmeldt, aan de vooropleidingseisen voldoet en meedoet aan verplichte intakeactiviteiten, heeft in principe <strong>toelatingsrecht</strong> en recht op een <strong>studiekeuzeadvies</strong>.'],['Na 1 april','Aanmelden kan nog, maar je hebt <strong>geen recht op toelating</strong>.'],['1 augustus','Je leeftijd op deze dag bepaalt of je lesgeld of cursusgeld betaalt. Voor niveau 1 (entree) ben je op 1 augustus minimaal 16 jaar.']],['Datum','Wat het betekent'])
++'<ul><li>Het studiekeuzeadvies is <strong>niet bindend</strong>: de school kijkt of de opleiding past bij je achtergrond, motivatie en interesses, maar je hoeft het advies niet op te volgen.</li>'
+'<li><strong>Word je niet toegelaten</strong>, dan is de school <strong>meestal verplicht je een andere opleiding aan te bieden</strong>.</li>'
+'<li><strong>Onder de 18 betaal je geen les- of cursusgeld.</strong> Vanaf 18 wil de school bij inschrijving bewijs dat je het hebt betaald of zult betalen.</li>'
+'<li><strong>Duur:</strong> niveau 1 één jaar, niveau 2 één tot twee jaar, niveau 3 twee tot drie jaar, niveau 4 drie of vier jaar (of één jaar specialistenopleiding na mbo-3).</li>'
+'<li><strong>Kiesmbo.nl</strong> toont alle mbo-opleidingen en heeft een interessetest beroepen, aldus de overheid.</li></ul>'
+'<h2 id="after4">Na niveau 4: hbo en universiteit</h2><ul><li>Met een <strong>mbo 4-diploma</strong> kun je naar een <strong>hogeschool (hbo)</strong>.</li><li>Voor de universiteit heb je een vwo-diploma of een <strong>propedeuse van een hbo-opleiding</strong> nodig.</li><li>Zonder de juiste vooropleiding kan een hogeschool of universiteit je toelaten na een <strong>toelatingsonderzoek (colloquium doctum)</strong>; daarvoor ben je meestal <strong>21 jaar of ouder</strong>.</li><li>Sommige hbo-opleidingen vragen daarnaast een toelatingstest, auditie of portfolio.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p><ul>'
+'<li><strong>17-jarige met buitenlands diploma, aangemeld op 15 maart:</strong> vóór 1 april, dus toelatingsrecht als hij aan de eisen voldoet en meedoet aan de intake. De school bepaalt het niveau na waardering van het diploma. Op 1 augustus was hij jonger dan 18, dus dat jaar geen lesgeld.</li>'
+'<li><strong>Aangemeld op 20 mei:</strong> aanmelden kan nog, maar zonder recht op toelating. Met vrije plekken kan de school je wel toelaten.</li>'
+'<li><strong>16 jaar op 1 augustus, geen diploma op vmbo-niveau:</strong> niveau 1 (entree) past, duurt 1 jaar, daarna door naar niveau 2.</li>'
+'<li><strong>Diploma mbo-2:</strong> je kunt naar niveau 3 (2 tot 3 jaar), daarna niveau 4 en het hbo.</li>'
+'<li><strong>24 jaar, bol niveau 4 voltijd:</strong> lesgeld € 1.511 in 2026-2027. Recht op studiefinanciering, want tussen 18 en 30; het is een prestatiebeurs: een gift als je binnen 10 jaar je diploma haalt.</li>'
+'<li><strong>Sportopleiding met lichamelijke eis, bekendgemaakt vóór 1 februari, en je haalt die niet:</strong> de school mag weigeren, maar is meestal verplicht een andere opleiding aan te bieden.</li>'
+'<li><strong>22 jaar, mbo 4-diploma, wil naar de universiteit:</strong> mbo 4 geeft direct toegang tot het hbo. Voor de universiteit heb je een hbo-propedeuse nodig, of een colloquium doctum omdat je ouder bent dan 21.</li></ul>')
+NL['faq']+=[
+('Wanneer moet ik me uiterlijk aanmelden voor het mbo?','Uiterlijk 1 april. Dan heb je toelatingsrecht als je aan de eisen voldoet en meedoet aan de intake. Na 1 april kun je je nog aanmelden, maar zonder recht op toelating.'),
+('De school heeft me geweigerd. Wat nu?','De school is meestal verplicht je een andere opleiding aan te bieden. Vraag naar dat alternatief en controleer of je je vóór 1 april had aangemeld; dat geeft toelatingsrecht.'),
+('Wanneer weet ik of er aanvullende eisen gelden?','De school maakt dat uiterlijk 1 februari bekend, bijvoorbeeld op de website. Denk aan lichamelijke eisen voor sportopleidingen.'),
+('Is het studiekeuzeadvies bindend?','Nee. De school kijkt of de opleiding bij je past, maar je hoeft het advies niet op te volgen.'),
+('Wat is de minimumleeftijd voor niveau 1 (entree)?','Minimaal 16 jaar op 1 augustus, voor wie niet voldoet aan de eisen van niveau 2 tot en met 4. De opleiding duurt 1 jaar.'),
+('Ik ben jonger dan 18. Betaal ik iets?','Geen les- of cursusgeld als je op 1 augustus jonger bent dan 18. Kosten voor boeken en materiaal kunnen wel gelden.'),
+('Hoe lang duurt elk niveau?','Niveau 1 één jaar, niveau 2 één tot twee jaar, niveau 3 twee tot drie jaar, niveau 4 drie of vier jaar, of één jaar specialistenopleiding na mbo-3.'),
+('Kan ik na mbo 4 naar de universiteit?','Direct naar het hbo wel. Voor de universiteit heb je vwo of een hbo-propedeuse nodig, of een colloquium doctum als je 21 of ouder bent.'),
+('Ik ben 31. Krijg ik studiefinanciering voor het mbo?','Nee; je moet tussen 18 en 30 zijn en een voltijd bol-opleiding van minstens 1 jaar volgen. Bekijk de gids over studiefinanciering voor volwassenen voor andere mogelijkheden.'),
+('Wat vraagt de school bij inschrijving?','Een kopie van je diploma van je vooropleiding en, als je 18 of ouder bent, bewijs dat je je les- of cursusgeld hebt betaald of zult betalen.')]
+NL['src_note']='Rijksoverheid-pagina’s over mbo-niveaus, toelating (1 februari en 1 april), lesgeld en cursusgeld, studiefinanciering en doorstroom naar hbo en universiteit opnieuw geraadpleegd op 15 december 2026. Het advies over buitenlandse diplomas en taal is ons algemene advies; elke school beslist zelf.'

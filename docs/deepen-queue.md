@@ -23,10 +23,10 @@
 - [x] health-insurance-newcomers (2026-12-02)
 - [x] huisarts-registration (2026-12-14)
 - [x] ing-bank-app-card-guide (2026-12-14)
-- [ ] internet-phone-contract-cancel | FAQ 5 | examples 0 | .github/scripts/content_2026_11_telecom.py
-- [ ] mbo-conditions | FAQ 5 | examples 0 | tools/articles/modules/a_mbo_conditions.py
-- [ ] mbo-dutch-language-options | FAQ 5 | examples 0 | tools/articles/modules/a_mbolang.py
-- [ ] mbo-hbo-wo-comparison | FAQ 5 | examples 0 | tools/articles/modules/a_mbo_hbo_wo.py
+- [x] internet-phone-contract-cancel (2026-12-15)
+- [x] mbo-conditions (2026-12-15)
+- [x] mbo-dutch-language-options (2026-12-16)
+- [x] mbo-hbo-wo-comparison (2026-12-16)
 - [ ] minimum-wage-netherlands | FAQ 5 | examples 0 | tools/articles/modules/a_minwage.py
 - [ ] ns-train-ov-chipkaart-ovpay | FAQ 5 | examples 0 | .github/scripts/content_2026_11_transport.py
 - [ ] toeslagpartner-guide | FAQ 5 | examples 0 | tools/articles/modules/a_tpartner.py
