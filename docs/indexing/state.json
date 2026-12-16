@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "10427246e4adf2e37f5a8e7e7bdde4c527b48843ec6662af8d01be8869e699db",
-    "submitted_at": "2026-12-15T09:48:17+00:00",
+    "digest": "268343ed8ed9fb929d43fa4cae850315e1a3ad83072544dd3a99149f9a088c2a",
+    "submitted_at": "2026-12-16T09:48:24+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -157,7 +157,7 @@
     "https://gidsnederland.nl/nl/articles/asylum-residence-hub.html": "indexed",
     "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html": "not_indexed",
     "https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html": "indexed",
-    "https://gidsnederland.nl/calculators/zorgverzekering-2027.html": "not_indexed",
+    "https://gidsnederland.nl/calculators/zorgverzekering-2027.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html": "indexed",
     "https://gidsnederland.nl/calculators/maandbudget.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/maandbudget.html": "not_indexed",
@@ -182,12 +182,12 @@
     "https://gidsnederland.nl/articles/diploma-recognition-by-education-level.html": "not_indexed",
     "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html": "not_indexed",
     "https://gidsnederland.nl/articles/permanent-residence-asylum-route.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html": "indexed",
     "https://gidsnederland.nl/articles/permanent-residence-regular-route.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html": "indexed",
     "https://gidsnederland.nl/calculators/permanent-residence-check.html": "indexed",
     "https://gidsnederland.nl/articles/liability-home-insurance.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/liability-home-insurance.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/liability-home-insurance.html": "indexed",
     "https://gidsnederland.nl/beroep/": "not_indexed",
     "https://gidsnederland.nl/nl/beroep/": "indexed",
     "https://gidsnederland.nl/articles/ing-bank-app-card-guide.html": "indexed",
@@ -200,13 +200,13 @@
     "https://gidsnederland.nl/nl/affiliate-disclosure.html": "not_indexed",
     "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html": "indexed",
     "https://gidsnederland.nl/templates.html": "indexed",
-    "https://gidsnederland.nl/nl/templates.html": "not_indexed",
+    "https://gidsnederland.nl/nl/templates.html": "indexed",
     "https://gidsnederland.nl/knm-oefenen.html": "indexed",
     "https://gidsnederland.nl/nl/knm-oefenen.html": "indexed",
     "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html": "indexed",
     "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html": "not_indexed",
-    "https://gidsnederland.nl/articles/essential-apps-netherlands.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "not_indexed",
+    "https://gidsnederland.nl/articles/essential-apps-netherlands.html": "indexed",
+    "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "indexed",
     "https://gidsnederland.nl/articles/dental-care-children-adults.html": "indexed",
     "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html": "not_indexed"
   }
