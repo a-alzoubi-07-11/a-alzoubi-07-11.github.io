@@ -1,32 +1,232 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:53:55+01:00",
-  "validUntil": "2026-12-15T18:53:55+01:00",
+  "updatedAt": "2026-12-17T06:55:20+01:00",
+  "validUntil": "2026-12-17T18:55:20+01:00",
   "items": [
     {
+      "source": "IND",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "الإقامة والرسوم",
+        "nl": "Verblijf en leges"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "رسوم IND ترتفع 3,6% من 1 يناير 2027، ومعها حدود الدخل الجديدة للمّ الشمل والإقامة",
+        "nl": "IND-leges stijgen per 1 januari 2027 met 3,6%; nieuwe normbedragen voor inkomen bekend"
+      },
+      "summary": {
+        "ar": "حد الدخل الشهري (sv-loon إجمالي) من 1 يناير حتى 30 يونيو 2027: 2385 يورو للأزواج و1669,50 يورو للأعزب، دون بدل العطلة. المبالغ الجديدة للرسوم على موقع IND من 1 يناير.",
+        "nl": "Inkomensnorm 1 januari t/m 30 juni 2027 (bruto sv-loon per maand, zonder vakantiegeld): € 2385,00 voor gehuwden/samenwonenden, € 1669,50 voor alleenstaanden. Nieuwe leges vanaf 1 januari op ind.nl."
+      },
+      "url": "https://ind.nl/nl/nieuws/leges-en-normbedragen-2027-bekend",
+      "sourceName": {
+        "ar": "دائرة الهجرة IND",
+        "nl": "IND"
+      },
+      "tier": "official",
+      "id": "ind-2026-12-16-f3139f71"
+    },
+    {
+      "source": "IND",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "اللجوء",
+        "nl": "Asiel"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "طالبو اللجوء قبل 12 يونيو 2026 يستطيعون الآن رؤية موعد تقريبي لدراسة طلبهم على موقع IND",
+        "nl": "Asielzoekers met aanvraag van vóór 12 juni 2026 zien nu ongeveer wanneer de IND hun aanvraag behandelt"
+      },
+      "summary": {
+        "ar": "منذ 16 ديسمبر تعرض صفحة على موقع IND سنة الدراسة حسب تاريخ تقديم الطلب، والجنسيات التي يأتي دورها خلال 3 أشهر، وتُحدَّث كل 3 أشهر. في 1 ديسمبر بقي 41.800 طلب مفتوحاً.",
+        "nl": "Sinds 16 december toont een IND-pagina het jaar van behandeling per indieningsdatum en welke nationaliteiten de komende 3 maanden aan de beurt zijn; elke 3 maanden bijgewerkt. Op 1 december stonden er nog 41.800 open."
+      },
+      "url": "https://ind.nl/nl/nieuws/inzicht-planning-behandeling-asielaanvragen-van-voor-12-juni-2026",
+      "sourceName": {
+        "ar": "دائرة الهجرة IND",
+        "nl": "IND"
+      },
+      "tier": "official",
+      "id": "ind-2026-12-16-be642473"
+    },
+    {
       "source": "SZW",
-      "publishedAt": "2026-12-14",
-      "firstSeen": "2026-12-15",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "رعاية الأطفال",
+        "nl": "Kinderopvang"
+      },
+      "status": "proposed",
+      "title": {
+        "ar": "مشروع قانون: إلغاء kinderopvangtoeslag ورعاية أطفال شبه مجانية للوالدين العاملين ابتداءً من 2029",
+        "nl": "Wetsvoorstel: kinderopvangtoeslag verdwijnt, kinderopvang bijna gratis voor werkende ouders vanaf 2029"
+      },
+      "summary": {
+        "ar": "الدولة تدفع 95,6% من التكلفة حتى السعر الأقصى للساعة مباشرة لمراكز الرعاية، للجميع بغض النظر عن الدخل. ليس قانوناً بعد: أُرسل إلى البرلمان، والبدء المخطط 1 يناير 2029.",
+        "nl": "Het Rijk betaalt 95,6% van de kosten tot de maximum uurprijs direct aan de opvang, voor alle werkende ouders gelijk. Nog geen wet: naar de Tweede Kamer, gepland per 1 januari 2029."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/kabinet-schaft-kinderopvangtoeslag-definitief-af-en-maakt-kinderopvang-bijna-gratis-voor-werkende-ouders",
+      "sourceName": {
+        "ar": "وزارة الشؤون الاجتماعية (SZW)",
+        "nl": "Ministerie van SZW"
+      },
+      "tier": "official",
+      "id": "szw-2026-12-16-aaf5f3a6"
+    },
+    {
+      "source": "SZW",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
       "category": {
         "ar": "عمل ومساعدات",
         "nl": "Werk en uitkeringen"
       },
       "status": "confirmed",
       "title": {
-        "ar": "الحد الأدنى للأجور يرتفع إلى 15,29 يورو للساعة من 1 يناير 2027، ومعه مبالغ المساعدات الاجتماعية",
-        "nl": "Minimumloon naar € 15,29 per uur op 1 januari 2027; uitkeringen stijgen mee"
+        "ar": "ما الذي يتغير في 1 يناير 2027: الحد الأدنى للأجور 15,29 يورو للساعة وارتفاع المساعدات",
+        "nl": "Wat verandert op 1 januari 2027: minimumloon € 15,29 per uur en hogere uitkeringen"
       },
       "summary": {
-        "ar": "يرتفع الحد الأدنى للأجور من 14,99 إلى 15,29 يورو للساعة، فترتفع معه مبالغ bijstand وAOW وWW وWIA وAnw وWajong وغيرها. والحد الأدنى لأجور الشباب يرتفع أيضاً بشكل ملحوظ.",
-        "nl": "Het minimumloon stijgt van € 14,99 naar € 15,29 per uur. Daardoor stijgen ook bijstand, AOW, WW, WIA, Anw, Wajong en andere uitkeringen. De minimumjeugdlonen gaan flink omhoog."
+        "ar": "مساعدات UWV مثل WW وWIA وZiektewet ترتفع 2,05%، وترتفع bijstand وAOW أيضاً. من يتلقى bijstand يحتفظ بـ15% من دخله من العمل لمدة 12 شهراً بدل 6. سن AOW يبقى 67.",
+        "nl": "UWV-uitkeringen zoals WW, WIA en Ziektewet stijgen met 2,05%; ook bijstand en AOW stijgen. In de bijstand mag u 15% van uw inkomsten twaalf maanden houden (nu zes). AOW-leeftijd blijft 67."
       },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/uitkeringsbedragen-per-1-januari-2027",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027",
       "sourceName": {
         "ar": "وزارة الشؤون الاجتماعية (SZW)",
         "nl": "Ministerie van SZW"
       },
       "tier": "official",
-      "id": "szw-2026-12-14-995642fd"
+      "id": "szw-2026-12-16-d10d55bb"
+    },
+    {
+      "source": "BZK",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "طاقة ودخل",
+        "nl": "Energie"
+      },
+      "status": "announced",
+      "title": {
+        "ar": "960 مليون يورو لخفض فواتير الطاقة للأسر ذات الدخل المنخفض حتى 2032",
+        "nl": "€ 960 miljoen om de energierekening van huishoudens met lage inkomens te verlagen tot en met 2032"
+      },
+      "summary": {
+        "ar": "329 مليون يورو لمرشدي الطاقة في البلديات، وقرضان من Nationaal Warmtefonds متاحان الآن، أحدهما بلا فائدة ولا سداد في أول 5 سنوات.",
+        "nl": "€ 329 miljoen voor energiecoaches en -fixers van gemeenten. Twee leningen bij het Nationaal Warmtefonds zijn nu aan te vragen, één zonder rente en aflossing in de eerste 5 jaar."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/euro960-miljoen-om-energierekening-huishoudens-en-kleine-ondernemers-te-verlagen",
+      "sourceName": {
+        "ar": "وزارة الداخلية (BZK)",
+        "nl": "Ministerie van BZK"
+      },
+      "tier": "official",
+      "id": "bzk-2026-12-16-ce0622a6"
+    },
+    {
+      "source": "STAB",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "عمل ومساعدات",
+        "nl": "Werk en bijstand"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: لا خصم تلقائي بنسبة 100% من bijstand عند مخالفة الالتزامات، بل خصم متدرج",
+        "nl": "Vanaf 1 januari 2027 geen standaard korting van 100% op bijstand bij overtreding, maar een gedifferentieerde maatregel"
+      },
+      "summary": {
+        "ar": "مرسوم نُشر في 16 ديسمبر: قواعد العقوبات تشمل الآن Participatiewet وIOAW وIOAZ، والخصم يصبح متناسباً وموحداً بين UWV وSVB والبلديات (Stb. 2026, 465).",
+        "nl": "Besluit gepubliceerd op 16 december: het Maatregelenbesluit geldt nu ook voor Participatiewet, IOAW en IOAZ; kortingen worden proportioneler en gelijk bij UWV, SVB en gemeenten (Stb. 2026, 465)."
+      },
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-465.html",
+      "sourceName": {
+        "ar": "الجريدة الرسمية",
+        "nl": "Officiële bekendmakingen"
+      },
+      "tier": "official",
+      "id": "stab-2026-12-16-33b69db7"
+    },
+    {
+      "source": "STAB",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "العمل والتسجيل",
+        "nl": "Werk en inschrijving"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 أبريل 2027: مكاتب التوظيف مسؤولة عن تسجيل العمال المهاجرين بشكل صحيح في البلدية (BRP)",
+        "nl": "Vanaf 1 april 2027 moeten uitzendbureaus zorgen dat arbeidsmigranten goed in de BRP staan"
+      },
+      "summary": {
+        "ar": "من يقيم أكثر من 4 أشهر خلال 6 أشهر يجب أن يُسجَّل كمقيم في البلدية لا في RNI فقط. لا ينطبق الواجب إذا كان الأجر 150% من الحد الأدنى أو أكثر (Stb. 2026, 464).",
+        "nl": "Wie meer dan 4 maanden in 6 maanden hier verblijft, moet als ingezetene in de BRP staan, niet alleen in de RNI. Geldt niet bij een loon van minstens 150% van het minimumloon (Stb. 2026, 464)."
+      },
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-464.html",
+      "sourceName": {
+        "ar": "الجريدة الرسمية",
+        "nl": "Officiële bekendmakingen"
+      },
+      "tier": "official",
+      "id": "stab-2026-12-16-eb9a0bdf"
+    },
+    {
+      "source": "NOS",
+      "publishedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "اللجوء",
+        "nl": "Asiel"
+      },
+      "status": "reported",
+      "title": {
+        "ar": "وفق NOS: نُشر عدد أماكن استقبال طالبي اللجوء المطلوب من كل بلدية، والمجموع 98.037 مكاناً",
+        "nl": "Volgens NOS: aantal opvangplekken voor asielzoekers per gemeente bekend, in totaal 98.037"
+      },
+      "summary": {
+        "ar": "وفق NOS: بموجب spreidingswet على البلديات أن تثبت قبل 1 يوليو 2027 أن الأماكن متاحة فعلاً. لم يُحدَّد بعد ما يحدث للبلديات التي لا تلتزم.",
+        "nl": "Volgens NOS: onder de spreidingswet moeten gemeenten vóór 1 juli 2027 aantonen dat de plekken er echt zijn. Wat er gebeurt met gemeenten die tekortschieten, is nog niet uitgewerkt."
+      },
+      "url": "https://nos.nl/artikel/2644155-aantal-opvangplekken-voor-asielzoekers-per-gemeente-bekend",
+      "sourceName": {
+        "ar": "NOS",
+        "nl": "NOS"
+      },
+      "tier": "media",
+      "id": "nos-2026-12-16-f9a1b0fe"
+    },
+    {
+      "source": "TK",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-17",
+      "category": {
+        "ar": "الاندماج",
+        "nl": "Inburgering"
+      },
+      "status": "proposed",
+      "title": {
+        "ar": "البرلمان يطلب شرط لغة بمستوى A2 للعمال المهاجرين الذين يعملون أكثر من 4 أشهر",
+        "nl": "Tweede Kamer wil taaleis A2 voor arbeidsmigranten die langer dan vier maanden in dienst zijn"
+      },
+      "summary": {
+        "ar": "اعتُمدت مذكرة (motie) النائب Ceder في 15 ديسمبر. المذكرة طلب للحكومة وليست قانوناً، ولا يتغير شيء الآن.",
+        "nl": "Motie-Ceder aangenomen op 15 december. Een motie is een verzoek aan het kabinet, geen wet; er verandert nu nog niets."
+      },
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21214&did=2026P21214",
+      "sourceName": {
+        "ar": "البرلمان (Tweede Kamer)",
+        "nl": "Tweede Kamer"
+      },
+      "tier": "official",
+      "id": "tk-2026-12-15-c973329f"
     },
     {
       "source": "BZK",
@@ -52,278 +252,78 @@
       },
       "tier": "official",
       "id": "bzk-2026-12-11-19afa0fe"
-    },
-    {
-      "source": "STAB",
-      "publishedAt": "2026-12-10",
-      "firstSeen": "2026-12-13",
-      "category": {
-        "ar": "وثائق شخصية",
-        "nl": "Reisdocumenten"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "رسوم جواز السفر الهولندي ترتفع مع المؤشر السنوي (2,2%) ابتداءً من 1 يناير 2027",
-        "nl": "Paspoort duurder: tarieven stijgen per 1 januari 2027 met jaarlijkse indexering van 2,2%"
-      },
-      "summary": {
-        "ar": "مرسوم نُشر في الجريدة الرسمية في 10 ديسمبر: حصة الدولة من سعر الجواز ترتفع من 49,65 إلى 50,80 يورو، والحد الأقصى للرسوم يرتفع بنسبة 2,2%. وبطاقة الهوية ترتفع أيضاً (Stb. 2026, 445).",
-        "nl": "Besluit in het Staatsblad van 10 december: het rijksdeel van de paspoortprijs stijgt van € 49,65 naar € 50,80 en de maximumtarieven met 2,2%. Ook de identiteitskaart wordt duurder (Stb. 2026, 445)."
-      },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-441.html",
-      "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen"
-      },
-      "tier": "official",
-      "id": "stab-2026-12-10-b0cc99cb"
-    },
-    {
-      "source": "NOS",
-      "publishedAt": "2026-12-10",
-      "firstSeen": "2026-12-11",
-      "category": {
-        "ar": "رعاية الأطفال",
-        "nl": "Kinderopvang"
-      },
-      "status": "reported",
-      "title": {
-        "ar": "وفق NOS: رعاية الأطفال (kinderopvang) ستصبح أغلى في 2027 للأسر ذات الدخل المنخفض",
-        "nl": "Volgens NOS: kinderopvang in 2027 duurder voor gezinnen met lage inkomens"
-      },
-      "summary": {
-        "ar": "وفق NOS: أسعار الساعة ترتفع 4,4 إلى 4,5% والحد الأقصى المغطى بالـtoeslag 3,3% فقط، والأسر حتى 56.412 يورو سنوياً تدفع الفرق. حساب NOS وليس رقماً رسمياً، وتقول SZW إنه غير تمثيلي.",
-        "nl": "Volgens NOS: uurprijzen stijgen 4,4 à 4,5%, de maximale uurprijs voor toeslag maar 3,3%. Gezinnen tot € 56.412 per jaar betalen het verschil. NOS-berekening, niet officieel; SZW noemt het niet representatief."
-      },
-      "url": "https://nos.nl/artikel/2643136-kinderopvang-volgend-jaar-duurder-voor-gezinnen-met-lage-inkomens",
-      "sourceName": {
-        "ar": "NOS",
-        "nl": "NOS"
-      },
-      "tier": "media",
-      "id": "nos-2026-12-10-84a02605"
-    },
-    {
-      "source": "SZW",
-      "publishedAt": "2026-12-07",
-      "firstSeen": "2026-12-10",
-      "category": {
-        "ar": "الاندماج",
-        "nl": "Inburgering"
-      },
-      "status": "announced",
-      "title": {
-        "ar": "البلديات تحصل على 93 مليون يورو إضافية مؤقتاً حتى 2029 لتنفيذ برنامج الاندماج (inburgering)",
-        "nl": "Gemeenten krijgen tot 2029 tijdelijk € 93 miljoen extra voor inburgering"
-      },
-      "summary": {
-        "ar": "وقّع الوزير Aartsen ورابطة البلديات VNG إعلان نوايا في 7 ديسمبر، ودُفع 31 مليون يورو منها للبلديات في 2026. هدف الوزير: 75.000 قادم جديد إضافي في العمل خلال 4 سنوات.",
-        "nl": "Minister Aartsen en de VNG tekenden op 7 december een intentieverklaring; € 31 miljoen is in 2026 al aan gemeenten betaald. Doel: 75.000 extra nieuwkomers aan het werk binnen 4 jaar."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/gemeenten-krijgen-tijdelijke-aanvulling-op-budget-voor-inburgering",
-      "sourceName": {
-        "ar": "وزارة الشؤون الاجتماعية (SZW)",
-        "nl": "Ministerie van SZW"
-      },
-      "tier": "official",
-      "id": "szw-2026-12-07-34862094"
-    },
-    {
-      "source": "BZK",
-      "publishedAt": "2026-12-04",
-      "firstSeen": "2026-12-05",
-      "category": {
-        "ar": "السكن والإيجار",
-        "nl": "Wonen en huur"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "حدود 2027: الحد الأقصى لإيجار السكن الاجتماعي يصبح 959,71 يورو شهرياً من 1 يناير",
-        "nl": "Grensbedragen 2027: maximale huur sociale huurwoning wordt € 959,71 per maand vanaf 1 januari"
-      },
-      "summary": {
-        "ar": "الحد الأعلى لسكن الفئة المتوسطة (middensegment) في 2027 هو 1.263,32 يورو شهرياً (186 نقطة). عُدّلت أيضاً حدود الدخل لتخصيص المساكن ومعايير huurtoeslag، والأرقام على volkshuisvestingnederland.nl.",
-        "nl": "De bovengrens voor een woning in het middensegment wordt in 2027 € 1.263,32 per maand (186 punten). Ook inkomensgrenzen voor toewijzing en huurtoeslagparameters zijn aangepast; cijfers op volkshuisvestingnederland.nl."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/grensbedragen-voor-woningtoewijzing-huurprijzen-en-huurtoeslag-voor-2027-bekend",
-      "sourceName": {
-        "ar": "وزارة الداخلية (BZK)",
-        "nl": "Ministerie van BZK"
-      },
-      "tier": "official",
-      "id": "bzk-2026-12-04-010d5677"
-    },
-    {
-      "source": "NOS",
-      "publishedAt": "2026-12-04",
-      "firstSeen": "2026-12-05",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel"
-      },
-      "status": "reported",
-      "title": {
-        "ar": "وفق NOS: الحكومة تستأنف حكم منع إلغاء غرامات التأخير (dwangsom) على IND في قضايا اللجوء",
-        "nl": "Volgens NOS: kabinet in hoger beroep tegen uitspraak dat dwangsommen in asielzaken blijven"
-      },
-      "summary": {
-        "ar": "وفق NOS: قضت المحكمة بأن على IND مواصلة دفع الـdwangsom عند الشكوى من تأخر القرار، لأن إلغاءها يخالف القواعد الأوروبية. ليس نهائياً: الحكومة استأنفت أمام مجلس الدولة (Raad van State).",
-        "nl": "Volgens NOS: de rechter oordeelde dat de IND dwangsommen bij te late asielbeslissingen moet blijven betalen (EU-regels). Nog niet definitief: het kabinet gaat in hoger beroep bij de Raad van State."
-      },
-      "url": "https://nos.nl/artikel/2642216-dwangsommen-asielzoekers-mogen-van-rechter-niet-afgeschaft-kabinet-in-hoger-beroep",
-      "sourceName": {
-        "ar": "NOS",
-        "nl": "NOS"
-      },
-      "tier": "media",
-      "id": "nos-2026-12-04-dbee5cc4"
-    },
-    {
-      "source": "STAB",
-      "publishedAt": "2026-11-26",
-      "firstSeen": "2026-11-27",
-      "category": {
-        "ar": "عمل ومساعدات",
-        "nl": "Werk en bijstand"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "قواعد جديدة للمساعدة الاجتماعية (bijstand) والرقابة عليها تسري من 1 يناير 2027",
-        "nl": "Nieuwe regels bijstand en handhaving sociale zekerheid gaan in op 1 januari 2027"
-      },
-      "summary": {
-        "ar": "حدّد مرسوم 24 نوفمبر أن قانون Wet handhaving sociale zekerheid وأجزاء من Participatiewet in balans تسري من 1 يناير 2027: قواعد العقوبات وواجب الإبلاغ والمشاركة الاجتماعية وإلغاء الـtegenprestatie.",
-        "nl": "Besluit van 24 november: de Wet handhaving sociale zekerheid en delen van de Participatiewet in balans gaan op 1 januari 2027 in: maatregelen, inlichtingenplicht, participatie en geen tegenprestatie meer."
-      },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-421.html",
-      "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen"
-      },
-      "tier": "official",
-      "id": "stab-2026-11-26-ccdadbd0"
-    },
-    {
-      "source": "TK",
-      "publishedAt": "2026-11-24",
-      "firstSeen": "2026-11-26",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "البرلمان يطلب خطة منحة مغادرة بقيمة 10.000 يورو للسوريين ذوي الإقامة المؤقتة",
-        "nl": "Tweede Kamer vraagt regeling met vertrekpremie van € 10.000 voor Syriërs met tijdelijke verblijfsvergunning"
-      },
-      "summary": {
-        "ar": "اعتمد البرلمان في 24 نوفمبر مذكرة (motie) تطلب من الحكومة إعداد الخطة: تُدفع على أقساط وعند المغادرة الفعلية فقط. ليست قانوناً بعد ولا يوجد موعد بدء. ورُفض اقتراح وقف اللجوء الكامل.",
-        "nl": "Op 24 november nam de Kamer een motie aan: het kabinet moet een regeling uitwerken, uitbetaald in delen en alleen bij echt vertrek. Nog geen wet of startdatum. Een volledige asielstop werd verworpen."
-      },
-      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P19394&did=2026P19394",
-      "sourceName": {
-        "ar": "البرلمان (Tweede Kamer)",
-        "nl": "Tweede Kamer"
-      },
-      "tier": "official",
-      "id": "tk-2026-11-24-95c3f7a8"
-    },
-    {
-      "source": "TK",
-      "publishedAt": "2026-11-24",
-      "firstSeen": "2026-11-26",
-      "category": {
-        "ar": "الاندماج والجنسية",
-        "nl": "Inburgering en naturalisatie"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "البرلمان يطلب تقديم مشروع قانون رفع شرط اللغة للتجنس إلى B1 قبل أبريل 2027",
-        "nl": "Kamer wil vóór april 2027 een wetsvoorstel voor taaleis B1 bij naturalisatie"
-      },
-      "summary": {
-        "ar": "مذكرة اعتُمدت في 24 نوفمبر، ويُطلب أيضاً دراسة نموذج تدريجي (ingroeimodel) للحق في الضمان الاجتماعي للقادمين الجدد. لا شيء ساري المفعول بعد. ورُفض اقتراحا الإقامة 20 عاماً وشرط B2 للتجنس.",
-        "nl": "Motie aangenomen op 24 november; ook moet het kabinet een ingroeimodel voor sociale zekerheid voor nieuwkomers verkennen. Nog niets van kracht. Verworpen: 20 jaar verblijf en B2 voor naturalisatie."
-      },
-      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P19387&did=2026P19387",
-      "sourceName": {
-        "ar": "البرلمان (Tweede Kamer)",
-        "nl": "Tweede Kamer"
-      },
-      "tier": "official",
-      "id": "tk-2026-11-24-5a102b85"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
       "result": "new"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://ind.nl/nl/nieuws",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-15",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-09&todate=2026-12-15",
-      "result": "no-change"
+      "checkedAt": "2026-12-17",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-12&todate=2026-12-17",
+      "result": "new"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
