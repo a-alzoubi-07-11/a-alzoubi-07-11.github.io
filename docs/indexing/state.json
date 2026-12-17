@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "268343ed8ed9fb929d43fa4cae850315e1a3ad83072544dd3a99149f9a088c2a",
-    "submitted_at": "2026-12-16T09:48:24+00:00",
+    "digest": "0eb6a496a21360fb3efc1f8397a391498f96ed7ffd92bfecb38d949e199c1516",
+    "submitted_at": "2026-12-17T09:48:30+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -160,11 +160,11 @@
     "https://gidsnederland.nl/calculators/zorgverzekering-2027.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html": "indexed",
     "https://gidsnederland.nl/calculators/maandbudget.html": "indexed",
-    "https://gidsnederland.nl/nl/calculators/maandbudget.html": "not_indexed",
+    "https://gidsnederland.nl/nl/calculators/maandbudget.html": "indexed",
     "https://gidsnederland.nl/calculators/studentensoftware.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/studentensoftware.html": "indexed",
     "https://gidsnederland.nl/calculators/schoolvakanties.html": "not_indexed",
-    "https://gidsnederland.nl/nl/calculators/schoolvakanties.html": "not_indexed",
+    "https://gidsnederland.nl/nl/calculators/schoolvakanties.html": "indexed",
     "https://gidsnederland.nl/calculators/stroomprijs-vandaag.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html": "indexed",
     "https://gidsnederland.nl/calculators/mijn-gemeente.html": "indexed",
