@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "property_url": "https://gidsnederland.nl/",
-  "updated_at": "2026-12-14T23:00:47.000Z",
+  "updated_at": "2026-12-17T21:47:21.000Z",
   "method": "Google Search Console UI: Request indexing",
   "note": "Accepted requests mean added to Google's priority crawl queue. They do not confirm indexing. The API inspection report remains authoritative for confirmed indexing counts.",
   "accepted_requests": [
@@ -226,6 +226,56 @@
       "url": "https://gidsnederland.nl/articles/traffic-fines-cjib.html",
       "result": "Indexing requested — URL added to priority crawl queue",
       "requested_at": "2026-12-14T23:00:47.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/asylum-two-status-system-2026.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/calculators/ov-reiskosten.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/calculators/ov-reiskosten.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/dutch-government-terms-glossary.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/diploma-recognition-by-education-level.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
+    },
+    {
+      "url": "https://gidsnederland.nl/articles/permanent-residence-asylum-route.html",
+      "result": "Indexing requested — URL added to priority crawl queue",
+      "requested_at": "2026-12-17T21:47:21.000Z"
     }
   ],
   "last_blocker": {
