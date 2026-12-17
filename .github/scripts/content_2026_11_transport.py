@@ -61,3 +61,77 @@ NL = dict(
     ],
     related=[("/nl/articles/bsn-municipality-registration.html", "Inschrijven bij de gemeente en BSN"), ("/nl/articles/ing-bank-app-card-guide.html", "ING App en betaalpas"), ("/nl/articles/student-finance.html", "Studiefinanciering DUO"), ("/nl/articles/trending-jobs-2026.html", "Gevraagde beroepen in Nederland")],
 )
+
+#deepen-2026-12-17 (NS, OV-chipkaart.nl and OVpay pages re-read 17-12-2026)
+_i = [x[0] for x in AR["sections"]].index("checklist")
+AR["sections"][_i:_i] = [
+ ("nsprices", "أسعار NS سارية حتى 1 يونيو 2027", "<p>هذه أسعار من <a href=\"#source-prices\">قائمة أسعار NS</a>، وتقول NS إنها سارية <strong>حتى 1 يونيو 2027</strong>، وتنطبق على OV-chipkaart وعلى OV-pas:</p><div class=\"table-scroll\"><table><thead><tr><th>المنتج</th><th>السعر</th></tr></thead><tbody>"
+  "<tr><td>تذكرة جماعية (Group ticket)</td><td>38.50 يورو للمجموعة من شخصين أو 3، ثم 4.50 يورو لكل شخص من الرابع حتى السابع</td></tr>"
+  "<tr><td>Fietskaart Dal (الدراجة خارج الذروة)</td><td>8.50 يورو*</td></tr>"
+  "<tr><td>تذكرة كلب ليوم واحد</td><td>3.70 يورو*</td></tr>"
+  "<tr><td>Railrunner</td><td>2.50 يورو*</td></tr>"
+  "<tr><td>NS Flex Basis</td><td>0 يورو شهرياً، و10 يورو مرة واحدة</td></tr>"
+  "<tr><td>NS Flex Dal Voordeel</td><td>6.35 يورو شهرياً (مجاني لعمر 12 إلى 17)</td></tr>"
+  "<tr><td>NS Flex Weekend Vrij (الدرجة الثانية)</td><td>39.50 يورو شهرياً دون خصم خارج الذروة، أو 43.50 معه</td></tr>"
+  "<tr><td>NS Flex Dal Vrij (الدرجة الثانية)</td><td>127.95 يورو شهرياً</td></tr>"
+  "<tr><td>NS Flex Altijd Vrij (الدرجة الثانية)</td><td>399.95 يورو شهرياً</td></tr>"
+  "<tr><td>Kids Vrij</td><td>0 يورو شهرياً، ويحتاج OV-chipkaart شخصية</td></tr></tbody></table></div>"
+  "<p>* إن اشتريتها تذكرةً ورقية من آلة NS أو من مكتب التذاكر تُضاف 1.60 يورو. سعر الرحلة العادية يختلف حسب المسار؛ تراه في مخطط الرحلات أو تطبيق NS.</p>"),
+ ("bike2", "الدراجة: تفاصيل إضافية", "<ul><li>كل مسافر يأخذ <strong>دراجة واحدة</strong>.</li><li>الدراجة الترادفية وثلاثية العجلات والدراجة المستلقية لذوي الحركة المحدودة مجانية طوال اليوم، إن استوفت شروط وسائل المساعدة على الحركة.</li><li>السكوتر الكهربائي يُعامل كحقيبة يد، ضمن شروط NS العامة للمسافرين (AVR-NS).</li><li><strong>لا دراجات في حافلة NS.</strong></li><li>بديل: <strong>OV-fiets</strong> في أكثر من 300 موقع؛ باشتراك مجاني واحد تستأجر حتى دراجتين معاً. وفي كثير من المحطات الكبيرة تركن دراجتك <strong>مجاناً أول 24 ساعة</strong> في موقف مراقَب.</li></ul>"),
+ ("ovpay2", "OVpay: أخطاء تكلّفك مالاً", "<ul><li><strong>لا تقرّب المحفظة كلها من القارئ</strong> إن كان فيها OV-chipkaart وبطاقة بنكية معاً، فقد تسجّل الدخول مرتين. إن حدث ذلك صحّحه بنفسك على zelfregelen.ovpay.nl.</li><li>تأكد أن في حسابك البنكي <strong>مالاً كافياً</strong>.</li><li>للدخول والخروج بالهاتف دون فتح قفله، فعّل إعداد <strong>Express</strong> في المحفظة (Wallet).</li><li>يمكن الآن إضافة <strong>خصم العمر (leeftijdskorting)</strong> في تطبيق OVpay.</li><li>تعمل OVpay مع كل البنوك الهولندية الكبيرة، ولا تحتاج تسجيلاً مسبقاً.</li><li>رصيد <strong>OV-pas</strong> الجديدة تشحنه من حسابك في OVpay، لا من الآلة. حالياً لا يمكن شراء OV-pas بباركود أو شحنها في محلات Primera، لكن يمكن شحنها عبر ovpay.nl.</li><li>قبل الانتقال من OV-chipkaart جهّز رقم البطاقة وتاريخ انتهائها لأداة الانتقال. <strong>الاشتراكات ومنتجات السفر لا تُنقل أو تُوقف تلقائياً دائماً</strong>؛ أحياناً عليك أن تفعل ذلك بنفسك.</li></ul>"),
+ ("examples", "أمثلة توضيحية", "<p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> الأسعار من قائمة NS السارية حتى 1 يونيو 2027.</p><ul>"
+  "<li><strong>رحلة عائلية بالقطار لـ5 أشخاص:</strong> تذكرة جماعية: 38.50 يورو لأول 3 أشخاص + 4.50 × 2 = <strong>47.50 يورو</strong> للمجموعة كلها.</li>"
+  "<li><strong>أخذ الدراجة يوم السبت:</strong> تحتاج Fietskaart Dal حتى في عطلة نهاية الأسبوع: 8.50 يورو في التطبيق، أو 10.10 يورو إن اشتريتها ورقية من الآلة (8.50 + 1.60).</li>"
+  "<li><strong>ابنك عمره 15 ويسافر خارج الذروة:</strong> اشتراك NS Flex Dal Voordeel مجاني له (لعمر 12 إلى 17)، بدل 6.35 يورو شهرياً.</li>"
+  "<li><strong>في محفظتك OV-chipkaart وبطاقة بنكية:</strong> قرّبت المحفظة من القارئ فسُجّل دخولان. صحّح الرحلة على zelfregelen.ovpay.nl، وفي المرة القادمة أخرج البطاقة التي تريدها فقط.</li>"
+  "<li><strong>طالب معه منتج السفر الطلابي:</strong> يبقى على OV-chipkaart الآن، كما تقول OV-chipkaart.nl وأداة الانتقال، حتى يصبح الانتقال ممكناً لوضعه.</li>"
+  "<li><strong>دراجة قابلة للطي صغيرة:</strong> إن كانت مطوية بالكامل أصغر من 45 × 86 × 80 سم فهي مجانية طوال اليوم، ويُفضَّل وضعها في مكان الحقائب.</li></ul>"),
+]
+AR["faq"] += [
+ ("حتى متى أسعار NS الحالية سارية؟", "تقول NS إن قائمة الأسعار الحالية سارية حتى 1 يونيو 2027."),
+ ("كم تكلف التذكرة الجماعية؟", "38.50 يورو لشخصين أو 3 معاً، ثم 4.50 يورو لكل شخص إضافي من الرابع حتى السابع."),
+ ("لماذا دفعت 1.60 يورو إضافية؟", "لأنك اشتريت المنتج (مثل Fietskaart Dal) تذكرةً ورقية من الآلة أو المكتب. في التطبيق أو أونلاين لا تُضاف هذه الرسوم."),
+ ("هل يسافر أولادي المراهقون أرخص؟", "اشتراك NS Flex Dal Voordeel مجاني لعمر 12 إلى 17. وKids Vrij بـ0 يورو شهرياً، لكنه يحتاج OV-chipkaart شخصية."),
+ ("سُجّل علي دخولان، ماذا أفعل؟", "غالباً لأن OV-chipkaart والبطاقة البنكية كانتا معاً في المحفظة. صحّح الرحلة بنفسك على zelfregelen.ovpay.nl."),
+ ("هل أحتاج التسجيل في OVpay قبل السفر بالبطاقة البنكية؟", "لا. بحسب OVpay لا تحتاج تسجيلاً ولا تفعيلاً مسبقاً، وتعمل مع كل البنوك الهولندية الكبيرة. الحساب مفيد لرؤية الرحلات والتصحيح."),
+ ("هل يمكن الدخول بالهاتف دون فتح قفله؟", "نعم، إن فعّلت إعداد Express في المحفظة (Wallet) على هاتفك."),
+ ("هل يمكن أخذ الدراجة في حافلة NS؟", "لا. بحسب NS لا يوجد مكان للدراجات في حافلة NS."),
+ ("هل يمكنني ركن دراجتي في المحطة؟", "في كثير من المحطات الكبيرة، الركن في الموقف المراقَب مجاني أول 24 ساعة. أو استأجر OV-fiets من أكثر من 300 موقع."),
+ ("انتقلت إلى OVpay، هل نُقل اشتراكي تلقائياً؟", "ليس دائماً. بحسب OVpay لا تُنقل الاشتراكات ومنتجات السفر أو تُوقف تلقائياً دائماً، فاتبع الخطة الشخصية من أداة الانتقال."),
+]
+_i = [x[0] for x in NL["sections"]].index("checklist")
+NL["sections"][_i:_i] = [
+ ("nsprices", "NS-prijzen geldig tot 1 juni 2027", "<p>Deze prijzen komen uit de <a href=\"#source-prices\">NS-prijslijst</a>. Volgens NS gelden ze <strong>tot 1 juni 2027</strong>, voor de OV-chipkaart en de OV-pas:</p><div class=\"table-scroll\"><table><thead><tr><th>Product</th><th>Prijs</th></tr></thead><tbody>"
+  "<tr><td>Groepsticket (Group ticket)</td><td>€ 38,50 voor 2 of 3 personen samen, daarna € 4,50 per persoon voor persoon 4 tot en met 7</td></tr>"
+  "<tr><td>Fietskaart Dal</td><td>€ 8,50*</td></tr>"
+  "<tr><td>Dagkaart hond</td><td>€ 3,70*</td></tr>"
+  "<tr><td>Railrunner</td><td>€ 2,50*</td></tr>"
+  "<tr><td>NS Flex Basis</td><td>€ 0 per maand + eenmalig € 10</td></tr>"
+  "<tr><td>NS Flex Dal Voordeel</td><td>€ 6,35 per maand (jongeren van 12 tot 17 betalen niets)</td></tr>"
+  "<tr><td>NS Flex Weekend Vrij (2e klas)</td><td>€ 39,50 per maand zonder daluurkorting, € 43,50 met</td></tr>"
+  "<tr><td>NS Flex Dal Vrij (2e klas)</td><td>€ 127,95 per maand</td></tr>"
+  "<tr><td>NS Flex Altijd Vrij (2e klas)</td><td>€ 399,95 per maand</td></tr>"
+  "<tr><td>Kids Vrij</td><td>€ 0 per maand; persoonlijke OV-chipkaart nodig</td></tr></tbody></table></div>"
+  "<p>* Koop je het als papieren kaartje bij een NS-automaat of servicebalie, dan betaal je € 1,60 extra. De prijs van een gewone reis hangt af van je route; die zie je in de reisplanner of de NS-app.</p>"),
+ ("bike2", "Fiets: nog meer regels", "<ul><li>Elke reiziger mag <strong>één fiets</strong> meenemen.</li><li>Tandems, driewielers en ligfietsen voor reizigers met een beperking mogen de hele dag gratis mee, als ze aan de voorwaarden voor mobiliteitshulpmiddelen voldoen.</li><li>Een e-step geldt als handbagage, binnen de AVR-NS.</li><li><strong>In de NS-bus mogen geen fietsen mee.</strong></li><li>Alternatief: de <strong>OV-fiets</strong> op meer dan 300 locaties; met één gratis abonnement huur je tot 2 fietsen tegelijk. Bij veel grote stations stal je je eigen fiets de <strong>eerste 24 uur gratis</strong> in een bewaakte stalling.</li></ul>"),
+ ("ovpay2", "OVpay: fouten die geld kosten", "<ul><li><strong>Houd niet je hele portemonnee tegen de kaartlezer</strong> als daar een OV-chipkaart én een betaalpas in zitten: dan check je misschien 2 keer in. Per ongeluk gebeurd? Pas het zelf aan op zelfregelen.ovpay.nl.</li><li>Zorg dat er altijd <strong>genoeg geld op je rekening</strong> staat.</li><li>In- en uitchecken zonder te ontgrendelen? Zet de <strong>Express-instelling</strong> van je Wallet aan.</li><li>Je kunt nu ook <strong>leeftijdskorting</strong> toevoegen in de OVpay-app.</li><li>OVpay werkt met alle grote Nederlandse banken; vooraf aanmelden is niet nodig.</li><li>Saldo op de nieuwe <strong>OV-pas</strong> laad je via je OVpay-account, niet meer bij de automaat. Bij Primera kun je tijdelijk geen OV-pas met barcode kopen of opladen; opladen kan wel via ovpay.nl.</li><li>Houd voor de overstaphulp je OV-chipkaartnummer en de einddatum van je kaart bij de hand. <strong>Abonnementen en reisproducten worden niet altijd automatisch overgezet of stopgezet</strong>; soms moet je dat zelf doen.</li></ul>"),
+ ("examples", "Voorbeelden", "<p><strong>Illustratief, geen echte personen.</strong> Prijzen uit de NS-prijslijst die geldt tot 1 juni 2027.</p><ul>"
+  "<li><strong>Treinuitje met 5 personen:</strong> groepsticket: € 38,50 voor de eerste 3 + 2 × € 4,50 = <strong>€ 47,50</strong> voor de hele groep.</li>"
+  "<li><strong>Op zaterdag je fiets mee:</strong> ook in het weekend heb je een Fietskaart Dal nodig: € 8,50 in de app, of € 10,10 als papieren kaartje bij de automaat (€ 8,50 + € 1,60).</li>"
+  "<li><strong>Je kind van 15 reist in de daluren:</strong> NS Flex Dal Voordeel is gratis voor 12 tot 17 jaar, in plaats van € 6,35 per maand.</li>"
+  "<li><strong>OV-chipkaart en betaalpas samen in je portemonnee:</strong> twee keer ingecheckt. Pas de reis aan op zelfregelen.ovpay.nl en houd voortaan alleen de pas die je wilt gebruiken tegen de lezer.</li>"
+  "<li><strong>Student met een studentenreisproduct:</strong> blijft voorlopig met de OV-chipkaart reizen, zoals OV-chipkaart.nl en de overstaphulp aangeven, tot overstappen voor die situatie mogelijk is.</li>"
+  "<li><strong>Kleine vouwfiets:</strong> helemaal opgevouwen kleiner dan 45 × 86 × 80 cm? Dan gratis de hele dag mee, het liefst in de bagageruimte.</li></ul>"),
+]
+NL["faq"] += [
+ ("Tot wanneer gelden de huidige NS-prijzen?", "Volgens NS geldt de huidige prijslijst tot 1 juni 2027."),
+ ("Wat kost een groepsticket?", "€ 38,50 voor 2 of 3 personen samen, en € 4,50 voor elke extra persoon van de 4e tot en met de 7e."),
+ ("Waarom betaalde ik € 1,60 extra?", "Omdat je het product (bijvoorbeeld een Fietskaart Dal) als papieren kaartje bij de automaat of servicebalie kocht. Online of in de app betaal je die toeslag niet."),
+ ("Reizen mijn tieners goedkoper?", "NS Flex Dal Voordeel is gratis voor 12 tot 17 jaar. Kids Vrij kost € 0 per maand, maar daarvoor is een persoonlijke OV-chipkaart nodig."),
+ ("Ik ben twee keer ingecheckt. Wat nu?", "Meestal omdat je OV-chipkaart en betaalpas samen in je portemonnee zaten. Pas de reis zelf aan op zelfregelen.ovpay.nl."),
+ ("Moet ik me aanmelden voor OVpay voordat ik met mijn betaalpas reis?", "Nee. Volgens OVpay hoef je je nergens voor aan te melden, en het werkt met alle grote Nederlandse banken. Een account is handig om je reizen te zien en aan te passen."),
+ ("Kan ik inchecken met mijn telefoon zonder te ontgrendelen?", "Ja, als je de Express-instelling van je Wallet aanzet."),
+ ("Mag mijn fiets mee in de NS-bus?", "Nee. Volgens NS is er in de NS-bus geen plek voor fietsen."),
+ ("Kan ik mijn fiets bij het station stallen?", "Bij veel grote stations is een bewaakte stalling de eerste 24 uur gratis. Of huur een OV-fiets op meer dan 300 locaties."),
+ ("Ik ben overgestapt op OVpay. Is mijn abonnement automatisch mee?", "Niet altijd. Volgens OVpay worden abonnementen en reisproducten niet altijd automatisch overgezet of stopgezet; volg het persoonlijke stappenplan van de overstaphulp."),
+]
