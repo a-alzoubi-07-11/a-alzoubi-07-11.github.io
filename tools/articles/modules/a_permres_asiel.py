@@ -100,3 +100,6 @@ faq=[('Kan ik na 5 jaar asiel onbepaalde tijd aanvragen?','Nee, sinds 12 juni 20
 ('Wat kost het?','€ 254 voor volwassenen en € 85 onder 18 in 2026.'),
 ('Mijn inkomen is te laag. Wat nu?','Blijf je asielvergunning gratis verlengen, werk aan een duurzaam contract of tel het inkomen van je partner mee, en bekijk naturalisatie.')],
 src_note='Gecontroleerd op IND-pagina’s op 18 oktober 2026. De nieuwe regels gelden sinds 12 juni 2026; uitvoeringsdetails kunnen nog wijzigen. Bedragen gelden tot en met 31 december 2026. Raadpleeg de IND of VluchtelingenWerk voor jouw situatie.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/permanent-residence-regular-route.html">الإقامة الدائمة لأصحاب إقامة regulier</a>: إذا كانت إقامتك غير اللجوء. · <a href="/beroep/index.html">رسالة الطعن على رفض الإقامة الدائمة</a>: إذا انرفض طلبك.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/permanent-residence-regular-route.html">Permanente verblijfsvergunning regulier</a>: als je geen asielvergunning hebt. · <a href="/nl/beroep/index.html">Bezwaarbrief bij afwijzing</a>: als je aanvraag is afgewezen.</p>'

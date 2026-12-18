@@ -86,3 +86,6 @@ faq=[('Wat is het verschil tussen vast en variabel?','Vast: prijs gelijk tijdens
 ('Wanneer kan ik het Noodfonds aanvragen?','Van 4 januari tot en met 7 mei 2027; voorbereiden vanaf 1 december 2026. Steun € 120 tot € 1.800.'),
 ('Mag mijn energie in de winter worden afgesloten?','Er is geen algemeen verbod, maar eerst 3 herinneringen, een betalingsregeling en schuldhulp; netbeheerders sluiten niet af bij strenge vorst.')],
 src_note='Regels gecontroleerd bij ACM ConsuWijzer en Rijksoverheid op 4 oktober 2026; besparingsbedragen van Milieu Centraal (onafhankelijke, door de overheid gefinancierde voorlichter). Bedragen voor 2027 zijn voorstellen tot het parlement beslist.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/internet-phone-contract-cancel.html">إلغاء اشتراك الإنترنت أو الهاتف</a>: الموعد وإرجاع الراوتر.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/internet-phone-contract-cancel.html">Internet- of telefoonabonnement opzeggen</a>: opzegtermijn en router terugsturen.</p>'

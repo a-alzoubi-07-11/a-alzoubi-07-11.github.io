@@ -71,3 +71,6 @@ src_note='Gecontroleerd bij Rijksoverheid, RvIG, Nederland Wereldwijd en (als vo
 #xlink
 AR['body']+='<p><strong>مصطلح غير مفهوم في رسالتك؟</strong> ابحث عنه في <a href="/articles/dutch-government-terms-glossary.html">قاموس المصطلحات الحكومية الهولندية</a> (141 مصطلحاً مع النطق والمعنى).</p>'
 NL['body']+='<p><strong>Een woord in uw brief niet begrepen?</strong> Zoek het op in <a href="/nl/articles/dutch-government-terms-glossary.html">Overheidstaal uitgelegd</a> (141 begrippen met het Arabische woord).</p>'
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/mijn-gemeente.html">بلديتي</a>: اكتب رمزك البريدي وشوف بلديتك وروابط التسجيل فيها.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/mijn-gemeente.html">Mijn gemeente</a>: vul je postcode in en zie je gemeente en de inschrijflinks.</p>'

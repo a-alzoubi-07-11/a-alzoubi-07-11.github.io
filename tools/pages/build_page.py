@@ -27,7 +27,7 @@ def page(lang, path, twin, title, desc, main, head_extra='', jsonld=None, og_typ
     m = re.search(r'<title>[^<]*\| ([^<]+)</title>', s)
     if m:
         brand = m.group(1)
-    full = f'{title} | {brand}'
+    full = title if len(title) + len(brand) > 62 else f'{title} | {brand}'  # Google cuts titles past ~65 chars
     esc = lambda x: x.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;')
     s = re.sub(r'<title>[^<]*</title>', f'<title>{esc(full)}</title>', s, 1)
     s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(desc)}">', s, 1)

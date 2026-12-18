@@ -77,3 +77,6 @@ faq=[('Krijg ik als asielstatushouder een boete als ik niet op tijd klaar ben?',
 ('Welk niveau heb ik nodig voor naturalisatie?','Nu A2 of staatsexamen Nt2 B1/B2; een verhoging naar B1 is aangekondigd maar niet ingevoerd.'),
 ('Wie betaalt voor gezinsmigranten?','Zij betalen zelf of lenen bij DUO voor een goedgekeurde school.')],
 src_note='Regels gecontroleerd bij Rijksoverheid, inburgeren.nl (DUO) en IND op 4 oktober 2026; details over afschalen en verlenging zoals Divosa ze op basis van de wet uitlegt. Ga altijd uit van je DUO-brieven en je PIP.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/ns-train-ov-chipkaart-ovpay.html">القطار والمواصلات NS وOVpay</a>: كيف تدفع وتسافر رخيص.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/ns-train-ov-chipkaart-ovpay.html">Trein en ov: NS en OVpay</a>: zo betaal en reis je voordelig.</p>'

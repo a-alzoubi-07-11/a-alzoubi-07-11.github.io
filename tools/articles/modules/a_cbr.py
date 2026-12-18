@@ -71,3 +71,6 @@ faq=[('Kan ik mijn Syrische rijbewijs omwisselen?','Nee. Syrië staat niet op de
 ('Hoe lang is mijn theorie geldig?','18 maanden.'),
 ('Kan ik aanvragen als ik in het azc woon?','Niet met een VI-document; je hebt een verblijfsvergunning en 185 dagen inschrijving nodig.')],
 src_note='Tarieven en regels gecontroleerd bij CBR, RDW en Rijksoverheid op 4 oktober 2026. De prijs van de Gezondheidsverklaring staat op twee CBR-pagina’s verschillend (€ 45,25 en € 46,90); controleer in Mijn CBR.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/kenteken-check.html">فحص السيارة من رقم اللوحة</a>: قبل شراء سيارة مستعملة: APK والوزن والوقود من بيانات RDW.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/kenteken-check.html">Kenteken check</a>: APK, gewicht en brandstof uit RDW-gegevens vóór je een tweedehands auto koopt.</p>'

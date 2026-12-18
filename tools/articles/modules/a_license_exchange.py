@@ -101,3 +101,6 @@ faq=[('Kan ik mijn Syrische of Iraakse rijbewijs omwisselen?','Nee. Die landen s
 ('Krijg ik mijn buitenlandse rijbewijs terug?','Nee.'),
 ('Mijn niet-EU-rijbewijs is verlopen. Kan ik nog omwisselen?','Nee. Start vóór de vervaldatum; een verlopen EU/EVA-rijbewijs kan wel.')],
 src_note='Gecontroleerd bij RDW (NL en EN) en CBR op 7 oktober 2026. Gemeentelijke kosten en het tarief van de gezondheidsverklaring wisselen; daarom geen bedrag — check je gemeente en Mijn CBR. Voorbeelden illustratief, geen echte personen.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/kenteken-check.html">فحص السيارة من رقم اللوحة</a>: بيانات RDW لأي سيارة من رقم لوحتها.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/kenteken-check.html">Kenteken check</a>: RDW-gegevens van elke auto op kenteken.</p>'

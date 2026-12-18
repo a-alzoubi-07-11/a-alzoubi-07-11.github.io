@@ -116,3 +116,6 @@ NL['faq']+=[
 ('Is overblijven (tso) gratis?','Nee. Elke school moet tso organiseren als ouders erom vragen, maar u betaalt een bijdrage.'),
 ('Wanneer weet ik of mijn kind is toegelaten op de middelbare school in 2027?','De school beslist binnen 6 weken, uiterlijk 12 mei 2027. Lukt dat niet, dan laat de school het weten en volgt het besluit uiterlijk 9 juni 2027.')]
 NL['src_note']='Rijksoverheid-pagina’s over kosten, verlof, geoorloofd verzuim, doorstroomtoets, schooladvies, tijdlijn 2027 en nieuwkomersonderwijs opnieuw geraadpleegd op 12 december 2026. Nieuwkomersonderwijs en aanmeldperiodes verschillen per gemeente en regio.'
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/schoolvakanties.html">العطل المدرسية في هولندا</a>: تواريخ العطل حسب منطقتك (شمال، وسط، جنوب).</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/schoolvakanties.html">Schoolvakanties</a>: de vakantiedata voor jouw regio (noord, midden, zuid).</p>'
