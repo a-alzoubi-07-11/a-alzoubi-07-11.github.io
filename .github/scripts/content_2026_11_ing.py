@@ -42,7 +42,7 @@ AR = dict(
 )
 
 NL = dict(
-    seo_title="ING App: activeren, overzetten naar nieuwe telefoon en pas blokkeren",
+    seo_title="ING App: activeren, overzetten en pas blokkeren",
     title="ING App in Nederland: activeren, overzetten naar een nieuwe telefoon, pas blokkeren en veilig bankieren",
     desc="Gids voor de ING App: activeren met je ID, overzetten naar een nieuwe telefoon met QR-code, pas blokkeren, limieten, meldingen en fraude herkennen.",
     summary="De ING App is de sleutel tot je rekening: je logt ermee in, bevestigt betalingen en blokkeert je pas. Activeer de app de eerste keer met je identiteitsbewijs. Zet hem bij een nieuwe telefoon over met een QR-code vanaf je oude telefoon, voordat je die wist. Een kwijtgeraakte pas blokkeer je zelf in de app of in Mijn ING. Een echte medewerker vraagt nooit om je codes of om geld naar een ‘veilige rekening’ over te maken.",

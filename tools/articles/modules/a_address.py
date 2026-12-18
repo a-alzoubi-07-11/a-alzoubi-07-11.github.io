@@ -82,3 +82,6 @@ faq=[('Wanneer geef ik mijn verhuizing door?','Van 4 weken vóór tot uiterlijk 
 ('Wanneer meld ik emigratie?','Als je meer dan 8 maanden binnen een jaar in het buitenland verblijft; meld het van 5 dagen vóór tot de dag van vertrek.'),
 ('En bank, energie en zorgverzekeraar?','Bank, energie, internet en werkgever regel je zelf. De zorgverzekeraar ontvangt BRP-gegevens, maar controleer je adres in je account.')],
 src_note='Gecontroleerd bij Rijksoverheid, RvIG, Nederland Wereldwijd, Dienst Toeslagen en DUO op 22 oktober 2026. De manier van doorgeven en extra documenten verschillen per gemeente. Voorbeelden illustratief.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/mijn-gemeente.html">بلديتي</a>: اكتب رمزك البريدي وشوف بلديتك وروابطها.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/mijn-gemeente.html">Mijn gemeente</a>: vul je postcode in en zie je gemeente en de links.</p>'

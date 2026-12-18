@@ -366,3 +366,6 @@ faq=[('Moet mijn contract vast zijn?','Nee. Een tijdelijk contract is genoeg als
 ('Krijgen mijn kinderen de status automatisch?','Nee. Elk kind heeft een eigen formulier en eigen leges (€ 85 voor een minderjarige). Vanaf 12 jaar tekent het kind zelf.'),
 ('Hoe lang duurt de beslissing?','De IND heeft 6 maanden, soms langer als de aanvraag niet compleet is. Je wacht de beslissing in Nederland af.')],
 src_note='We lazen de IND-pagina’s (EU-langdurig ingezetene, update 11 november 2026; inkomenseisen; normbedragen; leges; documenten uploaden), de formulieren 6009-2026/3 en 6011-2026/5 en de bijlagen 7111 en 7116 op 26 november 2026. De bedragen gelden t/m 31 december 2026; de leges veranderen elk jaar op 1 januari.')
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/permanent-residence-regular-route.html">الإقامة الدائمة لأصحاب إقامة regulier</a>: الشروط والطلب خطوة خطوة. · <a href="/beroep/index.html">رسالة الطعن على رفض الإقامة الدائمة</a>: إذا انرفض طلبك.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/permanent-residence-regular-route.html">Permanente verblijfsvergunning regulier</a>: voorwaarden en aanvraag stap voor stap. · <a href="/nl/beroep/index.html">Bezwaarbrief bij afwijzing</a>: als je aanvraag is afgewezen.</p>'

@@ -93,3 +93,6 @@ NL['faq']+=[('Nieuwe asielvergunning: betaal ik premie met terugwerkende kracht?
 ('Vergoedt de basisverzekering de tandarts?','Voor kinderen onder 18 grotendeels wel, voor volwassenen alleen bijzondere gevallen zoals kaakchirurgie en een kunstgebit. Zie de gids tandarts.'),
 ('Is er een goedkopere verzekering bij een laag inkomen?','Veel gemeenten hebben een gemeentepolis met bijdrage van de gemeente, zoals Enschede met Menzis. Korting op een collectieve basisverzekering bestaat sinds 2023 niet meer.'),
 ('Wat is een vrijwillig eigen risico?','Een extra bedrag (€ 100 tot € 500) dat je kiest voor een lagere premie; bij zorggebruik betaal je dan meer zelf.')]
+
+AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/liability-home-insurance.html">تأمين المسؤولية وتأمين البيت</a>: التأمينات الأخرى اللي بتحتاجها بعد الصحي.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/liability-home-insurance.html">Aansprakelijkheids- en inboedelverzekering</a>: de andere verzekeringen naast je zorgverzekering.</p>'
