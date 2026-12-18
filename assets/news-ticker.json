@@ -1,8 +1,83 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:55:20+01:00",
-  "validUntil": "2026-12-17T18:55:20+01:00",
+  "updatedAt": "2026-12-18T06:55:28+01:00",
+  "validUntil": "2026-12-18T18:55:28+01:00",
   "items": [
+    {
+      "source": "BZK",
+      "publishedAt": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "category": {
+        "ar": "السكن والإيجار",
+        "nl": "Wonen en huur"
+      },
+      "status": "announced",
+      "title": {
+        "ar": "الحد الأقصى لزيادة الإيجار في 2027: 4,1% للقطاع الحر و5,2% للإيجار المتوسط و3,7% للسكن الاجتماعي",
+        "nl": "Maximale huurverhoging 2027: vrije sector 4,1%, middenhuur 5,2%, sociale huur 3,7%"
+      },
+      "summary": {
+        "ar": "القطاع الحر والإيجار المتوسط من 1 يناير 2027، والسكن الاجتماعي من 1 يوليو 2027. من يدفع 350 يورو أو أقل: زيادة أقصاها 25 يورو. نسبة السكن الاجتماعي تُنشر رسمياً في Staatscourant هذا الشهر.",
+        "nl": "Vrije sector en middenhuur vanaf 1 januari 2027, sociale huur vanaf 1 juli 2027. Huur van € 350 of minder: maximaal € 25 erbij. Het sociale percentage wordt deze maand nog officieel vastgesteld (Staatscourant)."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/maximale-huurverhoging-2027-vrije-sector-41-middenhuur-52-en-sociale-sector-37",
+      "sourceName": {
+        "ar": "وزارة الداخلية (BZK)",
+        "nl": "Ministerie van BZK"
+      },
+      "tier": "official",
+      "id": "bzk-2026-12-17-8f658cd1"
+    },
+    {
+      "source": "TK",
+      "publishedAt": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "category": {
+        "ar": "الرعاية والدخل",
+        "nl": "Zorg en eigen bijdrage"
+      },
+      "status": "proposed",
+      "title": {
+        "ar": "البرلمان يوافق على قانون يسمح للبلديات بطلب مساهمة شخصية في خدمات Wmo حسب الدخل",
+        "nl": "Tweede Kamer neemt wet aan: gemeenten mogen voor meer Wmo-voorzieningen een eigen bijdrage naar inkomen vragen"
+      },
+      "summary": {
+        "ar": "صوّت البرلمان بالموافقة في 17 ديسمبر، مع حد للثروة (vermogensgrens) يُثبَّت في القانون. ليس قانوناً نافذاً بعد: يجب أن يصوّت مجلس الشيوخ (Eerste Kamer)، ولا يوجد تاريخ بدء.",
+        "nl": "Aangenomen op 17 december, met een wettelijke vermogensgrens (amendement-Van Brenk). Nog geen wet: de Eerste Kamer moet nog stemmen; een ingangsdatum is er nog niet."
+      },
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21401&did=2026P21401",
+      "sourceName": {
+        "ar": "البرلمان (Tweede Kamer)",
+        "nl": "Tweede Kamer"
+      },
+      "tier": "official",
+      "id": "tk-2026-12-17-5961029e"
+    },
+    {
+      "source": "TK",
+      "publishedAt": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "category": {
+        "ar": "اللجوء والإقامة",
+        "nl": "Asiel en verblijf"
+      },
+      "status": "proposed",
+      "title": {
+        "ar": "البرلمان يطلب التحضير لإعادة تقييم IND لإقامات السوريين عند سريان السياسة الجديدة الخاصة بسوريا",
+        "nl": "Tweede Kamer vraagt herbeoordeling van verblijfsvergunningen van Syriërs door de IND voor te bereiden"
+      },
+      "summary": {
+        "ar": "اعتُمدت مذكرة (motie) Ceulemans وآخرين في 17 ديسمبر. المذكرة طلب للحكومة وليست قانوناً، ولا يتغير شيء في الإقامات الآن. ورُفضت مذكرة تقول إن الوضع في سوريا لا يسمح بالعودة.",
+        "nl": "Motie-Ceulemans c.s. aangenomen op 17 december: voorbereiden zodra het nieuwe landenbeleid geldt. Een motie is een verzoek, geen wet; er verandert nu niets. Motie dat terugkeer niet kan: verworpen."
+      },
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21405&did=2026P21405",
+      "sourceName": {
+        "ar": "البرلمان (Tweede Kamer)",
+        "nl": "Tweede Kamer"
+      },
+      "tier": "official",
+      "id": "tk-2026-12-17-bc9dafc6"
+    },
     {
       "source": "IND",
       "publishedAt": "2026-12-16",
@@ -177,153 +252,78 @@
       },
       "tier": "official",
       "id": "stab-2026-12-16-eb9a0bdf"
-    },
-    {
-      "source": "NOS",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel"
-      },
-      "status": "reported",
-      "title": {
-        "ar": "وفق NOS: نُشر عدد أماكن استقبال طالبي اللجوء المطلوب من كل بلدية، والمجموع 98.037 مكاناً",
-        "nl": "Volgens NOS: aantal opvangplekken voor asielzoekers per gemeente bekend, in totaal 98.037"
-      },
-      "summary": {
-        "ar": "وفق NOS: بموجب spreidingswet على البلديات أن تثبت قبل 1 يوليو 2027 أن الأماكن متاحة فعلاً. لم يُحدَّد بعد ما يحدث للبلديات التي لا تلتزم.",
-        "nl": "Volgens NOS: onder de spreidingswet moeten gemeenten vóór 1 juli 2027 aantonen dat de plekken er echt zijn. Wat er gebeurt met gemeenten die tekortschieten, is nog niet uitgewerkt."
-      },
-      "url": "https://nos.nl/artikel/2644155-aantal-opvangplekken-voor-asielzoekers-per-gemeente-bekend",
-      "sourceName": {
-        "ar": "NOS",
-        "nl": "NOS"
-      },
-      "tier": "media",
-      "id": "nos-2026-12-16-f9a1b0fe"
-    },
-    {
-      "source": "TK",
-      "publishedAt": "2026-12-15",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "الاندماج",
-        "nl": "Inburgering"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "البرلمان يطلب شرط لغة بمستوى A2 للعمال المهاجرين الذين يعملون أكثر من 4 أشهر",
-        "nl": "Tweede Kamer wil taaleis A2 voor arbeidsmigranten die langer dan vier maanden in dienst zijn"
-      },
-      "summary": {
-        "ar": "اعتُمدت مذكرة (motie) النائب Ceder في 15 ديسمبر. المذكرة طلب للحكومة وليست قانوناً، ولا يتغير شيء الآن.",
-        "nl": "Motie-Ceder aangenomen op 15 december. Een motie is een verzoek aan het kabinet, geen wet; er verandert nu nog niets."
-      },
-      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21214&did=2026P21214",
-      "sourceName": {
-        "ar": "البرلمان (Tweede Kamer)",
-        "nl": "Tweede Kamer"
-      },
-      "tier": "official",
-      "id": "tk-2026-12-15-c973329f"
-    },
-    {
-      "source": "BZK",
-      "publishedAt": "2026-12-11",
-      "firstSeen": "2026-12-12",
-      "category": {
-        "ar": "السكن والإيجار",
-        "nl": "Wonen en huur"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "مقترح حكومي: عقد الإيجار الدائم يبقى القاعدة، والإيجار قصير المدة (short stay) بحد أقصى 30 ليلة",
-        "nl": "Kabinetsplan: vast huurcontract blijft norm, korte-duur-verhuur maximaal 30 nachten"
-      },
-      "summary": {
-        "ar": "المقترح يحمي الطلاب والـexpats والعمال المهاجرين الذين يفقدون حماية الإيجار، مع عقد خاص بكل الطلاب حتى الدوليين. ليس قانوناً بعد: استشارة عبر الإنترنت أوائل 2027.",
-        "nl": "Short stay raakt nu vaak studenten, expats en arbeidsmigranten zonder huurbescherming. Eén doelgroepcontract voor alle studenten, ook internationale. Nog geen wet: internetconsultatie begin 2027."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm",
-      "sourceName": {
-        "ar": "وزارة الداخلية (BZK)",
-        "nl": "Ministerie van BZK"
-      },
-      "tier": "official",
-      "id": "bzk-2026-12-11-19afa0fe"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "new"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-17",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?filters[0][field]=ministry&filters[0][values][0]=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters[0][type]=all",
-      "result": "new"
+      "checkedAt": "2026-12-18",
+      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
+      "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://ind.nl/nl/nieuws",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-17",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-12&todate=2026-12-17",
+      "checkedAt": "2026-12-18",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-16&todate=2026-12-18",
       "result": "new"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "error"
+      "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
