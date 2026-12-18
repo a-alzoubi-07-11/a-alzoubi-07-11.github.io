@@ -13,7 +13,7 @@ AR=dict(title='شريك البدلات (Toeslagpartner) في هولندا 2026: 
 seo_title='شريك البدلات toeslagpartner: من هو شريكك',
 crumb='شريك البدلات',
 desc='شريك البدلات toeslagpartner: الزوج دائماً شريك، ومتى يصبح المساكن شريكاً (6 حالات)، الزوج في الخارج أو بلا إقامة، الانفصال، ومهلة 4 أسابيع للإبلاغ.',
-summary='<ol><li><strong>زوجك أو شريكك المسجل هو دائماً شريك البدلات</strong>، حتى لو كان يسكن على عنوان آخر.</li><li><strong>المساكن غير المتزوج</strong> يصبح شريكاً إن كنتما على العنوان نفسه وتحقق شرط واحد من 6 (منها طفل مشترك، أو عقد مساكنة، أو كنتما شريكين العام الماضي).</li><li><strong>منذ يناير 2025</strong> ابنك أو والدك لم يعد شريك بدلات.</li><li><strong>دخل الشريك يُجمع مع دخلك</strong>؛ لذلك تغيّر الشريك يغيّر البدلات، وقد يسبب استرداداً كبيراً.</li><li><strong>أبلغ عن أي تغيير خلال 4 أسابيع</strong> عبر Mijn toeslagen.</li></ol>',
+summary='<ol><li><strong>زوجك أو شريكك المسجل هو دائماً شريك البدلات</strong>، حتى لو كان يسكن على عنوان آخر.</li><li><strong>المساكن غير المتزوج</strong> يصبح شريكاً إن كنتما على العنوان نفسه وتحقق شرط واحد من 6 (منها طفل مشترك، أو عقد مساكنة، أو كنتما شريكين العام الماضي) في 2026؛ ومن 2027 تبقى 4 حالات فقط.</li><li><strong>منذ يناير 2025</strong> ابنك أو والدك لم يعد شريك بدلات.</li><li><strong>دخل الشريك يُجمع مع دخلك</strong>؛ لذلك تغيّر الشريك يغيّر البدلات، وقد يسبب استرداداً كبيراً.</li><li><strong>أبلغ عن أي تغيير خلال 4 أسابيع</strong> عبر Mijn toeslagen.</li></ol>',
 body=(
 '<h2 id="who">من هو شريك البدلات؟</h2>'
 +T([['متزوج أو شراكة مسجلة','<strong>دائماً</strong> شريك بدلات.'],
@@ -50,7 +50,7 @@ NL=dict(title='Toeslagpartner in 2026: wie je partner is, partner op ander adres
 seo_title='Toeslagpartner: wie telt mee voor je toeslagen',
 crumb='Toeslagpartner',
 desc='Toeslagpartner: je echtgenoot altijd; samenwoners in 6 situaties, partner in het buitenland of zonder vergunning, en 4 weken om wijzigingen te melden.',
-summary='<ol><li><strong>Echtgenoot of geregistreerd partner is altijd toeslagpartner</strong>, ook op een ander adres.</li><li><strong>Samenwoners</strong> op hetzelfde adres zijn toeslagpartner bij één van 6 situaties (o.a. samen een kind, samenlevingscontract, vorig jaar al toeslagpartners).</li><li><strong>Sinds januari 2025</strong> zijn je kind of ouder geen toeslagpartner meer.</li><li><strong>Het inkomen van je partner telt mee</strong>; een nieuwe partner kan je toeslagen sterk veranderen.</li><li><strong>Wijzigingen binnen 4 weken</strong> doorgeven.</li></ol>',
+summary='<ol><li><strong>Echtgenoot of geregistreerd partner is altijd toeslagpartner</strong>, ook op een ander adres.</li><li><strong>Samenwoners</strong> op hetzelfde adres zijn toeslagpartner bij één van 6 situaties (o.a. samen een kind, samenlevingscontract, vorig jaar al toeslagpartners) in 2026; vanaf 2027 nog maar 4 situaties.</li><li><strong>Sinds januari 2025</strong> zijn je kind of ouder geen toeslagpartner meer.</li><li><strong>Het inkomen van je partner telt mee</strong>; een nieuwe partner kan je toeslagen sterk veranderen.</li><li><strong>Wijzigingen binnen 4 weken</strong> doorgeven.</li></ol>',
 body=(
 '<h2 id="who">Wie is je toeslagpartner?</h2>'
 +T([['Gehuwd of geregistreerd partner','<strong>Altijd</strong>'],['Samenwonend + notarieel samenlevingscontract','Ja'],['Samenwonend + samen een kind of erkend kind van de ander','Ja'],['Samenwonend + partner in elkaars pensioenregeling','Ja'],['Samenwonend + samen een koopwoning waar jullie wonen','Ja'],['Samenwonend + kind jonger dan 18 van een van beiden ingeschreven op het adres','Ja'],['Vorig jaar al toeslagpartners','Ja'],['Je kind of ouder woont bij je','<strong>Nee, sinds januari 2025</strong> (wel mogelijk medebewoner voor huurtoeslag)']],['Situatie','Toeslagpartner?'])
@@ -73,3 +73,73 @@ src_note='Gecontroleerd op pagina’s van Dienst Toeslagen op 5 oktober 2026. Re
 #xlink
 AR['body']+='<p><strong>جرّب الحاسبة:</strong> <a href="/calculators/zorgtoeslag.html">حاسبة zorgtoeslag 2026</a> تقدّر بدلك من دخلك وأصولك.</p>'
 NL['body']+='<p><strong>Probeer de rekenhulp:</strong> <a href="/nl/calculators/zorgtoeslag.html">Zorgtoeslag berekenen 2026</a> geeft een schatting op basis van inkomen en vermogen.</p>'
+
+#deepen-2026-12-18 (Dienst Toeslagen pages re-read 18-12-2026)
+AR['body']+=('<h2 id="change2027">تغيير مهم: من 2027 تبقى 4 حالات فقط للمساكنين</h2>'
+'<p>صفحة Dienst Toeslagen الحالية تذكر أن غير المتزوجين المسجلين على العنوان نفسه يكونان شريكي بدلات إن كان عمر كل منهما <strong>18 سنة أو أكثر</strong> وتحققت حالة واحدة من هذه الأربع:</p><ol><li>عقد مساكنة عند كاتب العدل.</li><li>طفل مشترك، أو اعترف أحدكما بطفل الآخر.</li><li>أحدكما شريك في نظام تقاعد الآخر، أو سُجّلتما كشريكين فيه.</li><li>بيت ملك مشترك تسكنان فيه كلاكما.</li></ol>'
+'<p>وتقول الصفحة إن حالتين كانتا تنطبقان <strong>حتى 2026 ضمناً</strong>:</p><ul><li>أن يكون لأحدكما طفل قاصر مسجل على العنوان نفسه.</li><li>أن تكونا شريكي بدلات في السنة السابقة.</li></ul>'
+'<p>أي أن هاتين الحالتين لا تجعلانكما شريكين بعد 2026. إن كنت في إحداهما فقط، راجع وضعك في Mijn toeslagen أو بأداة «Wie is mijn toeslagpartner?». وقد يبقى الشخص «ساكناً مشاركاً» في بدل الإيجار.</p>'
+'<h2 id="rules-more">قواعد أخرى تحتاج معرفتها</h2><ul>'
+'<li><strong>شريك واحد فقط:</strong> إن انطبقت حالة على شخصين يسكنان معك، يُؤخذ أول شخص بحسب ترتيب الحالات. مثلاً من لك معه طفل (الحالة 2) يتقدّم على من تملك معه بيتاً (الحالة 4).</li>'
+'<li><strong>عنوان البريد فقط:</strong> من يستعمل عنوانك للبريد ولا يسكن معك ليس شريك بدلات.</li>'
+'<li><strong>الأخ أو الأخت أو الجد أو الحفيد:</strong> يصبح شريكاً إن انطبقت عليه إحدى الحالات.</li>'
+'<li><strong>متى يبدأ؟</strong> من أول الشهر التالي لتغيّر وضعكما. وإن تغيّر في أول يوم من الشهر فمن ذلك اليوم.</li>'
+'<li><strong>المال (vermogen):</strong> إن أصبحتما شريكين بعد 1 يناير، لا يُحسب مال الشريك هذه السنة، بل من 1 يناير السنة التالية. أما الدخل فيُحسب من بداية الشراكة.</li>'
+'<li><strong>الزوج على عنوان آخر وطلب بدل الإيجار:</strong> لا يُحسب الزوج في بدل الإيجار، لكن <strong>يجب أن يوقّع</strong> طلبك.</li>'
+'<li><strong>الشريك في السجن أو مركز الاحتجاز أو عيادة tbs أكثر من 3 أشهر:</strong> يمكنك أن تطلب عدم حسابه مؤقتاً.</li>'
+'<li><strong>إن كنت تعيش في الخارج:</strong> لا يمكن الحصول على بدل الإيجار. وللبدلات الأخرى تحتاجان كلاكما رقم BSN.</li>'
+'<li><strong>ما تبلّغ به البلدية</strong> (مثل الانتقال إلى عنوان آخر) لا تحتاج أن تبلّغ به Dienst Toeslagen مرة أخرى.</li></ul>'
+'<h2 id="divorce-steps">الطلاق خطوة بخطوة (للمتزوجين)</h2><ol><li>بلّغ البلدية بتغيير العنوان (أو يبلّغ الطرف الذي ينتقل).</li><li>اطلب الطلاق أو الانفصال الجسدي من المحكمة عبر محاميك.</li><li>اتصل بـBelastingTelefoon وأبلغ عن الطلاق، ومعك تاريخ طلبك للمحكمة.</li><li>الطلاق يصبح نهائياً فقط عندما تبلّغ البلدية به أنت أو محاميك؛ إن لم يحدث ذلك فقد يؤثر على بدلاتك.</li></ol>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p><ul>'
+'<li><strong>شخصان غير متزوجين، ولأحدهما طفل عمره 8 مسجل على العنوان، ولا شيء آخر بينهما:</strong> في 2026 هما شريكا بدلات. بحسب صفحة Dienst Toeslagen لا تنطبق هذه الحالة بعد 2026، فراجعا وضعكما لعام 2027. في بدل الإيجار قد يُحسب الآخر ساكناً مشاركاً.</li>'
+'<li><strong>متزوجان، والزوج يسكن في مدينة أخرى للعمل:</strong> يبقى شريكاً في بدل الرعاية وبدل الحضانة وميزانية الأطفال. لا يُحسب في بدل الإيجار، لكن عليه أن يوقّع طلب بدل الإيجار.</li>'
+'<li><strong>طلب الطلاق قُدّم وتغيّر العنوان في 15 مارس:</strong> من 1 أبريل لا يُحسب الطرف الآخر، ويمكنك أن تحصل على بدل لنفسك.</li>'
+'<li><strong>بدأت الشراكة في 1 يونيو 2026:</strong> يُحسب دخل الشريك من 1 يونيو، أما ماله فيُحسب من 1 يناير 2027.</li>'
+'<li><strong>أخوك البالغ يسكن معك ولا يوجد بينكما أي من الحالات الأربع:</strong> ليس شريك بدلات، لكن قد يُحسب دخله كساكن مشارك في بدل الإيجار.</li>'
+'<li><strong>شريكك محتجز لأكثر من 3 أشهر:</strong> يمكنك أن تطلب من Dienst Toeslagen عدم حسابه مؤقتاً.</li></ul>')
+AR['faq']+=[
+('ما الذي يتغير في شراكة البدلات في 2027؟','بحسب Dienst Toeslagen، حالتان كانتا تنطبقان حتى 2026 ضمناً: طفل قاصر لأحدكما مسجل على العنوان، والشراكة في السنة السابقة. تبقى 4 حالات: عقد مساكنة، طفل مشترك، شراكة في نظام التقاعد، بيت ملك مشترك.'),
+('هل يمكن أن يكون لي شريكا بدلات؟','لا، شريك واحد فقط. إن انطبقت حالات على شخصين، يُؤخذ الأول بحسب ترتيب الحالات.'),
+('صديق يستعمل عنواني للبريد فقط، هل هو شريكي؟','لا. من يستعمل عنوانك للبريد ولا يسكن معك ليس شريك بدلات.'),
+('من متى يُحسب الشريك الجديد؟','من أول الشهر التالي للتغيير، أو من يوم التغيير إن كان أول الشهر. ومال الشريك الجديد بعد 1 يناير يُحسب من 1 يناير التالي.'),
+('زوجي على عنوان آخر، هل يوقّع طلب بدل الإيجار؟','نعم. لا يُحسب في بدل الإيجار، لكن عليه أن يوقّع الطلب.'),
+('طلبت الطلاق، ماذا أفعل للبدلات؟','بلّغ البلدية بتغيير العنوان، واطلب الطلاق من المحكمة، واتصل بـBelastingTelefoon ومعك تاريخ الطلب. يتوقف حساب الطرف الآخر من أول الشهر التالي.'),
+('هل الأخ أو الجد يمكن أن يكون شريك بدلات؟','نعم، إن انطبقت عليه إحدى الحالات، مثل بيت ملك مشترك.'),
+('شريكي في السجن لعدة أشهر، هل يُحسب دخله؟','إن طال الاحتجاز أكثر من 3 أشهر، يمكنك أن تطلب عدم حسابه مؤقتاً.'),
+('أسكن في الخارج، هل أحصل على بدل الإيجار؟','لا، بدل الإيجار غير ممكن لمن يعيش في الخارج. بعض البدلات الأخرى ممكنة بشروط، وتحتاجان كلاكما رقم BSN.'),
+('انتقلت وبلّغت البلدية، هل أبلّغ Dienst Toeslagen أيضاً؟','لا. ما تبلّغ به البلدية لا تحتاج أن تبلّغ به مرة أخرى. لكن تغيّر الدخل والإيجار وغيرهما تبلّغ به خلال 4 أسابيع في Mijn toeslagen.')]
+AR['src_note']='راجعنا صفحات Dienst Toeslagen عن شريك البدلات، والشريك على عنوان آخر، والانفصال، وبدل الرعاية والإيجار لغير الهولنديين، والعيش في الخارج، والإبلاغ عن التغييرات في 18 ديسمبر 2026. الجدول الأول يصف حالات 2026؛ انظر قسم تغيير 2027. قواعد الزوج المقيم خارج هولندا تختلف بين البدلات؛ اسأل Dienst Toeslagen لحالتك.'
+NL['body']+=('<h2 id="change2027">Belangrijke wijziging: vanaf 2027 nog 4 situaties voor samenwoners</h2>'
+'<p>De huidige pagina van Dienst Toeslagen zegt: bent u niet getrouwd, dan is iemand op uw adres uw toeslagpartner als u allebei <strong>18 jaar of ouder</strong> bent en 1 van deze 4 situaties geldt:</p><ol><li>Een samenlevingscontract bij de notaris.</li><li>Samen een kind, of een kind van de ander erkend.</li><li>Partner in elkaars pensioenregeling, of daarvoor aangemeld.</li><li>Samen een koopwoning waar u allebei woont.</li></ol>'
+'<p>Volgens dezelfde pagina golden 2 situaties <strong>tot en met 2026</strong>:</p><ul><li>Eén van u had een minderjarig kind dat op hetzelfde adres stond ingeschreven.</li><li>U was het jaar ervoor al toeslagpartners.</li></ul>'
+'<p>Na 2026 maken die situaties u dus geen toeslagpartners meer. Geldt alleen zo’n situatie voor u? Controleer uw situatie in Mijn toeslagen of met het hulpmiddel «Wie is mijn toeslagpartner?». Voor de huurtoeslag kan iemand wel medebewoner blijven.</p>'
+'<h2 id="rules-more">Andere regels die u moet kennen</h2><ul>'
+'<li><strong>Maar 1 toeslagpartner:</strong> geldt een situatie voor 2 huisgenoten, dan telt de eerst mogelijke situatie uit het overzicht. Met wie u een kind hebt (situatie 2) gaat bijvoorbeeld vóór wie samen met u een koopwoning heeft (situatie 4).</li>'
+'<li><strong>Alleen postadres:</strong> wie uw adres als postadres gebruikt en niet bij u woont, is geen toeslagpartner.</li>'
+'<li><strong>Broer, zus, grootouder of kleinkind:</strong> toeslagpartner als 1 van de situaties geldt.</li>'
+'<li><strong>Vanaf wanneer?</strong> Vanaf de 1e van de maand nadat uw situatie is veranderd; verandert die op de 1e, dan vanaf die dag.</li>'
+'<li><strong>Vermogen:</strong> wordt u na 1 januari toeslagpartners, dan telt het vermogen van uw partner dit jaar nog niet mee, pas vanaf 1 januari volgend jaar. Het inkomen telt wel vanaf het begin.</li>'
+'<li><strong>Echtgenoot op ander adres en huurtoeslag:</strong> telt niet mee voor de huurtoeslag, maar <strong>moet uw aanvraag wel ondertekenen</strong>.</li>'
+'<li><strong>Partner langer dan 3 maanden in gevangenis, huis van bewaring of tbs-kliniek:</strong> u kunt vragen hem tijdelijk niet mee te tellen.</li>'
+'<li><strong>Woont u in het buitenland:</strong> dan kunt u geen huurtoeslag krijgen. Voor andere toeslagen hebt u allebei een burgerservicenummer nodig.</li>'
+'<li><strong>Wat u aan de gemeente doorgeeft</strong> (zoals een verhuizing), hoeft u niet ook aan Dienst Toeslagen door te geven.</li></ul>'
+'<h2 id="divorce-steps">Scheiden in stappen (gehuwd)</h2><ol><li>Geef de adreswijziging door aan de gemeente (of uw ex doet dat bij verhuizing).</li><li>Vraag via uw advocaat echtscheiding of scheiding van tafel en bed aan bij de rechtbank.</li><li>Bel de BelastingTelefoon en geef de scheiding alvast door, met de datum van uw verzoek aan de rechtbank.</li><li>De scheiding is pas definitief als u of uw advocaat die aan de gemeente doorgeeft; gebeurt dat niet, dan kan dat gevolgen hebben voor uw toeslag.</li></ol>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p><ul>'
+'<li><strong>Twee niet-getrouwde volwassenen, één heeft een kind van 8 op het adres, verder niets samen:</strong> in 2026 toeslagpartners. Volgens Dienst Toeslagen geldt deze situatie niet meer na 2026, dus controleer uw situatie voor 2027. Voor de huurtoeslag kan de ander medebewoner zijn.</li>'
+'<li><strong>Getrouwd, echtgenoot woont voor zijn werk in een andere stad:</strong> blijft toeslagpartner voor zorgtoeslag, kinderopvangtoeslag en kindgebonden budget. Telt niet mee voor huurtoeslag, maar moet de aanvraag wel ondertekenen.</li>'
+'<li><strong>Scheiding aangevraagd en adres gewijzigd op 15 maart:</strong> vanaf 1 april telt uw ex niet meer mee en kunt u toeslag voor uzelf krijgen.</li>'
+'<li><strong>Toeslagpartners geworden op 1 juni 2026:</strong> het inkomen van de partner telt vanaf 1 juni, het vermogen pas vanaf 1 januari 2027.</li>'
+'<li><strong>Volwassen broer woont bij u, geen van de 4 situaties:</strong> geen toeslagpartner, maar zijn inkomen kan als medebewoner meetellen voor de huurtoeslag.</li>'
+'<li><strong>Partner langer dan 3 maanden gedetineerd:</strong> u kunt Dienst Toeslagen vragen hem tijdelijk niet mee te tellen.</li></ul>')
+NL['faq']+=[
+('Wat verandert er in 2027 aan het toeslagpartnerschap?','Volgens Dienst Toeslagen golden 2 situaties tot en met 2026: een minderjarig kind van één van u op het adres, en vorig jaar al toeslagpartners. Er blijven 4 situaties: samenlevingscontract, samen een kind, pensioenpartner, samen een koopwoning.'),
+('Kan ik 2 toeslagpartners hebben?','Nee, maar 1. Gelden situaties voor 2 personen, dan telt de eerst mogelijke situatie uit het overzicht.'),
+('Een vriend gebruikt mijn adres alleen als postadres. Is hij mijn toeslagpartner?','Nee. Wie uw adres als postadres gebruikt en niet bij u woont, is geen toeslagpartner.'),
+('Vanaf wanneer telt een nieuwe partner mee?','Vanaf de 1e van de maand na de verandering, of vanaf die dag als het de 1e is. Het vermogen van een partner die na 1 januari partner werd, telt pas vanaf 1 januari volgend jaar.'),
+('Mijn echtgenoot woont op een ander adres. Moet hij de huurtoeslagaanvraag tekenen?','Ja. Hij telt niet mee voor de huurtoeslag, maar moet de aanvraag wel ondertekenen.'),
+('Ik heb een scheiding aangevraagd. Wat doe ik voor mijn toeslag?','Adreswijziging bij de gemeente, scheiding aanvragen bij de rechtbank en de BelastingTelefoon bellen met de datum van uw verzoek. Uw ex telt niet meer mee vanaf de 1e van de maand daarna.'),
+('Kan mijn broer of grootouder toeslagpartner zijn?','Ja, als 1 van de situaties geldt, bijvoorbeeld samen een koopwoning.'),
+('Mijn partner zit een paar maanden vast. Telt zijn inkomen mee?','Duurt de detentie langer dan 3 maanden, dan kunt u vragen hem tijdelijk niet mee te tellen.'),
+('Ik woon in het buitenland. Krijg ik huurtoeslag?','Nee, huurtoeslag kan niet als u in het buitenland woont. Andere toeslagen soms wel, onder voorwaarden; u hebt allebei een burgerservicenummer nodig.'),
+('Ik ben verhuisd en heb het aan de gemeente doorgegeven. Moet ik het ook aan Toeslagen doorgeven?','Nee, wat u aan de gemeente doorgeeft hoeft niet nog een keer. Wijzigingen in inkomen, huur en dergelijke geeft u binnen 4 weken door in Mijn toeslagen.')]
+NL['src_note']='Pagina’s van Dienst Toeslagen over de toeslagpartner, partner op een ander adres, uit elkaar gaan, zorgtoeslag en huurtoeslag zonder Nederlandse nationaliteit, wonen in het buitenland en wijzigingen doorgeven opnieuw geraadpleegd op 18 december 2026. De eerste tabel beschrijft de situaties van 2026; zie de wijziging voor 2027. Regels voor een partner in het buitenland verschillen per toeslag; vraag Dienst Toeslagen naar uw situatie.'

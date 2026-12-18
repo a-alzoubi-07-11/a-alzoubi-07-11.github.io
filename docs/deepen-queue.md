@@ -29,8 +29,8 @@
 - [x] mbo-hbo-wo-comparison (2026-12-16)
 - [x] minimum-wage-netherlands (2026-12-17)
 - [x] ns-train-ov-chipkaart-ovpay (2026-12-17)
-- [ ] toeslagpartner-guide | FAQ 5 | examples 0 | tools/articles/modules/a_tpartner.py
-- [ ] wmo-home-support | FAQ 5 | examples 0 | tools/articles/modules/a_wmo.py
+- [x] toeslagpartner-guide (2026-12-18)
+- [x] wmo-home-support (2026-12-18)
 - [ ] permanent-residence-regular-route | FAQ 5 | examples 1 | tools/articles/modules/a_permres_regulier.py
 - [ ] zorgtoeslag-guide | FAQ 5 | examples 5 | tools/articles/modules/a_zorgtoeslag.py
 - [ ] single-parent-support | FAQ 5 | examples 6 | tools/articles/modules/a_single.py
