@@ -172,6 +172,10 @@ NEW.update({
 })
 
 NEW.update({
+ 'ind-income-requirement-bruto-netto': dict(tpl='energy-contracts-saving-2026', cat='residence', listing='immigration',
+   ar=('شرط الدخل عند IND: bruto أو netto؟', 'IND تحسب الـsv-loon bruto وليس netto: 2,337 يورو للشريك، أموال العطلة، العقود المؤقتة، ما يُحسب وما لا يُحسب، والإعفاءات.'),
+   nl=('Inkomenseis IND: bruto of netto?', 'De IND kijkt naar je bruto sv-loon, niet netto: € 2.337 voor een partner, vakantiegeld, tijdelijke contracten, wat meetelt en vrijstellingen.'),
+   related=['family-reunification-mvv-ind', 'permanent-residence-regular-route', 'dutch-payslip-explained', 'eu-permanent-residence-netherlands']),
  'changes-1-january-2027': dict(tpl='energy-contracts-saving-2026', cat='money', listing='life',
    ar=('ماذا يتغيّر من 1 يناير 2027؟', 'eigen risico 400 يورو، زيادات الإيجار، نهاية salderen، أسعار الجواز، الإعانات والمنحة الدراسية، من المصدر الرسمي.'),
    nl=('Wat verandert er per 1 januari 2027?', 'Eigen risico € 400, huurverhoging, einde salderen, paspoorttarieven, uitkeringen en studiefinanciering, uit de officiële bron.'),
