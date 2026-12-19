@@ -196,7 +196,7 @@
     "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html": "not_indexed",
     "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html": "indexed",
     "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html": "indexed",
-    "https://gidsnederland.nl/affiliate-disclosure.html": "not_indexed",
+    "https://gidsnederland.nl/affiliate-disclosure.html": "indexed",
     "https://gidsnederland.nl/nl/affiliate-disclosure.html": "not_indexed",
     "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html": "indexed",
     "https://gidsnederland.nl/templates.html": "indexed",
@@ -209,9 +209,16 @@
     "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "indexed",
     "https://gidsnederland.nl/articles/dental-care-children-adults.html": "indexed",
     "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html": "indexed",
-    "https://gidsnederland.nl/articles/changes-1-january-2027.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/changes-1-january-2027.html": "not_indexed",
-    "https://gidsnederland.nl/articles/ind-income-requirement-bruto-netto.html": "not_indexed",
-    "https://gidsnederland.nl/nl/articles/ind-income-requirement-bruto-netto.html": "not_indexed"
+    "https://gidsnederland.nl/articles/changes-1-january-2027.html": "indexed",
+    "https://gidsnederland.nl/nl/articles/changes-1-january-2027.html": "indexed",
+    "https://gidsnederland.nl/articles/ind-income-requirement-bruto-netto.html": "indexed",
+    "https://gidsnederland.nl/nl/articles/ind-income-requirement-bruto-netto.html": "indexed",
+    "https://gidsnederland.nl/calculators/netto-salaris.html": "not_indexed",
+    "https://gidsnederland.nl/nl/calculators/netto-salaris.html": "not_indexed",
+    "https://gidsnederland.nl/en/calculators/netto-salaris.html": "not_indexed",
+    "https://gidsnederland.nl/calculators/bezwaartermijn.html": "not_indexed",
+    "https://gidsnederland.nl/nl/calculators/bezwaartermijn.html": "not_indexed",
+    "https://gidsnederland.nl/en/calculators/bezwaartermijn.html": "not_indexed",
+    "https://gidsnederland.nl/en/tools.html": "not_indexed"
   }
 }
