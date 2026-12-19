@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
+    ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/netto-salaris.html", "حاسبة الراتب الصافي", "من bruto إلى netto لـ 2026 و2027",
+     "/nl/calculators/netto-salaris.html", "Netto salaris berekenen", "Van bruto naar netto, 2026 en 2027", True),
     ("<i class=gi-bolt aria-hidden=true></i>", "orange", "/calculators/energiecontract-vergelijken.html", "أنسب عقد كهربا وغاز", "قارن 20 شركة: الأرخص لاستهلاكك وليش",
      "/nl/calculators/energiecontract-vergelijken.html", "Energiecontract vergelijken", "20 leveranciers: goedkoopste voor jouw verbruik", True),
     ("<i class=gi-health aria-hidden=true></i>", "green", "/calculators/zorgverzekering-2027.html", "أنسب تأمين صحي 2027", "10 أسئلة: أرخص بوليصة بتناسبك وقديش بتوفّر",
@@ -42,8 +44,8 @@ TILES = [
      "/nl/knm-oefenen.html", "KNM oefenen", "Vragen over de Nederlandse maatschappij", True),
     ("<i class=gi-pen aria-hidden=true></i>", "green", "/templates.html", "نماذج رسائل", "طلب موعد، وثائق، إلغاء اشتراك… بالهولندية",
      "/nl/templates.html", "Voorbeeldbrieven", "Afspraak, documenten, opzeggen en meer", True),
-    ("<i class=gi-euro aria-hidden=true></i>", "green", "#salary", "تقدير الراتب", "من bruto إلى netto لعام 2026",
-     "#salary", "Salarisindicatie", "Van bruto naar netto in 2026", False),
+    ("<i class=gi-euro aria-hidden=true></i>", "green", "#salary", "تقدير الراتب", "من bruto إلى netto",
+     "#salary", "Salarisindicatie", "Van bruto naar netto", False),
     ("<i class=gi-check aria-hidden=true></i>", "orange", "#checklist", "خطوات البداية", "قائمة أول الإجراءات في هولندا",
      "#checklist", "Eerste stappen", "Checklist voor nieuwkomers", False),
     ("<i class=gi-calc aria-hidden=true></i>", "red", "#budget", "ميزانيتي", "نظّم دخلك ومصاريفك الشهرية",
