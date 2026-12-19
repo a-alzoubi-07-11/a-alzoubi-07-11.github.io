@@ -1,13 +1,13 @@
-# Google indexing follow-up — 2026-12-19T22:47:29+00:00
+# Google indexing follow-up — 2026-12-19T23:11:28+00:00
 
-- Eligible URLs: 221
+- Eligible URLs: 224
 - Confirmed indexed: 203
-- Confirmed not indexed: 18
+- Confirmed not indexed: 21
 - Unknown / API failures / unchecked: 0
-- Intentionally excluded (noindex): 1
+- Intentionally excluded (noindex): 2
 - All eligible URLs confirmed indexed: False
 - Sitemap submission: blocked
-- Newly indexed: 1; lost indexing: 0
+- Newly indexed: 0; lost indexing: 0
 
 Sitemap submission is discovery, not a guarantee of indexing. Ordinary articles cannot use the Google Indexing API.
 No dates, page content, appeal-letter tools, or intentional noindex directives are changed by this workflow.
@@ -34,3 +34,6 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [Get in touch](https://gidsnederland.nl/en/contact.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Editorial policy, sources and corrections   Gids Nederland](https://gidsnederland.nl/en/editorial-policy.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Privacy statement and cookies](https://gidsnederland.nl/en/privacy.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Make your CV   Gids Nederland](https://gidsnederland.nl/en/cv.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Practise KNM: questions about Dutch society](https://gidsnederland.nl/en/knm-oefenen.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Sample letters in Dutch   Gids Nederland](https://gidsnederland.nl/en/templates.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
