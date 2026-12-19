@@ -120,6 +120,15 @@ def rewrite(rel, s):
                 last = m.end()
             out.append(head[last:])
             s2 = s2[:hm.start()] + ''.join(out) + s2[hm.end():]
+    # 3) Arabic home: dropdown menu (lang-opt items) lists every language
+    if rel == 'index.html':
+        names = {'ar': 'العربية', 'nl': 'Nederlands', 'en': 'English'}
+        items = ''.join(
+            '<a class="lang-opt"%s role="menuitem" href="%s" hreflang="%s"><span>%s</span></a>\n        '
+            % (' aria-current="true"' if l == cur else '', url(tw[l]), l, names[l])
+            for l in LANGS if l in tw)
+        s2 = re.sub(r'(<div class="lang-menu" role="menu">\s*)(?:<a class="lang-opt".*?</a>\s*)+(</div>)',
+                    lambda m: m.group(1) + items.rstrip() + '\n      ' + m.group(2), s2, count=1, flags=re.S)
     return s2
 
 
