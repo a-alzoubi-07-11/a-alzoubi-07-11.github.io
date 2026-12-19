@@ -197,7 +197,7 @@
     "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html": "indexed",
     "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html": "indexed",
     "https://gidsnederland.nl/affiliate-disclosure.html": "indexed",
-    "https://gidsnederland.nl/nl/affiliate-disclosure.html": "not_indexed",
+    "https://gidsnederland.nl/nl/affiliate-disclosure.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html": "indexed",
     "https://gidsnederland.nl/templates.html": "indexed",
     "https://gidsnederland.nl/nl/templates.html": "indexed",
@@ -219,6 +219,15 @@
     "https://gidsnederland.nl/calculators/bezwaartermijn.html": "not_indexed",
     "https://gidsnederland.nl/nl/calculators/bezwaartermijn.html": "not_indexed",
     "https://gidsnederland.nl/en/calculators/bezwaartermijn.html": "not_indexed",
-    "https://gidsnederland.nl/en/tools.html": "not_indexed"
+    "https://gidsnederland.nl/en/tools.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/energy-emergency-fund-2027.html": "not_indexed",
+    "https://gidsnederland.nl/en/about.html": "not_indexed",
+    "https://gidsnederland.nl/en/affiliate-disclosure.html": "not_indexed",
+    "https://gidsnederland.nl/en/contact.html": "not_indexed",
+    "https://gidsnederland.nl/en/editorial-policy.html": "not_indexed",
+    "https://gidsnederland.nl/en/privacy.html": "not_indexed",
+    "https://gidsnederland.nl/en/cv.html": "not_indexed",
+    "https://gidsnederland.nl/en/knm-oefenen.html": "not_indexed",
+    "https://gidsnederland.nl/en/templates.html": "not_indexed"
   }
 }
