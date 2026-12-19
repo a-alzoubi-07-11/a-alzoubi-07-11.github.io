@@ -6,7 +6,7 @@
   if (window.__gnToolsMenu) return;
   window.__gnToolsMenu = true;
 
-  var nl = (document.documentElement.lang || "").slice(0, 2) === "nl";
+  var nl = /^(nl|en)/.test(document.documentElement.lang || "");
   var T = nl ? {
     title: "Alle hulpmiddelen", sub: "Kies wat je nu nodig hebt — gratis en zonder account.",
     find: "Zoek een hulpmiddel…", none: "Niets gevonden. Bekijk de volledige pagina.",

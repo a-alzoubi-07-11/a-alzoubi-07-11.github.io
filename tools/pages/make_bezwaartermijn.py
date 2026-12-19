@@ -11,6 +11,7 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'bezwaartermijn'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
+EN_PATH = f'en/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/bezwaartermijn.css?v=1">'
         '<script src="/assets/bezwaartermijn.js?v=1" defer></script>')
 SOURCES = [
@@ -89,14 +90,15 @@ AI = {
 
 def build(L, body, faq, path, twin):
     lang = L['lang']
-    crumbs = (f'<nav class="breadcrumbs" aria-label="مسار التنقل / Kruimelpad"><ol><li><a href="{L["home"]}"><span>{L["home_t"]}</span></a></li>'
+    crumbs = (f'<nav class="breadcrumbs" aria-label="{'Breadcrumb' if lang == 'en' else 'مسار التنقل / Kruimelpad'}"><ol><li><a href="{L["home"]}"><span>{L["home_t"]}</span></a></li>'
               f'<li><a href="{L["tools"]}"><span>{L["tools_t"]}</span></a></li><li aria-current="page"><span>{L["title"]}</span></li></ol></nav>')
-    faq_h = 'أسئلة شائعة' if lang == 'ar' else 'Veelgestelde vragen'
-    src_h = 'المصادر الرسمية' if lang == 'ar' else 'Bronnen'
+    faq_h = {'ar': 'أسئلة شائعة', 'nl': 'Veelgestelde vragen', 'en': 'Frequently asked questions'}[lang]
+    src_h = {'ar': 'المصادر الرسمية', 'nl': 'Bronnen', 'en': 'Official sources'}[lang]
     faq_html = f'<section><h2>{faq_h}</h2>' + ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faq) + '</section>'
     src_html = f'<section><h2>{src_h}</h2><ul>' + ''.join(f'<li><a href="{u}" rel="noopener" target="_blank">{t}</a></li>' for t, u in SOURCES) + '</ul></section>'
     main = (f'<main id="content" class="wrap">{crumbs}<article class="reader"><h1><span>{L["page_title"]}</span></h1>'
-            f'<p class="summary"><span>{L["summary"]}</span></p>' + form(L) + body + faq_html + src_html
+            f'<p class="summary"><span>{L["summary"]}</span></p>'
+            + ('' if lang == 'en' else f'<p class="muted"><a href="/{EN_PATH}" hreflang="en" lang="en">English version</a></p>') + form(L) + body + faq_html + src_html
             + f'<p class="muted"><span>{AI[lang]}</span></p></article></main>')
     url = f'{SITE}/{path}'
     jsonld = [
@@ -110,9 +112,14 @@ def build(L, body, faq, path, twin):
             {'@type': 'ListItem', 'position': 2, 'name': L['tools_t'], 'item': SITE + L['tools']},
             {'@type': 'ListItem', 'position': 3, 'name': L['title'], 'item': url}]},
     ]
-    return page(lang=lang, path=path, twin=twin, title=L['title'], desc=L['desc'], main=main, head_extra=HEAD, jsonld=jsonld)
+    return page(lang=lang, path=path, twin=twin, title=L['title'], desc=L['desc'], main=main, head_extra=HEAD, jsonld=jsonld, en=EN_PATH)
 
+
+from en_text import EN_PAGES  # noqa: E402
 
 if __name__ == '__main__':
+    E = EN_PAGES[SLUG]
+    AI['en'] = E['ai']
+    print(build(E['L'], E['body'], E['faq'], EN_PATH, AR_PATH))
     print(build(AR, AR_BODY, AR_FAQ, AR_PATH, NL_PATH))
     print(build(NL, NL_BODY, NL_FAQ, NL_PATH, AR_PATH))

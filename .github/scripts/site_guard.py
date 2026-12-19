@@ -136,7 +136,7 @@ def check_few_clicks(files: list[str]) -> None:
             continue
         text = (ROOT / f).read_text(encoding="utf-8", errors="replace")
         m = re.search(r'<header class="site-header">.*?</header>', text, re.S)
-        if m and not re.search(r'<a href="(/nl)?/tools\.html">', m.group(0)):
+        if m and not re.search(r'<a href="(/nl|/en)?/tools\.html">', m.group(0)):
             bad("few-clicks", f, "header has no Tools link (the one-click way to every tool)")
 
 

@@ -8,7 +8,7 @@
 if(window.__gnEngage)return;window.__gnEngage=true;
 const reader=document.querySelector("main article.reader");
 if(!reader||/\/(privacy|about|contact|editorial-policy|affiliate-disclosure|partners)\.html$/.test(location.pathname))return;
-const nl=(document.documentElement.lang||"ar").slice(0,2)==="nl";
+const nl=/^(nl|en)/.test(document.documentElement.lang||"");
 const T=nl?{share:"Deel deze pagina",shareShort:"Delen:",wa:"WhatsApp",tg:"Telegram",fb:"Facebook",copy:"Link kopiëren",copied:"Link gekopieerd",more:"Meer",q:"Heeft deze pagina je geholpen?",yes:"Ja",no:"Nee",thanksY:"Fijn! Deel de pagina met iemand die dit ook nodig heeft.",thanksN:"Bedankt. Wat miste je?",tell:"Laat het ons weten",msg:"Nuttige informatie van Gids Nederland:",via:"Delen via"}
            :{share:"شارك هذه الصفحة",shareShort:"شارك:",wa:"واتساب",tg:"تيليغرام",fb:"فيسبوك",copy:"انسخ الرابط",copied:"تم نسخ الرابط",more:"المزيد",q:"هل أفادتك هذه الصفحة؟",yes:"نعم",no:"لا",thanksY:"يسعدنا ذلك! شاركها مع من يحتاجها.",thanksN:"شكراً لك. ما الذي لم تجده؟",tell:"أخبرنا",msg:"معلومة مفيدة من موقع دليل هولندا بالعربية:",via:"شارك عبر"};
 const canonical=(document.querySelector('link[rel="canonical"]')||{}).href||location.href.split("#")[0];
