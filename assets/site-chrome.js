@@ -4,7 +4,7 @@
 (()=>{"use strict";
 const header=["header.topbar","header.site-header","header.top","header.site-head","body > nav","body > header"].map(s=>document.querySelector(s)).find(Boolean);
 const rtl=(document.documentElement.dir||getComputedStyle(document.documentElement).direction)==="rtl";
-const lang=(document.documentElement.lang||"ar").slice(0,2);
+const lang=(document.documentElement.lang||"ar").slice(0,2).replace("en","nl");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)");
 const small=matchMedia("(max-width: 820px)");
 

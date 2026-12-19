@@ -1,16 +1,16 @@
 /* Bezwaar-/beroepstermijn: Awb 6:7-6:8 + Algemene termijnenwet. Alles in de browser. */
 (()=>{'use strict';
 const root=document.querySelector('#termijn .ns-app');if(!root)return;
-const NL=document.documentElement.lang==='nl',t=(a,n)=>NL?n:a;
+const LG=(document.documentElement.lang||'ar').slice(0,2),NL=LG!=='ar',EN=LG==='en',t=(a,n,e)=>EN&&e!==undefined?e:NL?n:a;
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const fmt=d=>d.toLocaleDateString(NL?'nl-NL':'ar-SY-u-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const fmt=d=>d.toLocaleDateString(EN?'en-GB':NL?'nl-NL':'ar-SY-u-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 const st={weeks:6};
 root.innerHTML=`
-<div class="ns-res" aria-live="polite"><small>${t('آخر يوم لتقديم الاعتراض','Uiterlijk indienen op')}</small><b class="ns-net">…</b><span class="ns-sub"></span></div>
-<label class="ns-inc"><span>${t('تاريخ الرسالة (المكتوب فوق، بجانب «Datum»)','Datum van de brief (de dagtekening)')}</span>
+<div class="ns-res" aria-live="polite"><small>${t('آخر يوم لتقديم الاعتراض','Uiterlijk indienen op','Last day to file')}</small><b class="ns-net">…</b><span class="ns-sub"></span></div>
+<label class="ns-inc"><span>${t('تاريخ الرسالة (المكتوب فوق، بجانب «Datum»)','Datum van de brief (de dagtekening)','Date of the letter (the date printed on it)')}</span>
  <span class="ns-in"><input type="date" value="${iso(new Date())}" aria-label="datum"></span></label>
-<div class="ns-inc bt-term"><span>${t('المهلة المكتوبة بالرسالة','Termijn in de brief')}</span>
- <div class="ns-seg"><button type="button" data-v="6">${t('6 أسابيع (العادي)','6 weken (standaard)')}</button><button type="button" data-v="4">${t('4 أسابيع','4 weken')}</button><button type="button" data-v="1">${t('أسبوع واحد','1 week')}</button></div></div>
+<div class="ns-inc bt-term"><span>${t('المهلة المكتوبة بالرسالة','Termijn in de brief','Deadline stated in the letter')}</span>
+ <div class="ns-seg"><button type="button" data-v="6">${t('6 أسابيع (العادي)','6 weken (standaard)','6 weeks (standard)')}</button><button type="button" data-v="4">${t('4 أسابيع','4 weken','4 weeks')}</button><button type="button" data-v="1">${t('أسبوع واحد','1 week','1 week')}</button></div></div>
 <div class="bt-cal" aria-hidden="true"></div>
 <p class="ns-tip"></p>`;
 const $=s=>root.querySelector(s),input=$('input');
@@ -27,13 +27,13 @@ function calc(){
  const today=new Date();today.setHours(0,0,0,0);const left=Math.round((end-today)/864e5);
  $('.ns-net').textContent=fmt(end);
  $('.ns-net').style.color=left<0?'#b91c1c':'';
- $('.ns-sub').textContent=left<0?t(`المهلة خلصت من ${-left} يوم`,`De termijn is ${-left} dagen geleden verlopen`):left===0?t('اليوم آخر يوم!','Vandaag is de laatste dag'):t(`باقي ${left} يوم`,`Nog ${left} dagen`)+(moved?t(' · انتقل ليوم العمل الجاي (عطلة أو نهاية أسبوع)',' · verschoven naar de volgende werkdag'):'');
- const cal=$('.bt-cal'),start=add(end,-((end.getDay()+6)%7)-7),hd=NL?['ma','di','wo','do','vr','za','zo']:['ن','ث','ر','خ','ج','س','ح'];
+ $('.ns-sub').textContent=left<0?t(`المهلة خلصت من ${-left} يوم`,`De termijn is ${-left} dagen geleden verlopen`,`The deadline passed ${-left} days ago`):left===0?t('اليوم آخر يوم!','Vandaag is de laatste dag','Today is the last day'):t(`باقي ${left} يوم`,`Nog ${left} dagen`,`${left} days left`)+(moved?t(' · انتقل ليوم العمل الجاي (عطلة أو نهاية أسبوع)',' · verschoven naar de volgende werkdag',' · moved to the next working day (weekend or public holiday)'):'');
+ const cal=$('.bt-cal'),start=add(end,-((end.getDay()+6)%7)-7),hd=EN?['Mo','Tu','We','Th','Fr','Sa','Su']:NL?['ma','di','wo','do','vr','za','zo']:['ن','ث','ر','خ','ج','س','ح'];
  let h=hd.map(x=>`<span class="h">${x}</span>`).join('');
  for(let i=0;i<14;i++){const d=add(start,i);h+=`<span class="${iso(d)===iso(end)?'end':closed(d)?'x':''}">${d.getDate()}</span>`;}
  cal.innerHTML=h;
- $('.ns-tip').innerHTML=left<0?t('فاتت المهلة؟ قدّم الاعتراض بأسرع وقت واكتب سبب التأخير. الجهة بتقرر إذا التأخير «معذور». <a href="/articles/legal-aid-lawyer-toevoeging.html">مساعدة قانونية</a>','Te laat? Dien zo snel mogelijk in en leg uit waarom. De instantie beoordeelt of de termijnoverschrijding verschoonbaar is. <a href="/nl/articles/legal-aid-lawyer-toevoeging.html">Juridische hulp</a>')
- :t('ابعت قبل هالتاريخ. بالبريد: إذا انبعتت قبل نهاية المهلة ووصلت خلال أسبوع بعدها، بتنحسب بوقتها. الأضمن: قدّم أونلاين أو بالبريد المسجّل (aangetekend) واحتفظ بالإيصال.','Verstuur vóór deze datum. Per post telt hij als op tijd als hij vóór het einde is verstuurd en binnen een week daarna binnenkomt. Het zekerst: online of aangetekend, en bewaar het bewijs.');
+ $('.ns-tip').innerHTML=left<0?t('فاتت المهلة؟ قدّم الاعتراض بأسرع وقت واكتب سبب التأخير. الجهة بتقرر إذا التأخير «معذور». <a href="/articles/legal-aid-lawyer-toevoeging.html">مساعدة قانونية</a>','Te laat? Dien zo snel mogelijk in en leg uit waarom. De instantie beoordeelt of de termijnoverschrijding verschoonbaar is. <a href="/nl/articles/legal-aid-lawyer-toevoeging.html">Juridische hulp</a>','Too late? File as soon as possible and explain why. The authority decides whether the delay is excusable. <a href="/nl/articles/legal-aid-lawyer-toevoeging.html">Legal aid (Dutch)</a>')
+ :t('ابعت قبل هالتاريخ. بالبريد: إذا انبعتت قبل نهاية المهلة ووصلت خلال أسبوع بعدها، بتنحسب بوقتها. الأضمن: قدّم أونلاين أو بالبريد المسجّل (aangetekend) واحتفظ بالإيصال.','Verstuur vóór deze datum. Per post telt hij als op tijd als hij vóór het einde is verstuurd en binnen een week daarna binnenkomt. Het zekerst: online of aangetekend, en bewaar het bewijs.','Send it before this date. By post it counts as on time if sent before the end and received within a week after. Safest: file online or by registered mail (aangetekend) and keep the receipt.');
 }
 root.addEventListener('click',e=>{const b=e.target.closest('.ns-seg button');if(!b)return;st.weeks=Number(b.dataset.v);root.querySelectorAll('.ns-seg button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});calc();});
 root.querySelector('.ns-seg button').classList.add('on');
