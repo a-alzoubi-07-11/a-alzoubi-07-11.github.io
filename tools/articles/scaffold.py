@@ -172,6 +172,10 @@ NEW.update({
 })
 
 NEW.update({
+ 'changes-1-january-2027': dict(tpl='energy-contracts-saving-2026', cat='money', listing='life',
+   ar=('ماذا يتغيّر من 1 يناير 2027؟', 'eigen risico 400 يورو، زيادات الإيجار، نهاية salderen، أسعار الجواز، الإعانات والمنحة الدراسية، من المصدر الرسمي.'),
+   nl=('Wat verandert er per 1 januari 2027?', 'Eigen risico € 400, huurverhoging, einde salderen, paspoorttarieven, uitkeringen en studiefinanciering, uit de officiële bron.'),
+   related=['prinsjesdag-2026-changes', 'year-end-checklist-2026', 'health-insurance-2027', 'tenant-rights-netherlands']),
  'liability-home-insurance': dict(tpl='energy-contracts-saving-2026', cat='money', listing='life',
    ar=('تأمين المسؤولية وتأمين محتويات البيت', 'ما الإلزامي وما الاختياري، ماذا يغطي AVP، مسؤولية الأهل حسب عمر الطفل، المستأجر والمالك، الخروج من مركز COA، وخطوات المطالبة والشكوى عند Kifid، مع أمثلة.'),
    nl=('AVP en inboedelverzekering', 'Wat verplicht is, wat de AVP dekt, aansprakelijkheid van ouders per leeftijd, huurder en verhuurder, van azc naar eigen woning, schade claimen en klagen bij Kifid, met voorbeelden.'),
