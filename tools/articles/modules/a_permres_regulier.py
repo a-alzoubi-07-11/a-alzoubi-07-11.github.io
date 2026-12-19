@@ -95,3 +95,5 @@ faq=[('Moet ik kiezen tussen EU-langdurig en regulier?','Nee. Met formulier 6009
 ('Welk inburgeringsniveau is nodig?','Minimaal A2 voor regulier onbepaalde tijd, of een onderbouwde vrijstelling met bijlage 7116.'),
 ('Wat kost het?','€ 254 voor volwassenen en € 85 onder 18 in 2026.')],
 src_note='Gecontroleerd op IND-pagina’s en formulier 6009 op 19 oktober 2026. Bedragen gelden tot en met 31 december 2026. Controleer de IND-pagina voor jouw situatie.')
+AR['body']+='<p class="gn-related-tools"><strong>شرط الدخل:</strong> <a href="/articles/ind-income-requirement-bruto-netto.html">هل IND تحسب الراتب bruto أو netto؟</a> الجواب: bruto sv-loon، مع الجداول.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Inkomenseis:</strong> <a href="/nl/articles/ind-income-requirement-bruto-netto.html">Kijkt de IND naar bruto of netto?</a> Antwoord: bruto sv-loon, met de tabellen.</p>'

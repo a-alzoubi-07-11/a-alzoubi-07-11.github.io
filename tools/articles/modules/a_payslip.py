@@ -93,3 +93,5 @@ faq=[('Is mijn werkgever verplicht een loonstrook te geven?','Ja, bij de eerste 
 ('Waarom zie ik mijn vakantiegeld niet in mijn netto loon?','Meestal wordt het gereserveerd en in mei of juni in één keer uitbetaald.'),
 ('Wat verandert er in 2027?','Volgens UWV vervalt per 1 januari 2027 de arbeidskorting over uitkeringen die via de werkgever worden betaald.')],
 src_note='Verplichte onderdelen gecontroleerd bij de Rijksoverheid en bedragen 2026 bij Belastingdienst en UWV op 4 oktober 2026. Het rekenvoorbeeld is illustratief en geen officiële berekening.')
+AR['body']+='<p class="gn-related-tools"><strong>شرط الدخل:</strong> <a href="/articles/ind-income-requirement-bruto-netto.html">هل IND تحسب الراتب bruto أو netto؟</a> الجواب: bruto sv-loon، مع الجداول.</p>'
+NL['body']+='<p class="gn-related-tools"><strong>Inkomenseis:</strong> <a href="/nl/articles/ind-income-requirement-bruto-netto.html">Kijkt de IND naar bruto of netto?</a> Antwoord: bruto sv-loon, met de tabellen.</p>'
