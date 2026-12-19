@@ -31,8 +31,8 @@
 - [x] ns-train-ov-chipkaart-ovpay (2026-12-17)
 - [x] toeslagpartner-guide (2026-12-18)
 - [x] wmo-home-support (2026-12-18)
-- [ ] permanent-residence-regular-route | FAQ 5 | examples 1 | tools/articles/modules/a_permres_regulier.py
-- [ ] zorgtoeslag-guide | FAQ 5 | examples 5 | tools/articles/modules/a_zorgtoeslag.py
+- [x] permanent-residence-regular-route (2026-12-19)
+- [x] zorgtoeslag-guide (2026-12-19)
 - [ ] single-parent-support | FAQ 5 | examples 6 | tools/articles/modules/a_single.py
 - [ ] annual-tax-return-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_tax.py
 - [ ] asylum-family-reunification | FAQ 6 | examples 0 | tools/articles/modules/a_nareis.py

@@ -97,3 +97,82 @@ faq=[('Moet ik kiezen tussen EU-langdurig en regulier?','Nee. Met formulier 6009
 src_note='Gecontroleerd op IND-pagina’s en formulier 6009 op 19 oktober 2026. Bedragen gelden tot en met 31 december 2026. Controleer de IND-pagina voor jouw situatie.')
 AR['body']+='<p class="gn-related-tools"><strong>شرط الدخل:</strong> <a href="/articles/ind-income-requirement-bruto-netto.html">هل IND تحسب الراتب bruto أو netto؟</a> الجواب: bruto sv-loon، مع الجداول.</p>'
 NL['body']+='<p class="gn-related-tools"><strong>Inkomenseis:</strong> <a href="/nl/articles/ind-income-requirement-bruto-netto.html">Kijkt de IND naar bruto of netto?</a> Antwoord: bruto sv-loon, met de tabellen.</p>'
+#deepen-2026-12-19 (IND pages re-read 19-12-2026)
+AR['body']+=('<h2 id="timing">متى تقدّم، وماذا يحدث أثناء الانتظار؟</h2><ul>'
+'<li>يمكنك التقديم من <strong>3 أشهر قبل</strong> انتهاء إقامتك، ويجب أن تكون إقامتك <strong>ما زالت سارية</strong> يوم التقديم. من أقام أكثر من 5 سنوات يختار الموعد بنفسه ولا ينتظر قرب الانتهاء.</li>'
+'<li>يجب أن تكون مسجلاً في سجل البلدية (<span lang="nl" dir="ltr">BRP</span>)، وألا تكون قد أعطيت معلومات خاطئة أو أخفيت معلومات في طلب إقامتك الحالية.</li>'
+'<li>مدة القرار القانونية <strong>6 أشهر</strong>، ويمكن لـ IND تمديدها (مثلاً إن كان الطلب ناقصاً) وتبلغك بذلك. تتابع الطلب في <span lang="nl" dir="ltr">Mijn IND</span>.</li>'
+'<li><strong>العمل أثناء الانتظار:</strong> إن قدّمت قبل انتهاء إقامتك تحتفظ بإذن العمل المكتوب على بطاقتك الحالية. إن انتهت البطاقة ولم يصدر القرار، احجز موعداً لملصق <span lang="nl" dir="ltr">sticker verblijfsaantekening</span>؛ وعندها تحتاج غالباً تصريح عمل (<span lang="nl" dir="ltr">TWV</span>).</li>'
+'<li>إن رُفض الطلب يمكنك تقديم اعتراض (<a href="/articles/bezwaar-objection-letter.html">bezwaar</a>). وإن لم تستوفِ شروط المسارين يفحص IND تمديد إقامتك الحالية.</li></ul>'
+'<h2 id="durable">متى يُعدّ دخلك «دائماً» (duurzaam)؟</h2><p>للإقامة الدائمة والأوروبية تقبل IND واحدة من هذه الحالات للعمل بأجر:</p>'
++T([['العقد سارٍ <strong>12 شهراً أو أكثر</strong> (فترة التجربة تُحسب)','كافٍ.'],
+['العقد سارٍ من <strong>6 إلى أقل من 12 شهراً</strong>','كافٍ إن كان معدل دخلك الشهري كافياً في آخر 12 شهراً أو آخر 3 سنوات (من عمل أو من WW أو ZW).'],
+['العقد أقل من 6 أشهر أو عقد مرن','يجب أن يكون معدل دخلك الشهري كافياً في آخر <strong>3 سنوات</strong>.'],
+['عقد وكالة توظيف مرحلة A (<span lang="nl" dir="ltr">fase A</span>)','كافٍ إن بقي منه 12 شهراً على الأقل واستُبعد فيه <span lang="nl" dir="ltr">uitzendbeding</span>.']],['وضعك','النتيجة'])
++'<ul><li>عند فحص سنوات سابقة تقارن IND دخلك بالمبلغ المعياري <strong>لتلك السنوات</strong>.</li><li>يمكن جمع أكثر من دخل إذا استوفى كل دخل القواعد.</li><li><span lang="nl" dir="ltr">bijstand</span> وWajong ليست دخلاً مستقلاً. أما AOW والتقاعد وWW وZW وتعويض العجز فتُعدّ دخلاً مستقلاً.</li><li>إن كنت تتلقى بدل العطلة مرة في السنة فقارن بالمبلغ «بدون vakantiegeld»، وإن كنت تتلقاه شهرياً فبالمبلغ «مع vakantiegeld». إن كان دخلك بدونه منخفضاً تنظر IND إلى الدخل معه.</li><li>المبالغ المعيارية على صفحة IND سارية حتى <strong>31 ديسمبر 2026</strong>؛ مبالغ 2027 لم تُنشر بعد على الصفحة عند مراجعتنا (19 ديسمبر 2026).</li></ul>'
+'<h2 id="inburgering-exempt">من يُعفى من شرط الاندماج؟</h2><p>حسب IND قد تحصل على إعفاء إن انطبق عليك أحد هذه البنود (وتثبته بالملحق 7116 ونسخ مصدّقة، ولا ترسل الأصل أبداً):</p><ul>'
+'<li>عمرك دون 18 أو بلغت سن التقاعد <span lang="nl" dir="ltr">AOW</span>.</li>'
+'<li>عشت في هولندا <strong>8 سنوات أو أكثر</strong> خلال سن التعليم الإلزامي.</li>'
+'<li>لديك شهادة الاندماج، أو شهادة الاندماج حسب قانون <span lang="nl" dir="ltr">Wi 2021</span>، أو شهادة مسار <span lang="nl" dir="ltr">Z-route</span>.</li>'
+'<li>الجنسية البلجيكية أو اللوكسمبورغية.</li>'
+'<li>سبب طبي دائم، أو ظروف فردية خاصة، أو أنك «مندمج بما يكفي» بشكل يمكن إثباته بوثيقة.</li>'
+'<li>لم تنجح رغم جهودك، بنصيحة من DUO (فقط لمن يخضع لقانون <span lang="nl" dir="ltr">Wi 2013</span>).</li></ul>'
+'<h2 id="remigration">من عاش في هولندا صغيراً أو كان هولندياً سابقاً</h2><p>لا تحتاج 5 سنوات متواصلة الآن إن كنت بالغاً و:</p><ul><li>عشت في هولندا <strong>10 سنوات أو أكثر</strong> قبل سن 18 بإقامة سارية، وقدّمت طلب إقامة للعودة قبل بلوغ <strong>28</strong>؛ أو</li><li>عشت فيها <strong>5 سنوات أو أكثر</strong> قبل سن 18 بإقامة سارية، وهولندا هي البلد الأنسب لك للعيش؛ أو</li><li>كنت هولندياً وفقدت الجنسية أو سُحبت، وكنت قد عشت 5 سنوات أو أكثر بإقامة سارية قبل حصولك عليها.</li></ul><p>ومن لديه إقامة دائمة عادية يستطيع طلب الأوروبية فوراً. ولحامل البطاقة الزرقاء الذي عاش 5 سنوات في هولندا قاعدة غياب أوسع للأوروبية: حتى 12 شهراً متتالية و18 شهراً إجمالاً.</p>'
+'<h2 id="examples-2">أمثلة إضافية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p>'
++T([['شخص بإقامة عمل منذ 6 سنوات، بقي من عقده 8 أشهر، ومعدل دخله في آخر 12 شهراً فوق المبلغ المعياري لكل فترة','دخله «دائم» حسب قاعدة 6 إلى 12 شهراً. يمكنه التقديم إن استوفى بقية الشروط.'],
+['شريكان متزوجان، كل منهما بعقد دائم: 1.400 و1.000 يورو sv-loon شهرياً بدون vakantiegeld','المجموع 2.400 يورو، فوق 2.337 يورو (حتى 31 ديسمبر 2026). يمكن جمع الدخلين لأن كلاً منهما يستوفي القواعد.'],
+['شخص بإقامة شريك منذ 6 سنوات، دخله من bijstand فقط، وله شهادة اندماج','bijstand ليست دخلاً مستقلاً، ولم يبلغ 10 سنوات إقامة. لا يحصل على المسارين الآن؛ تفحص IND تمديد إقامته.'],
+['طفلة عمرها 12 سنة، لها إقامة منذ سن 5','لا تستطيع التقديم بعد: الأطفال يقدمون من سن 13، وتُحسب السنوات من سن 8 فقط.'],
+['شخص بلغ سن AOW، بإقامة غير مؤقتة منذ 7 سنوات، دخله من AOW وتقاعد','معفى من شرط الاندماج بسبب السن. يبقى شرط الدخل؛ AOW والتقاعد دخل مستقل.'],
+['شاب عمره 20، وصل هولندا بعمر 6 وعاش فيها منذ ذلك','عاش 8 سنوات أو أكثر خلال سن التعليم الإلزامي، فيمكنه طلب الإعفاء من شرط الاندماج.']],['الحالة','النتيجة'])
+)
+AR['faq']+=[('متى أستطيع تقديم الطلب؟','من 3 أشهر قبل انتهاء إقامتك، وإقامتك يجب أن تكون سارية. إن أقمت أكثر من 5 سنوات تختار الموعد بنفسك.'),
+('كم ينتظر القرار؟','المدة القانونية 6 أشهر، ويمكن لـ IND تمديدها إن احتاجت وقتاً أطول، مثلاً لأن الطلب ناقص.'),
+('هل أستطيع العمل أثناء الانتظار؟','نعم إن قدّمت قبل انتهاء إقامتك: تحتفظ بإذن العمل على بطاقتك. إن انتهت البطاقة تحتاج ملصق verblijfsaantekening، وغالباً تصريح عمل TWV.'),
+('عقدي ينتهي بعد 8 أشهر، هل يكفي؟','قد يكفي: العقد من 6 إلى أقل من 12 شهراً مقبول إن كان معدل دخلك كافياً في آخر 12 شهراً أو آخر 3 سنوات.'),
+('هل bijstand تكفي كدخل؟','لا. bijstand وWajong ليست دخلاً مستقلاً. إلا إن كنت معفى من شرط الدخل، مثلاً بعد 10 سنوات إقامة، وذلك للإقامة العادية الدائمة فقط.'),
+('هل يمكن جمع دخلي ودخل شريكي؟','نعم إن كان كل دخل يستوفي القواعد. ومع الشريك يكون المبلغ المعياري 2.337 يورو بدون vakantiegeld حتى 31 ديسمبر 2026.'),
+('أنا في سن AOW، هل أحتاج امتحان الاندماج؟','لا. من بلغ سن AOW يمكنه الحصول على إعفاء من شرط الاندماج.'),
+('عشت في هولندا منذ الطفولة، هل أحتاج الاندماج؟','إن عشت 8 سنوات أو أكثر خلال سن التعليم الإلزامي يمكنك طلب الإعفاء بالملحق 7116.'),
+('لدي إقامة دائمة عادية، هل أستطيع طلب الأوروبية؟','نعم، فوراً، دون انتظار 5 سنوات جديدة، بشرط استيفاء شروطها الأخرى (مثل الدخل والاندماج).'),
+('ماذا أفعل إن رُفض طلبي؟','قدّم اعتراضاً (bezwaar) في المدة المذكورة في القرار. الرسوم لا تُعاد.')]
+AR['src_note']='راجعنا صفحات IND عن الإقامة الدائمة والأوروبية وشروط الدخل والاندماج والاستثناءات في 19 ديسمبر 2026. المبالغ المعيارية سارية حتى 31 ديسمبر 2026. تحقق من صفحة IND لحالتك قبل التقديم.'
+NL['body']+=('<h2 id="timing">Wanneer aanvragen en wat gebeurt er tijdens het wachten?</h2><ul>'
+'<li>Je kunt aanvragen vanaf <strong>3 maanden vóór</strong> je vergunning verloopt, en je vergunning moet bij de aanvraag <strong>nog geldig</strong> zijn. Woon je hier al langer dan 5 jaar met een vergunning, dan kies je zelf het moment.</li>'
+'<li>Je staat ingeschreven in de BRP en je hebt bij je huidige aanvraag geen valse informatie gegeven of informatie achtergehouden.</li>'
+'<li>De beslistermijn is <strong>6 maanden</strong>; de IND kan die verlengen (bijvoorbeeld als de aanvraag niet compleet is) en laat dat weten. Volg je aanvraag in Mijn IND.</li>'
+'<li><strong>Werken tijdens de aanvraag:</strong> vroeg je aan vóór de einddatum, dan houd je de arbeidsmarktaantekening van je huidige pas. Is je pas verlopen zonder beslissing, maak dan een afspraak voor een sticker verblijfsaantekening; meestal heb je dan wel een TWV nodig.</li>'
+'<li>Bij afwijzing kun je <a href="/nl/articles/bezwaar-objection-letter.html">bezwaar maken</a>. Voldoe je aan geen van beide routes, dan kijkt de IND of je huidige vergunning verlengd kan worden.</li></ul>'
+'<h2 id="durable">Wanneer is je inkomen duurzaam?</h2><p>Voor onbepaalde tijd en EU-langdurig geldt bij werk in loondienst een van deze situaties:</p>'
++T([['Contract nog <strong>12 maanden of langer</strong> geldig (proeftijd telt mee)','Voldoende.'],
+['Contract nog <strong>6 tot 12 maanden</strong> geldig','Voldoende als je de laatste 12 maanden of de laatste 3 jaar gemiddeld per maand genoeg inkomen had (uit werk of WW/ZW).'],
+['Contract korter dan 6 maanden of flexibel','Je moet de laatste <strong>3 jaar</strong> gemiddeld per maand genoeg inkomen hebben gehad.'],
+['Fase A-uitzendcontract','Voldoende als het nog minimaal 12 maanden geldt en het uitzendbeding is uitgesloten.']],['Situatie','Gevolg'])
++'<ul><li>Voor eerdere jaren vergelijkt de IND je inkomen met het normbedrag <strong>van die jaren</strong>.</li><li>Meerdere inkomens mag je optellen als elk inkomen aan de regels voldoet.</li><li>Bijstand en Wajong zijn geen zelfstandig inkomen. AOW, pensioen, WW, ZW en arbeidsongeschiktheidsuitkering wel.</li><li>Krijg je 1 keer per jaar vakantiegeld, kijk dan naar het bedrag zonder vakantiegeld; krijg je het elke maand, naar het bedrag met vakantiegeld. Is je inkomen zonder vakantiegeld te laag, dan kijkt de IND naar je inkomen met vakantiegeld.</li><li>De normbedragen op de IND-pagina gelden tot en met <strong>31 december 2026</strong>; bedragen voor 2027 stonden bij onze controle (19 december 2026) nog niet op de pagina.</li></ul>'
+'<h2 id="inburgering-exempt">Vrijstelling van het inburgeringsvereiste</h2><p>Volgens de IND kun je vrijstelling of ontheffing krijgen als een van deze punten geldt (met bijlage 7116 en gewaarmerkte kopieën; stuur nooit het origineel):</p><ul>'
+'<li>Je bent jonger dan 18 of hebt de AOW-leeftijd bereikt.</li>'
+'<li>Je hebt <strong>8 jaar of langer</strong> in Nederland gewoond tijdens de leerplichtige leeftijd.</li>'
+'<li>Je hebt het inburgeringsdiploma, het certificaat inburgering Wi 2021 of een certificaat Z-route.</li>'
+'<li>Je hebt de Belgische of Luxemburgse nationaliteit.</li>'
+'<li>Blijvende medische redenen, bijzondere individuele omstandigheden, of je bent aantoonbaar voldoende ingeburgerd.</li>'
+'<li>Je haalt het examen ondanks inspanningen niet, met advies van DUO (alleen onder de Wi 2013).</li></ul>'
+'<h2 id="remigration">Als kind hier gewoond of oud-Nederlander</h2><p>Je hebt geen 5 jaar onafgebroken nodig als je meerderjarig bent en:</p><ul><li>je vóór je 18e <strong>10 jaar of langer</strong> met een geldige vergunning hier woonde en vóór je <strong>28e</strong> een vergunning voor remigratie aanvroeg; of</li><li>je vóór je 18e <strong>5 jaar of langer</strong> met een geldige vergunning hier woonde en Nederland voor jou het meest aangewezen land is; of</li><li>je oud-Nederlander bent en vóór je naturalisatie 5 jaar of langer met een geldige vergunning hier woonde.</li></ul><p>Met regulier onbepaalde tijd kun je EU-langdurig meteen aanvragen. Heb je een Europese blauwe kaart en woon je 5 jaar in Nederland, dan mag je voor EU-langdurig tot 12 maanden achter elkaar en 18 maanden in totaal weg zijn geweest.</p>'
+'<h2 id="examples-2">Meer voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p>'
++T([['6 jaar verblijf voor werk, contract nog 8 maanden, gemiddeld inkomen in de laatste 12 maanden boven het normbedrag van elke periode','Duurzaam volgens de regel 6–12 maanden. Aanvragen kan als de overige voorwaarden kloppen.'],
+['Gehuwde partners, beiden vast contract: € 1.400 en € 1.000 sv-loon per maand zonder vakantiegeld','Samen € 2.400, boven € 2.337 (tot en met 31 december 2026). Optellen mag omdat elk inkomen aan de regels voldoet.'],
+['6 jaar verblijf bij partner, alleen inkomen uit bijstand, inburgeringsdiploma','Bijstand is geen zelfstandig inkomen en er is nog geen 10 jaar verblijf. Geen van beide routes nu; de IND kijkt naar verlenging.'],
+['Meisje van 12, vergunning sinds haar 5e','Nog niet: kinderen vragen aan vanaf 13 en alleen jaren vanaf 8 jaar tellen.'],
+['AOW-gerechtigde, 7 jaar niet-tijdelijk verblijf, inkomen uit AOW en pensioen','Vrijstelling inburgering wegens leeftijd. De inkomenseis blijft; AOW en pensioen zijn zelfstandig inkomen.'],
+['Jongere van 20, kwam op zijn 6e naar Nederland en woont hier sindsdien','8 jaar of langer tijdens de leerplichtige leeftijd: vrijstelling van het inburgeringsvereiste aanvragen.']],['Situatie','Uitkomst'])
+)
+NL['faq']+=[('Wanneer kan ik aanvragen?','Vanaf 3 maanden vóór je vergunning verloopt; je vergunning moet dan nog geldig zijn. Woon je hier langer dan 5 jaar, dan kies je zelf het moment.'),
+('Hoe lang duurt de beslissing?','De beslistermijn is 6 maanden; de IND kan die verlengen, bijvoorbeeld als de aanvraag niet compleet is.'),
+('Mag ik werken tijdens de aanvraag?','Ja, als je aanvroeg vóór de einddatum: je houdt de arbeidsmarktaantekening van je pas. Is je pas verlopen, dan heb je een sticker verblijfsaantekening nodig en meestal een TWV.'),
+('Mijn contract loopt nog 8 maanden. Is dat genoeg?','Mogelijk: een contract van 6 tot 12 maanden telt als je de laatste 12 maanden of 3 jaar gemiddeld genoeg inkomen had.'),
+('Telt een bijstandsuitkering als inkomen?','Nee. Bijstand en Wajong zijn geen zelfstandig inkomen, tenzij je vrijgesteld bent van de inkomenseis, bijvoorbeeld na 10 jaar verblijf, en alleen voor regulier onbepaalde tijd.'),
+('Mogen we het inkomen van mij en mijn partner optellen?','Ja, als elk inkomen aan de regels voldoet. Met partner is het normbedrag € 2.337 zonder vakantiegeld tot en met 31 december 2026.'),
+('Ik heb de AOW-leeftijd. Moet ik inburgeren?','Nee. Wie de AOW-leeftijd heeft bereikt, kan vrijstelling van het inburgeringsvereiste krijgen.'),
+('Ik woon hier sinds mijn jeugd. Moet ik inburgeren?','Heb je 8 jaar of langer hier gewoond tijdens de leerplichtige leeftijd, vraag dan vrijstelling aan met bijlage 7116.'),
+('Ik heb regulier onbepaalde tijd. Kan ik EU-langdurig aanvragen?','Ja, meteen, zonder opnieuw 5 jaar te wachten, als je aan de andere voorwaarden (zoals inkomen en inburgering) voldoet.'),
+('Wat als mijn aanvraag wordt afgewezen?','Maak bezwaar binnen de termijn in het besluit. De leges krijg je niet terug.')]
+NL['src_note']='IND-pagina’s over onbepaalde tijd, EU-langdurig, inkomenseisen, inburgering en uitzonderingen opnieuw gecontroleerd op 19 december 2026. Normbedragen gelden tot en met 31 december 2026. Controleer de IND-pagina voor jouw situatie.'
