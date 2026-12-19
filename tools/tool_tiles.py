@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 TILES = [
     ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/netto-salaris.html", "حاسبة الراتب الصافي", "من bruto إلى netto لـ 2026 و2027",
      "/nl/calculators/netto-salaris.html", "Netto salaris berekenen", "Van bruto naar netto, 2026 en 2027", True),
+    ("<i class=gi-calendar aria-hidden=true></i>", "red", "/calculators/bezwaartermijn.html", "مهلة الاعتراض", "تاريخ الرسالة ← آخر يوم للاعتراض",
+     "/nl/calculators/bezwaartermijn.html", "Bezwaartermijn berekenen", "Datum brief → laatste dag voor bezwaar", True),
     ("<i class=gi-bolt aria-hidden=true></i>", "orange", "/calculators/energiecontract-vergelijken.html", "أنسب عقد كهربا وغاز", "قارن 20 شركة: الأرخص لاستهلاكك وليش",
      "/nl/calculators/energiecontract-vergelijken.html", "Energiecontract vergelijken", "20 leveranciers: goedkoopste voor jouw verbruik", True),
     ("<i class=gi-health aria-hidden=true></i>", "green", "/calculators/zorgverzekering-2027.html", "أنسب تأمين صحي 2027", "10 أسئلة: أرخص بوليصة بتناسبك وقديش بتوفّر",

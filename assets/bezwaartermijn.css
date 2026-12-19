@@ -1,0 +1,27 @@
+/* Bezwaartermijn rekenhulp (zelfde stijl als netto-salaris) */
+.ns-res{display:grid;gap:.15rem;text-align:center;border:1px solid var(--line);border-radius:18px;padding:1rem .8rem;background:var(--card,#fff);margin-bottom:1rem}
+.ns-res small{color:var(--muted);font-size:.9rem}
+.ns-net{font-size:1.7rem;line-height:1.15;color:#15803d;font-variant-numeric:tabular-nums}
+.ns-sub{color:var(--muted);font-size:.9rem;min-height:1.3em}
+.ns-inc{display:grid;gap:.35rem;margin:0 0 1rem;font-weight:650}
+.ns-in{display:inline-flex;align-items:center;gap:.3rem;background:var(--soft,#f2f2f5);border-radius:12px;padding:0 .7rem;direction:ltr}
+.ns-in input{border:0;background:transparent;font:inherit;font-size:1.5rem;min-height:52px;width:100%;color:var(--text);font-variant-numeric:tabular-nums}
+.ns-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:0 0 .9rem}
+.ns-row>div>span{display:block;font-weight:650;margin-bottom:.3rem;font-size:.95rem}
+.ns-seg{display:flex;flex-wrap:wrap;background:var(--soft,#f2f2f5);border-radius:12px;padding:3px;gap:3px}
+.ns-seg button{flex:1 1 auto;border:0;background:transparent;border-radius:9px;min-height:42px;padding:0 .5rem;font:inherit;font-weight:650;color:var(--muted);cursor:pointer}
+.ns-seg button.on{background:var(--card,#fff);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.ns-seg button:focus-visible{outline:2px solid #15803d;outline-offset:1px}
+.ns-tbl{width:100%;border-collapse:collapse;margin:.6rem 0;font-variant-numeric:tabular-nums}
+.ns-tbl th,.ns-tbl td{padding:.55rem .2rem;border-bottom:1px solid var(--line);font-weight:500;text-align:start}
+.ns-tbl td{text-align:end;white-space:nowrap}
+.ns-tbl .ns-tot th,.ns-tbl .ns-tot td{font-weight:700;border-bottom:0}
+.ns-tip{color:var(--muted)}
+@media (max-width:560px){.ns-row{grid-template-columns:1fr}}
+.ns-in input[type=date]{font-size:1.25rem}
+.bt-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:.4rem 0 1rem;font-variant-numeric:tabular-nums;text-align:center;font-size:.85rem}
+.bt-cal span{padding:.35rem 0;border-radius:8px;background:var(--soft,#f2f2f5)}
+.bt-cal .h{background:transparent;color:var(--muted);font-weight:650}
+.bt-cal .x{opacity:.45}
+.bt-cal .end{background:#15803d;color:#fff;font-weight:700}
+.bt-term{font-weight:400}.bt-term>span{font-weight:650}
