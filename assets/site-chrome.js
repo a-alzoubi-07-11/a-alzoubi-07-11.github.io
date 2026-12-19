@@ -4,7 +4,7 @@
 (()=>{"use strict";
 const header=["header.topbar","header.site-header","header.top","header.site-head","body > nav","body > header"].map(s=>document.querySelector(s)).find(Boolean);
 const rtl=(document.documentElement.dir||getComputedStyle(document.documentElement).direction)==="rtl";
-const lang=(document.documentElement.lang||"ar").slice(0,2).replace("en","nl");
+const lang0=(document.documentElement.lang||"ar").slice(0,2),EN=lang0==="en",lang=EN?"nl":lang0;
 const reduce=matchMedia("(prefers-reduced-motion: reduce)");
 const small=matchMedia("(max-width: 820px)");
 
@@ -60,7 +60,7 @@ if(header){
 
 
 /* ---- site search: a magnifier in every header opens the forgiving search ---- */
-const L=lang==="nl"?{btn:"Zoeken",close:"Sluiten",label:"Zoek op de website"}:{btn:"بحث",close:"إغلاق",label:"ابحث في الموقع"};
+const L=EN?{btn:"Search",close:"Close",label:"Search the website"}:lang==="nl"?{btn:"Zoeken",close:"Sluiten",label:"Zoek op de website"}:{btn:"بحث",close:"إغلاق",label:"ابحث في الموقع"};
 function loadSearch(){return window.SiteSearch?Promise.resolve():new Promise((ok,fail)=>{const s=document.createElement("script");s.src="/assets/site-search.js?v=2";s.onload=ok;s.onerror=fail;document.head.append(s)})}
 let ov=null,lastFocus=null;
 function openSearch(){
@@ -95,7 +95,7 @@ document.querySelectorAll(".topic-nav a").forEach(a=>{try{if(new URL(a.href).pat
 /* ---- back to top ---- */
 const btn=document.createElement("button");
 btn.type="button";btn.className="sc-top";
-btn.setAttribute("aria-label",lang==="nl"?"Terug naar boven":"العودة إلى أعلى الصفحة");
+btn.setAttribute("aria-label",EN?"Back to top":lang==="nl"?"Terug naar boven":"العودة إلى أعلى الصفحة");
 btn.title=btn.getAttribute("aria-label");
 btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
 btn.addEventListener("click",()=>{scrollTo({top:0,behavior:reduce.matches?"auto":"smooth"});

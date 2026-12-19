@@ -8,8 +8,9 @@
 if(window.__gnEngage)return;window.__gnEngage=true;
 const reader=document.querySelector("main article.reader");
 if(!reader||/\/(privacy|about|contact|editorial-policy|affiliate-disclosure|partners)\.html$/.test(location.pathname))return;
-const nl=/^(nl|en)/.test(document.documentElement.lang||"");
-const T=nl?{share:"Deel deze pagina",shareShort:"Delen:",wa:"WhatsApp",tg:"Telegram",fb:"Facebook",copy:"Link kopiëren",copied:"Link gekopieerd",more:"Meer",q:"Heeft deze pagina je geholpen?",yes:"Ja",no:"Nee",thanksY:"Fijn! Deel de pagina met iemand die dit ook nodig heeft.",thanksN:"Bedankt. Wat miste je?",tell:"Laat het ons weten",msg:"Nuttige informatie van Gids Nederland:",via:"Delen via"}
+const LG=(document.documentElement.lang||"ar").slice(0,2),nl=LG==="nl",en=LG==="en";
+const T=en?{share:"Share this page",shareShort:"Share:",wa:"WhatsApp",tg:"Telegram",fb:"Facebook",copy:"Copy link",copied:"Link copied",more:"More",q:"Did this page help you?",yes:"Yes",no:"No",thanksY:"Glad to hear it! Share the page with someone who needs it too.",thanksN:"Thank you. What was missing?",tell:"Tell us",msg:"Useful information from Gids Nederland:",via:"Share via"}
+           :nl?{share:"Deel deze pagina",shareShort:"Delen:",wa:"WhatsApp",tg:"Telegram",fb:"Facebook",copy:"Link kopiëren",copied:"Link gekopieerd",more:"Meer",q:"Heeft deze pagina je geholpen?",yes:"Ja",no:"Nee",thanksY:"Fijn! Deel de pagina met iemand die dit ook nodig heeft.",thanksN:"Bedankt. Wat miste je?",tell:"Laat het ons weten",msg:"Nuttige informatie van Gids Nederland:",via:"Delen via"}
            :{share:"شارك هذه الصفحة",shareShort:"شارك:",wa:"واتساب",tg:"تيليغرام",fb:"فيسبوك",copy:"انسخ الرابط",copied:"تم نسخ الرابط",more:"المزيد",q:"هل أفادتك هذه الصفحة؟",yes:"نعم",no:"لا",thanksY:"يسعدنا ذلك! شاركها مع من يحتاجها.",thanksN:"شكراً لك. ما الذي لم تجده؟",tell:"أخبرنا",msg:"معلومة مفيدة من موقع دليل هولندا بالعربية:",via:"شارك عبر"};
 const canonical=(document.querySelector('link[rel="canonical"]')||{}).href||location.href.split("#")[0];
 const title=((document.querySelector("h1")||{}).textContent||document.title).trim();
@@ -76,7 +77,7 @@ window.gnShare={set(text,url){if(text)S.text=String(text);if(url)S.url=String(ur
  async native(){if(navigator.share){try{await navigator.share({title,text:S.text,url:S.url});return true}catch(_){return true}}
   try{await navigator.clipboard.writeText(S.text+"\n"+S.url);return "copied"}catch(_){return false}},
  links:hrefs,labels:T};
-function thanks(v){status.innerHTML=v==="yes"?T.thanksY:`${T.thanksN} <a href="${nl?"/nl/contact.html":"/contact.html"}">${T.tell}</a>`}
+function thanks(v){status.innerHTML=v==="yes"?T.thanksY:`${T.thanksN} <a href="${en?"/en/contact.html":nl?"/nl/contact.html":"/contact.html"}">${T.tell}</a>`}
 if(answered)thanks(answered);
 const track=net=>{if(typeof window.gtag==="function"&&document.documentElement.dataset.analyticsConsent==="granted")
  window.gtag("event","share",{method:net,content_type:/\/calculators\/|tools\.html|beroep|knm|cv\.html|templates/.test(location.pathname)?"tool":"guide",item_id:location.pathname})};

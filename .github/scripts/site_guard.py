@@ -152,6 +152,20 @@ def check_pairs(files: list[str]) -> None:
         bad("pairs", "nl/articles/" + f, "Dutch article has no Arabic twin in articles/")
 
 
+def check_languages(files: list[str]) -> None:
+    """English pages (en/) always have Arabic + Dutch twins, and hreflang / language buttons are in sync (tools/i18n.py)."""
+    for f in files:
+        if f.startswith("en/") and f.endswith(".html"):
+            b = f[3:]
+            for tw in (b, "nl/" + b):
+                if not (ROOT / tw).exists():
+                    bad("languages", f, f"English page has no twin at {tw}")
+    r = subprocess.run([sys.executable, "tools/i18n.py", "--check"], cwd=ROOT, capture_output=True, text=True)
+    for line in r.stdout.splitlines():
+        if line.startswith("i18n out of date"):
+            bad("languages", line.split(": ", 1)[1], "hreflang / language buttons / links out of date; run python3 tools/i18n.py")
+
+
 def check_sitemap() -> None:
     try:
         tree = ET.parse(ROOT / "sitemap.xml")
@@ -239,6 +253,7 @@ def main() -> int:
     for rel in html:
         check_html(rel)
     check_pairs(files)
+    check_languages(files)
     check_sitemap()
     check_search_index()
     check_ticker()

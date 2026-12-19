@@ -8,7 +8,7 @@ Idempotent. Called by run_batch.py after building pages.
 import glob, os, re, sys
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-HEAD = r'(?:أدلة مرتبطة|Gerelateerde gidsen)'
+HEAD = r'(?:أدلة مرتبطة|Gerelateerde gidsen|Related guides)'
 # template form: <section><h2><span>أدلة مرتبطة</span></h2><ul>…</ul></section>
 TPL = re.compile(r'<section><h2><span>' + HEAD + r'</span></h2>(<ul>.*?</ul>)</section>', re.S)
 # module form: <h2 id="related">أدلة مرتبطة</h2><ul>…</ul>
@@ -51,6 +51,6 @@ def fix(path):
 
 
 if __name__ == '__main__':
-    files = sys.argv[1:] or glob.glob(f'{REPO}/articles/*.html') + glob.glob(f'{REPO}/nl/articles/*.html')
+    files = sys.argv[1:] or glob.glob(f'{REPO}/articles/*.html') + glob.glob(f'{REPO}/nl/articles/*.html') + glob.glob(f'{REPO}/en/articles/*.html')
     n = sum(fix(f) for f in files)
     print(f'related lists merged in {n} page(s)')

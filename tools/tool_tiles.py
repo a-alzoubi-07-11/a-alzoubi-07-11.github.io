@@ -57,13 +57,58 @@ TILES = [
 ]
 
 
+# English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
+EN = {
+    "/nl/calculators/netto-salaris.html": ("Net salary calculator", "From gross to net, 2026 and 2027"),
+    "/nl/calculators/bezwaartermijn.html": ("Objection deadline", "Letter date → last day to object"),
+    "/nl/calculators/energiecontract-vergelijken.html": ("Compare energy contracts", "20 suppliers: cheapest for your usage, and why"),
+    "/nl/calculators/zorgverzekering-2027.html": ("Choose health insurance 2027", "10 questions: the cheapest policy that fits you"),
+    "/nl/calculators/maandbudget.html": ("Monthly budget planner", "Surplus or shortfall, with saving tips"),
+    "/nl/calculators/studentensoftware.html": ("Student software by study", "Which programs you need and where to get them free"),
+    "/nl/calculators/schoolvakanties.html": ("School holidays", "Next holiday in your region, dates up to 2030"),
+    "/nl/calculators/stroomprijs-vandaag.html": ("Electricity price today", "Cheapest hours today and tomorrow"),
+    "/nl/calculators/mijn-gemeente.html": ("My municipality", "Municipality, station and your first 30 days"),
+    "/nl/calculators/kenteken-check.html": ("Licence plate check", "MOT (APK), odometer and recalls"),
+    "/nl/calculators/ov-reiskosten.html": ("Public transport costs", "Train or bus? Price and cheapest subscription"),
+    "/nl/beroep/": ("Appeal letter", "Against refusal of a permanent asylum permit"),
+    "/nl/calculators/permanent-residence-check.html": ("Residence and naturalisation check", "When can you get permanent residence?"),
+    "/nl/calculators/zorgtoeslag.html": ("Healthcare allowance calculator", "How much zorgtoeslag can you get?"),
+    "/nl/calculators/kindgebonden-budget.html": ("Child-related budget", "Estimate your monthly amount"),
+    "/nl/cv.html": ("Make your CV", "Dutch CV in 6 steps"),
+    "/nl/knm-oefenen.html": ("KNM practice", "Questions about Dutch society"),
+    "/nl/templates.html": ("Letter templates", "Appointment, documents, cancellations and more"),
+    "#salary": ("Salary estimate", "From gross to net"),
+    "#checklist": ("First steps", "Checklist for newcomers"),
+    "#budget": ("My budget", "Income and expenses per month"),
+    "#routes": ("Education routes", "Compare MBO, HBO and WO"),
+}
+
+
+def en_href(nl_href: str) -> str:
+    """English page when it exists, else the Dutch one."""
+    if nl_href.startswith("#"):
+        return "/nl/tools.html" + nl_href
+    en = "/en/" + nl_href[len("/nl/"):]
+    p = ROOT / (en.lstrip("/") + ("index.html" if en.endswith("/") else ""))
+    return en if p.exists() else nl_href
+
+
+def tile_texts(lang, ah, at, asub, nh, nt, nsub):
+    if lang == "ar":
+        return ah, at, asub
+    if lang == "nl":
+        return nh, nt, nsub
+    t, sub = EN[nh]
+    return (nh if nh.startswith("#") else en_href(nh)), t, sub
+
+
 def tiles_html(lang: str, current: str = "", page_local: bool = True, base: str = "") -> str:
     """page_local: '#anchor' tiles link to the tools page itself; otherwise they point at base + '#anchor'."""
-    new_label = "جديد" if lang == "ar" else "Nieuw"
-    label = "الأدوات" if lang == "ar" else "Hulpmiddelen"
+    new_label = {"ar": "جديد", "nl": "Nieuw", "en": "New"}[lang]
+    label = {"ar": "الأدوات", "nl": "Hulpmiddelen", "en": "Tools"}[lang]
     out = []
     for ico, col, ah, at, asub, nh, nt, nsub, is_new in TILES:
-        href, title, sub = (ah, at, asub) if lang == "ar" else (nh, nt, nsub)
+        href, title, sub = tile_texts(lang, ah, at, asub, nh, nt, nsub)
         if href.startswith("#") and not page_local:
             href = base + href
         cur = ' aria-current="page"' if href == current else ""
@@ -97,7 +142,8 @@ def write_menu_json() -> None:
         icon = re.search(r"gi-[a-z]+", ico).group(0)
         rows.append({"i": icon, "c": col, "new": is_new,
                      "ar": [("/tools.html" + ah) if ah.startswith("#") else ah, at, asub],
-                     "nl": [("/nl/tools.html" + nh) if nh.startswith("#") else nh, nt, nsub]})
+                     "nl": [("/nl/tools.html" + nh) if nh.startswith("#") else nh, nt, nsub],
+                     "en": list(tile_texts("en", ah, at, asub, nh, nt, nsub)[:3])})
     (ROOT / "assets/tools-menu.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("updated assets/tools-menu.json", len(rows))
 
