@@ -148,6 +148,8 @@ def lookup(mem, key):
         return mem[k]
     if k in NODES:
         return NODES[k]
+    if k in ('English', 'EN') or 'hreflang=' in k:
+        return k  # language buttons are rewritten by tools/i18n.py
     m = re.match(r'Alle gidsen: (.+)$', k)
     if m and m.group(1) in CATS:
         return 'All guides: ' + CATS[m.group(1)]
