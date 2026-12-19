@@ -238,6 +238,7 @@
     <lastmod>2026-10-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/cv.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/cv.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/cv.html"/>
   </url>
   <url>
@@ -493,6 +494,7 @@
     <lastmod>2026-10-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/cv.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/cv.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/cv.html"/>
   </url>
   <url>
@@ -1293,6 +1295,7 @@
     <lastmod>2026-11-08</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/templates.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/templates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/templates.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/templates.html"/>
   </url>
   <url>
@@ -1300,6 +1303,7 @@
     <lastmod>2026-11-08</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/templates.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/templates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/templates.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/templates.html"/>
   </url>
   <url>
@@ -1307,6 +1311,7 @@
     <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/knm-oefenen.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/knm-oefenen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/knm-oefenen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/knm-oefenen.html"/>
   </url>
   <url>
@@ -1314,6 +1319,7 @@
     <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/knm-oefenen.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/knm-oefenen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/knm-oefenen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/knm-oefenen.html"/>
   </url>
   <url>
@@ -1497,5 +1503,37 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://gidsnederland.nl/en/cv.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/cv.html"/>
+  </url>
+  <url>
+    <loc>https://gidsnederland.nl/en/knm-oefenen.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/knm-oefenen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/knm-oefenen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/knm-oefenen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/knm-oefenen.html"/>
+  </url>
+  <url>
+    <loc>https://gidsnederland.nl/en/links/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/links/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/links/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/links/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/links/"/>
+  </url>
+  <url>
+    <loc>https://gidsnederland.nl/en/templates.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/templates.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/templates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/templates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/templates.html"/>
   </url>
 </urlset>
