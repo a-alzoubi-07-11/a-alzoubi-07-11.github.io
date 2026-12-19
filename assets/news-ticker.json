@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:55:28+01:00",
-  "validUntil": "2026-12-18T18:55:28+01:00",
+  "updatedAt": "2026-12-19T06:59:37+01:00",
+  "validUntil": "2026-12-19T18:59:37+01:00",
   "items": [
+    {
+      "source": "SZW",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-19",
+      "category": {
+        "ar": "العمل",
+        "nl": "Werk"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: المستقل (zzp) بأجر 39 يورو أو أقل للساعة يستطيع المطالبة بعقد عمل بسهولة أكبر",
+        "nl": "Wet rechtsvermoeden per 1 januari 2027: zzp'er met € 39 of minder per uur kan makkelijker een arbeidsovereenkomst claimen"
+      },
+      "summary": {
+        "ar": "عند أجر 39 يورو إجمالي أو أقل في الساعة، على صاحب العمل أن يثبت أنه لا يوجد عقد عمل. إن لم يستطع، تنطبق حقوق الموظف مثل الأجر أثناء المرض والحماية من الفصل.",
+        "nl": "Bij een tarief van € 39 bruto per uur of minder moet de opdrachtgever bewijzen dat er geen arbeidsovereenkomst is. Lukt dat niet, dan gelden werknemersrechten zoals loondoorbetaling bij ziekte en ontslagbescherming."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/wet-rechtsvermoeden-gaat-vanaf-1-januari-in",
+      "sourceName": {
+        "ar": "وزارة الشؤون الاجتماعية (SZW)",
+        "nl": "Ministerie van SZW"
+      },
+      "tier": "official",
+      "id": "szw-2026-12-18-edb6f3fb"
+    },
     {
       "source": "BZK",
       "publishedAt": "2026-12-17",
@@ -133,31 +158,6 @@
       "publishedAt": "2026-12-16",
       "firstSeen": "2026-12-17",
       "category": {
-        "ar": "رعاية الأطفال",
-        "nl": "Kinderopvang"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "مشروع قانون: إلغاء kinderopvangtoeslag ورعاية أطفال شبه مجانية للوالدين العاملين ابتداءً من 2029",
-        "nl": "Wetsvoorstel: kinderopvangtoeslag verdwijnt, kinderopvang bijna gratis voor werkende ouders vanaf 2029"
-      },
-      "summary": {
-        "ar": "الدولة تدفع 95,6% من التكلفة حتى السعر الأقصى للساعة مباشرة لمراكز الرعاية، للجميع بغض النظر عن الدخل. ليس قانوناً بعد: أُرسل إلى البرلمان، والبدء المخطط 1 يناير 2029.",
-        "nl": "Het Rijk betaalt 95,6% van de kosten tot de maximum uurprijs direct aan de opvang, voor alle werkende ouders gelijk. Nog geen wet: naar de Tweede Kamer, gepland per 1 januari 2029."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/kabinet-schaft-kinderopvangtoeslag-definitief-af-en-maakt-kinderopvang-bijna-gratis-voor-werkende-ouders",
-      "sourceName": {
-        "ar": "وزارة الشؤون الاجتماعية (SZW)",
-        "nl": "Ministerie van SZW"
-      },
-      "tier": "official",
-      "id": "szw-2026-12-16-aaf5f3a6"
-    },
-    {
-      "source": "SZW",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
         "ar": "عمل ومساعدات",
         "nl": "Werk en uitkeringen"
       },
@@ -257,73 +257,73 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
-      "result": "new"
-    },
-    {
-      "source": "SZW",
-      "checkedAt": "2026-12-18",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
+      "source": "SZW",
+      "checkedAt": "2026-12-19",
+      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
+      "result": "new"
+    },
+    {
       "source": "IND",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-18",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-16&todate=2026-12-18",
-      "result": "new"
+      "checkedAt": "2026-12-19",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-17&todate=2026-12-19",
+      "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }

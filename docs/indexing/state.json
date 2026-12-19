@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "ee0c11cf966e219d34619c61010629dd6b93a5bd7892ebbe43e725c07fcf89ae",
-    "submitted_at": "2026-12-19T00:29:34+00:00",
+    "digest": "caa3d7c4625c74bd97f5b933816e7623408e02c230b3b7d16b79901a53612b55",
+    "submitted_at": "2026-12-19T01:18:09+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -208,6 +208,10 @@
     "https://gidsnederland.nl/articles/essential-apps-netherlands.html": "indexed",
     "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html": "indexed",
     "https://gidsnederland.nl/articles/dental-care-children-adults.html": "indexed",
-    "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html": "indexed"
+    "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html": "indexed",
+    "https://gidsnederland.nl/articles/changes-1-january-2027.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/changes-1-january-2027.html": "not_indexed",
+    "https://gidsnederland.nl/articles/ind-income-requirement-bruto-netto.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/ind-income-requirement-bruto-netto.html": "not_indexed"
   }
 }
