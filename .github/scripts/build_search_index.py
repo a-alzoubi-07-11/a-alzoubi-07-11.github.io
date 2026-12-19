@@ -37,6 +37,7 @@ TOPIC = {
  'essential-apps-netherlands':'تطبيقات تطبيق برامج الموبايل ابلكيشن ديجي دي ديجيد تطبيق digid تطبيق 9292 تطبيق ns تطبيق القطار ovpay mijnoverheid berichtenbox صندوق رسائل الحكومة thuisarts nl-alert ان ال الرت تطبيقات هولندا apps app downloaden handige apps nieuwkomers',
  'ind-income-requirement-bruto-netto':'شرط الدخل IND دخل كافي bruto netto sv-loon راتب اجمالي صافي لم الشمل inkomenseis normbedrag IND bruto of netto vakantiegeld',
  'netto-salaris':'حاسبة الراتب الصافي netto bruto راتب صافي اجمالي ضريبة loonheffing arbeidskorting heffingskorting netto salaris berekenen bruto netto calculator',
+ 'bezwaartermijn':'مهلة الاعتراض bezwaar اعتراض طعن beroep آخر يوم مهلة 6 أسابيع رسالة البلدية الضرائب IND bezwaartermijn berekenen termijn bezwaar maken',
  'changes-1-january-2027':'تغييرات 2027 ماذا يتغير يناير السنة الجديدة eigen risico 400 huurverhoging salderen paspoort prijs wat verandert 1 januari 2027 nieuwe regels',
  'prinsjesdag-2026-changes':'money ميزانية الحكومة التغييرات القادمة قرارات الميزانية الضرائب الجديدة miljoenennota begroting 2027 wat verandert',
 }
