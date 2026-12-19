@@ -14,10 +14,10 @@
  }
  $('salary-form').addEventListener('submit',e=>{e.preventDefault();if(!ratesReady||!e.currentTarget.reportValidity())return;
   // منع عرض جداول منتهية بوصفها حساباً للسنة الحالية.
-  if(new Date().getFullYear()>2026){salaryResult=null;showSalary();$('salary-out').textContent=text('انتهت سنة هذا النموذج. يحتاج تحديث الجداول قبل استخدامه.','Dit model is verlopen. Werk de tabellen bij voordat je het gebruikt.');return;}
+  const year=new Date().getFullYear()>2026?2027:2026;if(!GuideSalary.years().includes(year)){salaryResult=null;showSalary();$('salary-out').textContent=text('انتهت سنة هذا النموذج. يحتاج تحديث الجداول قبل استخدامه.','Dit model is verlopen. Werk de tabellen bij voordat je het gebruikt.');return;}
   const gross=Number($('salary-gross').value),holiday=Number($('salary-holiday').value||0);
   if(!Number.isFinite(gross)||!Number.isFinite(holiday)||gross<0||gross>50000||holiday<0||holiday>100)return;
-  salaryResult=GuideSalary2026.annual(gross*12*(1+holiday/100),$('salary-credits').checked);showSalary();
+  salaryResult=GuideSalary.annual(gross*12*(1+holiday/100),$('salary-credits').checked,year);showSalary();
  });
  // إزالة نتيجة قديمة فور تغيير مدخلاتها.
  $('salary-form').addEventListener('input',()=>{salaryResult=null;showSalary();});
