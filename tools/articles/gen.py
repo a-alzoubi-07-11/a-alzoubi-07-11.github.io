@@ -2,6 +2,7 @@ import re, json, html
 REPO = str(__import__('pathlib').Path(__file__).resolve().parents[2])
 BASE="https://gidsnederland.nl"
 LBL={'ar':dict(toc='في هذا الدليل',faq='أسئلة شائعة',sumdef='الخلاصة العملية',src='المصادر الرسمية',faqid='ar-faq',vf='التحقق من المصادر الرسمية ونطاق هذا الدليل:'),
+     'en':dict(toc='In this guide',faq='Frequently asked questions',sumdef='In short',src='Official sources',faqid='en-faq',vf='Official sources and scope checked:'),
      'nl':dict(toc='In deze gids',faq='Veelgestelde vragen',sumdef='Kort samengevat',src='Officiële bronnen',faqid='nl-faq',vf='Officiële bronnen en reikwijdte gecontroleerd:')}
 def esc(s): return html.escape(s,quote=True)
 def first_published(path, fallback):
@@ -23,9 +24,9 @@ def first_published(path, fallback):
         return fallback
 
 def build(slug,lang,spec,date_iso,date_text):
-    path=f"{REPO}/{'nl/' if lang=='nl' else ''}articles/{slug}.html"
+    path=f"{REPO}/{'' if lang=='ar' else lang+'/'}articles/{slug}.html"
     t=open(path,encoding='utf-8').read()
-    L=LBL[lang]; title=spec['title']; desc=spec['desc']; site='Gids Nederland' if lang=='nl' else 'دليل هولندا بالعربية'
+    L=LBL[lang]; title=spec['title']; desc=spec['desc']; site='دليل هولندا بالعربية' if lang=='ar' else 'Gids Nederland'
     _t=spec.get('seo_title') or title; full=_t if len(_t)+len(site)>62 else f"{_t} | {site}"  # optional short SEO <title>; drop the site name when it would push past ~65 chars
     t=re.sub(r'<title>.*?</title>',lambda m:f'<title>{esc(full)}</title>',t,1,re.S)
     t=re.sub(r'(<meta name="description" content=")[^"]*"',lambda m:m.group(1)+esc(desc)+'"',t,1)

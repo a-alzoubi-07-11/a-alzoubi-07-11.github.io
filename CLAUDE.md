@@ -26,8 +26,8 @@
 
 ## 2. التصميم
 
-- العربي من اليمين إلى اليسار (`dir="rtl"`)، والهولندي من اليسار إلى اليمين. كل صفحة لها
-  نسخة في `nl/`.
+- العربي من اليمين إلى اليسار (`dir="rtl"`)، والهولندي والإنجليزي من اليسار إلى اليمين. كل صفحة لها
+  نسخة في `nl/` ونسخة في `en/` (الإنجليزية تُضاف تدريجياً؛ `tools/i18n.py` يربط اللغات الموجودة).
 - مساحات واسعة ومريحة، وتصميم أنيق وغير جاف.
 - **الحركة** من `assets/motion.js`:
   - تبقى خفيفة؛
@@ -55,6 +55,7 @@ sh tests/run_all.sh
 python3 .github/scripts/build_search_index.py
 python3 .github/scripts/build_llms_txt.py
 python3 tools/tool_tiles.py
+python3 tools/i18n.py                       # ربط اللغات الثلاث (hreflang وأزرار اللغة والروابط)
 ```
 
 ## 5. الإضافات المثبّتة (`.claude/settings.json`)

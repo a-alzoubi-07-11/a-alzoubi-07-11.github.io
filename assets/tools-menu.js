@@ -6,8 +6,12 @@
   if (window.__gnToolsMenu) return;
   window.__gnToolsMenu = true;
 
-  var nl = /^(nl|en)/.test(document.documentElement.lang || "");
-  var T = nl ? {
+  var LG = (document.documentElement.lang || "ar").slice(0, 2), nl = LG !== "ar", en = LG === "en";
+  var T = en ? {
+    title: "All tools", sub: "Pick what you need now — free and without an account.",
+    find: "Find a tool…", none: "Nothing found. See the full page.",
+    all: "Open the page with all tools", close: "Close", isNew: "New", page: "/en/tools.html"
+  } : nl ? {
     title: "Alle hulpmiddelen", sub: "Kies wat je nu nodig hebt — gratis en zonder account.",
     find: "Zoek een hulpmiddel…", none: "Niets gevonden. Bekijk de volledige pagina.",
     all: "Open de pagina met alle hulpmiddelen", close: "Sluiten", isNew: "Nieuw", page: "/nl/tools.html"
@@ -108,7 +112,7 @@
     var list = el("ul", "tm-grid");
     var none = el("li", "tm-none", T.none); none.hidden = true;
     rows.forEach(function (r, i) {
-      var v = nl ? r.nl : r.ar;
+      var v = en ? (r.en || r.nl) : nl ? r.nl : r.ar;
       var li = el("li");
       li.style.animationDelay = Math.min(i * 30, 420) + "ms";
       li.dataset.k = norm(v[1] + " " + v[2]);

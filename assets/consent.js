@@ -21,16 +21,16 @@ function update(){
  apply(values);activateAnalytics();
 }
 function notice(){
- document.getElementById('mbo-consent')?.remove();const nl=/^(nl|en)/.test(document.documentElement.lang),box=document.createElement('section');box.id='mbo-consent';box.className='mbo-consent';box.setAttribute('role','status');
- const title=nl?'Cookie-instellingen':'إعدادات الكوكيز',info=nl?'Google beheert de toestemmingskeuze. Optionele verwerking blijft uit zolang je niet kiest of de melding niet beschikbaar is.':'تدير Google اختيار الموافقة. تبقى المعالجة الاختيارية متوقفة حتى تختار، أو إذا تعذّر تحميل الرسالة. خياراتها: Toestemming geven = قبول، Geen toestemming geven = رفض، Opties beheren = إدارة الخيارات.';
- box.innerHTML='<h2>'+title+'</h2><p>'+info+'</p><div class="actions"><button type="button" data-retry>'+(nl?'Google-melding openen':'فتح رسالة Google')+'</button><a href="'+(nl?'/nl/privacy.html':'/privacy.html')+'">'+(nl?'Privacyverklaring':'سياسة الخصوصية')+'</a><button type="button" data-dismiss>'+(nl?'Sluiten':'إغلاق')+'</button></div>';
+ document.getElementById('mbo-consent')?.remove();const lg=(document.documentElement.lang||'ar').slice(0,2),nl=lg==='nl',en=lg==='en',box=document.createElement('section');box.id='mbo-consent';box.className='mbo-consent';box.setAttribute('role','status');
+ const title=en?'Cookie settings':nl?'Cookie-instellingen':'إعدادات الكوكيز',info=en?'Google manages the consent choice. Optional processing stays off until you choose, or if the message is not available. Options: Consent, Do not consent, Manage options.':nl?'Google beheert de toestemmingskeuze. Optionele verwerking blijft uit zolang je niet kiest of de melding niet beschikbaar is.':'تدير Google اختيار الموافقة. تبقى المعالجة الاختيارية متوقفة حتى تختار، أو إذا تعذّر تحميل الرسالة. خياراتها: Toestemming geven = قبول، Geen toestemming geven = رفض، Opties beheren = إدارة الخيارات.';
+ box.innerHTML='<h2>'+title+'</h2><p>'+info+'</p><div class="actions"><button type="button" data-retry>'+(en?'Open Google message':nl?'Google-melding openen':'فتح رسالة Google')+'</button><a href="'+(en?'/en/privacy.html':nl?'/nl/privacy.html':'/privacy.html')+'">'+(en?'Privacy statement':nl?'Privacyverklaring':'سياسة الخصوصية')+'</a><button type="button" data-dismiss>'+(en?'Close':nl?'Sluiten':'إغلاق')+'</button></div>';
  box.querySelector('[data-retry]').addEventListener('click',open);box.querySelector('[data-dismiss]').addEventListener('click',()=>box.remove());document.body.append(box);
 }
 function unavailable(){
  // Google's message did not load (not published for this site/region, blocked by the browser, or offline). Nothing is granted.
- const box=document.getElementById('mbo-consent');if(!box||apiReady)return;const nl=/^(nl|en)/.test(document.documentElement.lang);
+ const box=document.getElementById('mbo-consent');if(!box||apiReady)return;const lg=(document.documentElement.lang||'ar').slice(0,2),nl=lg==='nl',en=lg==='en';
  let p=box.querySelector('[data-cmp-status]');if(!p){p=document.createElement('p');p.setAttribute('data-cmp-status','');box.insertBefore(p,box.querySelector('.actions'));}
- p.textContent=nl?'De Google-melding kon nu niet worden geladen (bijvoorbeeld door een adblocker, geen verbinding of omdat de melding in jouw regio niet getoond wordt). Er is niets toegestaan: advertentie- en statistiekcookies blijven uit.':'تعذّر تحميل رسالة Google الآن (مثلاً بسبب مانع إعلانات أو انقطاع الاتصال أو لأن الرسالة لا تظهر في منطقتك). لم تُمنح أي موافقة: كوكيز الإعلانات والإحصاءات تبقى متوقفة.';
+ p.textContent=en?'The Google message could not be loaded right now (for example because of an ad blocker, no connection, or because the message is not shown in your region). Nothing has been allowed: advertising and statistics cookies stay off.':nl?'De Google-melding kon nu niet worden geladen (bijvoorbeeld door een adblocker, geen verbinding of omdat de melding in jouw regio niet getoond wordt). Er is niets toegestaan: advertentie- en statistiekcookies blijven uit.':'تعذّر تحميل رسالة Google الآن (مثلاً بسبب مانع إعلانات أو انقطاع الاتصال أو لأن الرسالة لا تظهر في منطقتك). لم تُمنح أي موافقة: كوكيز الإعلانات والإحصاءات تبقى متوقفة.';
 }
 function open(){
  stop();notice();if(!cfg.cmpReady)return;
