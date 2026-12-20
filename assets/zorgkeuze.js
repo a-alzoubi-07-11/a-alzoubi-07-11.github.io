@@ -5,15 +5,15 @@
  */
 (function () {
   'use strict';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+  var LANG = (function (l) { return l === 'nl' || l === 'en' ? l : 'ar'; })((document.documentElement.lang || 'ar').slice(0, 2));
   var AWIN_ID = '3113967';
   var APPROVED = [];          // Awin advertiser ids (awinmid) whose programme accepted gidsnederland.nl
   var DATA = null, A = {}, hist = [];
-  var AR = LANG === 'ar';
+  var AR = LANG === 'ar', EN = LANG === 'en';
   function eur(x, d) {
     var n = Number(x), s = n.toFixed(d === 0 ? 0 : 2).split('.');
-    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, AR ? ',' : '.');
-    return '<bdi dir="ltr" class="zk-eur">€ ' + s[0] + (s[1] ? (AR ? '.' : ',') + s[1] : '') + '</bdi>';
+    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, (AR || EN) ? ',' : '.');
+    return '<bdi dir="ltr" class="zk-eur">€ ' + s[0] + (s[1] ? ((AR || EN) ? '.' : ',') + s[1] : '') + '</bdi>';
   }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   var T = AR ? {
@@ -73,6 +73,63 @@
     partner: 'رابط شراكة: إذا سجّلت عن طريقه ممكن ناخد عمولة صغيرة، وما بيغيّر سعرك.',
     share: 'شارك النتيجة', copied: 'انتسخ الرابط', again: 'ابدأ من جديد',
     shareMsg: function (n, p) { return 'أرخص تأمين صحي مناسب إلي بـ 2027: ' + n + ' بـ ' + p + ' بالشهر. جرّب الفحص:'; }
+  } : EN ? {
+    qn: function (a, b) { return 'Question ' + a + ' of ' + b; }, back: '← Back', next: 'Next →', priv: 'We do not store your answers',
+    q: {
+      adults: ['How many people aged 18 or older are getting insured?', 'Everyone from 18 pays their own premium.'],
+      kids: ['How many children under 18 do you have?', 'Children under 18 are insured for free, but they count towards the advice.'],
+      cur: ['Which health insurer are you with now?', ''],
+      prem: ['How much do you pay now per person per month?', 'It is in your insurer\'s letter or app. If you don\'t know, choose "I don\'t know".'],
+      needs: ['What care do you expect in 2027?', 'Choose everything that applies, then tap "Next".'],
+      choice: ['Do you want to freely choose which hospital or care provider you visit, even without a contract?', 'Cheap policies sometimes do not cover everything for non-contracted care.'],
+      service: ['How do you want to contact your insurer?', ''],
+      risk: ['Can you pay up to €900 at once if you need a lot of care?', 'Decides whether a higher voluntary deductible could be smart for you.'],
+      travel: ['Do you travel abroad for family visits or holidays?', 'Emergency care abroad is covered, but only up to the Dutch rate.'],
+      income: ['Do you have a low income or social assistance?', 'Many municipalities have a municipal policy or help with care costs.']
+    },
+    o: {
+      adults: [['1', '1 person'], ['2', '2 people'], ['3', '3 people'], ['4', '4 or more']],
+      kids: [['0', 'None'], ['1', '1 child'], ['2', '2 children'], ['3', '3 or more']],
+      prem: [['145', 'Less than €150'], ['158', '€150 – €165'], ['172', '€165 – €180'], ['190', '€180 – €200'], ['205', 'More than €200'], ['x', "I don't know"]],
+      needs: [['dental', '🦷 Dentist for adults', 'check-up, cleaning, fillings'], ['physio', '💪 Physiotherapy', ''], ['glasses', '👓 Glasses or lenses', ''], ['chronic', '🏥 Chronic care or frequent hospital visits', 'specialist, tests, regular medication'], ['pregnancy', '🤰 Pregnancy or childbirth', ''], ['braces', '😁 Braces for children', '']],
+      choice: [['yes', 'Yes, free choice matters'], ['no', 'No, price matters']],
+      service: [['online', 'App and online is enough'], ['phone', 'I want someone on the phone']],
+      risk: [['yes', 'Yes, I can'], ['no', 'No, that is hard']],
+      travel: [['no', 'No or rarely'], ['eu', 'Yes, within Europe'], ['out', 'Yes, outside Europe', 'for example to visit family in the Middle East']],
+      income: [['yes', 'Yes'], ['no', 'No']]
+    },
+    none: 'None of these', newnl: 'Not insured yet', unsure: "I don't know", typeIt: 'Or type the amount:', ok: 'OK',
+    best: 'Best choice for you in 2027', alt: 'Good alternatives', top: function (n) { return 'Top ' + n + ' cheapest insurers that fit you'; }, topSub: 'By monthly premium, only policies that fit your answers. Yearly amount for all adults. Commission never changes the order.', more: 'more expensive:', yr: 'per year', perMonth: 'per month per person', perYear: 'per year for the whole household',
+    save: function (x) { return '💰 You save about ' + x + ' per year compared with your current premium.'; },
+    noSave: 'Your current premium is close to the cheapest fitting policy. Switching gains little; choose on service and supplementary cover.',
+    cta: 'See premium and sign up →', adviceH: 'Tips for your situation', allH: 'All basic policies 2027 (by price)',
+    tag: { natura: 'in-kind: contracted care', combinatie: 'combination: more freedom', restricted: 'extra restrictions', online: 'online only' },
+    th: ['Insurer and policy', 'Type', '2026', '2027'],
+    adv: {
+      basis: 'The basic insurance is legally the same at every insurer. The difference is in price, contracted care and service.',
+      kids: function (n) { return 'Your children (' + n + ') under 18 are insured <b>for free</b> for the basic insurance and have no deductible. The dentist (check-ups, fillings) is in the basic package. Register them on a parent\'s policy.'; },
+      braces: '<b>Braces</b> are usually not in the basic package. You need a supplementary insurance with orthodontics; watch the waiting period and the yearly maximum.',
+      dental: 'The dentist for adults (18+) is <b>not</b> in the basic package. Take a supplementary dental insurance and compare the cover with the yearly premium.',
+      physio: 'Physiotherapy from 18 is only in the basic package for certain conditions: if your condition is on the chronic list, you get cover from the 21st treatment (you pay the first 20 yourself). Children under 18 get at most 9 treatments (sometimes 9 more). Need it? Choose a supplementary insurance with enough treatments.',
+      glasses: 'Glasses and lenses for adults are not in the basic package. Some supplementary insurances cover part of it.',
+      chronic: 'Because you often need care, we chose a policy <b>without extra restrictions</b>. Before switching, check that your hospital and pharmacy are contracted, and keep the deductible at €400.',
+      pregnancy: 'Midwife, childbirth and maternity care are in the basic package without a deductible; for maternity care you do pay a small own contribution per hour. Some supplementary insurances cover that.',
+      choiceYes: 'You want free choice, so we show a combination or in-kind policy without extra restrictions. Slightly more expensive, but you get more covered for non-contracted care.',
+      onlineNote: 'This insurer works mainly online (app and chat). If you want someone on the phone, look at the alternatives.',
+      riskYes: 'If you are healthy and rarely go to hospital, you can raise the deductible to €500 for a lower premium. In a year with a lot of care you then pay up to €900.',
+      riskNo: 'Keep the mandatory deductible of €400. Need it? Agree a payment arrangement with your insurer.',
+      extraCaution: 'Only cancel your old supplementary insurance once the new one has accepted you: for supplementary cover (especially dental) a health declaration may be needed.',
+      toeslag: 'Low income? Check whether you get <a href="/en/calculators/zorgtoeslag.html">healthcare allowance (zorgtoeslag)</a>.',
+      gemeente: 'With a low income: ask your municipality about the <b>municipal policy</b> or help with care costs; it is sometimes cheaper and often covers more dental care. Also look at <a href="/en/calculators/zorgtoeslag.html">healthcare allowance (zorgtoeslag)</a>. Rules differ per municipality.',
+      travelEu: 'Within Europe, take the <b>European Health Insurance Card (EHIC)</b>; you request it free from your insurer. You get medically necessary care; it counts towards the deductible.',
+      travelOut: 'Outside Europe (for example on family visits) the basic insurance covers emergency care <b>up to the Dutch rate</b>. In a private clinic you can pay a lot extra, sometimes thousands of euros. Take a <b>travel insurance</b> with medical costs or a supplementary insurance with cover abroad.',
+      deadline: '<b>Dates:</b> you can switch up to and including <b>31 December 2026</b> (the new insurer cancels your old one). If you cancelled before 31 December, you can take out a new policy until <b>1 February 2027</b> with retroactive effect to 1 January.',
+      newcomer: 'New in the Netherlands? Take out health insurance within 4 months. Read the <a href="/en/articles/health-insurance-newcomers.html">health insurance guide for newcomers</a>.'
+    },
+    fresh: function (d) { return '✅ Official premiums 2027 · updated ' + d; },
+    partner: 'Partner link: if you sign up through this link, we may receive a small fee. Your price does not change.',
+    share: 'Share the result', copied: 'Link copied', again: 'Start over',
+    shareMsg: function (n, p) { return 'Cheapest fitting health insurance for me in 2027: ' + n + ' for ' + p + ' per month. Do the check:'; }
   } : {
     qn: function (a, b) { return 'Vraag ' + a + ' van ' + b; }, back: '← Terug', next: 'Volgende →', priv: 'We bewaren je antwoorden niet',
     q: {
@@ -260,7 +317,7 @@
     var root = document.querySelector('#zorgkeuze .zk-app');
     if (!root) return;
     fetch('/assets/zorg/premies-2027.json?v=1').then(function (r) { return r.json(); }).then(function (d) { DATA = d; ask(root, 0); })
-      .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات. حاول مرة تانية.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
+      .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات. حاول مرة تانية.' : EN ? 'The data could not be loaded.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

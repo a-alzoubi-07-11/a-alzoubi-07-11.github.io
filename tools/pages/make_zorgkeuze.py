@@ -12,7 +12,7 @@ SLUG = 'zorgverzekering-2027'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/zorgkeuze.css?v=8">'
-        '<script src="/assets/zorgkeuze.js?v=3" defer></script>')
+        '<script src="/assets/zorgkeuze.js?v=4" defer></script>')
 
 SOURCES = [
     ('Consumentenbond · Zorgpremies 2027: totaal premieoverzicht', 'https://www.consumentenbond.nl/zorgverzekering/premieoverzicht-basisverzekering'),
