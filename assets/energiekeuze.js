@@ -6,12 +6,12 @@
  */
 (function () {
   'use strict';
-  var AR = (document.documentElement.lang || 'ar').slice(0, 2) !== 'nl', P = AR ? '' : '/nl';
+  var LG = (document.documentElement.lang || 'ar').slice(0, 2), AR = LG !== 'nl' && LG !== 'en', EN = LG === 'en', P = AR ? '' : '/' + LG;
   var D = null, A = {}, hist = [];
   function eur(x, d) {
     var s = Number(x).toFixed(d == null ? 0 : d).split('.');
-    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, AR ? ',' : '.');
-    return '<bdi dir="ltr" class="zk-eur">€ ' + s[0] + (s[1] ? (AR ? '.' : ',') + s[1] : '') + '</bdi>';
+    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, (AR || EN) ? ',' : '.');
+    return '<bdi dir="ltr" class="zk-eur">€ ' + s[0] + (s[1] ? ((AR || EN) ? '.' : ',') + s[1] : '') + '</bdi>';
   }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   var T = AR ? {
@@ -75,6 +75,67 @@
     },
     share: 'شارك النتيجة', copied: 'انتسخ الرابط', again: 'ابدأ من جديد',
     shareMsg: function (n) { return 'أنسب عقد كهربا وغاز إلي هلق: ' + n + '. جرّب المقارنة:'; }
+  } : EN ? {
+    qn: function (a, b) { return 'Question ' + a + ' of ' + b; }, back: '← Back', priv: 'We do not store your answers', ok: 'OK',
+    type: { var: 'Variable', vast1: '1 year fixed', vast2: '2 years fixed', vast3: '3 years fixed' },
+    q: {
+      cur: ['Which energy supplier are you with now?', ''],
+      ctype: ['What kind of contract do you have now?', 'It is in your contract or in your supplier\'s app.'],
+      end: ['When does your fixed contract end?', 'Cancelling early can cost a cancellation fee.'],
+      gas: ['Do you have gas at home?', 'For heating or cooking.'],
+      know: ['Do you know your yearly usage?', 'It is on your annual statement or in the app.'],
+      kwh: ['How much electricity per year (kWh)?', ''], m3: ['How much gas per year (m³)?', ''],
+      hh: ['How many people live with you?', 'We use a rough estimate.'],
+      pay: ['What do you pay per month now (advance payment)?', 'Optional: it helps with the comparison.'],
+      solar: ['Do you have solar panels?', ''],
+      pref: ['What matters most to you?', ''],
+      income: ['What is your financial situation?', 'So we can point you to help with energy costs.']
+    },
+    o: {
+      ctype: [['var', 'Variable', 'price changes, can always be cancelled'], ['vast', 'Fixed', 'price fixed for 1 year or longer'], ['dyn', 'Dynamic', 'hourly market price'], ['x', "I don't know", '']],
+      end: [['soon', 'Within 3 months or already ended'], ['later', 'In more than 3 months']],
+      gas: [['yes', 'Yes'], ['no', 'No, all-electric']],
+      know: [['yes', 'Yes, I know it'], ['no', 'No, estimate it for me']],
+      kwh: [['1500', 'about 1,500'], ['2300', 'about 2,300'], ['3000', 'about 3,000'], ['4000', 'about 4,000'], ['5500', 'more than 5,000']],
+      m3: [['600', 'about 600'], ['1000', 'about 1,000'], ['1300', 'about 1,300'], ['1700', 'about 1,700'], ['2200', 'more than 2,000']],
+      hh: [['1', '1 person'], ['2', '2 people'], ['3', '3 people'], ['4', '4 or more']],
+      pay: [['x', "I don't know / skip"]],
+      solar: [['no', 'No'], ['yes', 'Yes']],
+      pref: [['cheap', 'Cheapest now', 'any type of contract'], ['fixed1', '1 year fixed', 'price fixed for 12 months, then compare again'], ['fixedlong', '2 or 3 years fixed', 'longer certainty about your price'], ['flex', 'Cancel freely', 'variable contract']],
+      income: [['low', 'Low income or benefits (social assistance, unemployment…)'], ['mid', 'Middle income'], ['ok', 'Good income']]
+    },
+    best: 'Cheapest contracts for your usage, per term', allT: 'All',
+    useLine: function (u) { return 'Calculated for ' + u.kwh.toLocaleString('en') + ' kWh of electricity' + (u.m3 ? ' and ' + u.m3.toLocaleString('en') + ' m³ of gas' : '') + ' per year. The price is what you really pay per year, after deducting the cashback.'; },
+    durH: function (t, n) { return { var: 'Variable contracts (can always be cancelled)', vast1: '1 year fixed', vast2: '2 years fixed', vast3: '3 years fixed' }[t] + ' · cheapest ' + Math.min(6, n) + ' of ' + n; },
+    tier: { g: 'Excellent choice', o: 'Average choice', r: 'More expensive' },
+    cb: function (x, y) { return 'cashback ' + x + (y > 1 ? ' over ' + y + ' years' : ''); },
+    noCb: 'no cashback', askCb: 'ask about the offer',
+    pm: function (x) { return 'so ' + x + ' per month'; }, without: function (x) { return 'without cashback ' + x; },
+    cbH: 'Check the cashback before you sign',
+    cbNote: ['The cashback (welcome discount) is usually only for new customers who switch, not for existing customers.',
+      'You often get it only at the end of the contract or with the annual statement. If you cancel earlier it often lapses and you may pay a cancellation fee.',
+      'The amount depends on your usage and changes almost daily. Open the offer at the supplier and check the amount and conditions before you sign.',
+      '"Ask about the offer" means we found no confirmed amount; we then do not count it.'],
+    cbSrc: function (a, d) { return 'Cashback source: ' + a + ' at 2,300 kWh and 900 m³, last checked ' + d + '. Commission never changes the order.'; },
+    save: function (x) { return '💰 You save about ' + x + ' per year compared with your current contract at the same supplier.'; },
+    noSave: 'Your current contract is close to the cheapest fitting contract. Switching gains little now.',
+    payCmp: function (now, est) { return 'You now pay ' + now + ' per month. With this contract your usage costs about ' + est + ' per month, plus grid and fixed costs minus the tax reduction (the same at every supplier).'; },
+    adviceH: 'Tips for your situation', allH: 'All contracts (by your yearly cost)', th: ['Supplier', 'Contract', 'Electricity/kWh', 'Gas/m³', 'Cashback', 'Per year'],
+    fresh: function (d) { return '✅ Supplier rates · updated ' + d; },
+    est: 'We are estimating your usage. For a more precise result, check your annual statement.',
+    adv: {
+      vastLater: 'Your fixed contract is still running: cancelling early can cost a <b>cancellation fee</b>. Ask your supplier how high it is and compare it with the saving, or compare 1 to 3 months before the end.',
+      varNow: 'You have a variable contract: you can <b>switch now without a cancellation fee</b>. Variable rates often change on 1 January and 1 July.',
+      fixedCost: 'Fixed delivery costs differ per supplier, roughly €144 to €240 per year for electricity and gas together, and are not in this comparison. Check them with the supplier.',
+      solar: 'Solar panels: on <b>1 January 2027 the net-metering scheme ends</b>. Electricity you feed back is no longer netted off; you get a feed-in payment. So also compare the <b>feed-in payment and feed-in costs</b>.',
+      dyn: 'A dynamic contract pays off if you can shift washing or charging. See <a href="' + P + '/calculators/stroomprijs-vandaag.html">the cheapest electricity hours today</a>.',
+      switchHow: 'Switching: you only sign up with the new supplier; they cancel your old contract. You have a 14-day cooling-off period. Do not sign anything during a sales phone call.',
+      tax: 'The rates include 2026 energy tax and VAT. The 2027 energy tax changes equally for all suppliers, so the order stays.',
+      fund: '<b>Energy Emergency Fund (Noodfonds Energie):</b> apply from <b>4 January to 7 May 2027</b> at noodfondsenergie.nl, for households up to 200% of the social minimum with high energy costs relative to their income. Support between €120 and €1,800. Read <a href="' + P + '/articles/energy-emergency-fund-2027.html">the conditions</a>. Payment arrears? The supplier must first offer a payment arrangement before it may disconnect you.',
+      help: 'Struggling to pay? Read <a href="' + P + '/articles/energy-contracts-saving-2026.html">saving on your energy contract</a> and <a href="' + P + '/articles/energy-emergency-fund-2027.html">the Energy Emergency Fund</a>.'
+    },
+    share: 'Share the result', copied: 'Link copied', again: 'Start over',
+    shareMsg: function (n) { return 'Best electricity and gas contract for me now: ' + n + '. Compare yourself:'; }
   } : {
     qn: function (a, b) { return 'Vraag ' + a + ' van ' + b; }, back: '← Terug', priv: 'We bewaren je antwoorden niet', ok: 'Oké',
     type: { var: 'Variabel', vast1: '1 jaar vast', vast2: '2 jaar vast', vast3: '3 jaar vast' },
@@ -105,7 +166,7 @@
       income: [['low', 'Laag inkomen of uitkering (bijstand, WW…)'], ['mid', 'Middeninkomen'], ['ok', 'Goed inkomen']]
     },
     best: 'Goedkoopste contracten voor jouw verbruik, per looptijd', allT: 'Alle',
-    useLine: function (u) { return 'Berekend voor ' + u.kwh.toLocaleString('nl') + ' kWh stroom' + (u.m3 ? ' en ' + u.m3.toLocaleString('nl') + ' m³ gas' : '') + ' per jaar. De prijs is wat je echt per jaar betaalt, na aftrek van de cashback.'; },
+    useLine: function (u) { return 'Berekend voor ' + u.kwh.toLocaleString(EN ? 'en' : 'nl') + ' kWh stroom' + (u.m3 ? ' en ' + u.m3.toLocaleString(EN ? 'en' : 'nl') + ' m³ gas' : '') + ' per jaar. De prijs is wat je echt per jaar betaalt, na aftrek van de cashback.'; },
     durH: function (t, n) { return { var: 'Variabele contracten (altijd opzegbaar)', vast1: '1 jaar vast', vast2: '2 jaar vast', vast3: '3 jaar vast' }[t] + ' · goedkoopste ' + Math.min(6, n) + ' van ' + n; },
     tier: { g: 'Uitstekende keuze', o: 'Gemiddelde keuze', r: 'Duurder' },
     cb: function (x, y) { return 'cashback ' + x + (y > 1 ? ' over ' + y + ' jaar' : ''); },
@@ -153,7 +214,7 @@
     if (k !== 'cur') return T.o[k];
     var seen = {}, l = [];
     D.c.forEach(function (c) { if (!seen[c.s]) { seen[c.s] = 1; l.push([c.s, c.s]); } });
-    return l.concat([['other', AR ? 'شركة تانية' : 'Andere leverancier'], ['x', AR ? 'ما بعرف' : 'Weet ik niet']]);
+    return l.concat([['other', AR ? 'شركة تانية' : EN ? 'Other supplier' : 'Andere leverancier'], ['x', AR ? 'ما بعرف' : EN ? "I don't know" : 'Weet ik niet']]);
   }
   function ask(root, i) {
     var f = FLOW[i], q = T.q[f.k], n = hist.length + 1, tot = n + Math.max(0, total() - n), o = opts(f.k);
@@ -163,7 +224,7 @@
       + '<div class="zk-opts' + (f.k === 'cur' ? ' grid' : '') + '">' + o.map(function (x) {
         return '<button type="button" class="zk-o' + (A[f.k] === x[0] ? ' on' : '') + '" data-v="' + esc(x[0]) + '"><b>' + x[1] + '</b>' + (x[2] ? '<small>' + x[2] + '</small>' : '') + '</button>';
       }).join('') + '</div>';
-    if (f.k === 'kwh' || f.k === 'm3' || f.k === 'pay') h += '<label class="zk-type">' + (AR ? 'أو اكتب الرقم:' : 'Of typ het getal:') + ' <input type="number" inputmode="decimal" min="0" max="20000" dir="ltr" placeholder="' + (f.k === 'pay' ? '180' : f.k === 'kwh' ? '2300' : '1000') + '"><button type="button" class="tool-button secondary zk-ok">' + T.ok + '</button></label>';
+    if (f.k === 'kwh' || f.k === 'm3' || f.k === 'pay') h += '<label class="zk-type">' + (AR ? 'أو اكتب الرقم:' : EN ? 'Or type the number:' : 'Of typ het getal:') + ' <input type="number" inputmode="decimal" min="0" max="20000" dir="ltr" placeholder="' + (f.k === 'pay' ? '180' : f.k === 'kwh' ? '2300' : '1000') + '"><button type="button" class="tool-button secondary zk-ok">' + T.ok + '</button></label>';
     if (hist.length) h += '<button type="button" class="zk-back">' + T.back + '</button>';
     root.innerHTML = h;
     function go() { hist.push(i); var nx = nextIdx(i); if (nx < 0) result(root); else ask(root, nx); }
@@ -250,7 +311,7 @@
     var root = document.querySelector('#energiekeuze .zk-app');
     if (!root) return;
     fetch('/assets/energie/tarieven.json?v=3').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
-      .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
+      .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات.' : EN ? 'The data could not be loaded.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

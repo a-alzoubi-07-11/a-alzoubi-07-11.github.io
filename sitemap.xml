@@ -1109,6 +1109,7 @@
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/calculators/energiecontract-vergelijken.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/energiecontract-vergelijken.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/energiecontract-vergelijken.html"/>
   </url>
   <url>
@@ -1116,6 +1117,7 @@
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/calculators/energiecontract-vergelijken.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/energiecontract-vergelijken.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/energiecontract-vergelijken.html"/>
   </url>
   <url>
@@ -1123,6 +1125,7 @@
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/calculators/zorgverzekering-2027.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/zorgverzekering-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/zorgverzekering-2027.html"/>
   </url>
   <url>
@@ -1130,6 +1133,7 @@
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/calculators/zorgverzekering-2027.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/zorgverzekering-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/zorgverzekering-2027.html"/>
   </url>
   <url>
@@ -2373,5 +2377,21 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/stroomprijs-vandaag.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/stroomprijs-vandaag.html"/>
+  </url>
+  <url>
+    <loc>https://gidsnederland.nl/en/calculators/energiecontract-vergelijken.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/calculators/energiecontract-vergelijken.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/energiecontract-vergelijken.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/energiecontract-vergelijken.html"/>
+  </url>
+  <url>
+    <loc>https://gidsnederland.nl/en/calculators/zorgverzekering-2027.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gidsnederland.nl/calculators/zorgverzekering-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gidsnederland.nl/en/calculators/zorgverzekering-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gidsnederland.nl/calculators/zorgverzekering-2027.html"/>
   </url>
 </urlset>
