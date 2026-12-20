@@ -1,9 +1,9 @@
-# Google indexing follow-up — 2026-12-20T03:49:25+00:00
+# Google indexing follow-up — 2026-12-20T03:53:02+00:00
 
 - Eligible URLs: 315
-- Confirmed indexed: 16
+- Confirmed indexed: 1
 - Confirmed not indexed: 0
-- Unknown / API failures / unchecked: 299
+- Unknown / API failures / unchecked: 314
 - Intentionally excluded (noindex): 2
 - All eligible URLs confirmed indexed: False
 - Sitemap submission: blocked
@@ -16,7 +16,22 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 
 | Page | Google state / error | Technical issues |
 |---|---|---|
-| [بدل الإيجار huurtoeslag 2026: الشروط   دليل هولندا بالعربية](https://gidsnederland.nl/articles/housing-rent-allowance-2026.html) | HTTP 429 | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [الإقرار الضريبي aangifte 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/annual-tax-return-2026.html) | HTTP 429 | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [لم شمل اللاجئين nareis 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/asylum-family-reunification.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [BOL أم BBL في MBO: الفرق والراتب والتكلفة   دليل هولندا بالعربية](https://gidsnederland.nl/articles/bol-bbl-comparison.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [رقم BSN والتسجيل في البلدية BRP في هولندا   دليل هولندا بالعربية](https://gidsnederland.nl/articles/bsn-municipality-registration.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [تغيير العنوان في هولندا verhuizen 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/change-address-netherlands.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [بدل الحضانة kinderopvangtoeslag 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [إنشاء حساب DigiD وتفعيله في هولندا: دليل عملي بالعربية](https://gidsnederland.nl/articles/digid-registration-guide.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [معادلة الشهادة الأجنبية diplomawaardering   دليل هولندا بالعربية](https://gidsnederland.nl/articles/diploma-evaluation-sbb.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [التجنس naturalisatie والجنسية الهولندية   دليل هولندا بالعربية](https://gidsnederland.nl/articles/dutch-naturalisation-guide.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [قسيمة الراتب loonstrook سطراً سطراً 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/dutch-payslip-explained.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [المدرسة الابتدائية basisschool 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/dutch-school-system-basisschool.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [عقد العمل في هولندا arbeidscontract 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/employment-contracts-labor-law-2026.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [الإقامة الأوروبية الدائمة في هولندا 2026: خطوة بخطوة](https://gidsnederland.nl/articles/eu-permanent-residence-netherlands.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [لمّ الشمل مع الشريك: الدخل وMVV 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/family-reunification-mvv-ind.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [التأمين الصحي zorgverzekering للقادمين   دليل هولندا بالعربية](https://gidsnederland.nl/articles/health-insurance-newcomers.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [بدل الإيجار huurtoeslag 2026: الشروط   دليل هولندا بالعربية](https://gidsnederland.nl/articles/housing-rent-allowance-2026.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [الطبيب العام huisarts: التسجيل والطوارئ   دليل هولندا بالعربية](https://gidsnederland.nl/articles/huisarts-registration.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [مخصصات الأطفال kinderbijslag 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/kinderbijslag-guide.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [ميزانية الطفل kindgebonden budget 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/kindgebonden-budget-guide.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
