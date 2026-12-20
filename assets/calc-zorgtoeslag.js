@@ -132,11 +132,34 @@
       },
       disc: 'Dit is een schatting, geen officieel besluit. Dienst Toeslagen stelt het definitieve bedrag vast op basis van je werkelijke inkomen. Controleer het met de ',
       proef: 'officiële proefberekening'
+    },
+    en: {
+      fill: 'Enter your expected yearly income for 2026 (a number, 0 is fine).',
+      month: 'Estimated healthcare allowance per month',
+      year: 'Amount for the whole of 2026',
+      exact: 'Exact monthly average',
+      calc: 'Calculation',
+      premie: 'Standard premium',
+      norm: 'Norm premium',
+      half: 'Your partner has no Dutch health insurance: you get half of the calculated amount.',
+      no: 'You probably have no right to healthcare allowance in 2026',
+      why: 'Reason:',
+      r: {
+        age: 'You must be 18 or older; under 18 you pay no premium and get no healthcare allowance.',
+        insurance: 'You must have Dutch health insurance (basic cover).',
+        residence: 'You must live lawfully in the Netherlands (valid residence permit or application pending); so must your allowance partner.',
+        income_missing: 'You did not enter an income.',
+        assets: 'Your assets on 1 January 2026 are above the limit ({lim}).',
+        income: 'Your assessment income is above the limit ({lim}).',
+        normpremie: 'The norm premium at your income is higher than the standard premium, so nothing is left.'
+      },
+      disc: 'This is an estimate, not an official decision. Dienst Toeslagen sets the final amount based on your actual income. Check it with the ',
+      proef: 'official trial calculation'
     }
   };
 
   function eur(x, whole) {
-    return new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR',
+    return new Intl.NumberFormat((document.documentElement.lang||'').slice(0,2)==='en'?'en-GB':'nl-NL', { style: 'currency', currency: 'EUR',
       minimumFractionDigits: whole ? 0 : 2, maximumFractionDigits: whole ? 0 : 2 }).format(x);
   }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -171,7 +194,7 @@
     var form = root.querySelector('form');
     var out = root.querySelector('.tool-result');
     if (!form || !out) return;
-    var lang = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+    var lang = (document.documentElement.lang || 'ar').slice(0, 2); lang = lang === 'nl' || lang === 'en' ? lang : 'ar';
     var t = T[lang];
     var q = function (n) { return form.querySelector('[name="' + n + '"]'); };
     var partnerSel = q('partner');
