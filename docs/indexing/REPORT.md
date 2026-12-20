@@ -1,9 +1,9 @@
-# Google indexing follow-up — 2026-12-20T00:56:59+00:00
+# Google indexing follow-up — 2026-12-20T03:49:25+00:00
 
-- Eligible URLs: 314
-- Confirmed indexed: 9
+- Eligible URLs: 315
+- Confirmed indexed: 16
 - Confirmed not indexed: 0
-- Unknown / API failures / unchecked: 305
+- Unknown / API failures / unchecked: 299
 - Intentionally excluded (noindex): 2
 - All eligible URLs confirmed indexed: False
 - Sitemap submission: blocked
@@ -16,14 +16,7 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 
 | Page | Google state / error | Technical issues |
 |---|---|---|
-| [التجنس naturalisatie والجنسية الهولندية   دليل هولندا بالعربية](https://gidsnederland.nl/articles/dutch-naturalisation-guide.html) | HTTP 429 | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [قسيمة الراتب loonstrook سطراً سطراً 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/dutch-payslip-explained.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [المدرسة الابتدائية basisschool 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/dutch-school-system-basisschool.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [عقد العمل في هولندا arbeidscontract 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/employment-contracts-labor-law-2026.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [الإقامة الأوروبية الدائمة في هولندا 2026: خطوة بخطوة](https://gidsnederland.nl/articles/eu-permanent-residence-netherlands.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [لمّ الشمل مع الشريك: الدخل وMVV 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/family-reunification-mvv-ind.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [التأمين الصحي zorgverzekering للقادمين   دليل هولندا بالعربية](https://gidsnederland.nl/articles/health-insurance-newcomers.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [بدل الإيجار huurtoeslag 2026: الشروط   دليل هولندا بالعربية](https://gidsnederland.nl/articles/housing-rent-allowance-2026.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [بدل الإيجار huurtoeslag 2026: الشروط   دليل هولندا بالعربية](https://gidsnederland.nl/articles/housing-rent-allowance-2026.html) | HTTP 429 | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [الطبيب العام huisarts: التسجيل والطوارئ   دليل هولندا بالعربية](https://gidsnederland.nl/articles/huisarts-registration.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [مخصصات الأطفال kinderbijslag 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/kinderbijslag-guide.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [ميزانية الطفل kindgebonden budget 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/kindgebonden-budget-guide.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
@@ -321,3 +314,4 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [Plate check   Gids Nederland](https://gidsnederland.nl/en/calculators/kenteken-check.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [My municipality: everything about your municipality from your postcode](https://gidsnederland.nl/en/calculators/mijn-gemeente.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Calculate public transport costs   Gids Nederland](https://gidsnederland.nl/en/calculators/ov-reiskosten.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Student software by study   Gids Nederland](https://gidsnederland.nl/en/calculators/studentensoftware.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
