@@ -33,8 +33,8 @@
 - [x] wmo-home-support (2026-12-18)
 - [x] permanent-residence-regular-route (2026-12-19)
 - [x] zorgtoeslag-guide (2026-12-19)
-- [ ] single-parent-support | FAQ 5 | examples 6 | tools/articles/modules/a_single.py
-- [ ] annual-tax-return-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_tax.py
+- [x] single-parent-support (2026-12-20)
+- [x] annual-tax-return-2026 (2026-12-20)
 - [ ] asylum-family-reunification | FAQ 6 | examples 0 | tools/articles/modules/a_nareis.py
 - [ ] bsn-municipality-registration | FAQ 6 | examples 0 | tools/articles/modules/a_bsn.py
 - [ ] cbr-driving-license-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_cbr.py
