@@ -5,7 +5,7 @@
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
-    "https://gidsnederland.nl/about.html": "indexed",
+    "https://gidsnederland.nl/about.html": "unknown",
     "https://gidsnederland.nl/articles/annual-tax-return-2026.html": "unknown",
     "https://gidsnederland.nl/articles/asylum-family-reunification.html": "unknown",
     "https://gidsnederland.nl/articles/bol-bbl-comparison.html": "unknown",
@@ -319,6 +319,7 @@
     "https://gidsnederland.nl/en/calculators/kenteken-check.html": "unknown",
     "https://gidsnederland.nl/en/calculators/mijn-gemeente.html": "unknown",
     "https://gidsnederland.nl/en/calculators/ov-reiskosten.html": "unknown",
-    "https://gidsnederland.nl/en/calculators/studentensoftware.html": "unknown"
+    "https://gidsnederland.nl/en/calculators/studentensoftware.html": "unknown",
+    "https://gidsnederland.nl/en/calculators/permanent-residence-check.html": "unknown"
   }
 }

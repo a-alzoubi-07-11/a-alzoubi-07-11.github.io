@@ -1,9 +1,9 @@
-# Google indexing follow-up — 2026-12-20T03:53:02+00:00
+# Google indexing follow-up — 2026-12-20T03:56:17+00:00
 
-- Eligible URLs: 315
-- Confirmed indexed: 1
+- Eligible URLs: 316
+- Confirmed indexed: 0
 - Confirmed not indexed: 0
-- Unknown / API failures / unchecked: 314
+- Unknown / API failures / unchecked: 316
 - Intentionally excluded (noindex): 2
 - All eligible URLs confirmed indexed: False
 - Sitemap submission: blocked
@@ -16,7 +16,8 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 
 | Page | Google state / error | Technical issues |
 |---|---|---|
-| [الإقرار الضريبي aangifte 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/annual-tax-return-2026.html) | HTTP 429 | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [من نحن: أحمد الزعبي ودليل هولندا بالعربية   دليل هولندا بالعربية](https://gidsnederland.nl/about.html) | HTTP 429 | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [الإقرار الضريبي aangifte 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/annual-tax-return-2026.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [لم شمل اللاجئين nareis 2026   دليل هولندا بالعربية](https://gidsnederland.nl/articles/asylum-family-reunification.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [BOL أم BBL في MBO: الفرق والراتب والتكلفة   دليل هولندا بالعربية](https://gidsnederland.nl/articles/bol-bbl-comparison.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [رقم BSN والتسجيل في البلدية BRP في هولندا   دليل هولندا بالعربية](https://gidsnederland.nl/articles/bsn-municipality-registration.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
@@ -330,3 +331,4 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [My municipality: everything about your municipality from your postcode](https://gidsnederland.nl/en/calculators/mijn-gemeente.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Calculate public transport costs   Gids Nederland](https://gidsnederland.nl/en/calculators/ov-reiskosten.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Student software by study   Gids Nederland](https://gidsnederland.nl/en/calculators/studentensoftware.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Check permanent residence and naturalisation   Gids Nederland](https://gidsnederland.nl/en/calculators/permanent-residence-check.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
