@@ -5,8 +5,8 @@
   'use strict';
   var root = document.getElementById('prc');
   if (!root) return;
-  var lang = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
-  var pre = lang === 'nl' ? '/nl' : '';
+  var lang = (function (l) { return l === 'nl' || l === 'en' ? l : 'ar'; })((document.documentElement.lang || 'ar').slice(0, 2));
+  var pre = lang === 'ar' ? '' : '/' + lang;
   var AR = lang === 'ar';
 
   // ---------- official figures (normbedragen 1 juli – 31 december 2026; leges 2026)
@@ -14,10 +14,11 @@
   var LEGES = { adult: 254, minor: 85, tr: 85, trMinor: 46, nat: 1139, natPartner: 1454, natAsiel: 847, natAsielPartner: 1163 };
   var TEMP = ['studie', 'zoekjaar', 'aupair', 'seizoen', 'stage', 'ict', 'uitwisseling', 'medisch', 'humanitair_t', 'other_t'];
   var MONTHS = AR ? ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
+    : lang === 'en' ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
     : ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
 
-  function eur(x) { var p = x.toFixed(2).split('.'); return '<bdi dir="ltr">€ ' + p[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ',' + p[1] + '</bdi>'; }
-  function yr(x) { var s = (Math.round(x * 10) / 10).toFixed(1); return AR ? s : s.replace('.', ','); }
+  function eur(x) { var en = lang === 'en', p = x.toFixed(2).split('.'); return '<bdi dir="ltr">€' + (en ? '' : '\u00a0') + p[0].replace(/\B(?=(\d{3})+(?!\d))/g, en ? ',' : '.') + (en ? '.' : ',') + p[1] + '</bdi>'; }
+  function yr(x) { var s = (Math.round(x * 10) / 10).toFixed(1); return AR || lang === 'en' ? s : s.replace('.', ','); }
   function nl(s) { return '<span lang="nl" dir="ltr">' + s + '</span>'; }
   var NOW = new Date(); var NOWM = NOW.getFullYear() * 12 + NOW.getMonth();
   function mdate(abs) { return MONTHS[abs % 12] + ' ' + Math.floor(abs / 12); }
@@ -188,6 +189,148 @@
       dur: 'اطلب تمديد العقد إلى 12 شهراً أو عقداً دائماً قبل التقديم.', bijstand: 'يجب أن يأتي الدخل من عمل أو WW/ZW، لا من bijstand.',
       asylumKeep: 'جدّد إقامة اللجوء في وقتها (مجاناً) لتبقى إقامتك قانونية.', regKeep: 'جدّد إقامتك الحالية قبل انتهائها.',
       ready: 'جهّز الأوراق وقدّم بالاستمارة الصحيحة أدناه.', natReady: 'احجز موعداً في البلدية لطلب التجنّس.'
+    }
+  } : lang === 'en' ? {
+    next: 'Next', back: 'Previous', again: 'Start over', print: 'Print or save as pdf', req: 'Answer the required questions in this step.',
+    step: 'Step', of: 'of',
+    fileH: 'Your file as a case officer reads it', fileSub: 'Independent indicative assessment by Gids Nederland, not by the IND',
+    checkH: 'Remarks on your answers', routeH: 'Permanent residence: the two routes', mapH: 'Your roadmap to Dutch nationality',
+    adviceH: 'Our advice', natH: 'Naturalisation: the conditions', contractH: 'Assessment of employment contract', formH: 'The right form and appendices',
+    docsH: 'Documents to have ready', todoH: 'What to do now, in order', rightsH: 'Rights and duties',
+    disclaimer: 'This is an overview of which published IND conditions are met, not met or still uncertain according to your answers. It is not a chance of success and not a decision, and this aid is not from the IND. Only the IND decides after assessing your documents.',
+    ok: 'Met', warn: 'Still uncertain', fail: 'Not met', na: 'N/A', done: 'You already have',
+    ready: 'Almost ready to apply', close: 'Close: fix the yellow points', notyet: 'Not yet: fix the red points first',
+    eu: 'EU long-term resident', euSub: 'type V', reg: 'Regular indefinite residence', regSub: 'type II', nat: 'Dutch nationality', natSub: 'naturalisation',
+    stars: 'out of 5', today: 'Today', now: 'Possible now', from: 'From', closed: 'Not yet', unavail: 'Not possible', have: 'You already have',
+    upgrade: 'You meet the EU long-term conditions: you can convert your permanent permit to it (€254) for extra EU rights. That is optional.',
+    years: 'years count', ref: 'Reference', date: 'Date',
+    permit: {
+      asiel_bt: { t: 'Asylum, fixed term', code: 'type III', d: 'Residence on the ground of protection. Since 12 June 2026 granted and extended for 3 years, free of charge. Applying for indefinite asylum is no longer possible; your route to permanent residence is EU long-term (6011), and to Dutch nationality naturalisation.', work: 'Work freely allowed, no TWV needed.' },
+      asiel_ot: { t: 'Asylum, indefinite', code: 'type IV', d: 'Your residence is permanent; you only renew the document every 5 years. The next big step is naturalisation, or EU long-term for extra EU rights.', work: 'Work free, no TWV.' },
+      reg_bt: { t: 'Regular, fixed term', code: 'type I', d: 'Residence linked to a purpose (partner, work, study…). Everything depends on that purpose: non-temporary opens the road to permanent residence and naturalisation, temporary closes it until you change the purpose.', work: 'Your right to work is on the back of your card and depends on the purpose.' },
+      reg_ot: { t: 'Regular, indefinite', code: 'type II', d: 'Your residence is permanent. You can apply for EU long-term if you meet the income requirement; the next big step is naturalisation.', work: 'Work free, no TWV.' },
+      eu_lt: { t: 'EU long-term resident', code: 'type V', d: 'The strongest permit for non-Dutch people: permanent and with EU benefits. Only naturalisation is a step further.', work: 'Work free, no TWV.' },
+      bluecard: { t: 'European Blue Card', code: 'blue card', d: 'Non-temporary purpose, with more generous periods for EU long-term if you lived in another EU country with a Blue Card.', work: 'Work according to the conditions of your permit.' },
+      chavez: { t: 'Residence with a minor Dutch child', code: 'Chavez', d: 'Non-temporary purpose: the road to permanent residence and naturalisation is open.', work: 'Work free.' },
+      eu_citizen: { t: 'EU/EEA citizen or Swiss', code: 'EU law', d: 'You do not need this permanent residence: after 5 years you apply for permanent residence status (€85). You can naturalise after 5 years, renouncing your nationality except in exceptions.', work: 'Work free.' },
+      none: { t: 'No valid permit', code: '—', d: 'Permanent residence and naturalisation require years of uninterrupted lawful residence. Sort out your residence first; ask VluchtelingenWerk or a lawyer.', work: '' }
+    },
+    purposeTemp: 'Your residence purpose is <b>temporary</b>: with it you cannot apply for permanent residence or naturalise.',
+    purposeNonTemp: 'Your residence purpose is <b>non-temporary</b>: the road is open.',
+    groundRef: 'You are a <b>refugee</b> according to your decision: for naturalisation you usually do not have to renounce your nationality.',
+    groundSub: 'You have <b>subsidiary protection</b>: for naturalisation renouncing may be needed, unless that is impossible or unreasonably expensive.',
+    groundUnk: 'Check in your IND decision whether you are a "refugee" or "subsidiary protection"; that decides whether you must renounce on naturalisation.',
+    inc: {
+      future: 'The start date is in the future. Adjust the date.', beforeBirth: 'The start date is before your birth according to your age. Adjust age or date.',
+      study: 'More study years than residence years; we take the whole period as study.', abs: 'Longest absence is greater than the total; we take the total as at least equal.',
+      otShort: 'You have indefinite residence but less than 5 years of stay. That permit usually comes after 5 years; check the start date.',
+      asielOt: 'Indefinite asylum comes after at least 5 years; check the start date.',
+      total: 'Total number of years is lower than your uninterrupted stay; we ignore the total.',
+      dp: 'More years living together than residence years; we calculate with your length of stay.',
+      minor: 'You are under 18: permanent residence and naturalisation are usually applied for together with your parents. The result is indicative.',
+      crimeNote: 'Criminal offences affect all applications; waiting periods afterwards can last years.'
+    },
+    c: { permit: 'Permit and residence purpose', years: 'Uninterrupted length of stay', absence: 'Absence from the Netherlands', gap: 'No residence gap', brp: 'Registration in the BRP', order: 'Public order', inb: 'Civic integration requirement', zelf: 'Independent income', duur: 'Lasting income', vold: 'Sufficient income', age: '18 years or older', renounce: 'Renouncing old nationality', income: 'Income requirement' },
+    n: {
+      permitAsielReg: 'Not possible with an asylum permit: form 6011 only tests EU long-term and, if rejected, extension of your asylum permit.',
+      permitHasReg: 'You already have this permit.', permitHasEU: 'You already have EU long-term; it is stronger.',
+      permitTemp: 'A temporary purpose gives no right. Change your residence purpose (e.g. employment or highly skilled migrant).',
+      yearsEU: function (e, d) { return 'Counts for EU long-term: <b>' + yr(e) + '</b> of 5 years (study half)' + (d ? '. Full on <b>' + d + '</b>.' : '.'); },
+      yearsREG: function (e, d) { return 'Counts for regular: <b>' + yr(e) + '</b> of 5 years (study fully, not before you turned 8)' + (d ? '. Full on <b>' + d + '</b>.' : '.'); },
+      yearsSoon: 'You are missing less than 3 months: you may apply up to 3 months before the deadline.',
+      yearsBeLu: 'With Belgian or Luxembourgish nationality the 5-year requirement does not apply to regular indefinite residence.',
+      child: 'Children apply for regular indefinite residence only from age 13.',
+      absLong: 'One absence of more than 6 months interrupts the stay; the period then often starts again.',
+      absTotalEU: 'More than 10 months away in total in 5 years: not met for EU long-term.',
+      absTotalREG: 'Repeated long absences can mean your main residence is not in the Netherlands.', absOk: 'Your absence is within the limits.',
+      gap: 'A residence gap (renewed too late) can make the period start again.', brpNo: 'Register with the municipality (BRP) before your application.',
+      crime: 'Criminal offences can lead to rejection. Ask a lawyer.',
+      inbOk: 'Your diploma or certificate is sufficient.', inbExempt: 'An exemption is possible, but prove it with appendix 7116 and certified copies; the IND decides.',
+      inbAge: 'Exempt because of your age (under 18 or state pension age).', inbBeLu: 'Exempt because of Belgian or Luxembourgish nationality.',
+      inbBusy: 'Finish your civic integration first; otherwise your application is rejected.',
+      inbRegOt: 'With regular indefinite residence the integration requirement does not apply to EU long-term (unless you received it before 2007).',
+      bijstand: 'Social assistance, the Participation Act and Wajong are not independent income.', noIncome: 'There is no income that counts.',
+      exemptREG: 'Exempt from the income requirement here (10 years of residence, born in NL, came before you turned 3, or as a minor with your parents).',
+      durOk: 'Your contract or income is lasting according to the IND.', durT6: 'Contract of 6–12 months: lasting because your income in the last 12 months or 3 years was sufficient.',
+      durFlex: 'Flexible or short contract: lasting with sufficient income in the last 3 years without social assistance.',
+      durFail: 'Not lasting: you need a contract with 12 months left, or sufficient income in the last 12 months (contract of 6–12 months) or 3 years.',
+      faseA: 'Phase A only counts as a temporary contract if it still runs 12 months, the temp clause is excluded and there is an obligation to continue paying wages.',
+      zzpShort: 'Self-employment income only counts after 18 months.', benShort: 'A benefit only counts if you will receive it for another 12 months.', dga: 'A director-major shareholder needs an employment contract with the bv.',
+      sufOwn: function (a, n) { return 'Your income ' + a + ', needed ' + n + '.'; }, sufCouple: function (a, n) { return 'Together ' + a + ', needed for a couple ' + n + '.'; },
+      sufLow: 'The income is below the standard amount.', partnerNot: 'Your partner\'s income only counts if it is lasting.',
+      natNoIncome: 'Naturalisation has no income requirement.',
+      natYears: function (rule, d) { return 'The rule that applies to you: <b>' + rule + '</b>' + (d ? '. You reach it on <b>' + d + '</b>.' : '.'); },
+      rule5: '5 years of uninterrupted residence', rule3p: '3 years living together with a Dutch partner + 3 years of residence', rule2: '2 years uninterrupted + 10 years in total', rule3s: '3 years (stateless)',
+      natPermitTemp: 'For naturalisation you need a permanent or non-temporary permit on the application date. Change your purpose first.',
+      natAge: 'Naturalisation is for adults; a child naturalises together with a parent (€168 per child).',
+      renRef: 'Exempt: with an asylum residence permit the IND does not ask you to renounce.', renMarried: 'Exempt if on the date of the Royal Decree you are married to, or a registered partner of, a Dutch person.', renBorn: 'Exempt: born in the Kingdom and you live there now.',
+      renSub: 'Exempt: you have an asylum residence permit (also subsidiary protection), so the IND does not ask you to renounce.',
+      renUnk: 'Exempt: with an asylum residence permit the IND does not ask you to renounce.',
+      renDefault: 'Still uncertain: usually you must renounce after naturalisation. Not if your country does not allow it, if your nationality is of a state not recognised by the Netherlands (such as the Palestinian Territories), or if you get an exemption because of serious consequences that you prove with documents.',
+      renStateless: 'You have no nationality to renounce.', renEU: 'Still uncertain: usually you must renounce your EU nationality, except for IND exceptions (such as marriage to a Dutch person on the date of the Royal Decree).'
+    },
+    adv: {
+      natBetter: function (d) { return '<b>Your smartest route may be naturalisation directly:</b> your income is too low for permanent residence, but naturalisation has no income requirement. Focus on civic integration (A2) and apply through the municipality' + (d ? ' from <b>' + d + '</b>' : '') + '.'; },
+      both: 'You meet permanent residence: apply for it now. It is cheaper and faster, and protects you if naturalisation takes long or the rules change.',
+      asielRenew: function (d) { return 'Always renew your asylum permit before the expiry date' + (d ? '; most important date: <b>' + d + '</b>' : '') + '. One gap can make the period start again.'; },
+      partner: function (d) { return '<b>Your partner is Dutch:</b> you can naturalise after 3 years of living together' + (d ? ', so from <b>' + d + '</b>' : '') + ', without waiting 5 years.'; },
+      contract: 'Your contract is the weak point: ask for an extension to 12 months or a permanent contract before your application.',
+      inb: 'Civic integration is the key: without it no permanent residence and no naturalisation. Make it your first priority.',
+      temp: 'Your temporary purpose closes all doors. First step: change the purpose (e.g. orientation year → highly skilled migrant, study → employment).',
+      absence: 'Your long absence has probably interrupted the period. Count from your return and never stay away longer than 6 months.',
+      haveOT: 'Your residence is already permanent; do not pay for another permanent permit unless you want the EU rights. The logical next step is naturalisation.',
+      wait: function (d) { return 'The period is not yet complete. Keep renewing on time and sort out civic integration and contract now, so you can apply straight away on <b>' + d + '</b>.'; },
+      tenYears: 'You have lived here 10 years or longer: exempt from the income requirement for regular indefinite residence, even if your income is too low for EU long-term.'
+    },
+    map: {
+      now: function (t) { return 'Today: ' + t; }, eu: 'EU long-term resident', reg: 'Regular indefinite residence', nat: 'Dutch nationality',
+      euNote: 'income + integration + 5 years', regNote: 'income (or exemption) + A2 + 5 years', natNote: 'A2 + no income requirement',
+      renew: 'Renew on time', change: 'Change to a non-temporary purpose', closed: 'Not possible with your permit',
+      missing: 'You are missing: ', inb: 'integration', income: 'income', years: 'duration', absence: 'absence', brp: 'BRP', permit: 'purpose'
+    },
+    contract: {
+      vast: 'Permanent contract', t12: 'Temporary, 12 months or more left', t6: 'Contract with 6–12 months left', t0: 'Contract shorter than 6 months', faseA: 'Phase A temp contract', flex: 'Flexible contract',
+      tip5: 'Strong contract; no income history needed.', tip4: 'Lasting with sufficient income history. Better: first extend to 12 months.',
+      tip3: 'Only lasting with 3 full years of income; any interruption or social assistance breaks it.', tip1: 'Weak: with this contract rejection is likely. Ask for an extension to 12 months or a permanent contract.',
+      low: 'The salary is below the standard amount; so it is rated lower.'
+    },
+    form: {
+      f6011: '<b>Permanent residence: form 6011</b> (EU long-term resident, asylum). <b>On paper only</b> to IND, Postbus 9, 9560 AA Ter Apel.',
+      f6009: '<b>Permanent residence: form 6009</b> (EU long-term resident or regular indefinite residence). <b>Online with DigiD</b> (iDEAL | Wero) or on paper to IND, Postbus 9, 9560 AA Ter Apel.',
+      f6009check: 'One form for both routes: first EU long-term, then regular indefinite residence, otherwise extension.',
+      f503: 'In part 2 choose route 503 ("I have indefinite residence and want EU long-term"). If you do not qualify, you are rejected without further assessment.',
+      f6011after: 'If rejected on income or integration, the IND assesses an extension of your asylum permit.',
+      natForm: '<b>Dutch nationality:</b> no form to download; you make an appointment at the <b>municipality</b>, which fills in the request with you and sends it to the IND. You pay at the application; decision within 12 months, then the ceremony within a year.',
+      a7101: '<b>7101 Statement on criminal record</b>: mandatory from age 12.', a7110: '<b>7110 Employer\'s statement</b>: one per employer, not older than 3 months.',
+      a7112: '<b>7112 Statement of income of self-employed entrepreneur</b>: signed by an accountant with a BECON number.',
+      a7116: '<b>7116 Appendix integration requirement</b>: proof of integration or exemption (certified copies, except the diploma).',
+      a7111: '<b>7111 Evidence of income</b>: list of income evidence. <b>Do not send it in</b>.', cover: 'Cover sheet on A4, clear copies without staples, V-number on every copy.',
+      leges: function (x) { return 'Fee for permanent residence 2026: <b>€' + x + '</b>; no refund if rejected.'; },
+      natLeges: function (x, y) { return 'Fee for naturalisation 2026: <b>€' + x + '</b> alone or <b>€' + y + '</b> with partner.'; },
+      timing: 'Make sure the IND has your application <b>before your permit expires</b>, and not earlier than 3 months before you reach 5 years. Decision usually within 6 months.'
+    },
+    docs: {
+      vast: 'Current contract + Employer\'s statement + 3 months of payslips (12 with overtime).', t6: 'Contract or statement that the work continues for 6 more months + Employer\'s statement + over 12 months: payslips, annual statement and contracts.',
+      flex: 'Current contract + Employer\'s statement + over 3 years: all annual statements, contracts and benefit decisions.',
+      dga: 'Proof of shareholding + employment contract with the bv + Employer\'s statement with company stamp + proof of salary payment for 3 months + payment of payroll tax.',
+      zzp: 'Appendix 7112 with profit figures and tax documents.', ben: 'Award decision + recent benefit statement.', aow: 'Recent state pension or pension statement.',
+      partner: 'Your partner\'s income evidence + marriage certificate or proof of registered partnership.', id: 'Copy of passport or travel document and residence card; no valid passport? Explain why.',
+      inb: 'Integration diploma or proof of exemption with appendix 7116.',
+      nat: 'Naturalisation: valid passport or travel document, birth certificate (legalised and translated if needed), integration diploma, and proof of renunciation or exemption.'
+    },
+    rights: [
+      'With permanent residence: no end date and free to work without TWV.', 'With Dutch nationality: Dutch passport, right to vote, free travel and no residence permit needed any more.',
+      'Duty: report changes to the IND (duty to inform), otherwise you risk a fine.', 'Duty: renew your permanent residence document every 5 years (€85).',
+      'Note: EU long-term can lapse after 12 months in a row outside the EU.'
+    ],
+    todo: {
+      permitTemp: 'Change your residence purpose to a non-temporary purpose.', years: function (d) { return 'Wait until the period is complete on <b>' + d + '</b>. Keep renewing on time.'; },
+      absence: 'Do not stay away for more than 6 months in a row.', gap: 'Collect old cards and IND decisions and ask from when the period counts after the gap.',
+      brp: 'Register with your municipality (BRP).', crime: 'Ask a lawyer (possibly with legal aid) before your application.',
+      inb: 'Finish your civic integration or collect proof for an exemption.', income: 'Raise your income to the standard amount or count your partner\'s income.',
+      dur: 'Ask for an extension to at least 12 months or a permanent contract.', bijstand: 'Your income must come from work or WW/ZW, not from social assistance.',
+      asylumKeep: 'Renew your asylum permit on time (free).', regKeep: 'Renew your current permit before it expires.',
+      ready: 'Collect the documents and submit with the right form below.', natReady: 'Make an appointment at the municipality for naturalisation.'
     }
   } : {
     next: 'Volgende', back: 'Vorige', again: 'Opnieuw beginnen', print: 'Afdrukken of opslaan als pdf', req: 'Beantwoord de verplichte vragen in deze stap.',
@@ -669,7 +812,7 @@
       + (P.work ? '<p class="prc-small"><i class=gi-briefcase aria-hidden=true></i> ' + P.work + '</p>' : '')
       + (R.p === 'reg_bt' ? '<p>' + (R.tempPurpose ? T.purposeTemp : T.purposeNonTemp) + '</p>' : '')
       + (R.asylum ? '<p>' + (R.ground === 'refugee' ? T.groundRef : R.ground === 'subsidiary' ? T.groundSub : T.groundUnk) + '</p>' : '')
-      + (R.p !== 'none' ? '<p class="prc-small"><i class=gi-calendar aria-hidden=true></i> ' + (AR ? 'بدأت إقامتك المتواصلة في ' : 'Onafgebroken verblijf sinds ') + '<b>' + mdate(R.startAbs) + '</b> · ' + yr(R.years) + ' ' + (AR ? 'سنة' : 'jaar') + '</p>' : '')
+      + (R.p !== 'none' ? '<p class="prc-small"><i class=gi-calendar aria-hidden=true></i> ' + (AR ? 'بدأت إقامتك المتواصلة في ' : lang === 'en' ? 'Uninterrupted residence since ' : 'Onafgebroken verblijf sinds ') + '<b>' + mdate(R.startAbs) + '</b> · ' + yr(R.years) + ' ' + (AR ? 'سنة' : lang === 'en' ? 'years' : 'jaar') + '</p>' : '')
       + '</section>';
     if (R.alerts.length) h += '<section class="prc-alerts"><h3><i class=gi-alert aria-hidden=true></i> ' + T.checkH + '</h3>' + list(R.alerts) + '</section>';
     if (R.p === 'none') return h + '<p class="prc-note">' + T.disclaimer + '</p>' + actions() + '</div>';
@@ -787,6 +930,52 @@
       dpYears: [['0.5', 'أقل من سنة', ''], ['1', 'سنة', ''], ['2', 'سنتين', ''], ['3', '3 سنين أو أكتر', '']],
       pInc: [['0', 'لا، ما بيشتغل', ''], ['700', 'نعم، أقل من 1,000 يورو', ''], ['1500', 'نعم، من 1,000 لـ 2,000 يورو', ''], ['2200', 'نعم، أكتر من 2,000 يورو', '']]
     }
+  } : lang === 'en' ? {
+    title: 'Quick check', sub: 'Short questions, one tap per question. No typing.', qn: function (a, b) { return 'Question ' + a + ' of ' + b; },
+    back: '← Back', full: 'Prefer a detailed, more precise check? Open the full check', quick: '← Back to the quick check', private: 'We do not store your answers',
+    resH: 'The result in brief', approx: 'This is an estimate based on your answers. For a more precise result (for example with Turkish nationality, stateless, or with a conviction or pending case) use the full check.',
+    have: '✅ You already have it', na: '🚫 Not possible with your permit', ready: '✅ Almost ready, you can apply now', from: function (d) { return '⏳ Apply from ' + d; },
+    notyet: '❌ Not yet', close: '🟡 Close, a few points you need to check', miss: 'You are missing: ', also: ', and the period is complete on ',
+    todoH: 'What should you do now?', more: 'See the full report (conditions, forms, documents)', again: 'Start over', print: 'Print or save as pdf',
+    monthNote: 'You did not choose a month; to be safe we count from the end of that year. The real date may be earlier.',
+    rows: { eu: 'EU long-term resident', reg: 'Regular indefinite residence', nat: 'Dutch nationality' },
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    q: {
+      permit: ['Which residence permit do you have now?', 'Look at your residence document; the type is on it.'],
+      purpose: ['What did you get this permit for?', 'This is on your card under residence purpose or in the IND letter.'],
+      year: ['Since which year have you lived legally in the Netherlands without interruption?', 'The year of your first permit, with no break after it.'],
+      month: ['Roughly which month?', 'Don\'t remember? Tap "I don\'t know".'],
+      age: ['How old are you?', ''],
+      travel: ['Have you been abroad in recent years?', 'Count all trips since your permit.'],
+      gap: ['Has your permit ever expired before you renewed it?', ''],
+      inb: ['How is your civic integration going?', ''],
+      src: ['Where does your income mainly come from?', ''],
+      contract: ['What kind of employment contract do you have?', ''],
+      hist: ['Was your income enough in each of the last 3 years, with no empty months?', 'You worked the whole time and your pay never fell below the standard.'],
+      dur: ['Have you had this income for more than a year and a half?', ''],
+      salary: ['What is your gross salary per month?', 'Before tax, without holiday pay. It is on your payslip.'],
+      partner: ['Do you live with a partner?', ''],
+      dpYears: ['How long have you lived together?', ''],
+      pInc: ['Does your partner work? How much gross per month?', 'Counts if your income alone is not enough. The contract must be a year or longer.']
+    },
+    o: {
+      permit: [['asiel_bt', 'Asylum, fixed term', 'type III'], ['asiel_ot', 'Asylum, indefinite', 'type IV'], ['reg_bt', 'Family reunification, partner, work or study', 'regular fixed term · type I'],
+        ['reg_ot', 'Regular, indefinite', 'type II'], ['eu_lt', 'EU long-term resident', 'type V'], ['none', 'I have no permit now', '']],
+      purpose: [['partner', 'With my partner or family', 'stay with partner / family member'], ['arbeid', 'Work', 'employment / highly skilled migrant'], ['studie', 'Study', ''], ['other_t', 'Another temporary purpose', 'e.g. medical treatment, internship, au pair']],
+      age: [['16', 'Under 18', ''], ['35', '18 to 66', ''], ['70', '67 or older', '']],
+      travel: [['ok', 'No, or only short trips', 'together less than 10 months'], ['tot', 'A lot of travel', 'together more than 10 months in the last 5 years'], ['long', 'Ever away for more than 6 months in a row', '']],
+      gap: [['no', 'No, always renewed on time', ''], ['yes', 'Yes, there was a period without a permit', '']],
+      inb: [['diploma', 'Passed', 'integration diploma, certificate or Z-route'], ['exempt_other', 'Exempt', 'medical or otherwise, via DUO'], ['busy', 'I am working on it', ''], ['none', 'Not started yet', '']],
+      src: [['loon', 'Employment with an employer', ''], ['uitzend', 'Work through a temp agency', ''], ['zzp', 'Self-employed', 'zzp / sole proprietorship'], ['ww_zw', 'WW or ZW benefit', ''],
+        ['aow', 'State pension or pension', ''], ['bijstand', 'Social assistance', ''], ['none', 'No income', 'my partner works']],
+      contract: [['vast', 'Permanent contract', ''], ['t12', 'Temporary, 12 months or more left', ''], ['t6', 'Temporary, less than 12 months left', ''], ['flex', 'On-call, zero-hours or min-max', '']],
+      hist: [['yes', 'Yes', ''], ['no', 'No or I don\'t know', '']],
+      dur: [['yes', 'Yes', ''], ['no', 'No', '']],
+      salary: [['1500', 'Less than €1,600', ''], ['1700', '€1,600 to €1,750', ''], ['2000', '€1,750 to €2,300', ''], ['2500', 'More than €2,300', '']],
+      partner: [['no', 'No', ''], ['married', 'Yes, married to a Dutch person', ''], ['cohab', 'Yes, unmarried and living with a Dutch person', ''], ['other', 'Yes, my partner is not Dutch', '']],
+      dpYears: [['0.5', 'Shorter than a year', ''], ['1', 'One year', ''], ['2', 'Two years', ''], ['3', 'Three years or longer', '']],
+      pInc: [['0', 'No', ''], ['700', 'Yes, less than €1,000', ''], ['1500', 'Yes, €1,000 to €2,000', ''], ['2200', 'Yes, more than €2,000', '']]
+    }
   } : {
     title: 'Snelle check', sub: 'Korte vragen, één tik per vraag. Niets typen.', qn: function (a, b) { return 'Vraag ' + a + ' van ' + b; },
     back: '← Terug', full: 'Liever een uitgebreide, preciezere check? Open de volledige check', quick: '← Terug naar de snelle check', private: 'We bewaren je antwoorden niet',
@@ -836,9 +1025,9 @@
   };
   (function () {
     var years = []; for (var y = Y0; y > Y0 - 15; y--) years.push([String(y), String(y), '']);
-    years.push([String(Y0 - 16), AR ? 'قبل ' + (Y0 - 14) : 'Vóór ' + (Y0 - 14), '']);
+    years.push([String(Y0 - 16), AR ? 'قبل ' + (Y0 - 14) : (lang === 'en' ? 'Before ' : 'Vóór ') + (Y0 - 14), '']);
     Q.o.year = years;
-    Q.o.month = Q.months.map(function (m, i) { return [String(i + 1), m, '']; }).concat([['x', AR ? 'ما بتذكر' : 'Weet ik niet', '']]);
+    Q.o.month = Q.months.map(function (m, i) { return [String(i + 1), m, '']; }).concat([['x', AR ? 'ما بتذكر' : lang === 'en' ? "I don't know" : 'Weet ik niet', '']]);
   })();
   var A = {};
   var FLOW = [
