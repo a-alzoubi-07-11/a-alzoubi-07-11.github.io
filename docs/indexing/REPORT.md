@@ -1,8 +1,8 @@
-# Google indexing follow-up — 2026-12-19T23:11:28+00:00
+# Google indexing follow-up — 2026-12-19T23:41:09+00:00
 
-- Eligible URLs: 224
+- Eligible URLs: 225
 - Confirmed indexed: 203
-- Confirmed not indexed: 21
+- Confirmed not indexed: 22
 - Unknown / API failures / unchecked: 0
 - Intentionally excluded (noindex): 2
 - All eligible URLs confirmed indexed: False
@@ -20,7 +20,7 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [Overheidstaal uitgelegd: 141 begrippen   Gids Nederland](https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html) | Crawled - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Buitenlands diploma waarderen per opleidingsniveau](https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html) | Crawled - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [إلغاء اشتراك الإنترنت أو الهاتف في هولندا: الموعد وإرجاع الراوتر](https://gidsnederland.nl/articles/internet-phone-contract-cancel.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
-| [Internet- of telefoonabonnement opzeggen: opzegtermijn en modem](https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html) | Discovered - currently not indexed | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Internet- of telefoonabonnement opzeggen: opzegtermijn en modem](https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [حاسبة الراتب الصافي   دليل هولندا بالعربية](https://gidsnederland.nl/calculators/netto-salaris.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Netto salaris berekenen   Gids Nederland](https://gidsnederland.nl/nl/calculators/netto-salaris.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Net salary calculator Netherlands   Gids Nederland](https://gidsnederland.nl/en/calculators/netto-salaris.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
@@ -37,3 +37,4 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [Make your CV   Gids Nederland](https://gidsnederland.nl/en/cv.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Practise KNM: questions about Dutch society](https://gidsnederland.nl/en/knm-oefenen.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Sample letters in Dutch   Gids Nederland](https://gidsnederland.nl/en/templates.html) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Gids Nederland for Arabic-speaking newcomers   Gids Nederland](https://gidsnederland.nl/en/) | URL is unknown to Google | No obvious HTTP/meta/canonical blocker; review content and internal links. |
