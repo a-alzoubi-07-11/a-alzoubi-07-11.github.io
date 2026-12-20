@@ -36,7 +36,7 @@
   };
 
   var PDOK = 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+  var LANG = (function (l) { return l === 'nl' || l === 'en' ? l : 'ar'; })((document.documentElement.lang || 'ar').slice(0, 2));
 
   var T = {
     ar: {
@@ -64,6 +64,32 @@
       long_access: 'المحطة الأقرب بعيدة عن نقطة الانطلاق؛ قد تكون الدراجة أو سيارة الأقارب للوصول إلى المحطة أوفر.',
       share_msg: 'حسبتُ رحلتي بالمواصلات في هولندا: حوالي {x} للرحلة', share_save: '، ويمكن توفير حوالي {y} شهرياً باشتراك مناسب', share_end: '. جرّب الحاسبة المجانية بالعربي:', share_note: 'رابط المشاركة فيه العناوين اللي كتبتها، لحتى اللي بيفتحه يشوف نفس النتيجة.',
       bike: 'دراجة أو مشي', trips_label: 'رحلاتك', rail_month: 'القطار فقط، بدون اشتراك'
+    },
+    en: {
+      from: 'Where are you leaving from?', to: 'Where are you going?', ph_from: 'Address, postcode or station', ph_to: 'School, work, town or station',
+      station: 'Station', loading: 'Calculating…', pick: 'Choose a place from the list or type a clearer address.', notfound: 'We cannot find this place in the Netherlands. Try postcode and house number, such as 3511 AB 10.',
+      neterr: 'The government address service (PDOK) is not reachable. Check your internet and try again.', same: 'Start and destination are very close together: walking or cycling is faster and cheaper.',
+      walk: 'Walk', bus: 'Bus', tram: 'Tram', metro: 'Metro', ferry: 'Ferry', train: 'Train', local: 'Bus/tram/metro',
+      to_station: 'to station', from_station: 'from station', to_dest: 'to your destination', home_to: 'from start point',
+      km: 'km', min: 'min', approx: 'about', operators: 'Operator', likely: 'Operators at this point', change: 'transfer between operators',
+      single: 'Single trip', ret: 'Return', month: 'Per month without a subscription', best: 'Best choice for you', save: 'You save about', per_month: 'per month', per_year: 'per year',
+      one_card: 'One card for all operators', one_card_txt: 'You do not need a subscription per operator. Pay with OVpay (bank card or phone) or with the OV-chipkaart on train, bus, tram and metro. Check in when you board and check out when you get off, on every mode of transport.',
+      own_ticket: 'This ferry does not accept OVpay or OV-chipkaart: you need a separate ticket.',
+      sub_h: 'Is a subscription cheaper?', sub_none: 'With your number of trips, paying per trip (without a subscription) is cheapest.',
+      dal: 'NS Dal Voordeel: 40% off outside peak hours and at weekends', traject: 'NS Traject Vrij: unlimited travel on this train route', dalvrij: 'NS Dal Vrij: free on all trains outside peak hours', altijd: 'NS Altijd Vrij: unlimited on all trains',
+      local_sub: 'Bus/tram costs you about {x} per month. Ask {ops} about a monthly or regional subscription: it may be cheaper.',
+      student: 'Student? With the student travel product from DUO you travel free on weekdays (or at weekends, your choice) by train and bus. That is the biggest saving.',
+      youth: 'Aged 12 to 18? The NS Dal Voordeel subscription is free for young people (40% off outside peak hours) and many bus operators have youth discounts.',
+      kid: 'Children aged 4 to 11 travel free by train with a paying adult (Kids Vrij) and pay less on bus and tram. Under 4 is free.',
+      senior: '65 or older? Most bus operators give senior discounts, and NS has cheaper subscriptions for people aged 65 and over.',
+      note2027: 'NS fares rise by an average of 4.7% on 1 January 2027; the bus increase for 2027 is not yet known.',
+      exact: 'See the exact trip with departure times', gmaps: 'Google Maps', ns: 'NS Journey Planner', n9292: '9292',
+      share: 'Share the result', copied: 'Link copied', est: 'Prices are estimates using the official 2026 fares. You see the exact price in the NS app, at 9292 or when you check out.',
+      peak_warn: 'The Dal Voordeel discount does not apply in peak hours (weekdays 06:30–09:00 and 16:00–18:30).',
+      none_rail: 'There is no useful train station nearby for this trip; bus or tram is the best choice.',
+      long_access: 'The nearest station is far from your start point; cycling to the station is often cheaper.',
+      share_msg: 'I calculated my public transport trip in the Netherlands: about {x} per trip', share_save: ', and about {y} per month can be saved with a suitable subscription', share_end: '. Try the free calculator:', share_note: 'The share link contains the addresses you entered, so the recipient sees the same result.',
+      bike: 'Cycle or walk', trips_label: 'Your trips', rail_month: 'Train only, without a subscription'
     },
     nl: {
       from: 'Waar vertrekt u?', to: 'Waar gaat u naartoe?', ph_from: 'Adres, postcode of station', ph_to: 'School, werk, plaats of station',
@@ -102,7 +128,8 @@
   }
   function eur(x) {
     var s = (Math.round(x * 100) / 100).toFixed(2).split('.');
-    return '\u20ac\u00a0' + s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ',' + s[1];
+    var en = LANG === 'en';
+    return '\u20ac\u00a0' + s[0].replace(/\B(?=(\d{3})+(?!\d))/g, en ? ',' : '.') + (en ? '.' : ',') + s[1];
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   function ltr(s) { return '<span dir="ltr">' + s + '</span>'; }
@@ -408,7 +435,7 @@
     } else {
       icon = ICON.r;
       head = T.train + ': ' + esc(DATA.rail.st[leg.from][0]) + ' ← ' + esc(DATA.rail.st[leg.to][0]);
-      if (LANG === 'nl') head = T.train + ': ' + esc(DATA.rail.st[leg.from][0]) + ' → ' + esc(DATA.rail.st[leg.to][0]);
+      if (LANG !== 'ar') head = T.train + ': ' + esc(DATA.rail.st[leg.from][0]) + ' → ' + esc(DATA.rail.st[leg.to][0]);
       body = '<div class="ovp-chips">' + leg.segs.map(railChip).join('') + '</div>';
     }
     var meta = ltr('~' + (leg.km < 10 ? leg.km.toFixed(1) : Math.round(leg.km)) + ' ' + T.km) + ' · ' + ltr('~' + Math.round(leg.min) + ' ' + T.min) + (leg.fare ? ' · <b>' + ltr(eur(leg.fare)) + '</b>' : '');
@@ -470,7 +497,7 @@
     var wa = document.createElement('a');
     wa.className = 'tool-button'; wa.target = '_blank'; wa.rel = 'noopener';
     wa.href = 'https://wa.me/?text=' + encodeURIComponent(text + '\n' + url);
-    wa.textContent = LANG === 'nl' ? 'WhatsApp' : 'واتساب';
+    wa.textContent = LANG !== 'ar' ? 'WhatsApp' : 'واتساب';
     sh.parentNode.insertBefore(wa, sh);
     if (note) { var p = document.createElement('p'); p.className = 'muted'; p.textContent = note; sh.parentNode.parentNode.insertBefore(p, sh.parentNode.nextSibling); }
     sh.addEventListener('click', function () {
