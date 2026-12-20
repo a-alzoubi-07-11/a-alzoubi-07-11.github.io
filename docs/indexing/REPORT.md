@@ -1,9 +1,9 @@
-# Google indexing follow-up — 2026-12-20T03:56:17+00:00
+# Google indexing follow-up — 2026-12-20T03:58:05+00:00
 
-- Eligible URLs: 316
+- Eligible URLs: 317
 - Confirmed indexed: 0
 - Confirmed not indexed: 0
-- Unknown / API failures / unchecked: 316
+- Unknown / API failures / unchecked: 317
 - Intentionally excluded (noindex): 2
 - All eligible URLs confirmed indexed: False
 - Sitemap submission: blocked
@@ -332,3 +332,4 @@ No dates, page content, appeal-letter tools, or intentional noindex directives a
 | [Calculate public transport costs   Gids Nederland](https://gidsnederland.nl/en/calculators/ov-reiskosten.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Student software by study   Gids Nederland](https://gidsnederland.nl/en/calculators/studentensoftware.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
 | [Check permanent residence and naturalisation   Gids Nederland](https://gidsnederland.nl/en/calculators/permanent-residence-check.html) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
+| [Appeal letter against rejection of asylum for an indefinite period](https://gidsnederland.nl/en/beroep/) | Authorization/quota stopped inspection | No obvious HTTP/meta/canonical blocker; review content and internal links. |
