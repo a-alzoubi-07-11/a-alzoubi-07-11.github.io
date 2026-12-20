@@ -6,7 +6,7 @@
   "use strict";
   var root = document.querySelector("#studentensoftware .ss-app");
   if (!root) return;
-  var nl = (document.documentElement.lang || "").slice(0, 2) === "nl";
+  var lg = (document.documentElement.lang || "").slice(0, 2), nl = lg === "nl", en = lg === "en";
   var T = nl ? {
     find: "Zoek een programma (bijv. SolidWorks, SPSS, Photoshop)…", q1: "Of kies je studie", q2: "Je laptop", win: "Windows", mac: "Mac",
     free: "gratis", disc: "met korting", need: "programma's voor jouw studie", found: "gevonden",
@@ -24,6 +24,23 @@
     sendMail: "Verstuur per e-mail", sendWa: "Verstuur via WhatsApp", copy: "Kopieer aanvraag", copied: "Gekopieerd", clear: "Leegmaken",
     missing: "Vul je naam en telefoon of e-mail in.", privacy: "Je gegevens gaan alleen naar ons, via je eigen mail- of WhatsApp-app. We slaan niets op de website op.",
     subj: "Aanvraag studentensoftware", hello: "Hallo Gids Nederland, ik wil graag hulp met:"
+  } : en ? {
+    find: "Search for a program (e.g. SolidWorks, SPSS, Photoshop)…", q1: "Or choose your study", q2: "Your laptop", win: "Windows", mac: "Mac",
+    free: "free", disc: "discounted", need: "programs for your study", found: "found",
+    g: { school: "Through your school", edu: "Free for students (verify with your school email)", disc: "Student discount from the maker", surf: "With student discount via SURFspot", free: "Free for everyone" },
+    open: "Official page", macNote: "Runs on Windows only.", winNote: "Mac only.",
+    add: "+ Ask for help", added: "✓ In your request",
+    none: "Your program is not listed? Ask for it and we will find the best legal route for you.", askThis: "Request this program",
+    tipH: "First this", tip: "First check your school's IT page (search for \"software studenten\"): you get many programs there for free. What your school does not provide, you get at a discount via SURFspot with your school account.",
+    warnH: "Careful", warn: "Cheap licence keys or activation tools (cracks) are illegal and often contain malware that steals your passwords and bank details. Use only the official routes.",
+    bar: function (n) { return n + (n === 1 ? " program" : " programs") + " in your request"; }, barGo: "Send request",
+    reqH: "Your request", reqSub: "We help you install, activate through your school account or find a legal licence. We reply as soon as possible.",
+    name: "Your name", contact: "Phone (WhatsApp) or email", school: "School or course (optional)",
+    needL: "What do you need?", needs: ["Install and set up", "A licence", "Both"], note: "Note (optional)",
+    other: "Other program (optional)", progs: "Programs", empty: "Choose at least one program with \"+ Ask for help\" or type it below.",
+    sendMail: "Send by email", sendWa: "Send via WhatsApp", copy: "Copy request", copied: "Copied", clear: "Clear",
+    missing: "Enter your name and phone or email.", privacy: "Your details go only to us, through your own email or WhatsApp app. We store nothing on the website.",
+    subj: "Student software request", hello: "Hello Gids Nederland, I would like help with:"
   } : {
     find: "دوّر على برنامج (متل SolidWorks أو SPSS أو Photoshop)…", q1: "أو اختار اختصاصك", q2: "لابتوبك", win: "ويندوز", mac: "ماك",
     free: "ببلاش", disc: "بخصم", need: "", found: "لقيناهم",
@@ -59,7 +76,7 @@
   function toggle(id) { if (inCart(id)) st.cart.splice(st.cart.indexOf(id), 1); else st.cart.push(id); save(); render(); renderReq(); }
 
   function card(x) {
-    var s = data.software[x], txt = nl ? s.nl : s.ar;
+    var s = data.software[x], txt = nl ? s.nl : en ? s.en : s.ar;
     var li = el("li", "ss-item");
     var head = el("div", "ss-ih");
     head.append(el("strong", "", s.n));
@@ -107,7 +124,7 @@
       root.querySelectorAll(".ss-chip").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
       var hits = Object.keys(data.software).filter(function (x) {
         var s = data.software[x];
-        return norm(s.n + " " + s.ar.join(" ") + " " + s.nl.join(" ")).indexOf(q) > -1;
+        return norm(s.n + " " + s.ar.join(" ") + " " + s.nl.join(" ") + " " + (s.en || []).join(" ")).indexOf(q) > -1;
       });
       if (hits.length) { summary(out, hits, T.found); groups(out, hits); }
       var none = el("div", "ss-box ss-none");
@@ -128,7 +145,7 @@
     var winOnly = ids.some(function (x) { return data.software[x].win; });
     if (st.os === "mac" && winOnly && ids.indexOf("parallels") < 0) ids.push("parallels");
     root.querySelectorAll(".ss-chip").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.f === fld.id ? "true" : "false"); });
-    var label = nl ? T.need : ((ids.length >= 3 && ids.length <= 10 ? "برامج" : "برنامج") + " لاختصاصك");
+    var label = nl || en ? T.need : ((ids.length >= 3 && ids.length <= 10 ? "برامج" : "برنامج") + " لاختصاصك");
     summary(out, ids, label);
     groups(out, ids);
     var tip = el("div", "ss-box ss-tip"); tip.append(el("h3", "", T.tipH), el("p", "", T.tip));
@@ -152,7 +169,7 @@
     names.forEach(function (n) { lines.push("• " + n); });
     lines.push("", T.needL + " " + T.needs[+f.need.value], T.name + ": " + f.nm.value.trim(), T.contact + ": " + f.ct.value.trim());
     if (f.sc.value.trim()) lines.push(T.school + ": " + f.sc.value.trim());
-    lines.push((nl ? "Laptop: " : "اللابتوب: ") + (st.os === "mac" ? T.mac : T.win));
+    lines.push((nl || en ? "Laptop: " : "اللابتوب: ") + (st.os === "mac" ? T.mac : T.win));
     if (f.nt.value.trim()) lines.push(T.note + ": " + f.nt.value.trim());
     return { ok: names.length > 0, text: lines.join("\n") };
   }
@@ -229,7 +246,7 @@
     data.fields.forEach(function (f) {
       var b = el("button", "ss-chip"); b.type = "button"; b.dataset.f = f.id;
       var i = el("i", f.i); i.setAttribute("aria-hidden", "true");
-      b.append(i, el("span", "", nl ? f.nl : f.ar));
+      b.append(i, el("span", "", nl ? f.nl : en ? f.en : f.ar));
       b.addEventListener("click", function () { st.f = f.id; st.q = ""; inp.value = ""; save(); setHash(); render(); });
       chips.append(b);
     });
@@ -253,13 +270,13 @@
     render(); renderReq();
   }
 
-  fetch("/assets/student/software.json?v=3").then(function (r) { return r.json(); }).then(function (d) {
+  fetch("/assets/student/software.json?v=4").then(function (r) { return r.json(); }).then(function (d) {
     data = d;
     st.cart = st.cart.filter(function (x) { return d.software[x]; });
     if (h && d.fields.some(function (f) { return f.id === h; })) st.f = h;
     build();
   }).catch(function () {
-    root.append(el("p", "notice", nl ? "De gegevens konden niet laden. Probeer het opnieuw." : "ما قدرنا نحمّل البيانات. جرّب كمان مرة."));
+    root.append(el("p", "notice", nl ? "De gegevens konden niet laden. Probeer het opnieuw." : en ? "The data could not be loaded. Please try again." : "ما قدرنا نحمّل البيانات. جرّب كمان مرة."));
   });
   window.addEventListener("hashchange", function () {
     var x = (location.hash || "").slice(1);
