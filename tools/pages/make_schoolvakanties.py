@@ -12,7 +12,7 @@ SLUG = 'schoolvakanties'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/schoolvakanties.css?v=1">'
-        '<script src="/assets/schoolvakanties.js?v=1" defer></script>')
+        '<script src="/assets/schoolvakanties.js?v=2" defer></script>')
 
 SOURCES = [
     ('Rijksoverheid · Overzicht schoolvakanties per schooljaar', 'https://www.rijksoverheid.nl/themas/onderwijs/schoolvakanties/overzicht-schoolvakanties-per-schooljaar'),

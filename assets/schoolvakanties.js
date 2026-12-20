@@ -5,7 +5,7 @@
  */
 (function () {
   'use strict';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+  var LANG = (document.documentElement.lang || 'ar').slice(0, 2); LANG = LANG === 'nl' || LANG === 'en' ? LANG : 'ar';
   var PDOK = 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/reverse';
   var KEY = 'gn_sv_choice';
   var T = {
@@ -36,9 +36,23 @@
       locating: 'Je gemeente zoeken…', change: 'Wijzig', past: 'voorbij', none: 'Na deze datum zijn nog geen data gepubliceerd.',
       share_msg: function (r, n) { return 'De volgende schoolvakantie in regio ' + r + ': ' + n + ' — alle data staan hier'; },
       cal: 'Schoolvakanties'
+    },
+    en: {
+      reg: { noord: 'North', midden: 'Middle', zuid: 'South' },
+      name: { herfst: 'Autumn holiday', kerst: 'Christmas holiday', voorjaar: 'Spring holiday', mei: 'May holiday', zomer: 'Summer holiday' },
+      nl: { herfst: 'herfstvakantie', kerst: 'kerstvakantie', voorjaar: 'voorjaarsvakantie', mei: 'meivakantie', zomer: 'zomervakantie' },
+      region: 'Region', next: 'Next holiday', now: 'Holiday now', days: function (n) { return n === 1 ? 'tomorrow' : 'in ' + n + ' days'; },
+      left: function (n) { return n === 0 ? 'last day today' : n + (n === 1 ? ' day left' : ' days left'); },
+      from: 'from', to: 'to', year: 'School year', fixed: 'Compulsory for all schools', fix_s: 'Compulsory', adv_s: 'Advice', advice: 'Recommended date, ask your school',
+      th: ['Holiday', 'Date', 'Type of date'], ics: '📅 Add the holidays to your calendar', share: 'Share', copied: 'Link copied',
+      gem: 'Your municipality', split: function (o, part) { return 'Note: your municipality is split. ' + part + ' falls under region ' + o + '; the rest under the region below.'; },
+      nf: 'Municipality not found. Type the name, for example Utrecht or Den Haag.', locerr: 'Your location was not found. Choose your region or type your municipality.',
+      locating: 'Finding your municipality…', change: 'Change', past: 'over', none: 'No dates have been published after this date yet.',
+      share_msg: function (r, n) { return 'The next school holiday in region ' + r + ': ' + n + ' — see all dates here'; },
+      cal: 'School holidays'
     }
   }[LANG];
-  var LOC = LANG === 'nl' ? 'nl-NL' : 'ar-u-nu-latn';
+  var LOC = LANG === 'nl' ? 'nl-NL' : LANG === 'en' ? 'en-GB' : 'ar-u-nu-latn';
   var DATA = null;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
@@ -192,7 +206,7 @@
       if (!c0 && /^(noord|midden|zuid)$/.test(qs.get('regio') || '')) c0 = { r: qs.get('regio') };
       if (!c0) { var s = saved(); if (s && s.r) c0 = (s.code && byCode(s.code)) || { r: s.r }; }
       if (c0) render(root, c0); else pick.hidden = false;
-    }).catch(function () { pick.hidden = false; fail(LANG === 'nl' ? 'De gegevens konden niet worden geladen. Probeer het opnieuw.' : 'تعذّر تحميل البيانات. حاول مرة أخرى.'); });
+    }).catch(function () { pick.hidden = false; fail(LANG === 'nl' ? 'De gegevens konden niet worden geladen. Probeer het opnieuw.' : LANG === 'en' ? 'The data could not be loaded. Please try again.' : 'تعذّر تحميل البيانات. حاول مرة أخرى.'); });
   }
   window.SchoolVakanties = { list: function (r) { return list(r); }, load: load, byName: function (q) { return byName(q); } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

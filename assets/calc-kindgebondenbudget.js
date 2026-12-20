@@ -130,11 +130,28 @@
       disc: 'Dit is alleen een schatting, geen officieel besluit. Controleer het met de officiële proefberekening van de Belastingdienst:',
       proef: 'Proefberekening toeslagen',
       err: 'Vul inkomen en aantal kinderen in met geldige getallen.'
+    },
+    en: {
+      month: 'Estimate per month (paid in whole euros)', year: 'Estimate per year 2026',
+      max: 'Maximum amount for your family before reduction', red: 'Reduction due to income (7.6% above ', limit: 'The amount becomes about € 0 at a joint income of',
+      notEl: 'You probably have no right to child-related budget in 2026',
+      r: {
+        noChildren: 'Enter at least one child under 18.',
+        noKinderbijslag: 'You (or your allowance partner) must receive child benefit (kinderbijslag) for the child.',
+        assets: 'Your assets on 1 January 2026 are above the limit ({x}).',
+        income: 'Income too high: the reduction (7.6% of income above {t}) is as large as or larger than the maximum amount.'
+      },
+      w: { abroad: 'A child lives outside the EU/EEA/Switzerland: the country-of-residence factor lowers the amount (sometimes to € 0). That is not calculated here.' },
+      ages: 'We assume the same age all year; the increase at 12 and 16 years starts after the month of the birthday.',
+      disc: 'This is only an estimate, not an official decision. Check it with the official trial calculation of the Tax Administration:',
+      proef: 'Trial calculation of allowances (Dutch)',
+      err: 'Enter income and number of children as valid numbers.'
     }
   };
 
-  var fmt = new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR' });
-  var fmt0 = new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  var LOC = (document.documentElement.lang || '').slice(0, 2) === 'en' ? 'en-GB' : 'nl-NL';
+  var fmt = new Intl.NumberFormat(LOC, { style: 'currency', currency: 'EUR' });
+  var fmt0 = new Intl.NumberFormat(LOC, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
   function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); }
   function money(x, whole) { return '<span dir="ltr">' + esc((whole ? fmt0 : fmt).format(x)) + '</span>'; }
 
@@ -144,7 +161,7 @@
     var form = box.querySelector('form');
     var out = box.querySelector('.tool-result');
     if (!form || !out) return;
-    var lang = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+    var lang = (document.documentElement.lang || 'ar').slice(0, 2); lang = lang === 'nl' || lang === 'en' ? lang : 'ar';
     var L = T[lang];
     function val(name) { var el = form.elements[name]; return el ? el.value : ''; }
     function chk(name) { var el = form.elements[name]; return el ? !!el.checked : false; }

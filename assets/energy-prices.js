@@ -6,7 +6,7 @@
  */
 (function () {
   'use strict';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+  var LANG = (document.documentElement.lang || 'ar').slice(0, 2); LANG = LANG === 'nl' || LANG === 'en' ? LANG : 'ar';
   var TAX = { 2026: 0.09161, 2027: 0.0880 }, VAT = 0.21; // 2027: proposed in the tax plan
   var TZ = 'Europe/Amsterdam';
   var T = {
@@ -21,7 +21,13 @@
       start: 'Start om', until: 'tot', avg: 'Gemiddelde prijs', cheap: 'Goedkoopst', exp: 'Duurst', today: 'vandaag', tomorrow: 'morgen', todayIn: 'vandaag', tomorrowIn: 'morgen', notyet: 'De prijzen van morgen verschijnen meestal na 13.00 uur.',
       saving: 'Vergeleken met het duurste moment van dezelfde duur bespaar je ongeveer', per: 'per kWh', chart: 'Prijs per uur (ct/kWh, marktprijs)', updated: 'Laatst bijgewerkt',
       note: 'Dit zijn groothandelsprijzen (day-ahead). Met een dynamisch energiecontract betaal je deze prijs plus energiebelasting, btw en de vergoeding van je leverancier. Met een vast of variabel contract verandert je prijs niet per uur.',
-      neg: 'Negatieve prijs: producenten betalen om stroom kwijt te raken.', proposed: '(belasting 2027 voorgesteld)' }
+      neg: 'Negatieve prijs: producenten betalen om stroom kwijt te raken.', proposed: '(belasting 2027 voorgesteld)' },
+    en: { loading: 'Loading prices…', err: 'The prices cannot be loaded right now. Please try again shortly.', now: 'Price now', market: 'Market price', incl: 'approx. including energy tax and VAT',
+      ct: 'ct/kWh', best: 'Best start time', dur: 'How long does the appliance run?', h1: '1 hour (dishwasher, charging)', h2: '2 hours (washing machine)', h3: '3 hours (dryer, electric car)',
+      start: 'Start at', until: 'until', avg: 'Average price', cheap: 'Cheapest', exp: 'Most expensive', today: 'today', tomorrow: 'tomorrow', todayIn: 'today', tomorrowIn: 'tomorrow', notyet: "Tomorrow's prices usually appear after 1 pm.",
+      saving: 'Compared with the most expensive moment of the same length you save about', per: 'per kWh', chart: 'Price per hour (ct/kWh, market price)', updated: 'Last updated',
+      note: 'These are wholesale prices (day-ahead). With a dynamic energy contract you pay this price plus energy tax, VAT and your supplier\'s fee. With a fixed or variable contract your price does not change per hour.',
+      neg: 'Negative price: producers pay to get rid of electricity.', proposed: '(2027 tax proposed)' }
   }[LANG];
 
   function parts(unix) {
@@ -102,7 +108,7 @@
       var lo = hs.reduce(function (m, h) { return h.avg < m.avg ? h : m; }), hi = hs.reduce(function (m, h) { return h.avg > m.avg ? h : m; });
       html += '<ul class="ep-sum"><li>' + T.cheap + ' ' + T.today + ': <b dir="ltr">' + lo.h + ':00</b> (' + fmt(ctMarket(lo.avg)) + ')</li><li>' + T.exp + ' ' + T.today + ': <b dir="ltr">' + hi.h + ':00</b> (' + fmt(ctMarket(hi.avg)) + ')</li></ul>';
     }
-    html += '<p class="muted">' + T.note + '</p><p class="muted">' + T.updated + ': <span dir="ltr">' + esc(new Date(data.updated).toLocaleString('nl-NL', { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })) + '</span> · Energy-Charts (CC BY 4.0, Bundesnetzagentur | SMARD.de)</p>';
+    html += '<p class="muted">' + T.note + '</p><p class="muted">' + T.updated + ': <span dir="ltr">' + esc(new Date(data.updated).toLocaleString(document.documentElement.lang==='en'?'en-GB':'nl-NL', { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })) + '</span> · Energy-Charts (CC BY 4.0, Bundesnetzagentur | SMARD.de)</p>';
     out.innerHTML = html;
   }
 
