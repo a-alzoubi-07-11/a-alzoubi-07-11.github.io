@@ -5,8 +5,8 @@
 (function () {
   'use strict';
   var PDOK = 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
-  var PRE = LANG === 'nl' ? '/nl' : '';
+  var LANG = (function (l) { return l === 'nl' || l === 'en' ? l : 'ar'; })((document.documentElement.lang || 'ar').slice(0, 2));
+  var PRE = LANG === 'ar' ? '' : '/' + LANG;
 
   var T = {
     ar: {
@@ -43,6 +43,41 @@
       search: 'ابحث بموقع البلدية', guide: 'الشرح',
       free: [['Juridisch Loket', 'نصيحة قانونية مجانية: 0800-8020', 'https://www.juridischloket.nl/'], ['VluchtelingenWerk', 'مساعدة للاجئين والقادمين الجدد', 'https://www.vluchtelingenwerk.nl/'],
         ['', 'كل أدلة اللجوء والإقامة بمكان واحد', '/articles/asylum-residence-hub.html']]
+    },
+    en: {
+      bad: 'Enter your postcode (such as 3511 AB) or your address.', nf: 'We cannot find this address in the Netherlands. Try postcode and house number.',
+      neterr: 'The government address service is not reachable. Check your internet and try again.', loading: 'Searching…',
+      your: 'Your municipality', prov: 'Province', visit: 'Visiting address', phone: 'Phone', mail: 'Email', site: 'Website',
+      call: 'Call', map: 'On the map', open: 'Open website', nodata: 'We have no contact details for this municipality. Open the official data through the government directory:',
+      phone_note: '14 plus the area code is the general number of the municipality; you call it from any phone in the Netherlands.',
+      stations: 'Nearest train stations', km: 'km', plan: 'Calculate your trip and the price',
+      plan_h: 'Your plan for the first 30 days', plan_note: 'In order of importance. Click a step for the full explanation.',
+      help_h: 'Schemes to ask your municipality about', help_note: 'Each municipality has its own rules and amounts. The buttons search directly on your municipality\'s website.',
+      share_msg: 'New in the Netherlands or just moved? Enter your postcode and see your municipality, the nearest station and schools, and a plan for the first 30 days. Free tool:', share_note: 'The share link contains the postcode you entered.',
+      free_h: 'Free help from people', share: 'Share', copied: 'Link copied',
+      src: 'Sources: PDOK Locatieserver, Organisaties.overheid.nl and open public transport timetable data. Always check your municipality\'s website.',
+      steps: [
+        ['bsn-municipality-registration', 'Register with the municipality and get a BSN', 'The first step for work, bank and insurance.'],
+        ['digid-registration-guide', 'Apply for DigiD and activate the app', 'Your key to all government websites.'],
+        ['health-insurance-newcomers', 'Take out health insurance', 'Mandatory; the deadline is usually 4 months, depending on your situation.'],
+        ['zorgtoeslag-guide', 'Apply for healthcare allowance', 'Calculate it first.', '/en/calculators/zorgtoeslag.html'],
+        ['huisarts-registration', 'Register with a GP', 'Before you need one.'],
+        ['ing-bank-app-card-guide', 'Bank account and banking app', 'For salary and allowances.'],
+        ['housing-rent-allowance-2026', 'Renting? Rent allowance', 'Check the conditions.'],
+        ['kinderbijslag-guide', 'Children? Child benefit and school', 'Register your children at school too.', null, 'dutch-school-system-basisschool'],
+        ['inburgering-integration-law-2026', 'Civic integration', 'The municipality makes an integration plan with you.'],
+        ['essential-apps-netherlands', 'The most important apps', 'DigiD, 9292, insurer and bank.']
+      ],
+      second: 'and school',
+      schools_h: 'Schools nearby', po: 'Primary schools', vo: 'Secondary schools (vmbo / havo / vwo)', more: 'See all schools on the map and compare',
+      schools_note: 'Sorted by distance from the postcode, within your municipality. You register your child directly at the school; primary school from age 4, compulsory from age 5.', school_guide: 'School system explained',
+      school_src: 'School data: DUO, main location of each primary school.',
+      help: [['bijzondere bijstand', 'Special assistance for necessary costs', 'special-assistance-bijzondere-bijstand'], ['kwijtschelding', 'Remission of municipal taxes', 'municipal-taxes-exemption-kwijtschelding'],
+        ['bijstand', 'Social assistance benefit', 'social-assistance-bijstand'], ['schuldhulp', 'Free debt help', 'debt-help-schuldhulp'],
+        ['minimaregeling', 'Low-income schemes (city pass, child package)', null], ['wmo', 'Wmo: help at home and transport', 'wmo-home-support']],
+      search: 'Search the municipality site', guide: 'Guide',
+      free: [['Juridisch Loket', 'Free legal advice: 0800-8020', 'https://www.juridischloket.nl/'], ['VluchtelingenWerk', 'Help for refugees and newcomers', 'https://www.vluchtelingenwerk.nl/'],
+        ['', 'All guides on asylum and residence in one place', '/en/articles/asylum-residence-hub.html']]
     },
     nl: {
       bad: 'Vul je postcode (zoals 3511 AB) of je adres in.', nf: 'We vinden dit adres niet in Nederland. Probeer postcode en huisnummer.',
@@ -215,7 +250,7 @@
     var wa = document.createElement('a');
     wa.className = 'tool-button'; wa.target = '_blank'; wa.rel = 'noopener';
     wa.href = 'https://wa.me/?text=' + encodeURIComponent(text + '\n' + url);
-    wa.textContent = LANG === 'nl' ? 'WhatsApp' : 'واتساب';
+    wa.textContent = LANG !== 'ar' ? 'WhatsApp' : 'واتساب';
     sh.parentNode.insertBefore(wa, sh);
     if (note) { var p = document.createElement('p'); p.className = 'muted'; p.textContent = note; sh.parentNode.parentNode.insertBefore(p, sh.parentNode.nextSibling); }
     sh.addEventListener('click', function () {

@@ -8,7 +8,7 @@
 (function () {
   'use strict';
   var API = 'https://opendata.rdw.nl/resource/';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar';
+  var LANG = (function (l) { return l === 'nl' || l === 'en' ? l : 'ar'; })((document.documentElement.lang || 'ar').slice(0, 2));
 
   var T = {
     ar: {
@@ -49,6 +49,46 @@
         'انقل الملكية فوراً في مكتب البريد أو عند تاجر معتمد (يحتاج الطرفان التواجد والهوية)، وخذ إثبات نقل الملكية (vrijwaringsbewijs).',
         'أمّن السيارة باسمك قبل أول قيادة. ضريبة الطريق تبدأ تلقائياً بعد نقل الملكية.',
         'لا تدفع نقداً كبيراً بدون إيصال، ولا تحوّل مالاً قبل رؤية السيارة.'
+      ]
+    },
+    en: {
+      bad: 'Enter a valid Dutch licence plate, such as 12-ABC-3 or GX-232-F.', nf: 'No vehicle with this plate in the RDW register. Check the letters and digits.',
+      neterr: 'The RDW data is not reachable. Check your internet and try again.', loading: 'Checking the RDW register…',
+      summary: 'Summary', ok: 'No worrying points in the public data.', warn_n: 'Points to watch',
+      basics: 'Vehicle details', kind: 'Type', brand: 'Make and model', color: 'Colour', fuel: 'Fuel', euro: 'Emission class', first: 'First registration',
+      firstnl: 'First registration in NL', age: 'Age', years: 'years', seats: 'Seats', weight: 'Unladen weight', engine: 'Engine', power: 'Power', price: 'Catalogue price',
+      label: 'Energy label', owner_since: 'Latest change of owner',
+      apk: 'APK (MOT)', apk_until: 'Valid until', apk_expired: 'Expired! Driving without a valid APK is not allowed.', apk_soon: 'Expires within 2 months.',
+      ins: 'WAM insurance', ins_yes: 'Currently insured', ins_no: 'Not insured now: do not drive until you have insured it in your name.',
+      odo: 'Odometer', odo_ok: 'Logical', odo_bad: 'Illogical: possibly rolled back', odo_none: 'No verdict', odo_year: 'Latest odometer registration',
+      recall: 'Recall', recall_open: 'There is an open recall: a defect is not yet repaired. Ask the seller to have it repaired free at the dealer.', recall_none: 'No open recall',
+      recall_fixed: 'Earlier recalls, repaired',
+      imp: 'Imported', imp_txt: 'First registered outside the Netherlands; the odometer reading before the import is unknown.',
+      taxi: 'Taxi', taxi_txt: 'This vehicle is (or was) registered as a taxi: usually a lot of kilometres.',
+      exp: 'Export', exp_txt: 'The vehicle is registered for export; it may not be possible to register it in your name in the Netherlands.',
+      noreg: 'Transfer not possible', noreg_txt: 'The RDW does not currently allow registering this vehicle to a new owner. Only buy once the reason is clear.',
+      history: 'APK history', defects: 'defect(s)', no_hist: 'No inspection history published.', nl_note: 'Defect descriptions from the RDW are in Dutch.',
+      milieu: 'Low-emission zones (milieuzones)', milieu_txt: 'Some cities keep out older diesels. Check the emission class at milieuzones.nl before you buy.',
+      tax: 'Road tax', tax_txt: 'Depends on weight, fuel and province. Calculate it at the Belastingdienst.',
+      share_msg: 'Before you buy a second-hand car: check the plate in the official RDW register (APK, odometer, recalls). Free plate check:',
+      buy_h: 'Before you buy: 5 steps', official: 'Open the official plate check of the RDW', share: 'Share the result', copied: 'Link copied',
+      src: 'Source: RDW Open Data. This is public data; you will not see damage, accidents or debts on the vehicle here.',
+      kinds: { 'Personenauto': 'Passenger car', 'Bedrijfsauto': 'Commercial vehicle (van)', 'Motorfiets': 'Motorcycle', 'Bromfiets': 'Moped (scooter)', 'Aanhangwagen': 'Trailer', 'Oplegger': 'Semi-trailer', 'Driewielig motorrijtuig': 'Three-wheeled vehicle', 'Bus': 'Bus', 'Land- of bosb tractor': 'Agricultural tractor' },
+      colors: { GRIJS: 'Grey', ZWART: 'Black', WIT: 'White', BLAUW: 'Blue', ROOD: 'Red', GROEN: 'Green', BRUIN: 'Brown', GEEL: 'Yellow', ORANJE: 'Orange', BEIGE: 'Beige', PAARS: 'Purple', CREME: 'Cream', ROSE: 'Pink', DIVERSEN: 'Multicolour' },
+      fuels: { Benzine: 'Petrol', Diesel: 'Diesel', Elektriciteit: 'Electricity', LPG: 'LPG', CNG: 'CNG', Alcohol: 'Alcohol', LNG: 'LNG', Waterstof: 'Hydrogen' },
+      odoTxt: {
+        '00': 'Every odometer reading is higher than the one before, so the odometer is logical.', '03': 'Every odometer reading is higher than the one before, so the odometer is logical.',
+        '01': 'The odometer reached its maximum and went back to zero, or does not count up to 999,999, so there is no verdict.', '02': 'The odometer was replaced or repaired, so the real distance is unclear.',
+        '04': 'A reading lower than the previous one was registered: the odometer may have been rolled back or there is a registration error. Ask the seller for proof.',
+        '05': 'The vehicle was registered outside the Netherlands or there are not enough readings, so there is no verdict.', '06': 'There are fewer than two odometer readings, so there is no verdict.',
+        '07': 'The NAP foundation previously judged the odometer illogical.', 'NG': 'Not registered.'
+      },
+      steps: [
+        'Check the vehicle itself: the chassis number (VIN) matches the papers, and take a test drive.',
+        'Ask for maintenance invoices and compare the kilometres with the odometer verdict above.',
+        'Transfer the vehicle straight away at a post office or an approved company (both parties present with ID) and keep the proof of transfer (vrijwaringsbewijs).',
+        'Insure the vehicle in your name before the first drive. Road tax starts automatically after the transfer.',
+        'Do not pay a large amount in cash without proof and do not transfer money before you have seen the vehicle.'
       ]
     },
     nl: {
@@ -236,7 +276,7 @@
     var wa = document.createElement('a');
     wa.className = 'tool-button'; wa.target = '_blank'; wa.rel = 'noopener';
     wa.href = 'https://wa.me/?text=' + encodeURIComponent(text + '\n' + url);
-    wa.textContent = LANG === 'nl' ? 'WhatsApp' : 'واتساب';
+    wa.textContent = LANG !== 'ar' ? 'WhatsApp' : 'واتساب';
     sh.parentNode.insertBefore(wa, sh);
     if (note) { var p = document.createElement('p'); p.className = 'muted'; p.textContent = note; sh.parentNode.parentNode.insertBefore(p, sh.parentNode.nextSibling); }
     sh.addEventListener('click', function () {
