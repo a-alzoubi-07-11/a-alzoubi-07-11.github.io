@@ -178,6 +178,11 @@ def process(rel, mem):
         en = lookup(mem, key)
         if en is None:
             if not re.search(r'[^\W\d_]{2}', re.sub(r'<[^>]+>', '', key)):
+                if '€' in key:  # amounts only: 1.234,50 -> 1,234.50
+                    conv = re.sub(r'\d[\d.]*(?:,\d{1,2})?', lambda m: m.group(0).replace('.', '\0').replace(',', '.').replace('\0', ','), key)
+                    if conv != key:
+                        lead = inner[:len(inner) - len(inner.lstrip())]
+                        edits.append((s, e, lead + conv + inner[len(inner.rstrip()):]))
                 continue
             missing.append(key); continue
         lead = inner[:len(inner) - len(inner.lstrip())]
@@ -197,6 +202,9 @@ def process(rel, mem):
 def apply(rel, src, edits, ld_map):
     for s, e, new in sorted(edits, reverse=True):
         src = src[:s] + new + src[e:]
+    def _amt(m):  # <span dir="ltr">€ 1.234,50</span> -> € 1,234.50 (amount-only cells have no letters, so they are no unit)
+        return m.group(1) + re.sub(r'\d[\d.]*(?:,\d{1,2})?', lambda x: x.group(0).replace('.', '\0').replace(',', '.').replace('\0', ','), m.group(2)) + m.group(3)
+    src = re.sub(r'(<span dir="ltr">)(€[\d.,\s€/–-]+)(</span>)', _amt, src)
     def fix_ld(m):
         try:
             j = json.loads(m.group(2))
