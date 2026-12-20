@@ -62,6 +62,21 @@ def buttons(cur, tw, cls, first_attrs=''):
 
 
 A_RE = re.compile(r'<a (?P<attrs>[^>]*\bhreflang="(?:ar|nl|en)"[^>]*)>[^<]*</a>')
+A_RE_SUB = A_RE
+LSW_RE = re.compile(r'<details class="lsw".*?</details>', re.S)
+WRAP_RE = re.compile(r'<div class="lang-wrap"[^>]*>.*?</div>\s*</div>', re.S)
+GLOBE = ('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" '
+         'stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg>')
+CODE = {'ar': 'AR', 'nl': 'NL', 'en': 'EN'}
+
+
+def switcher(cur, tw):
+    items = ''.join(
+        '<a role="menuitem" href="%s" hreflang="%s" lang="%s"%s>%s</a>'
+        % (url(tw[l]), l, l, ' aria-current="true"' if l == cur else '', FULL[l])
+        for l in LANGS if l in tw)
+    return ('<details class="lsw"><summary aria-label="%s">%s<span>%s</span></summary>'
+            '<div class="lsw-menu" role="menu">%s</div></details>' % (FULL[cur], GLOBE, CODE[cur], items))
 
 
 def en_title(rel):
@@ -104,31 +119,23 @@ def rewrite(rel, s):
     s2, n = re.subn(r'(<link rel="canonical" href="[^"]*">)', lambda m: m.group(1) + alternates(tw), s2, count=1)
     if not n:
         return s
-    # 2) header language buttons (only anchors inside the first <header>…</header>; home menus are hand-built)
+    # 2) ONE language switcher on every page: a <details class="lsw"> menu in the header.
+    #    It replaces the old per-page buttons and the hand-built Arabic-home dropdown.
     hm = re.search(r'<header\b.*?</header>', s2, re.S)
     if hm:
         head = hm.group(0)
-        found = [m for m in A_RE.finditer(head) if 'lang-opt' not in m.group('attrs')]
-        if found:
-            cls_m = re.search(r'class="([^"]*)"', found[0].group('attrs'))
-            cls = cls_m.group(1) if cls_m else ''
-            new = buttons(cur, tw, cls)
-            out, last = [], 0
-            for i, m in enumerate(found):
-                out.append(head[last:m.start()])
-                out.append(new if i == 0 else '')
-                last = m.end()
-            out.append(head[last:])
-            s2 = s2[:hm.start()] + ''.join(out) + s2[hm.end():]
-    # 3) Arabic home: dropdown menu (lang-opt items) lists every language
-    if rel == 'index.html':
-        names = {'ar': 'العربية', 'nl': 'Nederlands', 'en': 'English'}
-        items = ''.join(
-            '<a class="lang-opt"%s role="menuitem" href="%s" hreflang="%s"><span>%s</span></a>\n        '
-            % (' aria-current="true"' if l == cur else '', url(tw[l]), l, names[l])
-            for l in LANGS if l in tw)
-        s2 = re.sub(r'(<div class="lang-menu" role="menu">\s*)(?:<a class="lang-opt".*?</a>\s*)+(</div>)',
-                    lambda m: m.group(1) + items.rstrip() + '\n      ' + m.group(2), s2, count=1, flags=re.S)
+        mark = '\x00LSW\x00'
+        h2 = LSW_RE.sub(mark, head)
+        h2 = WRAP_RE.sub(mark, h2)
+        h2 = A_RE_SUB.sub(lambda m: m.group(0) if 'lang-opt' in m.group('attrs') else mark, h2)
+        if mark in h2:
+            first = h2.index(mark)
+            h2 = h2[:first] + switcher(cur, tw) + h2[first + len(mark):].replace(mark, '')
+            s2 = s2[:hm.start()] + h2 + s2[hm.end():]
+    # 3) shared assets
+    if 'class="lsw"' in s2:
+        if 'lang-switch.css' not in s2:
+            s2 = s2.replace('</head>', '<link rel="stylesheet" href="/assets/lang-switch.css?v=1"><script src="/assets/lang-switch.js?v=1" defer></script></head>', 1)
     return s2
 
 
