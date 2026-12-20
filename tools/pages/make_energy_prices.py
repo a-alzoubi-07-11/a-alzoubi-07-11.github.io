@@ -12,7 +12,7 @@ SLUG = 'stroomprijs-vandaag'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/energy-prices.css?v=1">'
-        '<script src="/assets/energy-prices.js?v=1" defer></script>')
+        '<script src="/assets/energy-prices.js?v=2" defer></script>')
 
 SOURCES = [
     ('Energy-Charts (Fraunhofer ISE) · Day-ahead prijzen Nederland (CC BY 4.0, data Bundesnetzagentur | SMARD.de)', 'https://www.energy-charts.info/charts/price_spot_market/chart.htm?l=nl&c=NL'),

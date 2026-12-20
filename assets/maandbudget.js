@@ -4,7 +4,7 @@
  */
 (function () {
   'use strict';
-  var LANG = (document.documentElement.lang || 'ar').slice(0, 2) === 'nl' ? 'nl' : 'ar', AR = LANG === 'ar', P = AR ? '' : '/nl';
+  var LANG = (document.documentElement.lang || 'ar').slice(0, 2), AR = LANG !== 'nl' && LANG !== 'en', EN = LANG === 'en', P = AR ? '' : EN ? '/en' : '/nl';
   var KEY = 'gn_budget_v1';
   var CHEAPEST_ZORG = 148.40;   // cheapest basic premium 2027 (assets/zorg/premies-2027.json)
   var GROUPS = [
@@ -40,6 +40,32 @@
       income0: 'اكتب صافي دخل البيت بالشهر حتى نقدر نعطيك نصيحة.'
     },
     shareMsg: 'خطّط ميزانيتك الشهرية بهولندا بدقيقة، وشوف وين فيك توفّر:'
+  } : EN ? {
+    g: { house: 'Housing and fixed costs', ins: 'Insurance and transport', daily: 'Daily spending', debt: 'Debts and repayments' },
+    i: { rent: 'Rent or mortgage', energy: 'Energy and water', localtax: 'Municipal taxes and water board', internet: 'Internet and phone',
+      zorg: 'Health insurance (whole household)', otherins: 'Other insurance (liability, contents)', transport: 'Transport (public transport, car, fuel)',
+      food: 'Groceries', kids: 'Children (school, activities)', clothes: 'Clothing and household', subs: 'Subscriptions and outings', loans: 'Loans, repayments, buy now pay later' },
+    income: 'Net household income per month (including allowances)', adults: 'Adults', kids: 'Children',
+    total: 'Total spending', left: 'Left per month', short: 'Shortfall per month', rate: 'Savings rate',
+    exNote: 'The amounts are an example. Enter your own amounts; they are only remembered on this device.', reset: 'Clear amounts', example: 'Restore example',
+    adviceH: 'Result and advice', share: 'Share the tool', copied: 'Link copied',
+    a: {
+      deficit: function (x) { return '🔴 You spend <b>' + x + '</b> more per month than you earn. Start with costs you can change (insurance, energy, subscriptions) and ask for <a href="' + P + '/articles/debt-help-schuldhulp.html">free debt help from the municipality</a> in time if you have debts.'; },
+      tight: '🟠 You have little left over. Put a fixed amount aside at the start of the month, however small; one unexpected bill can cause a shortfall.',
+      ok: function (r) { return '🟢 Fine: you save ' + r + '% of your income. If you manage 20%, you build a buffer faster.'; },
+      good: function (r) { return '🟢 Doing well: you save ' + r + '% of your income. Put it in a separate savings account.'; },
+      buffer: function (x) { return '💡 Tip: build a buffer of about 3 months of fixed costs, so around <b>' + x + '</b>.'; },
+      rentHigh: function (r) { return '🏠 Your rent is ' + r + '% of your income; that is a lot. See whether you get <a href="' + P + '/articles/housing-rent-allowance-2026.html">rent allowance (huurtoeslag)</a> or ask about <a href="' + P + '/articles/social-housing-sociale-huurwoning.html">social housing</a>.'; },
+      zorg: function (x) { return '🏥 Your health insurance is about <b>' + x + '</b> per year more expensive than the cheapest 2027 policy. Look at <a href="' + P + '/calculators/zorgverzekering-2027.html">the best-fitting health insurance 2027</a>; you can switch until 31 December.'; },
+      energy: '⚡ Your energy bill is high. <a href="' + P + '/calculators/energiecontract-vergelijken.html">Compare energy contracts</a> and look at <a href="' + P + '/calculators/stroomprijs-vandaag.html">the cheapest electricity hours</a>.',
+      transport: '🚆 See whether a subscription is cheaper with the <a href="' + P + '/calculators/ov-reiskosten.html">public transport cost calculator</a>.',
+      kids: '👨‍👩‍👧 With children: check your <a href="' + P + '/articles/kinderbijslag-guide.html">child benefit (kinderbijslag)</a> and calculate your <a href="' + P + '/calculators/kindgebonden-budget.html">child-related budget</a>.',
+      toeslag: '💶 Low income? Look at <a href="' + P + '/calculators/zorgtoeslag.html">healthcare allowance</a> and ask the municipality about <a href="' + P + '/articles/special-assistance-bijzondere-bijstand.html">special assistance (bijzondere bijstand)</a>.',
+      debt: '📉 Repayments take a large part of your income. Do not take out new loans and contact <a href="' + P + '/articles/debt-help-schuldhulp.html">debt help from the municipality</a>.',
+      subs: '📺 Cancel subscriptions you do not use: the easiest saving.',
+      income0: 'Enter your net household income for advice.'
+    },
+    shareMsg: 'Plan your monthly budget in a minute and see where you can save:'
   } : {
     g: { house: 'Wonen en vaste lasten', ins: 'Verzekeringen en vervoer', daily: 'Dagelijkse uitgaven', debt: 'Schulden en aflossingen' },
     i: { rent: 'Huur of hypotheek', energy: 'Energie en water', localtax: 'Gemeentelijke belastingen en waterschap', internet: 'Internet en telefoon',
@@ -68,7 +94,7 @@
     shareMsg: 'Maak in een minuut je maandbudget en zie waar je kunt besparen:'
   };
 
-  function fmt(n) { var s = Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, AR ? ',' : '.'); return '<bdi dir="ltr" class="mb-eur">€ ' + (n < 0 ? '-' : '') + s + '</bdi>'; }
+  function fmt(n) { var s = Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, AR || EN ? ',' : '.'); return '<bdi dir="ltr" class="mb-eur">€ ' + (n < 0 ? '-' : '') + s + '</bdi>'; }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* ignore */ } }
 
