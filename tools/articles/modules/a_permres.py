@@ -35,7 +35,7 @@ def ROUTE(st): return '<ol class="st-route">'+''.join(f'<li><a href="#{i}"><b>{k
 AR=dict(title='الإقامة الأوروبية الدائمة في هولندا 2026: الدليل العملي خطوة بخطوة من الشروط حتى القرار',
 seo_title='الإقامة الأوروبية الدائمة في هولندا 2026: خطوة بخطوة',
 crumb='الإقامة الأوروبية الدائمة',
-desc='دليل عملي لـ EU-langdurig ingezetene في 6 محطات: الشروط، الدخل 1.635,90 يورو، الأوراق حسب حالتك، الاستمارة 6009 أو 6011 قسماً قسماً، الإرسال، الرسوم 254 يورو، وما بعد التقديم.',
+desc='الإقامة الأوروبية الدائمة EU-langdurig ingezetene خطوة بخطوة: الشروط، الدخل 1.635,90 يورو، الأوراق، الاستمارة 6009 أو 6011، الرسوم 254 يورو، وما بعد التقديم.',
 summary='<ol><li><strong>EU-langdurig ingezetene</strong> إقامة بلا تاريخ انتهاء (النوع V). البطاقة صالحة 5 سنوات وتجديدها 85 يورو، والعمل حر بلا '+nl('TWV')+'.</li>'
 '<li>تحتاج: <strong>5 سنوات متواصلة</strong> بإقامة صالحة، غياب لا يزيد عن <strong>6 أشهر متتالية و10 أشهر مجموعاً</strong>، دخل مستقل ومستدام وكافٍ، الاندماج أو إعفاء، وتسجيل في '+nl('BRP')+'.</li>'
 '<li>الدخل من 1 يوليو حتى 31 ديسمبر 2026: <strong>1.635,90 يورو</strong> '+nl('sv-loon')+' إجمالي بالشهر بدون بدل العطلة، أو <strong>2.337,00 يورو</strong> إذا انحسب دخل الزوج معك.</li>'
@@ -71,7 +71,7 @@ body=(
 +'<p>إذا عمرك 18 أو أكتر، بتحتاج واحدة من هدول:</p><ul>'
 '<li><strong>دبلوم الاندماج</strong> ('+nl('inburgeringsdiploma')+').</li>'
 '<li><strong>شهادة الاندماج</strong> ('+nl('certificaat inburgering')+')، بس إذا كنت تابع لقانون الاندماج 2021.</li>'
-'<li><strong>إعفاء</strong>: مثلاً إذا عشت بهولندا 8 سنين بعمر المدرسة الإلزامية (من 5 لـ 16 سنة تقريباً) وكنت مسجّل بالـ'+nl('BRP')+' (مش لازم ورا بعض)، أو عندك شهادة هولندية بالدراسة باللغة الهولندية مثل '+nl('MBO')+' من المستوى 2 وطالع، '+nl('HAVO')+'، '+nl('VWO')+'، '+nl('MAVO')+'، '+nl('VMBO')+'، أو الجامعة، أو عندك قرار إعفاء رسمي.</li></ul>'
+'<li><strong>إعفاء</strong>: مثلاً إذا عشت بهولندا 8 سنين بعمر المدرسة الإلزامية (من 5 لـ 16 سنة تقريباً) وكنت مسجّل بالـ'+nl('BRP')+' (مش لازم ورا بعض)، أو عندك شهادة هولندية بالدراسة باللغة الهولندية مثل '+nl('MBO')+' من المستوى 2 وطالع، '+nl('HAVO')+'، '+nl('VWO')+'، '+nl('MAVO')+'، '+nl('VMBO')+'، أو الجامعة، أو عندك قرار إعفاء رسمي.</li></ul><p>إذا لسا ما خلّصت الاندماج، شوف <a href="/articles/inburgering-integration-law-2026.html">دليل قانون الاندماج والامتحانات</a>.</p>'
 +RULE('<p>اللي عمره أقل من 18، أو وصل لعمر التقاعد (AOW)، ما بيقدّم امتحان اندماج. وبترفق «ملحق الاندماج» ('+nl('Bijlage Inburgeringsvereiste')+') بالطلب، وبتعلّم فيه على حالتك، ومعه الإثبات. نسخة دبلوم الاندماج بتكون نسخة عادية، أما الشهادات المدرسية فلازم <strong>نسخة مصدّقة</strong> من المدرسة نفسها.</p>')
 +'<h3>شو بتعطيك هالإقامة؟</h3><ul>'
 '<li>إقامة <strong>بلا تاريخ انتهاء</strong> (النوع V). البطاقة نفسها صالحة 5 سنين وبتجددها.</li>'
@@ -84,7 +84,7 @@ body=(
 
 # ---------- 2 income
 +H(2,'income','الدخل: قديش، ومن وين، وقديش لازم يدوم؟')
-+'<p>IND بتطلب دخل <strong>مستقل</strong> (مش من المساعدات الاجتماعية)، و<strong>مستدام</strong> (بيضل موجود)، و<strong>كافٍ</strong> (ما بينزل تحت المبلغ). وبتقارن الـ'+nl('sv-loon')+'، يعني الراتب الإجمالي اللي مكتوب على قسيمة الراتب، مش الصافي.</p>'
++'<p>IND بتطلب دخل <strong>مستقل</strong> (مش من المساعدات الاجتماعية)، و<strong>مستدام</strong> (بيضل موجود)، و<strong>كافٍ</strong> (ما بينزل تحت المبلغ). وبتقارن الـ'+nl('sv-loon')+'، يعني الراتب الإجمالي اللي مكتوب على قسيمة الراتب، مش الصافي. الحساب خطوة بخطوة مع أمثلة من القسيمة بتلاقيه بـ<a href="/articles/ind-income-requirement-bruto-netto.html">دليل شرط الدخل عند IND: bruto ولا netto</a>.</p>'
 +T([['أنت لحالك بتظهر الدخل','€ 1.635,90','€ 1.766,77'],
     ['زوجك أو شريكك المسجّل أو اللي ساكن معك بيظهر الدخل (لحاله أو معك)','€ 2.337,00','€ 2.523,96'],
     ['واحد من العيلة بيظهر الدخل، وهو أب أو أم لحاله','€ 1.635,90','€ 1.766,77']],
@@ -108,7 +108,7 @@ body=(
 +'<h3>إذا عقدك جديد وما عندك قسائم راتب بعد</h3>'
 +RULE('<p>ملحق إثبات الدخل بيقول: إذا ما عندك قسائم راتب لأن العقد <strong>لسا ما بلّش</strong>، ابعتها لـ IND بعدين بأسرع وقت. ومدة العقد بتنحسب من <strong>اليوم اللي بتستلم فيه IND الطلب</strong>.</p>')
 +OPEN('<p>النص ما بيوضّح إذا «لسا ما بلّش» بيتقاس بيوم الإرسال أو يوم الوصول. وإذا العقد بلّش وعندك أقل من 3 قسائم، ما في استثناء مكتوب. ابعت العقد و'+nl('Werkgeversverklaring')+' والقسائم الموجودة، وابعت كل قسيمة جديدة أول ما تطلع. أو استنى القسيمة التالتة إذا وقت إقامتك بيسمح. IND ممكن تطلب الناقص ويتأخر القرار.</p>')
-+TIP('<p>إذا دخلك لحالك ما بيكفي للإقامة الدائمة، تذكّر إنو <strong>التجنيس ما فيه شرط دخل</strong>. شوف <a href="/calculators/permanent-residence-check.html">الفاحص</a> حتى تعرف أي طريق أقرب إلك.</p>')
++TIP('<p>إذا دخلك لحالك ما بيكفي للإقامة الدائمة، تذكّر إنو <strong><a href="/articles/dutch-naturalisation-guide.html">التجنيس</a> ما فيه شرط دخل</strong>. شوف <a href="/calculators/permanent-residence-check.html">الفاحص</a> حتى تعرف أي طريق أقرب إلك.</p>')
 +SRCL('صفحة IND لشروط الدخل (تحديث 1 يوليو 2026)؛ صفحة IND للمبالغ المطلوبة (1 يوليو حتى 31 ديسمبر 2026)؛ ملحق 7111')
 
 # ---------- 3 documents
@@ -242,7 +242,7 @@ AR['body']=_re.sub(r'€ ?[\d.,]+(?: \(الطفل € \d+\))?', lambda m:'<span 
 NL=dict(title='EU-langdurig ingezetene aanvragen in 2026: praktische gids in 6 stappen, van voorwaarden tot beslissing',
 seo_title='EU-langdurig ingezetene 2026: stap voor stap',
 crumb='EU-langdurig ingezetene',
-desc='Praktische gids EU-langdurig ingezetene in 6 stappen: voorwaarden, inkomen € 1.635,90, documenten per situatie, formulier 6009 of 6011 per onderdeel, versturen, leges € 254 en wat er daarna gebeurt.',
+desc='EU-langdurig ingezetene aanvragen in 6 stappen: voorwaarden, inkomen € 1.635,90, documenten, formulier 6009 of 6011, leges € 254 en wat er daarna gebeurt.',
 summary='<ol><li><strong>EU-langdurig ingezetene</strong> is een vergunning zonder einddatum (type V). Het document is 5 jaar geldig, vernieuwen kost € 85, en je mag vrij werken zonder TWV.</li>'
 '<li>Je hebt nodig: <strong>5 jaar onafgebroken</strong> geldig verblijf, niet langer dan <strong>6 maanden aaneen en 10 maanden in totaal</strong> weg, zelfstandig, duurzaam en voldoende inkomen, inburgering of vrijstelling, en inschrijving in de BRP.</li>'
 '<li>Inkomen van 1 juli t/m 31 december 2026: <strong>€ 1.635,90</strong> bruto sv-loon per maand zonder vakantiegeld, of <strong>€ 2.337,00</strong> als het inkomen van je partner meetelt.</li>'
@@ -275,7 +275,7 @@ body=(
 +TIP('<p>Verzamel vóór het invullen je reisdata uit tickets en paspoortstempels en zet ze in een tabelletje. Formulier 6011 vraagt hier direct naar.</p>','nl')
 +'<h3>Inburgeringsvereiste</h3><p>Ben je 18 of ouder, dan heb je een van deze nodig:</p><ul>'
 '<li>het <strong>inburgeringsdiploma</strong>;</li><li>het <strong>certificaat inburgering</strong> (alleen als de Wet inburgering 2021 voor jou geldt);</li>'
-'<li>een <strong>vrijstelling</strong>, bijvoorbeeld omdat je minstens 8 jaar tijdens de leerplichtige leeftijd in Nederland woonde en in de BRP stond (niet per se aaneengesloten), of omdat je een Nederlands diploma hebt dat je in het Nederlands volgde, zoals MBO vanaf niveau 2, HAVO, VWO, MAVO, VMBO of universiteit, of een officieel vrijstellingsbesluit.</li></ul>'
+'<li>een <strong>vrijstelling</strong>, bijvoorbeeld omdat je minstens 8 jaar tijdens de leerplichtige leeftijd in Nederland woonde en in de BRP stond (niet per se aaneengesloten), of omdat je een Nederlands diploma hebt dat je in het Nederlands volgde, zoals MBO vanaf niveau 2, HAVO, VWO, MAVO, VMBO of universiteit, of een officieel vrijstellingsbesluit.</li></ul><p>Nog niet ingeburgerd? Lees <a href="/nl/articles/inburgering-integration-law-2026.html">de gids over de Wet inburgering en de examens</a>.</p>'
 +RULE('<p>Ben je jonger dan 18 of heb je de AOW-leeftijd bereikt, dan hoef je geen inburgeringsexamen te doen. Je stuurt de <strong>Bijlage Inburgeringsvereiste</strong> mee, kruist je situatie aan en voegt het bewijs bij. Een kopie van het inburgeringsdiploma hoeft niet gewaarmerkt te zijn; schooldiploma’s wel, door de school zelf.</p>','nl')
 +'<h3>Wat geeft deze vergunning je?</h3><ul><li>Verblijf <strong>zonder einddatum</strong> (type V); het document is 5 jaar geldig en wordt vernieuwd.</li>'
 '<li>Dezelfde rechten als regulier onbepaalde tijd, en vrij werken (‘Arbeid vrij toegestaan, TWV niet vereist’).</li>'
@@ -285,7 +285,7 @@ body=(
 +SRCL('IND-pagina EU-langdurig ingezetene (laatste update 11 november 2026); formulier 6009-2026/3 p. 1–3; Bijlage Inburgeringsvereiste 7116','nl')
 
 +H(2,'income','Inkomen: hoeveel, waarvandaan, en hoe lang?','nl')
-+'<p>De IND vraagt inkomen dat <strong>zelfstandig</strong> is (niet uit bijstand), <strong>duurzaam</strong> (het blijft) en <strong>voldoende</strong> (niet onder de norm). De IND kijkt naar het sv-loon: het brutoloon op je loonstrook, niet het nettobedrag.</p>'
++'<p>De IND vraagt inkomen dat <strong>zelfstandig</strong> is (niet uit bijstand), <strong>duurzaam</strong> (het blijft) en <strong>voldoende</strong> (niet onder de norm). De IND kijkt naar het sv-loon: het brutoloon op je loonstrook, niet het nettobedrag. De berekening stap voor stap, met voorbeelden van een loonstrook, staat in <a href="/nl/articles/ind-income-requirement-bruto-netto.html">de gids over de IND-inkomenseis: bruto of netto</a>.</p>'
 +T([['Je toont zelf inkomen aan','€ 1.635,90','€ 1.766,77'],['Je echtgeno(o)t(e), geregistreerd of samenwonend partner toont inkomen aan (alleen of samen met jou)','€ 2.337,00','€ 2.523,96'],['Een gezinslid dat alleenstaande ouder is toont inkomen aan','€ 1.635,90','€ 1.766,77']],
    ['Wie toont het inkomen aan?','Zonder vakantiegeld','Met maandelijks vakantiegeld'])
 +RULE('<p>Bruto per maand, geldig van <strong>1 juli t/m 31 december 2026</strong>; de bedragen veranderen op 1 januari en 1 juli. Krijg je vakantiegeld één keer per jaar, vergelijk dan met de eerste kolom; krijg je het maandelijks, met de tweede. Voor eerdere jaren gebruikt de IND de normbedragen van die jaren.</p>','nl')
@@ -301,7 +301,7 @@ body=(
 +'<h3>Nieuw contract en nog geen loonstroken</h3>'
 +RULE('<p>De bijlage bewijsmiddelen inkomen zegt: heb je nog geen loonstroken omdat je contract <strong>nog niet is ingegaan</strong>, stuur ze dan later zo snel mogelijk naar de IND. De duur van het contract telt vanaf <strong>de dag dat de IND de aanvraag ontvangt</strong>.</p>','nl')
 +OPEN('<p>De tekst zegt niet of ‘nog niet ingegaan’ geldt op de dag van verzenden of van ontvangst. En is je contract al begonnen met minder dan 3 loonstroken, dan staat er geen uitzondering. Stuur contract, werkgeversverklaring en de loonstroken die je hebt, en daarna elke nieuwe loonstrook. Of wacht op de derde loonstrook als je vergunning dat toelaat. De IND kan ontbrekende stukken opvragen; dat kan vertraging geven.</p>','nl')
-+TIP('<p>Is je eigen inkomen te laag voor permanent verblijf? <strong>Naturalisatie heeft geen inkomenseis.</strong> Kijk met de <a href="/nl/calculators/permanent-residence-check.html">check</a> welke route voor jou het dichtst bij is.</p>','nl')
++TIP('<p>Is je eigen inkomen te laag voor permanent verblijf? <strong><a href="/nl/articles/dutch-naturalisation-guide.html">Naturalisatie</a> heeft geen inkomenseis.</strong> Kijk met de <a href="/nl/calculators/permanent-residence-check.html">check</a> welke route voor jou het dichtst bij is.</p>','nl')
 +SRCL('IND-pagina’s inkomenseisen (update 1 juli 2026) en normbedragen (1 juli t/m 31 december 2026); bijlage 7111','nl')
 
 +H(3,'documents','Documenten: wat stuur je mee in jouw situatie?','nl')
