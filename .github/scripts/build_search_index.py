@@ -43,6 +43,7 @@ TOPIC = {
 }
 TOPIC_LABEL = {
  'ar': {'housing':'السكن والحياة اليومية','residence':'الإقامة ولمّ الشمل','work':'العمل والراتب','education':'الدراسة والتعليم','benefits':'الإعانات والبدلات','money':'المال والضرائب'},
+ 'en': {'housing':'Housing and daily life','residence':'Residence and family reunification','work':'Work and salary','education':'Study and education','benefits':'Allowances and benefits','money':'Money and taxes'},
  'nl': {'housing':'Wonen en dagelijks leven','residence':'Verblijf en gezinshereniging','work':'Werk en salaris','education':'Studie en onderwijs','benefits':'Toeslagen en uitkeringen','money':'Geld en belastingen'},
 }
 TOPIC_ALIASES = {
@@ -230,7 +231,7 @@ def entry(path, lang, slug, *, url=None, kind='guide', keywords=None):
     topic = topic or AUTO_TOPIC.get(slug)
     desc = html.unescape(d.group(1)) if d else ''
     return {
-        'u': url if url is not None else ('/nl' if lang == 'nl' else '') + f'/articles/{slug}.html', 'l': lang, 'y': kind,
+        'u': url if url is not None else ('' if lang == 'ar' else '/' + lang) + f'/articles/{slug}.html', 'l': lang, 'y': kind,
         't': title, 'd': desc, 'h': ' | '.join(heads),
         'c': TOPIC_LABEL[lang].get(topic or '', ''), 'k': keywords if keywords is not None else ' '.join(x for x in ((ALIASES.get(slug) or auto_keywords(slug, title, desc)), extra_kw, TOPIC_ALIASES.get(topic or '', '')) if x),
     }
@@ -248,16 +249,36 @@ def build():
         nl = ROOT / 'nl' / 'articles' / f.name
         if nl.exists():
             out.append(entry(nl, 'nl', f.stem))
+        en = ROOT / 'en' / 'articles' / f.name
+        if en.exists():
+            out.append(entry(en, 'en', f.stem))
     for lang, tools in TOOLS.items():
         for u, t, d, k in tools:
             out.append({'u': u, 'l': lang, 'y': 'tool', 't': t, 'd': d, 'h': '', 'c': 'أداة' if lang == 'ar' else 'Hulpmiddel', 'k': k})
-    for lang in ('ar', 'nl'):
+    EN_ANCHORS = {'#checklist': ('First steps', 'Checklist for your first weeks'), '#budget': ('Monthly budget', 'Income, fixed costs and allowances'),
+                  '#salary': ('Net salary 2026', 'From gross to net, indicative'), '#routes': ('Education routes', 'MBO, HBO and WO side by side')}
+    for u, t, d, k in TOOLS['nl']:
+        if '#' in u:
+            page, _, frag = u.partition('#')
+            if '#' + frag in EN_ANCHORS and (ROOT / 'en' / 'tools.html').exists():
+                et, ed = EN_ANCHORS['#' + frag]
+                out.append({'u': '/en/tools.html#' + frag, 'l': 'en', 'y': 'tool', 't': et, 'd': ed, 'h': '', 'c': '', 'k': k})
+            continue
+        ep = ROOT / ('en' + u[len('/nl'):])
+        if ep.exists():
+            e = entry(ep, 'en', ep.stem, url='/en' + u[len('/nl'):], kind='tool', keywords=k)
+            e['c'] = ''; out.append(e)
+    for lang in ('ar', 'nl', 'en'):
         for key, label in TOPIC_LABEL[lang].items():
-            out.append({'u': ('/nl' if lang == 'nl' else '') + f'/categories/{key}.html', 'l': lang, 'y': 'topic', 't': label,
-                        'd': 'كل الأدلة في هذا القسم' if lang == 'ar' else 'Alle gidsen in dit onderwerp', 'h': '', 'c': '', 'k': TOPIC_ALIASES[key]})
-    for lang in ('ar', 'nl'):
+            if lang == 'en' and not (ROOT / 'en' / 'categories' / f'{key}.html').exists():
+                continue
+            out.append({'u': ('' if lang == 'ar' else '/' + lang) + f'/categories/{key}.html', 'l': lang, 'y': 'topic', 't': label,
+                        'd': {'ar': 'كل الأدلة في هذا القسم', 'nl': 'Alle gidsen in dit onderwerp', 'en': 'All guides in this topic'}[lang], 'h': '', 'c': '', 'k': TOPIC_ALIASES[key]})
+    for lang in ('ar', 'nl', 'en'):
         for relative, kind, keywords in SITE_PAGES:
-            path = ROOT / ('nl' if lang == 'nl' else '') / relative
+            path = ROOT / ('' if lang == 'ar' else lang) / relative
+            if not path.exists() and lang == 'en':
+                continue
             if not path.exists():
                 problems.append(f'{path.relative_to(ROOT)}: site page is missing')
                 continue

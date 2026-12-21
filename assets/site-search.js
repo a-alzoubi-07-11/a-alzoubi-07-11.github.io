@@ -126,7 +126,9 @@ function suggest(query){
 /* ---------- UI ---------- */
 const TXT={ar:{loading:"جارٍ تحميل البحث…",fail:"تعذّر تحميل البحث الآن. تحقق من الاتصال وحاول مرة أخرى، أو تصفح",all:"كل الأدلة",retry:"حاول مرة أخرى",ph:"مثلاً: لمّ الشمل، بدل السكن",none:"لم نجد نتيجة مطابقة.",mean:"هل تقصد:",try:"جرّب أحد هذه المواضيع:",guide:"دليل",tool:"أداة",topic:"قسم",page:"صفحة",other:"بالهولندية",hint:"اكتب كلمة أو كلمتين، بالعربية أو الهولندية، ولا تقلق من الأخطاء الإملائية.",pop:"الأكثر بحثاً",count:n=>n+" نتيجة"},
  nl:{loading:"Zoeken wordt geladen…",fail:"Zoeken lukt nu niet. Controleer je verbinding en probeer opnieuw, of bekijk",all:"alle gidsen",retry:"Opnieuw proberen",ph:"Bijv. huurtoeslag, DigiD",none:"Geen passend resultaat gevonden.",mean:"Bedoel je:",try:"Probeer een van deze onderwerpen:",guide:"Gids",tool:"Hulpmiddel",topic:"Onderwerp",page:"Pagina",other:"in het Arabisch",hint:"Typ een of twee woorden, in het Nederlands of Arabisch. Tikfouten zijn geen probleem.",pop:"Veelgezocht",count:n=>n+" resultaten"}};
+TXT.en={loading:"Loading search…",fail:"Search is not available right now. Check your connection and try again, or browse",all:"all guides",retry:"Try again",ph:"E.g. rent allowance, DigiD",none:"No matching result found.",mean:"Did you mean:",try:"Try one of these topics:",guide:"Guide",tool:"Tool",topic:"Topic",page:"Page",other:"other language",hint:"Type a word or two, in English, Dutch or Arabic. Typos are fine.",pop:"Popular",count:n=>n+" results"};
 const POPULAR={ar:["لم الشمل","بدل السكن","zorgtoeslag","الحد الأدنى للأجر","DigiD","الجنسية","تمويل الدراسة","قسيمة الراتب"],
+ en:["family reunification","rent allowance","healthcare allowance","minimum wage","DigiD","naturalisation","student finance","payslip"],
  nl:["gezinshereniging","huurtoeslag","zorgtoeslag","minimumloon","DigiD","naturalisatie","studiefinanciering","loonstrook"]};
 const CSS=`.ss-list{list-style:none;margin:8px 0 0;padding:6px;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.14);max-height:min(62vh,520px);overflow:auto;text-align:start;font-family:var(--ap-font,system-ui)}
 .ss-list[hidden]{display:none}
@@ -146,7 +148,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 let uid=0;
 function attach(input,opts={}){
   css();
-  const lang=opts.lang||((document.documentElement.lang||"ar").startsWith("nl")?"nl":"ar"),T=TXT[lang];
+  const dl=(document.documentElement.lang||"ar").slice(0,2),lang=opts.lang||(dl==="nl"||dl==="en"?dl:"ar"),T=TXT[lang];
   const list=document.createElement("ul");const id="ss-list-"+(++uid);
   list.id=id;list.className="ss-list";list.setAttribute("role","listbox");list.hidden=true;
   (opts.container||input.parentNode).append(list);
@@ -171,7 +173,7 @@ function attach(input,opts={}){
     if(!DATA){list.innerHTML=`<li class="ss-note" role="presentation">${esc(T.loading)}</li>`;items=[];active=-1;open(true);live.textContent=T.loading}
     load().then(()=>{if(input.value.trim()===q)render(q)}).catch(()=>{
       LOADING=null;items=[];active=-1;   // allow a new attempt
-      list.innerHTML=`<li class="ss-note" role="presentation">${esc(T.fail)} <a href="${lang==="nl"?"/nl/articles.html":"/articles.html"}">${esc(T.all)}</a>.<div><button type="button" class="ss-chip ss-retry">${esc(T.retry)}</button></div></li>`;
+      list.innerHTML=`<li class="ss-note" role="presentation">${esc(T.fail)} <a href="${lang==="nl"?"/nl/articles.html":lang==="en"?"/en/articles.html":"/articles.html"}">${esc(T.all)}</a>.<div><button type="button" class="ss-chip ss-retry">${esc(T.retry)}</button></div></li>`;
       live.textContent=T.fail;open(true)});
   }
   input.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(run,70)});

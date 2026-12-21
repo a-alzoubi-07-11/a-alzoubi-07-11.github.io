@@ -138,7 +138,7 @@
   // Guides from the site's own search index (real pages only), shown under answers and when the assistant fails.
   function loadSearch() {
     if (window.SiteSearch) return window.SiteSearch.load();
-    return new Promise((ok, fail) => { const s = document.createElement("script"); s.src = "/assets/site-search.js?v=2"; s.onload = ok; s.onerror = fail; document.head.append(s); })
+    return new Promise((ok, fail) => { const s = document.createElement("script"); s.src = "/assets/site-search.js?v=3"; s.onload = ok; s.onerror = fail; document.head.append(s); })
       .then(() => window.SiteSearch.load());
   }
   async function related(question, box, title) {
