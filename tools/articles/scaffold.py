@@ -200,6 +200,13 @@ NEW.update({
    related=['health-insurance-newcomers', 'health-insurance-2027', 'zorgtoeslag-guide', 'huisarts-registration']),
 })
 
+NEW.update({
+ 'enschede-twente-guide': dict(tpl='tenant-rights-netherlands', cat='housing', listing='life',
+   ar=('دليل إنسخيده للقادمين الجدد', 'التسجيل في Stadskantoor بموعد، السكن عبر WoningHuren.nl بلا urgentie، حد الدخل المنخفض 120%، الإضافة الفردية وKindpakket وgemeentepolis، وأين تجد مساعدة مجانية، مع أمثلة.'),
+   nl=('Gids Enschede voor nieuwkomers', 'Inschrijven op afspraak in het Stadskantoor, wonen via WoningHuren.nl zonder urgentie, laag inkomen tot 120%, inkomenstoeslag, Kindpakket, gemeentepolis en gratis hulp, met voorbeelden.'),
+   related=['bsn-municipality-registration', 'social-housing-sociale-huurwoning', 'special-assistance-bijzondere-bijstand', 'municipal-taxes-exemption-kwijtschelding']),
+})
+
 def short_titles():
     m = {}
     for lang, pat in (('ar', 'categories/*.html'), ('nl', 'nl/categories/*.html')):
