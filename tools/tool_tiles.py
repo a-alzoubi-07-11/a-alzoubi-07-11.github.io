@@ -152,3 +152,5 @@ if __name__ == "__main__":
     write_menu_json()
     update_tools_page(ROOT / "tools.html", "ar")
     update_tools_page(ROOT / "nl/tools.html", "nl")
+    if (ROOT / "en/tools.html").exists():
+        update_tools_page(ROOT / "en/tools.html", "en")
