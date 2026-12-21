@@ -8,7 +8,7 @@
 - [x] liability-home-insurance — تأمين المسؤولية (aansprakelijkheid) وتأمين المحتويات والبيت
 - [x] hbo-wo-university-newcomers — الدراسة في HBO وWO للقادمين الجدد (Studielink, toelating, taaleis, UAF)
 - [x] dental-care-children-adults — العلاج السنّي: ما يغطيه التأمين للأطفال والكبار
-- [ ] enschede-twente-guide — دليل إنسخيده وTwente: السكن، البلدية، الدعم المحلي، جهات المساعدة
+- [x] enschede-twente-guide — دليل إنسخيده وTwente: السكن، البلدية، الدعم المحلي، جهات المساعدة
 - [ ] job-search-uwv-werkfit — البحث عن عمل: UWV، werk.nl، وكالات التشغيل، السيرة الذاتية الهولندية
 - [ ] childcare-gastouder-bso — الحضانة: kinderdagverblijf، gastouder، BSO والتكاليف
 - [ ] pension-abroad-aow-gaps — فجوات AOW لمن جاء متأخراً وكيف تُكمّل (note 2026-10-28: inkoop/10-year rule now covered in aow-aio-pension; only publish if it adds something new, else merge)
