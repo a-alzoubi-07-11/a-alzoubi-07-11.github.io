@@ -11,3 +11,18 @@
 :root[data-theme=dark] .lsw-menu a:hover{background:#2b3140}
 :root[data-theme=dark] .lsw-menu a[aria-current=true]{background:#3a2a17;color:#fdba74}
 @media (max-width:420px){.lsw summary{padding:0 10px}}
+/* One physical layout for every language: brand left, language switcher right (never moves when the language changes) */
+.topbar,.site-header>.wrap,.site-header .header-row{direction:ltr}
+html[dir=rtl] .topbar .hm-topnav,html[dir=rtl] .site-header .nav,html[dir=rtl] .tl-brand,html[dir=rtl] .site-header .brand{direction:rtl}
+.topbar .lsw,.site-header .lsw{flex:none;order:99;margin-inline-start:6px}
+.topbar .tl-brand,.site-header .brand{flex:none}
+.topbar .hm-topnav,.site-header .nav{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;justify-content:flex-end}
+.topbar .hm-topnav::-webkit-scrollbar{display:none}
+.lsw-menu{inset-inline-end:auto;right:0;left:auto}
+/* same size for every header control */
+.topbar .hm-topnav a,.site-header .nav a,.tm-btn,.lsw summary,.sc-search-btn{min-height:36px!important;height:36px;box-sizing:border-box;font-size:13px!important;line-height:1;display:inline-flex;align-items:center}
+.tm-btn,.lsw summary{padding-inline:12px!important;border-radius:999px}
+.sc-search-btn{width:36px;padding:0!important}
+.lsw{border:0!important;padding:0!important;background:none!important;border-radius:0!important;margin-block:0!important}
+.topbar .hm-topnav,.site-header .nav{margin-inline-start:0!important}
+.topbar{gap:8px}
