@@ -35,8 +35,8 @@
 - [x] zorgtoeslag-guide (2026-12-19)
 - [x] single-parent-support (2026-12-20)
 - [x] annual-tax-return-2026 (2026-12-20)
-- [ ] asylum-family-reunification | FAQ 6 | examples 0 | tools/articles/modules/a_nareis.py
-- [ ] bsn-municipality-registration | FAQ 6 | examples 0 | tools/articles/modules/a_bsn.py
+- [x] asylum-family-reunification (2026-12-21)
+- [x] bsn-municipality-registration (2026-12-21)
 - [ ] cbr-driving-license-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_cbr.py
 - [ ] debt-help-schuldhulp | FAQ 6 | examples 0 | tools/articles/modules/a_schuld.py
 - [ ] digid-registration-guide | FAQ 6 | examples 0 | (no module: edit the HTML of both languages directly)
