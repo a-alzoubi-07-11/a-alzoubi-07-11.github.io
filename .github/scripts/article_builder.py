@@ -56,6 +56,8 @@ def url(lang, slug):
 
 def video_block(lang, videos):
     t = L[lang]; e = lambda s: html.escape(s, quote=True)
+    if not videos:
+        return ""
     items = "".join(
         f'<figure class="cv-item"><div class="video-slot" data-video-id="{v}" data-video-title="{e(ti)}"><div class="video-placeholder">'
         f'<p class="cv-title">{e(ti)}</p><button type="button" class="cv-play" data-play-video>{t["v_play"]}</button>'
