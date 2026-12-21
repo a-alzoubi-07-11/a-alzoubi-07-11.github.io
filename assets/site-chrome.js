@@ -61,7 +61,7 @@ if(header){
 
 /* ---- site search: a magnifier in every header opens the forgiving search ---- */
 const L=EN?{btn:"Search",close:"Close",label:"Search the website"}:lang==="nl"?{btn:"Zoeken",close:"Sluiten",label:"Zoek op de website"}:{btn:"بحث",close:"إغلاق",label:"ابحث في الموقع"};
-function loadSearch(){return window.SiteSearch?Promise.resolve():new Promise((ok,fail)=>{const s=document.createElement("script");s.src="/assets/site-search.js?v=2";s.onload=ok;s.onerror=fail;document.head.append(s)})}
+function loadSearch(){return window.SiteSearch?Promise.resolve():new Promise((ok,fail)=>{const s=document.createElement("script");s.src="/assets/site-search.js?v=3";s.onload=ok;s.onerror=fail;document.head.append(s)})}
 let ov=null,lastFocus=null;
 function openSearch(){
   const inline=document.getElementById("siteSearchInput");
