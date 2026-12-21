@@ -75,7 +75,7 @@ def switcher(cur, tw):
         '<a role="menuitem" href="%s" hreflang="%s" lang="%s"%s>%s</a>'
         % (url(tw[l]), l, l, ' aria-current="true"' if l == cur else '', FULL[l])
         for l in LANGS if l in tw)
-    return ('<details class="lsw"><summary aria-label="%s">%s<span>%s</span></summary>'
+    return ('<details class="lsw" translate="no"><summary aria-label="%s">%s<span>%s</span></summary>'
             '<div class="lsw-menu" role="menu">%s</div></details>' % (FULL[cur], GLOBE, CODE[cur], items))
 
 
@@ -119,7 +119,7 @@ def rewrite(rel, s):
     s2, n = re.subn(r'(<link rel="canonical" href="[^"]*">)', lambda m: m.group(1) + alternates(tw), s2, count=1)
     if not n:
         return s
-    # 2) ONE language switcher on every page: a <details class="lsw"> menu in the header.
+    # 2) ONE language switcher on every page: a <details class="lsw" translate="no"> menu in the header.
     #    It replaces the old per-page buttons and the hand-built Arabic-home dropdown.
     hm = re.search(r'<header\b.*?</header>', s2, re.S)
     if hm:
@@ -135,7 +135,7 @@ def rewrite(rel, s):
     # 3) shared assets
     if 'class="lsw"' in s2:
         if 'lang-switch.css' not in s2:
-            s2 = s2.replace('</head>', '<link rel="stylesheet" href="/assets/lang-switch.css?v=1"><script src="/assets/lang-switch.js?v=1" defer></script></head>', 1)
+            s2 = s2.replace('</head>', '<link rel="stylesheet" href="/assets/lang-switch.css?v=3"><script src="/assets/lang-switch.js?v=1" defer></script></head>', 1)
     return s2
 
 
