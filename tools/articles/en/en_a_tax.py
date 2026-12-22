@@ -14,3 +14,40 @@ faq=[('Do I have to file if I did not get a letter?','Check yourself: if you hav
 src_labels=['Belastingdienst · Do I have to file an income tax return 2025? (Dutch)','Belastingdienst · Income tax return (Dutch)','Belastingdienst · What happens if I do not file, or file late? (Dutch)','Belastingdienst · How many years back can I still file? (Dutch)','Belastingdienst · What happens after the return? (Dutch)','Belastingdienst · Box 1: explanation and rates (Dutch)','Belastingdienst · I discovered a mistake in my return (Dutch)','Belastingdienst · Requirements for an objection (Dutch)','Belastingdienst · Final assessment (Dutch)','Belastingdienst · Provisional assessment: rates and tax credits 2026 (Dutch)','Belastingdienst · How can I change my provisional assessment? (Dutch)','Belastingdienst · Actual return in the tax return (box 3) (Dutch)','Rijksoverheid · Fiscal key table 2027 (proposal) (Dutch)','Belastingdienst · Penalty (Dutch)'],
 src_note='Tax Administration pages consulted on 4 October 2026. The limits for paying/getting back are given with slightly different amounts on the official pages (€58; €18–19); check them in Mijn Belastingdienst.',
 )
+
+# --- completed to match all 16 Dutch FAQ items and all 15 sources (same order) ---
+EN['faq'] = [
+("Do I have to file if I did not get a letter?","Check it yourself: if you have to pay €58 or more, you must file; if you get money back above the refund limit, filing pays off; if you receive allowances and your assets are above the limit, you must also file."),
+("How high is the penalty?","A default penalty of €469 for filing late; with repeated default it can rise to €6,709."),
+("Can I file for earlier years?","Yes, up to 5 years back if you did not get a return letter (2021 return until 31 December 2026)."),
+("When do I know the result?","If you file before 1 April, usually before 1 July; otherwise within about 3 months, sometimes longer."),
+("How long do I have to object?","6 weeks after the date of the assessment. Correcting a mistake in your own return is possible for up to 5 years."),
+("Is the 2026 return different?","It covers your 2026 income and you file it in 2027. Rates and credits change, so use the official page for that year."),
+("What is the last date for the 2021 return?","31 December 2026, if you did not get a return letter."),
+("From what amount is getting money back worthwhile?","According to the Belastingdienst: if you get back €19 or more, file the return."),
+("Can I object to a provisional assessment?","No. You can only change it in Mijn Belastingdienst."),
+("Which rates does the 2027 provisional assessment use?","35.84% up to €39,337, 38.02% up to €80,819 and 49.50% above that, below the AOW age."),
+("I missed the 6-week objection period. What now?","Submit a request for reduction (verzoek om vermindering)."),
+("I need more time after the reminder. How?","Send a letter with the reason to Belastingdienst, Postbus 2523, 6401 DA Heerlen."),
+("I filed with the app. How do I correct a mistake?","Always via Mijn Belastingdienst; you cannot change data in the app."),
+("Do I pay interest if I am late?","Yes, if you file late you pay tax interest."),
+("What is the tax-free allowance in box 3 for 2027?","In the 2027 provisional assessment: €60,280, or €120,560 with a fiscal partner. The Belastingdienst calls the percentages provisional."),
+("A family member died. Is there a penalty?","No penalty if the person died on or after the date of the return letter, but filing remains compulsory."),
+]
+EN['src_labels'] = [
+"Belastingdienst · Do I have to file an income tax return 2025? (Dutch)",
+"Belastingdienst · Income tax return (Dutch)",
+"Belastingdienst · What happens if I do not file, or file late? (Dutch)",
+"Belastingdienst · How many years back can I still file? (Dutch)",
+"Belastingdienst · What happens after the return? (Dutch)",
+"Belastingdienst · Box 1: explanation and rates (Dutch)",
+"Belastingdienst · I discovered a mistake in my return (Dutch)",
+"Belastingdienst · Requirements for an objection (Dutch)",
+"Belastingdienst · Final assessment (Dutch)",
+"Belastingdienst · Provisional assessment: rates and tax credits 2026 (Dutch)",
+"Belastingdienst · How can I change my provisional assessment? (Dutch)",
+"Belastingdienst · Actual return in the tax return (box 3) (Dutch)",
+"Rijksoverheid · Fiscal key table 2027 (proposal) (Dutch)",
+"Belastingdienst · Provisional assessment 2027: rates and tax credits used (Dutch)",
+"Belastingdienst · Penalty (Dutch)",
+]

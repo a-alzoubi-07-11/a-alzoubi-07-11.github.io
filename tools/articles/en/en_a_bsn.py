@@ -14,3 +14,17 @@ faq=[('When must I register?','Within 5 days of arrival if you stay longer than 
 src_labels=['Rijksoverheid · When must I register in the BRP? (Dutch)','Rijksoverheid · How do I get a citizen service number (BSN)? (Dutch)','RvIG · If you want to come and live in the Netherlands (Dutch)','RvIG · Frequently asked questions BRP (Dutch)','Netherlands Worldwide · What is the RNI? (Dutch)','Rijksoverheid · Requesting an extract from the population register (Dutch)','Municipality of The Hague · First registration from abroad (example) (Dutch)'],
 src_note='Checked with the Rijksoverheid, RvIG, Netherlands Worldwide and (as an example) the municipality of The Hague on 5 October 2026. Documents and appointment route differ per municipality.',
 )
+
+# --- completed to match all 16 Dutch FAQ items (same order) ---
+EN['faq'] = EN['faq'] + [
+("Do I have to register my family with the municipality too?","Yes. Your partner and the children who came with you must also come to the town hall."),
+("Which original documents should I bring?","Your passport, proof of your right to stay if needed, birth certificates for yourself and your children, and marriage certificates, including from earlier marriages."),
+("I am waiting for my residence permit. Must I register within 5 days?","No. According to the Rijksoverheid you do not have to while you are waiting for your permit. After that, yes."),
+("I live in a reception centre (azc). Must I register?","The COA registers your stay for the first six months. After that, or if you live outside the centre earlier, you register at a BRP address."),
+("When do I report a move within the Netherlands?","Between 4 weeks before and 5 days after the move, to your new municipality."),
+("What is the fine if I am late?","According to the RvIG the municipality can impose an administrative fine of up to €325; each municipality decides this itself. You can object."),
+("I am going to work abroad for a year. What must I do?","If you are away more than 8 months a year, deregister and report it within 5 days before you leave, even if you keep your house."),
+("Where do I find my BSN?","On your passport, driving licence or identity card. If it is not there, ask the municipality."),
+("I have two nationalities. Are both recorded in the BRP?","No. Since 6 January 2014 the BRP only records whether you have Dutch or a foreign nationality."),
+("How can I see who received my data?","Ask your municipality for free (answer within a month), or check MijnOverheid under 'Shared personal data'."),
+]
