@@ -1,8 +1,83 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:55:07+01:00",
-  "validUntil": "2026-12-20T18:55:07+01:00",
+  "updatedAt": "2026-12-22T07:00:24+01:00",
+  "validUntil": "2026-12-22T19:00:24+01:00",
   "items": [
+    {
+      "source": "STAB",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-22",
+      "category": {
+        "ar": "التمويل الدراسي",
+        "nl": "Studiefinanciering"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "التعويض الإضافي لطلاب نظام القروض (leenstelsel): القانون يسري من 1 يناير 2027",
+        "nl": "Aanvullende tegemoetkoming voor studenten uit het leenstelsel: wet geldt vanaf 1 januari 2027"
+      },
+      "summary": {
+        "ar": "نُشر في Stb. 2026, 481: تعديل قانون التمويل الدراسي يسري من 1 يناير 2027. الطلاب الحاليون والسابقون في نظام studievoorschot يمكن أن يحصلوا على التعويض الإضافي من أبريل 2027.",
+        "nl": "Stb. 2026, 481: de wijziging van de Wet studiefinanciering 2000 gaat op 1 januari 2027 in. (Oud-)studenten uit het studievoorschotstelsel kunnen de aanvullende tegemoetkoming vanaf april 2027 krijgen."
+      },
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-481.html",
+      "sourceName": {
+        "ar": "الجريدة الرسمية",
+        "nl": "Officiële bekendmakingen"
+      },
+      "tier": "official",
+      "id": "stab-2026-12-21-ac5e32f6"
+    },
+    {
+      "source": "STAB",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-22",
+      "category": {
+        "ar": "السكن",
+        "nl": "Wonen"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: قواعد جديدة لتنظيم السكن، وحاملو الإقامة (statushouders) ضمن الفئات المستعجلة",
+        "nl": "Besluit versterking regie volkshuisvesting per 1 januari 2027: statushouders bij de urgente groepen"
+      },
+      "summary": {
+        "ar": "نُشر في Stb. 2026, 483: على البلديات والحكومة وضع برنامج للسكن (volkshuisvestingsprogramma) قبل 1 يوليو 2027. حاملو إقامة اللجوء ضمن الفئات المستعجلة حسب الحصة المحددة لكل بلدية.",
+        "nl": "Stb. 2026, 483: gemeenten en Rijk moeten uiterlijk 1 juli 2027 een volkshuisvestingsprogramma hebben. Statushouders staan bij de urgente groepen, op basis van de gemeentelijke taakstelling."
+      },
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-483.html",
+      "sourceName": {
+        "ar": "الجريدة الرسمية",
+        "nl": "Officiële bekendmakingen"
+      },
+      "tier": "official",
+      "id": "stab-2026-12-21-4894e3cd"
+    },
+    {
+      "source": "SZW",
+      "publishedAt": "2026-12-18",
+      "firstSeen": "2026-12-22",
+      "category": {
+        "ar": "العمل والإقامة",
+        "nl": "Werk en verblijf"
+      },
+      "status": "proposed",
+      "title": {
+        "ar": "الحكومة تخطط لاستقدام عمال مهرة من خارج الاتحاد الأوروبي وتشديد قواعد المهاجرين ذوي المعرفة (kennismigrant)",
+        "nl": "Kabinet wil vakkrachten van buiten de EU aantrekken en scherpt regels voor kennismigranten aan"
+      },
+      "summary": {
+        "ar": "تجربة متوقعة خلال 2028: عقد مباشر وأجر لا يقل عن 130% من الحد الأدنى وشهادة وسكن، وتصريح من سنة إلى 3 سنوات. الشركات بأقل من 5 عاملين لن تصبح عادةً erkend referent.",
+        "nl": "Pilot verwacht in de loop van 2028: direct dienstverband, minstens 130% van het minimumloon, diploma en huisvesting; vergunning 1 tot 3 jaar. Bedrijven met minder dan 5 werkenden in principe geen erkend referent meer."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/gerichter-arbeidsmigratiebeleid-vakkrachten-aantrekken-aangescherpte-regels-voor-kennismigratie",
+      "sourceName": {
+        "ar": "وزارة الشؤون الاجتماعية (SZW)",
+        "nl": "Ministerie van SZW"
+      },
+      "tier": "official",
+      "id": "szw-2026-12-18-0c107ddd"
+    },
     {
       "source": "SZW",
       "publishedAt": "2026-12-18",
@@ -154,31 +229,6 @@
       "id": "ind-2026-12-16-be642473"
     },
     {
-      "source": "SZW",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "عمل ومساعدات",
-        "nl": "Werk en uitkeringen"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "ما الذي يتغير في 1 يناير 2027: الحد الأدنى للأجور 15,29 يورو للساعة وارتفاع المساعدات",
-        "nl": "Wat verandert op 1 januari 2027: minimumloon € 15,29 per uur en hogere uitkeringen"
-      },
-      "summary": {
-        "ar": "مساعدات UWV مثل WW وWIA وZiektewet ترتفع 2,05%، وترتفع bijstand وAOW أيضاً. من يتلقى bijstand يحتفظ بـ15% من دخله من العمل لمدة 12 شهراً بدل 6. سن AOW يبقى 67.",
-        "nl": "UWV-uitkeringen zoals WW, WIA en Ziektewet stijgen met 2,05%; ook bijstand en AOW stijgen. In de bijstand mag u 15% van uw inkomsten twaalf maanden houden (nu zes). AOW-leeftijd blijft 67."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027",
-      "sourceName": {
-        "ar": "وزارة الشؤون الاجتماعية (SZW)",
-        "nl": "Ministerie van SZW"
-      },
-      "tier": "official",
-      "id": "szw-2026-12-16-d10d55bb"
-    },
-    {
       "source": "BZK",
       "publishedAt": "2026-12-16",
       "firstSeen": "2026-12-17",
@@ -202,128 +252,78 @@
       },
       "tier": "official",
       "id": "bzk-2026-12-16-ce0622a6"
-    },
-    {
-      "source": "STAB",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "عمل ومساعدات",
-        "nl": "Werk en bijstand"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "من 1 يناير 2027: لا خصم تلقائي بنسبة 100% من bijstand عند مخالفة الالتزامات، بل خصم متدرج",
-        "nl": "Vanaf 1 januari 2027 geen standaard korting van 100% op bijstand bij overtreding, maar een gedifferentieerde maatregel"
-      },
-      "summary": {
-        "ar": "مرسوم نُشر في 16 ديسمبر: قواعد العقوبات تشمل الآن Participatiewet وIOAW وIOAZ، والخصم يصبح متناسباً وموحداً بين UWV وSVB والبلديات (Stb. 2026, 465).",
-        "nl": "Besluit gepubliceerd op 16 december: het Maatregelenbesluit geldt nu ook voor Participatiewet, IOAW en IOAZ; kortingen worden proportioneler en gelijk bij UWV, SVB en gemeenten (Stb. 2026, 465)."
-      },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-465.html",
-      "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen"
-      },
-      "tier": "official",
-      "id": "stab-2026-12-16-33b69db7"
-    },
-    {
-      "source": "STAB",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "العمل والتسجيل",
-        "nl": "Werk en inschrijving"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "من 1 أبريل 2027: مكاتب التوظيف مسؤولة عن تسجيل العمال المهاجرين بشكل صحيح في البلدية (BRP)",
-        "nl": "Vanaf 1 april 2027 moeten uitzendbureaus zorgen dat arbeidsmigranten goed in de BRP staan"
-      },
-      "summary": {
-        "ar": "من يقيم أكثر من 4 أشهر خلال 6 أشهر يجب أن يُسجَّل كمقيم في البلدية لا في RNI فقط. لا ينطبق الواجب إذا كان الأجر 150% من الحد الأدنى أو أكثر (Stb. 2026, 464).",
-        "nl": "Wie meer dan 4 maanden in 6 maanden hier verblijft, moet als ingezetene in de BRP staan, niet alleen in de RNI. Geldt niet bij een loon van minstens 150% van het minimumloon (Stb. 2026, 464)."
-      },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-464.html",
-      "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen"
-      },
-      "tier": "official",
-      "id": "stab-2026-12-16-eb9a0bdf"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-20",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-17&todate=2026-12-19",
+      "checkedAt": "2026-12-22",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-18&todate=2026-12-22",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "error"
+      "result": "no-change"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-22",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
