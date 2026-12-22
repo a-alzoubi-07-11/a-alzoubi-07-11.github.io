@@ -14,3 +14,18 @@ faq=[('How much time do I have for nareis?','3 months after your asylum permit i
 src_labels=['IND · Asylum family reunification (nareis) (Dutch)','IND · When does the IND start my nareis application? (Dutch)','IND · New laws and rules on asylum and nareis (Dutch)','Rijksoverheid · May family members of asylum seekers come to the Netherlands? (Dutch)','Eerste Kamer · Act introducing the two-status system (36 703) (Dutch)','Eerste Kamer · Senate rejects criminalisation (21-4-2026) (Dutch)'],
 src_note='Checked with the IND, the Rijksoverheid and the Eerste Kamer on 5 October 2026. Details on subsidiary protection come from the published legal analysis (NJB). The situation changes quickly; check the IND page and ask VluchtelingenWerk for advice.',
 )
+
+# --- completed to match all 16 Dutch FAQ items and all 7 sources (same order) ---
+EN['faq'] = EN['faq'] + [
+("Does the 3-month term also apply to subsidiary protection?","The IND states the 3-month nareis term for people with refugee status. Subsidiary protection has other conditions: a 2-year waiting period, income and a home of your own."),
+("How do I know whether I am a refugee or have subsidiary protection?","For decisions before 12 June 2026: article 29, first paragraph, under a Vw means refugee, under b means subsidiary protection. After 12 June it is on the back of your card."),
+("Can my unmarried partner come?","Not through nareis, which is for the legally married partner. There is an application under article 8 ECHR with a different form and €254 in fees."),
+("What does the application cost?","Free for your married partner and biological or adopted children under 18, and for parents and siblings if you applied for asylum as an unaccompanied minor. €254 for other family members."),
+("Can my minor brother come without my parents?","According to the IND you apply for siblings under 18 only together with your parent(s). A brother or sister without parents falls under 'other applications'."),
+("When does the IND start my application?","According to the IND table of December 2026: the faster group, applications from July to September 2026 start in December 2026; other applications follow the table on that page."),
+("What if I no longer have documents?","Send everything you have and explain in a separate letter why documents are missing. The IND may do DNA research or an interview."),
+("How much time do we have for the mvv and the journey?","Collect the mvv within 3 months of the decision (extendable to 6), travel within 90 days, and report to the IND within 3 days of arrival."),
+("May my family member work?","Yes, with the derived asylum permit, without a work permit (TWV)."),
+("My application was refused. What now?","You can object. For help, ask VluchtelingenWerk or a lawyer with legal aid (toevoeging)."),
+]
+EN['src_labels'] = EN['src_labels'] + ["IND · Fees: cost of an application (Dutch)"]

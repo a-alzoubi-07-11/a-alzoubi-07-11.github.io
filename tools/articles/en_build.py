@@ -7,7 +7,12 @@ from gen import build, REPO      # noqa: E402
 from dates import DATE_ISO, DATE_EN  # noqa: E402
 from i18n_chrome import nl_to_en  # noqa: E402
 
+from trilingual_check import check_module  # noqa: E402
+
 for name in sys.argv[1:]:
+    bad = check_module(name)
+    if bad:
+        raise SystemExit('refused: %s is not complete in all three languages: %s' % (name, bad))
     mod = importlib.import_module(name)
     en = importlib.import_module('en_' + name).EN
     slug = mod.SLUG
