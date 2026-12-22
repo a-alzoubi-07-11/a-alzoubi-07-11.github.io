@@ -72,7 +72,7 @@ AR_BODY = f'''
 <section><h2>ماذا يفحص؟</h2>
 <ul class="cc-checks">
 <li><b>الأجر</b>: هل الأجر الإجمالي فوق الحد الأدنى؟ للبالغين 21 سنة وأكثر، الحد <b>14,99 € بالساعة</b> منذ 1 يوليو 2026.</li>
-<li><b>فترة المواءمة (proeftijd)</b>: الحد <b>شهر</b> للعقد المحدد الأقل من سنتين، و<b>شهران</b> للعقد غير المحدد أو سنتين فأكثر.</li>
+<li><b>فترة المواءمة (proeftijd)</b>: <b>شهر</b> للعقد المحدد من 6 أشهر إلى أقل من سنتين أو المحدد بلا تاريخ نهاية، و<b>شهران</b> للعقد غير المحدد أو المحدد سنتين فأكثر. العقد المحدد 6 أشهر أو أقل لا يجوز فيه أي فترة مواءمة.</li>
 <li><b>البيانات الأساسية</b>: اسم صاحب العمل، والمسمى، وتاريخ البداية، ونوع العقد، والساعات، والإشعار، والإجازة، والتوقيع.</li>
 <li><b>ساعات غير مضمونة</b> وشرط <b>منع المنافسة</b>: إشارات تحتاج سؤالاً قبل التوقيع.</li>
 </ul>
@@ -87,7 +87,7 @@ NL_BODY = f'''
 <section><h2>Wat controleert de check?</h2>
 <ul class="cc-checks">
 <li><b>Loon</b>: ligt het bruto loon boven het minimumloon? Voor 21 jaar en ouder is dat <b>€ 14,99 per uur</b> vanaf 1 juli 2026.</li>
-<li><b>Proeftijd</b>: de grens is <b>1 maand</b> bij een bepaalde tijd korter dan 2 jaar, en <b>2 maanden</b> bij een onbepaalde tijd of 2 jaar en langer.</li>
+<li><b>Proeftijd</b>: <b>1 maand</b> bij een tijdelijk contract van meer dan 6 maanden en korter dan 2 jaar, of zonder einddatum. <b>2 maanden</b> bij een vast dienstverband of een tijdelijk contract van 2 jaar of langer. Bij een tijdelijk contract van 6 maanden of korter mag geen proeftijd worden afgesproken.</li>
 <li><b>Basisgegevens</b>: werkgever, functie, begindatum, soort contract, uren, opzegtermijn, vakantie en handtekening.</li>
 <li><b>Niet-gegarandeerde uren</b> en een <b>concurrentiebeding</b>: signalen om te bespreken voordat je tekent.</li>
 </ul>
