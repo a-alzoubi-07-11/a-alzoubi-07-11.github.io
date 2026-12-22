@@ -198,6 +198,7 @@ SITE_PAGES = [
  ('articles.html', 'page', 'المقالات كل المقالات جميع الأدلة تصفح artikelen alle artikelen gidsen overzicht'),
  ('tools.html', 'page', 'الأدوات كل الأدوات جميع الحاسبات حاسبات الموقع tools hulpmiddelen rekenhulpen calculators'),
  ('beroep/index.html', 'tool', 'الطعن طعن رسالة الطعن طعن على رفض رفض الإقامة رفض الاقامة الدائمة رفض الإقامة الدائمة رفض اللجوء استئناف المحكمة beroep beroepschrift beroep instellen afwijzing asiel onbepaalde tijd rechtbank'),
+ ('taal-oefenen.html', 'page', 'تعلم الهولندية تدريب هولندي اسئلة لغة امتحان ديو DUO A1 A2 B1 B2 C1 قواعد محادثة كتابة قراءة استماع سخرايفن سبريكن لاوسترن ليزن nederlands oefenen grammatica schrijven spreken luisteren lezen inburgering staatsexamen nt2 niveautest'),
  ('organisations.html', 'page', 'منظمات منظمة مساعدة لاجئين UAF VluchtelingenWerk Juridisch Loket organisaties hulp vluchtelingen nieuwkomers'),
  ('careers.html', 'page', 'خريطة طريق خرائط مهنة مهن شغل طبيب ممرض معلم مدرب قيادة معادلة شهادة beroep stappenplan career roadmap'),
  ('careers/doctor.html', 'page', 'طبيب دكتور طب معادلة شهادة الطب بيغ BIG BI-toets assessment اطباء اجانب arts dokter geneeskunde buitenlandse arts doctor'),

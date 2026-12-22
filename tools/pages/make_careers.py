@@ -111,7 +111,7 @@ def samples(lang, i):
     main = (crumbs(i, lang, T['sam'][i]) + f'<article class="reader"><h1><span>{T["sam_title"][i]}</span></h1><p class="summary">{T["sam_sum"][i]}</p>'
             f'<div class="table-scroll"><table><thead><tr><th>{T["subj"][i]}</th><th>{T["n"][i]}</th><th>{T["kind"][i]}</th></tr></thead><tbody>{rows}</tbody></table></div>{secs}'
             f'<section class="tool-section" id="own"><h2>{T["own"][i]}</h2><p>{T["own_t"][i]}</p><p><a class="btn" href="{knm}">{T["own_a"][i]}</a></p></section>'
-            f'<p>{T["none"][i]}</p><p><a href="{PRE[lang]}/careers.html">{T["hub"][i]}</a></p>{foot(i)}</article>')
+            f'<p>{T["none"][i]}</p>' + ('' if lang == 'en' else f'<p><a href="{PRE[lang]}/taal-oefenen.html">{("تدريب الهولندية A1 إلى C1 مع شرح كل خطأ", "Nederlands oefenen van A1 tot C1, met uitleg bij elke fout")[i]}</a></p>') + f'<p><a href="{PRE[lang]}/careers.html">{T["hub"][i]}</a></p>{foot(i)}</article>')
     write(lang, i, 'exam-samples.html', T['sam_title'][i], T['sam_desc'][i], main, [(T['home'][i], '/'), (T['sam'][i], '/exam-samples.html')])
 
 

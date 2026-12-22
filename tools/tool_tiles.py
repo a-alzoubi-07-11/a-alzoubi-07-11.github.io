@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
+    ("<i class=gi-pen aria-hidden=true></i>", "green", "/taal-oefenen.html", "تدريب الهولندية A1–C1", "كل المهارات، مع شرح سبب كل خطأ",
+     "/nl/taal-oefenen.html", "Nederlands oefenen A1–C1", "Alle vaardigheden, met uitleg bij elke fout", True),
     ("<i class=gi-grad aria-hidden=true></i>", "blue", "/careers.html", "خريطة طريق لمهنتك", "طبيب، ممرض، معلم، مدرب قيادة: الخطوات والتكلفة وPDF",
      "/nl/careers.html", "Stappenplan per beroep", "Arts, verpleegkundige, leraar, rijinstructeur: stappen, kosten, pdf", True),
     ("<i class=gi-pen aria-hidden=true></i>", "orange", "/exam-samples.html", "نماذج امتحانات رسمية", "A2 وNT2 وKNM ومدرب القيادة وامتحانات الرعاية",
@@ -65,6 +67,7 @@ TILES = [
 
 # English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
 EN = {
+    "/nl/taal-oefenen.html": ("Dutch practice A1–C1", "All skills, every mistake explained (in Dutch)"),
     "/nl/careers.html": ("Career roadmaps", "Doctor, nurse, teacher, driving instructor: steps, costs, PDF"),
     "/nl/exam-samples.html": ("Official practice exams", "A2, NT2, KNM, driving instructor and health care"),
     "/nl/organisations.html": ("Organisations that help", "UAF, VluchtelingenWerk and more: study, work, asylum"),
