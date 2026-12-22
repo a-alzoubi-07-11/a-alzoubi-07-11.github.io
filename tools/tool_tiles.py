@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
+    ("<i class=gi-home aria-hidden=true></i>", "green", "/organisations.html", "منظمات تساعدك", "UAF وVluchtelingenWerk وغيرها: الدراسة والعمل واللجوء",
+     "/nl/organisations.html", "Organisaties die helpen", "UAF, VluchtelingenWerk en meer: studie, werk, asiel", True),
     ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/netto-salaris.html", "حاسبة الراتب الصافي", "من bruto إلى netto لـ 2026 و2027",
      "/nl/calculators/netto-salaris.html", "Netto salaris berekenen", "Van bruto naar netto, 2026 en 2027", True),
     ("<i class=gi-calendar aria-hidden=true></i>", "red", "/calculators/bezwaartermijn.html", "مهلة الاعتراض", "تاريخ الرسالة ← آخر يوم للاعتراض",
@@ -59,6 +61,7 @@ TILES = [
 
 # English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
 EN = {
+    "/nl/organisations.html": ("Organisations that help", "UAF, VluchtelingenWerk and more: study, work, asylum"),
     "/nl/calculators/netto-salaris.html": ("Net salary calculator", "From gross to net, 2026 and 2027"),
     "/nl/calculators/bezwaartermijn.html": ("Objection deadline", "Letter date → last day to object"),
     "/nl/calculators/energiecontract-vergelijken.html": ("Compare energy contracts", "20 suppliers: cheapest for your usage, and why"),
