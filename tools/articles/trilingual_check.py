@@ -15,6 +15,21 @@ REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
 KEYS = ['title', 'crumb', 'desc', 'summary', 'body', 'faq']
 
 
+def memory_built_problems(slug):
+    """Guides whose English page is built from the translation memory (tools/i18n_pages.py), not from a module.
+    Complete when every Dutch unit of the page has an English translation in that memory."""
+    import subprocess
+    nl = os.path.join(REPO, 'nl', 'articles', slug + '.html')
+    en = os.path.join(REPO, 'en', 'articles', slug + '.html')
+    if not os.path.exists(en):
+        return [(slug, 'no English page built')]
+    r = subprocess.run([sys.executable, os.path.join(REPO, 'tools', 'i18n_pages.py'), 'todo', nl],
+                       capture_output=True, text=True, cwd=REPO)
+    if r.returncode != 0 or r.stdout.strip() not in ('', '{}', '[]'):
+        return [(slug, 'English translation memory incomplete: ' + (r.stdout + r.stderr).strip()[:200])]
+    return []
+
+
 def problems_for(name):
     out = []
     m = importlib.import_module(name)
@@ -22,7 +37,7 @@ def problems_for(name):
     try:
         e = importlib.import_module('en_' + name).EN
     except ImportError:
-        return [(slug, 'no English module (en/en_%s.py)' % name)]
+        return memory_built_problems(slug)
     for k in KEYS:
         for lang, d in (('AR', m.AR), ('NL', m.NL), ('EN', e)):
             if k not in d:
