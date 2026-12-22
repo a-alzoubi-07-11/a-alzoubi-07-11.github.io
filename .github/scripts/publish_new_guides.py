@@ -11,7 +11,10 @@ from article_builder import build, date_text  # noqa: E402
 
 TODAY = "2026-11-03"
 MODULES = ["content_2026_11_ing", "content_2026_11_telecom", "content_2026_11_transport"]
-TOPIC = {"content_2026_11_ing": "support", "content_2026_11_telecom": "life", "content_2026_11_transport": "life"}
+# Usage: publish_new_guides.py [YYYY-MM-DD module ...] publishes only the named modules with that date
+if len(sys.argv) > 2:
+    TODAY, MODULES = sys.argv[1], sys.argv[2:]
+TOPIC = {"content_2026_12_premaster": "education", "content_2026_12_sponsor": "immigration", "content_2026_12_study": "education", "content_2026_12_uaf": "education", "content_2026_11_ing": "support", "content_2026_11_telecom": "life", "content_2026_11_transport": "life"}
 LISTING = {"ar": ROOT / "articles.html", "nl": ROOT / "nl/articles.html"}
 CHECK = {"ar": "تحقق من المصادر: ", "nl": "Broncontrole: "}
 
@@ -70,7 +73,7 @@ for name in MODULES:
     for lang, folder in (("ar", "articles"), ("nl", "nl/articles")):
         a = dict(getattr(m, lang.upper()), slug=m.SLUG, sources=m.SOURCES, videos=m.VIDEOS, video_dates=m.VIDEO_DATES, category=m.CATEGORY[lang])
         (ROOT / folder / f"{m.SLUG}.html").write_text(build(lang, a, TODAY), encoding="utf-8")
-        add_to_listing(lang, m.SLUG, a, TOPIC[name])
+        add_to_listing(lang, m.SLUG, a, TOPIC.get(name, "life"))
         add_to_category(lang, m.SLUG, a, m.CATEGORY[lang][0])
     add_to_sitemap(m.SLUG); add_pairs(m.SLUG)
     print("published", m.SLUG)

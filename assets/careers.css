@@ -1,0 +1,11 @@
+/* Career roadmaps and exam samples (tools/pages/make_careers.py) */
+.cr-steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.cr-steps>li{counter-increment:s;position:relative;padding-inline-start:3.1rem;padding-block-end:1.4rem}
+.cr-steps>li::before{content:counter(s);position:absolute;inset-inline-start:0;top:.1rem;width:2.1rem;height:2.1rem;border-radius:50%;background:#15803d;color:#fff;font-weight:700;display:grid;place-items:center}
+.cr-steps>li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:1rem;top:2.5rem;bottom:.1rem;width:2px;background:var(--line)}
+.cr-steps h3{margin:0 0 .3rem;padding-top:.2rem}
+.cr-steps p{margin:0}
+.cr-plain>li{padding-inline-start:0}.cr-plain>li::before,.cr-plain>li::after{display:none!important}
+.cr-src{display:block;font-size:.85em;margin-top:.2rem}
+.cr-links{list-style:none;padding:0}.cr-links li{margin-block:.6rem}
+.chip{display:inline-block;padding:.55rem .95rem;margin:.2rem 0;border-radius:999px;background:var(--soft);min-width:44px;text-align:center}

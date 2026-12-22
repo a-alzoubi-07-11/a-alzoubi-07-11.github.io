@@ -10,6 +10,16 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
+    ("<i class=gi-check aria-hidden=true></i>", "blue", "/niveautest.html", "حدد مستواك بالهولندية", "امتحان لكل المهارات من A1 إلى C1 مع تقرير",
+     "/nl/niveautest.html", "Niveautest Nederlands", "Alle vaardigheden, A1 tot C1, met uitslag per onderdeel", True),
+    ("<i class=gi-pen aria-hidden=true></i>", "green", "/taal-oefenen.html", "تدريب الهولندية A1–C1", "كل المهارات، مع شرح سبب كل خطأ",
+     "/nl/taal-oefenen.html", "Nederlands oefenen A1–C1", "Alle vaardigheden, met uitleg bij elke fout", True),
+    ("<i class=gi-grad aria-hidden=true></i>", "blue", "/careers.html", "خريطة طريق لمهنتك", "طبيب، ممرض، معلم، مدرب قيادة: الخطوات والتكلفة وPDF",
+     "/nl/careers.html", "Stappenplan per beroep", "Arts, verpleegkundige, leraar, rijinstructeur: stappen, kosten, pdf", True),
+    ("<i class=gi-pen aria-hidden=true></i>", "orange", "/exam-samples.html", "نماذج امتحانات رسمية", "A2 وNT2 وKNM ومدرب القيادة وامتحانات الرعاية",
+     "/nl/exam-samples.html", "Officiële oefenexamens", "A2, Nt2, KNM, rijinstructeur en zorg", True),
+    ("<i class=gi-home aria-hidden=true></i>", "green", "/organisations.html", "منظمات تساعدك", "UAF وVluchtelingenWerk وغيرها: الدراسة والعمل واللجوء",
+     "/nl/organisations.html", "Organisaties die helpen", "UAF, VluchtelingenWerk en meer: studie, werk, asiel", True),
     ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/netto-salaris.html", "حاسبة الراتب الصافي", "من bruto إلى netto لـ 2026 و2027",
      "/nl/calculators/netto-salaris.html", "Netto salaris berekenen", "Van bruto naar netto, 2026 en 2027", True),
     ("<i class=gi-calendar aria-hidden=true></i>", "red", "/calculators/bezwaartermijn.html", "مهلة الاعتراض", "تاريخ الرسالة ← آخر يوم للاعتراض",
@@ -59,6 +69,11 @@ TILES = [
 
 # English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
 EN = {
+    "/nl/niveautest.html": ("Dutch placement test", "All skills, A1 to C1, result per skill (in Dutch)"),
+    "/nl/taal-oefenen.html": ("Dutch practice A1–C1", "All skills, every mistake explained (in Dutch)"),
+    "/nl/careers.html": ("Career roadmaps", "Doctor, nurse, teacher, driving instructor: steps, costs, PDF"),
+    "/nl/exam-samples.html": ("Official practice exams", "A2, NT2, KNM, driving instructor and health care"),
+    "/nl/organisations.html": ("Organisations that help", "UAF, VluchtelingenWerk and more: study, work, asylum"),
     "/nl/calculators/netto-salaris.html": ("Net salary calculator", "From gross to net, 2026 and 2027"),
     "/nl/calculators/bezwaartermijn.html": ("Objection deadline", "Letter date → last day to object"),
     "/nl/calculators/energiecontract-vergelijken.html": ("Compare energy contracts", "20 suppliers: cheapest for your usage, and why"),
