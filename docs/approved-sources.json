@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "approved_by": "Ahmad Alzoubi (site owner), via the environment network allowlist",
+  "note": "Hosts listed here are approved for repeated reading, monitoring, content capture and analysis by the site's agents. Anything not listed is NOT approved: add it here only after the owner says so.",
+  "not_approved_yet": [
+    {
+      "host": "nos.nl",
+      "reason": "news ticker playbook names it, but it is not in the allowlist"
+    },
+    {
+      "host": "nu.nl",
+      "reason": "news ticker playbook names it, but it is not in the allowlist"
+    },
+    {
+      "host": "rtl.nl",
+      "reason": "news ticker playbook names it, but it is not in the allowlist"
+    },
+    {
+      "host": "tweedekamer.nl",
+      "reason": "news ticker playbook names it, but it is not in the allowlist"
+    },
+    {
+      "host": "www.nos.nl",
+      "reason": "not in the allowlist"
+    }
+  ],
+  "categories": {
+    "government": [
+      {
+        "host": "www.rijksoverheid.nl",
+        "use": "Rijksoverheid: news, ministries, Q&A pages"
+      },
+      {
+        "host": "ind.nl",
+        "use": "IND: residence, naturalisation, forms"
+      },
+      {
+        "host": "www.ind.nl",
+        "use": "IND (www)"
+      },
+      {
+        "host": "organisaties.overheid.nl",
+        "use": "Overheid.nl: organisations directory"
+      },
+      {
+        "host": "www.overheid.nl",
+        "use": "Overheid.nl portal"
+      },
+      {
+        "host": "www.government.nl",
+        "use": "Government.nl"
+      },
+      {
+        "host": "opendata.rijksoverheid.nl",
+        "use": "Rijksoverheid open data"
+      },
+      {
+        "host": "opendata.rdw.nl",
+        "use": "RDW open data (vehicles)"
+      },
+      {
+        "host": "www.belastingdienst.nl",
+        "use": "Belastingdienst / Toeslagen"
+      },
+      {
+        "host": "download.belastingdienst.nl",
+        "use": "Belastingdienst downloads"
+      },
+      {
+        "host": "www.svb.nl",
+        "use": "SVB: child benefit, AOW"
+      },
+      {
+        "host": "svb.nl",
+        "use": "SVB"
+      },
+      {
+        "host": "www.uwv.nl",
+        "use": "UWV: unemployment, WW"
+      },
+      {
+        "host": "www.duo.nl",
+        "use": "DUO: student finance, education"
+      },
+      {
+        "host": "duo.nl",
+        "use": "DUO"
+      },
+      {
+        "host": "onderwijsdata.duo.nl",
+        "use": "DUO education data"
+      },
+      {
+        "host": "www.cbr.nl",
+        "use": "CBR: driving licences"
+      },
+      {
+        "host": "www.cjib.nl",
+        "use": "CJIB: fines"
+      },
+      {
+        "host": "www.kvk.nl",
+        "use": "KVK: chamber of commerce"
+      },
+      {
+        "host": "www.digid.nl",
+        "use": "DigiD"
+      },
+      {
+        "host": "www.inburgeren.nl",
+        "use": "Inburgering"
+      },
+      {
+        "host": "www.cak.nl",
+        "use": "CAK: care costs"
+      },
+      {
+        "host": "www.huurcommissie.nl",
+        "use": "Huurcommissie: rent"
+      },
+      {
+        "host": "wetten.overheid.nl",
+        "use": "Laws and regulations"
+      },
+      {
+        "host": "zoek.officielebekendmakingen.nl",
+        "use": "Official publications (Staatsblad, Staatscourant)"
+      },
+      {
+        "host": "www.juridischloket.nl",
+        "use": "Juridisch Loket: free legal help"
+      },
+      {
+        "host": "www.uaf.nl",
+        "use": "UAF: asylum and integration support"
+      },
+      {
+        "host": "www.vluchtelingenwerk.nl",
+        "use": "Vluchtelingenwerk"
+      },
+      {
+        "host": "www.werk.nl",
+        "use": "Werk.nl: jobs"
+      },
+      {
+        "host": "www.nuffic.nl",
+        "use": "Nuffic: diploma recognition"
+      },
+      {
+        "host": "www.nederlandsleren.nl",
+        "use": "Dutch language learning"
+      }
+    ],
+    "transport_and_energy": [
+      {
+        "host": "www.ns.nl",
+        "use": "NS trains"
+      },
+      {
+        "host": "ocp.ns.nl",
+        "use": "NS"
+      },
+      {
+        "host": "gateway.apiportal.ns.nl",
+        "use": "NS API"
+      },
+      {
+        "host": "apiportal.ns.nl",
+        "use": "NS API portal"
+      },
+      {
+        "host": "www.ovpay.nl",
+        "use": "OVpay"
+      },
+      {
+        "host": "9292.nl",
+        "use": "9292 public transport"
+      },
+      {
+        "host": "gtfs.ovapi.nl",
+        "use": "OV timetable data"
+      },
+      {
+        "host": "rover.nl",
+        "use": "Rover"
+      },
+      {
+        "host": "www.treinreiziger.nl",
+        "use": "Treinreiziger"
+      },
+      {
+        "host": "api.transitous.org",
+        "use": "Transitous routing"
+      },
+      {
+        "host": "transitous.org",
+        "use": "Transitous"
+      },
+      {
+        "host": "api.energy-charts.info",
+        "use": "Energy-Charts API"
+      },
+      {
+        "host": "www.energy-charts.info",
+        "use": "Energy-Charts"
+      }
+    ],
+    "geo_and_data": [
+      {
+        "host": "api.pdok.nl",
+        "use": "PDOK geodata"
+      },
+      {
+        "host": "overpass-api.de",
+        "use": "OpenStreetMap Overpass"
+      },
+      {
+        "host": "overpass.kumi.systems",
+        "use": "OpenStreetMap Overpass mirror"
+      },
+      {
+        "host": "www.openstreetmap.org",
+        "use": "OpenStreetMap"
+      },
+      {
+        "host": "huggingface.co",
+        "use": "Hugging Face (models)"
+      }
+    ],
+    "site_own": [
+      {
+        "host": "gidsnederland.nl",
+        "use": "This site"
+      }
+    ]
+  }
+}

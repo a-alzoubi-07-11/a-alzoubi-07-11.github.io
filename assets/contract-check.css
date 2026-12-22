@@ -1,0 +1,35 @@
+/* Employment contract checker. Action buttons are green (#15803d, hover #116530) per site rules. */
+.cc-form { display: grid; gap: 16px; max-width: 680px; }
+.cc-privacy { margin: 0; color: var(--muted, #555); font-size: 15px; }
+.cc-field { display: grid; gap: 6px; }
+.cc-field label { font-weight: 600; }
+.cc-field input, .cc-field select, .cc-field textarea {
+  width: 100%; max-width: 100%; box-sizing: border-box; padding: 10px 12px;
+  border: 1px solid rgba(0, 0, 0, .15); border-radius: 10px; font: inherit; background: #fff;
+}
+.cc-btn {
+  justify-self: start; padding: 12px 22px; border: 0; border-radius: 10px;
+  background: #15803d; color: #fff; font: inherit; font-weight: 600; cursor: pointer;
+}
+.cc-btn:hover { background: #116530; }
+.cc-btn:focus-visible { outline: 3px solid #15803d; outline-offset: 2px; }
+.cc-status { margin: 0; font-weight: 600; }
+.cc-result { margin: 24px 0; display: grid; gap: 12px; max-width: 680px; }
+.cc-verdict { padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(0, 0, 0, .1); }
+.cc-verdict.cc-stop { background: #fdecec; }
+.cc-verdict.cc-check { background: #fff8e1; }
+.cc-verdict.cc-ok { background: #e9f7ef; }
+.cc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cc-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; background: #f6f6f4; }
+.cc-ico { flex: 0 0 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 50%; font-weight: 700; color: #fff; }
+.cc-ok .cc-ico, li.cc-ok .cc-ico { background: #15803d; }
+li.cc-check .cc-ico { background: #b45309; }
+li.cc-stop .cc-ico { background: #b91c1c; }
+.cc-checks { padding-inline-start: 20px; }
+.cc-top { margin-bottom: 8px; }
+details { padding: 10px 0; border-bottom: 1px solid rgba(0, 0, 0, .08); }
+details summary { cursor: pointer; font-weight: 600; }
+@media (max-width: 480px) {
+  .cc-form, .cc-result { max-width: 100%; }
+  .cc-btn { width: 100%; justify-self: stretch; }
+}
