@@ -75,3 +75,60 @@ src_note='Tarieven en regels gecontroleerd bij CBR, RDW en Rijksoverheid op 22 d
 
 AR['body']+='<h2 id="more">أكمل من هنا</h2><ul><li><a href="/articles/cbr-exam-booking.html">حجز النظري والعملي، تغيير الموعد واسترداد المبلغ</a></li><li><a href="/articles/renew-manage-driving-licence.html">تجديد الرخصة، ضياعها، النقاط والفئات</a></li><li><a href="/articles/foreign-driving-license-exchange.html">تبديل رخصة أجنبية</a></li></ul><p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/kenteken-check.html">فحص السيارة من رقم اللوحة</a>: قبل شراء سيارة مستعملة: APK والوزن والوقود من بيانات RDW.</p>'
 NL['body']+='<h2 id="more">Verder lezen</h2><ul><li><a href="/nl/articles/cbr-exam-booking.html">Examen reserveren, verzetten en geld terug</a></li><li><a href="/nl/articles/renew-manage-driving-licence.html">Verlengen, kwijt, punten en categorieën</a></li><li><a href="/nl/articles/foreign-driving-license-exchange.html">Buitenlands rijbewijs omwisselen</a></li></ul><p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/kenteken-check.html">Kenteken check</a>: APK, gewicht en brandstof uit RDW-gegevens vóór je een tweedehands auto koopt.</p>'
+
+#deepen-2026-12-22 (RDW pages re-read 22-12-2026; cbr.nl could not be loaded today)
+SRC[:]=[s for s in SRC if 'mag-ik-met-mijn-buitenlandse' not in s[1]]
+AR['body']+=('<h2 id="eu-licence">رخصة من الاتحاد الأوروبي: كم سنة تقود بها؟ (RDW)</h2>'
++T([['AM وA1 وA2 وA وB وBE','حتى <strong>15 سنة</strong> من تاريخ إصدار الرخصة، ما دامت سارية.'],['C1 وC وD1 وD وC1E وCE وD1E وDE','حتى <strong>5 سنوات</strong> من تاريخ الإصدار، ما دامت سارية.'],['المدة انتهت قبل انتقالك لكن الرخصة سارية','تقود بها <strong>سنتين</strong> من تاريخ بدء سكنك في هولندا.'],['رخصة أوروبية صدرت وأنت مسجل في هولندا','لا تقود بها؛ يجب تبديلها عبر البلدية.']],['الفئة أو الحالة','المدة'])
++'<h2 id="185-days">قاعدة الـ 185 يوماً بالتفصيل (رخصة من خارج أوروبا)</h2><ul>'
+'<li>تقود برخصة سارية من خارج الاتحاد الأوروبي حتى <strong>185 يوماً</strong> من بدء سكنك في هولندا. بعدها تحتاج رخصة هولندية.</li>'
+'<li><strong>لا تقود بعد الـ 185 يوماً</strong> حتى لو كان طلب التبديل قيد المعالجة. RDW تحتاج <strong>15 يوم عمل على الأقل</strong>، وإفادة الصحة من CBR تحتاج وقتاً أيضاً، فقدّم مبكراً.</li>'
+'<li>إن كانت فئات رخصتك ليست A وB وC وD وE (مثلاً بأحرف أخرى)، فالأفضل أن تحمل معها <strong>رخصة قيادة دولية</strong> تصدرها في بلد الرخصة.</li>'
+'<li>الرخصة المنتهية من خارج أوروبا <strong>لا تُبدَّل</strong>. إن قاربت على الانتهاء فابدأ التبديل في البلدية، ويمكن تسليم الوثائق الإضافية مثل إفادة الصحة لاحقاً.</li>'
+'<li>السائح الذي لا يسكن في هولندا يقود برخصته الأجنبية.</li>'
+'<li><strong>أوكرانيا (الحماية المؤقتة، إقامة 46):</strong> يقود برخصته حتى لو انتهت، والتبديل فقط مع قاعدة الـ 30%.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p>'
++T([['تسجلت في البلدية في 1 مارس 2027 ومعك رخصة سورية','تقود بها حتى 2 سبتمبر 2027 تقريباً (185 يوماً)، ثم لا قيادة حتى تنجح في النظري والعملي لدى CBR.'],
+['رخصة يابانية وتسجلت في 10 يناير 2027','اليابان في قائمة التبديل. قدّم مبكراً لأن RDW تحتاج 15 يوم عمل على الأقل، ولا قيادة بعد 14 يوليو 2027 تقريباً إن لم تصلك الرخصة الهولندية.'],
+['رخصة ألمانية فئة B صدرت في 1 يناير 2015، وانتقلت في فبراير 2027','تقود بها حتى 1 يناير 2030 (15 سنة من الإصدار) ما دامت سارية، ثم تبدّلها.'],
+['رخصة إسبانية فئة B صدرت في 2008، وانتقلت في 1 فبراير 2027','مرّ أكثر من 15 سنة على الإصدار: تقود بها سنتين من بدء سكنك، أي حتى 1 فبراير 2029، ما دامت سارية.'],
+['تبدأ من الصفر في 2027: نظري بالهولندية وعملي وإفادة صحة','52.20 + 148.45 + 48.50 = 249.15 يورو رسوم CBR، زائد بطاقة البلدية وثمن الدروس.'],
+['النظري بالإنجليزية بدل المترجم (أسعار 2027)','59 يورو بدل 123 يورو زائد أجر المترجم: توفير 64 يورو على الأقل.']],['الحالة','ماذا يعني ذلك']))
+AR['faq']+=[('هل أقود بعد 185 يوماً إن كان طلب التبديل قيد المعالجة؟','لا. حسب RDW لا يجوز القيادة بعد 185 يوماً دون رخصة هولندية، حتى لو كان الطلب قيد المعالجة.'),
+('كم تحتاج RDW لمعالجة التبديل؟','15 يوم عمل على الأقل، وأكثر إن احتاجت معلومات إضافية. أضف وقت إفادة الصحة من CBR.'),
+('رخصتي الأجنبية ستنتهي قريباً، ماذا أفعل؟','ابدأ التبديل في البلدية الآن إن كانت دولتك مسموحة؛ الرخصة المنتهية من خارج أوروبا لا تُبدَّل. الوثائق الإضافية تسلمها لاحقاً.'),
+('كم سنة أقود برخصة أوروبية فئة B؟','حتى 15 سنة من تاريخ إصدارها ما دامت سارية. إن كانت أقدم من 15 سنة فسنتان من بدء سكنك.'),
+('أخذت رخصة أوروبية وأنا مسجل في هولندا، هل أقود بها؟','لا. يجب تبديلها عبر البلدية التي أنت مسجل فيها.'),
+('فئات رخصتي ليست A وB وC، هل هذه مشكلة؟','حسب RDW الأفضل أن تحمل رخصة قيادة دولية تصدرها في بلد رخصتك.'),
+('أنا سائح، هل أقود برخصتي؟','نعم، إن لم تكن تسكن في هولندا.'),
+('هل تغيرت أسعار CBR في 2027؟','نعم، من 1 يناير 2027: النظري 52.20 يورو، والعملي 148.45، وإفادة الصحة 48.50. الجدول الكامل في قسم التكاليف.'),
+('معي رخصة أوكرانية وإقامة حماية مؤقتة؟','تقود بها حتى لو انتهت. التبديل لرخصة هولندية فقط مع قاعدة الـ 30%.'),
+('ما أرخص طريقة لتقديم النظري إن لم أتكلم الهولندية؟','بالإنجليزية: 59 يورو في 2027، أقل بكثير من المترجم (123 يورو زائد أجره).')]
+AR['src_note']='راجعنا الأسعار في CBR وقواعد القيادة والتبديل في RDW في 22 ديسمبر 2026. سعر إفادة الصحة لعام 2026 ظهر بقيمتين في صفحات CBR (45.25 و46.90 يورو)؛ تحقق منه في Mijn CBR.'
+NL['body']+=('<h2 id="eu-licence">EU-rijbewijs: hoe lang mag je ermee rijden? (RDW)</h2>'
++T([['AM, A1, A2, A, B en BE','Tot <strong>15 jaar</strong> na afgifte, zolang het geldig is.'],['C1, C, D1, D, C1E, CE, D1E en DE','Tot <strong>5 jaar</strong> na afgifte, zolang het geldig is.'],['Termijn al voorbij bij je verhuizing, rijbewijs nog geldig','Nog <strong>2 jaar</strong> na de datum waarop je in Nederland bent komen wonen.'],['EU-rijbewijs afgegeven terwijl je al in Nederland ingeschreven stond','Niet mee rijden; omwisselen via de gemeente.']],['Categorie of situatie','Termijn'])
++'<h2 id="185-days">De 185-dagenregel in detail (rijbewijs van buiten de EU)</h2><ul>'
+'<li>Met een geldig rijbewijs van buiten de EU/EVA mag je tot <strong>185 dagen</strong> nadat je in Nederland woont rijden. Daarna alleen met een Nederlands rijbewijs.</li>'
+'<li><strong>Na 185 dagen niet meer rijden</strong>, ook niet als je aanvraag nog loopt. De RDW heeft <strong>minimaal 15 werkdagen</strong> nodig en ook de Gezondheidsverklaring van het CBR kost tijd: vraag op tijd aan.</li>'
+'<li>Hebben de categorieën op je rijbewijs niet de namen A, B, C, D, E? Neem dan bij voorkeur ook een <strong>internationaal rijbewijs</strong> mee, aangevraagd in het land van afgifte.</li>'
+'<li>Een verlopen rijbewijs van buiten de EU/EVA kan <strong>niet</strong> worden omgewisseld. Verloopt het bijna, start dan de omwisseling bij je gemeente; aanvullende documenten zoals de Gezondheidsverklaring kun je later inleveren.</li>'
+'<li>Ben je toerist en woon je niet in Nederland, dan mag je met je buitenlandse rijbewijs rijden.</li>'
+'<li><strong>Oekraïne (tijdelijke bescherming, verblijfstitel 46):</strong> rijden mag, ook met een verlopen rijbewijs; omwisselen alleen met de 30%-regeling.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p>'
++T([['Ingeschreven op 1 maart 2027 met een Syrisch rijbewijs','Rijden tot ongeveer 2 september 2027 (185 dagen); daarna pas weer na theorie- en praktijkexamen bij het CBR.'],
+['Japans rijbewijs, ingeschreven op 10 januari 2027','Japan staat op de omwissellijst. Vraag op tijd aan (minimaal 15 werkdagen bij de RDW); zonder Nederlands rijbewijs niet meer rijden na ongeveer 14 juli 2027.'],
+['Duits rijbewijs B, afgegeven 1 januari 2015, verhuisd in februari 2027','Rijden tot 1 januari 2030 (15 jaar na afgifte) zolang het geldig is, daarna omwisselen.'],
+['Spaans rijbewijs B uit 2008, verhuisd op 1 februari 2027','Ouder dan 15 jaar: nog 2 jaar na je verhuizing, dus tot 1 februari 2029, zolang het geldig is.'],
+['Vanaf nul in 2027: theorie (Nederlands), praktijk en Gezondheidsverklaring','€ 52,20 + € 148,45 + € 48,50 = € 249,15 aan CBR-kosten, plus het pasje bij de gemeente en de rijlessen.'],
+['Theorie in het Engels in plaats van met tolk (tarieven 2027)','€ 59 in plaats van € 123 plus de tolk: minstens € 64 goedkoper.']],['Situatie','Wat betekent dat']))
+NL['faq']+=[('Mag ik na 185 dagen rijden als mijn omwisseling nog loopt?','Nee. Volgens de RDW mag je na 185 dagen zonder Nederlands rijbewijs niet meer rijden, ook niet als de aanvraag loopt.'),
+('Hoe lang doet de RDW over een omwisseling?','Minimaal 15 werkdagen, langer als er aanvullende informatie nodig is. Reken ook de tijd voor de Gezondheidsverklaring mee.'),
+('Mijn buitenlandse rijbewijs verloopt bijna. Wat nu?','Start de omwisseling nu bij je gemeente als je land op de lijst staat; een verlopen rijbewijs van buiten de EU/EVA kan niet worden omgewisseld. Aanvullende documenten lever je later in.'),
+('Hoe lang mag ik met een EU-rijbewijs B rijden?','Tot 15 jaar na afgifte, zolang het geldig is. Is het ouder dan 15 jaar, dan nog 2 jaar na je verhuizing.'),
+('Ik haalde een EU-rijbewijs terwijl ik in Nederland ingeschreven stond. Mag ik ermee rijden?','Nee. Je moet het omwisselen via de gemeente waar je ingeschreven staat.'),
+('Mijn rijbewijs heeft geen categorieën A, B, C. Is dat een probleem?','Volgens de RDW kun je beter een internationaal rijbewijs meenemen, aangevraagd in het land van afgifte.'),
+('Ik ben toerist. Mag ik met mijn rijbewijs rijden?','Ja, als je niet in Nederland woont.'),
+('Zijn de CBR-tarieven veranderd in 2027?','Ja, vanaf 1 januari 2027: theorie € 52,20, praktijk € 148,45 en Gezondheidsverklaring € 48,50. De volledige tabel staat bij de kosten.'),
+('Ik heb een Oekraïens rijbewijs en tijdelijke bescherming.','Je mag ermee rijden, ook als het verlopen is. Omwisselen alleen met de 30%-regeling.'),
+('Wat is de goedkoopste manier om theorie te doen zonder Nederlands?','In het Engels: € 59 in 2027, veel minder dan met een tolk (€ 123 plus de tolk).')]
+NL['src_note']='Tarieven gecontroleerd bij het CBR en regels voor rijden met en omwisselen van een buitenlands rijbewijs bij de RDW op 22 december 2026. De prijs van de Gezondheidsverklaring voor 2026 staat op twee CBR-pagina’s verschillend (€ 45,25 en € 46,90); controleer in Mijn CBR.'

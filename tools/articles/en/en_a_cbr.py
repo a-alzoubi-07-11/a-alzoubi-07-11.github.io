@@ -14,3 +14,33 @@ faq=[('Can I exchange my Syrian driving licence?','No. Syria is not on the list 
 src_labels=['CBR · What does getting a car driving licence cost? (Dutch)','CBR · Which theory exam suits you? (Dutch)','CBR · How long is my theory exam valid? (Dutch)','CBR · Steps for driving before 18 (2toDrive) (Dutch)','RDW · How does getting a driving licence work? (Dutch)','RDW · Exchanging a foreign driving licence (Dutch)','RDW · Exchanging a foreign driving licence (country list)','RDW · Driving with a foreign driving licence (Dutch)','Rijksoverheid · May I drive in the Netherlands with my foreign driving licence? (Dutch)','Rijksoverheid · Moped licence: when lessons and exam? (Dutch)','CBR · Fees 2027 (Dutch)'],
 src_note='Fees and rules checked with the CBR, RDW and Rijksoverheid on 22 December 2026. The 2026 price of the Health Declaration differs on two CBR pages (€ 45.25 and € 46.90); the 2027 price comes from the official CBR fee list.',
 )
+#deepen-2026-12-22 (mirrors the AR/NL block; RDW re-read 22-12-2026)
+from a_student_finance import T
+assert 'Rijksoverheid' in EN['src_labels'][8]; EN['src_labels'].pop(8)
+EN['body']+=('<h2 id="eu-licence">EU licence: how long may you drive on it? (RDW)</h2>'
++T([['AM, A1, A2, A, B and BE','Up to <strong>15 years</strong> after issue, as long as it is valid.'],['C1, C, D1, D, C1E, CE, D1E and DE','Up to <strong>5 years</strong> after issue, as long as it is valid.'],['Period already over when you moved, licence still valid','Another <strong>2 years</strong> from the date you came to live in the Netherlands.'],['EU licence issued while you were already registered in the Netherlands','Do not drive on it; exchange it via the municipality.']],['Category or situation','Period'])
++'<h2 id="185-days">The 185-day rule in detail (licence from outside the EU)</h2><ul>'
+'<li>With a valid licence from outside the EU/EEA you may drive for up to <strong>185 days</strong> after you start living in the Netherlands. After that only with a Dutch licence.</li>'
+'<li><strong>No driving after 185 days</strong>, not even while your exchange is being processed. The RDW needs <strong>at least 15 working days</strong> and the CBR Health Declaration also takes time: apply early.</li>'
+'<li>Are the categories on your licence not called A, B, C, D, E? Then also carry an <strong>international driving permit</strong>, issued in the country of your licence.</li>'
+'<li>An expired licence from outside the EU/EEA <strong>cannot</strong> be exchanged. If it is about to expire, start the exchange at your municipality; extra documents such as the Health Declaration can follow later.</li>'
+'<li>Tourists who do not live in the Netherlands may drive on their foreign licence.</li>'
+'<li><strong>Ukraine (temporary protection, title 46):</strong> driving is allowed, even with an expired licence; exchange only with the 30% scheme.</li></ul>'
+'<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong></p>'
++T([['Registered on 1 March 2027 with a Syrian licence','Drive until about 2 September 2027 (185 days); after that only after passing the CBR theory and practical exam.'],
+['Japanese licence, registered on 10 January 2027','Japan is on the exchange list. Apply early (at least 15 working days at the RDW); without a Dutch licence no driving after about 14 July 2027.'],
+['German licence B issued on 1 January 2015, moved in February 2027','Drive until 1 January 2030 (15 years after issue) while valid, then exchange.'],
+['Spanish licence B from 2008, moved on 1 February 2027','Older than 15 years: another 2 years after moving, so until 1 February 2029, while valid.'],
+['From zero in 2027: theory (Dutch), practical and Health Declaration','€ 52.20 + € 148.45 + € 48.50 = € 249.15 in CBR fees, plus the card at the municipality and lessons.'],
+['Theory in English instead of with an interpreter (2027 fees)','€ 59 instead of € 123 plus the interpreter: at least € 64 cheaper.']],['Situation','What it means']))
+EN['faq']+=[('May I drive after 185 days while my exchange is in progress?','No. According to the RDW you may not drive after 185 days without a Dutch licence, even while the application is in progress.'),
+('How long does the RDW take for an exchange?','At least 15 working days, longer if more information is needed. Also allow time for the Health Declaration.'),
+('My foreign licence expires soon. What now?','If your country is on the list, start the exchange at your municipality now; an expired licence from outside the EU/EEA cannot be exchanged. Extra documents can follow later.'),
+('How long may I drive on an EU licence B?','Up to 15 years after issue while it is valid. If it is older than 15 years, another 2 years after you moved here.'),
+('I got an EU licence while registered in the Netherlands. May I drive on it?','No. You must exchange it via the municipality where you are registered.'),
+('My licence has no categories A, B, C. Is that a problem?','According to the RDW you had better also carry an international driving permit, issued in the country of your licence.'),
+('I am a tourist. May I drive on my licence?','Yes, if you do not live in the Netherlands.'),
+('Have the CBR fees changed for 2027?','Yes, from 1 January 2027: theory € 52.20, practical € 148.45 and Health Declaration € 48.50. The full table is in the costs section.'),
+('I have a Ukrainian licence and temporary protection.','You may drive on it, even if it has expired. Exchange only with the 30% scheme.'),
+('What is the cheapest way to take the theory exam without Dutch?','In English: € 59 in 2027, much less than with an interpreter (€ 123 plus the interpreter).')]
+EN['src_note']='Fees checked with the CBR and the rules for driving with and exchanging a foreign licence with the RDW on 22 December 2026. The 2026 price of the Health Declaration differs on two CBR pages (€ 45.25 and € 46.90); check in Mijn CBR.'
