@@ -114,6 +114,9 @@ def main():
             dropped.append((item.get("url", "?"), problems))
             continue
         seen.add(item["url"])
+        missing = [k for k in ("title", "summary", "category") if not str((item.get(k) or {}).get("en", "")).strip()]
+        if missing:
+            print(f"WARN {item['url']}: no English {', '.join(missing)}; hidden on the English site")
         if not bilingual(item.get("sourceName"), 140):
             item["sourceName"] = SOURCES[item["source"]][1]
         item["tier"] = SOURCES[item["source"]][0]

@@ -11,6 +11,7 @@ const fixedLanguage=script.dataset.language;
 const ROTATE_MS=7000;
 const T={
  ar:{title:"المستجدات",region:"آخر المستجدات الرسمية",news:"خبر رسمي",ad:"إعلان",confirmed:"قرار نافذ",announced:"إعلان رسمي",proposed:"مقترح",reported:"حسب وسائل الإعلام",read:"اقرأ في المصدر",code:"كود الخصم",copy:"انسخ الكود",copied:"تم النسخ",visit:"زيارة الموقع",wa:"واتساب",all:"كل العروض",prev:"السابق",next:"التالي",pause:"إيقاف التقليب",play:"تشغيل التقليب",note:"تعاون مدفوع. لا نضمن خدمات الشركاء."},
+ en:{title:"Updates",region:"Latest official updates",news:"Official news",ad:"Advertisement",confirmed:"Decision in force",announced:"Officially announced",proposed:"Proposal",reported:"According to media",read:"Read at the source",code:"Discount code",copy:"Copy code",copied:"Copied",visit:"Visit website",wa:"WhatsApp",all:"All offers",prev:"Previous",next:"Next",pause:"Pause rotation",play:"Resume rotation",note:"Paid partnership. We do not guarantee partner services."},
  nl:{title:"Updates",region:"Laatste officiële updates",news:"Officieel nieuws",ad:"Advertentie",confirmed:"Besluit van kracht",announced:"Officieel aangekondigd",proposed:"Voorstel",reported:"Volgens media",read:"Lees bij de bron",code:"Kortingscode",copy:"Kopieer code",copied:"Gekopieerd",visit:"Naar de website",wa:"WhatsApp",all:"Alle aanbiedingen",prev:"Vorige",next:"Volgende",pause:"Wisselen pauzeren",play:"Wisselen hervatten",note:"Betaalde samenwerking. Wij garanderen de diensten van partners niet."}
 };
 const ICON={
@@ -21,7 +22,8 @@ const ICON={
  copy:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg>',
  ext:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'
 };
-const lang=()=>{if(fixedLanguage)return fixedLanguage==="nl"?"nl":"ar";return (document.documentElement.lang||"ar").slice(0,2)==="nl"?"nl":"ar"};
+const lang=()=>{const l=(document.documentElement.lang||fixedLanguage||"ar").slice(0,2);return l==="nl"||l==="en"?l:"ar"};
+const LOCALE={ar:"ar-NL",nl:"nl-NL",en:"en-GB"};
 const pair=(v,l)=>typeof v==="string"?v:(v&&typeof v[l]==="string"?v[l]:"");
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const okUrl=u=>/^https:\/\/[^\s"'<>]+$/i.test(u||"");
@@ -32,7 +34,7 @@ let timer=null,current=0,paused=reduce,hovering=false;
 function newsItems(data,l){
  const t=T[l];
  return (Array.isArray(data&&data.items)?data.items:[]).filter(i=>i&&pair(i.title,l)&&okUrl(i.url)).slice(0,6).map(i=>{
-  let date="";if(/^\d{4}-\d{2}-\d{2}$/.test(i.publishedAt||"")){const d=new Date(i.publishedAt+"T12:00:00");date=`<time datetime="${i.publishedAt}">${esc(new Intl.DateTimeFormat(l==="ar"?"ar-NL":"nl-NL",{day:"numeric",month:"long"}).format(d))}</time>`}
+  let date="";if(/^\d{4}-\d{2}-\d{2}$/.test(i.publishedAt||"")){const d=new Date(i.publishedAt+"T12:00:00");date=`<time datetime="${i.publishedAt}">${esc(new Intl.DateTimeFormat(LOCALE[l],{day:"numeric",month:"long"}).format(d))}</time>`}
   const status=t[i.status]||t.announced,src=pair(i.sourceName,l),sum=pair(i.summary,l),title=pair(i.title,l);
   return `<p class="us-meta"><span class="us-label">${t.news}</span><span>${esc(status)}</span>${date?`<span>${date}</span>`:""}</p>`
    +`<a class="us-title" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>`
@@ -45,7 +47,8 @@ function checked(data,l){
  const d=new Date(data&&data.updatedAt||"");if(isNaN(d))return"";
  const z={timeZone:"Europe/Amsterdam"},day=x=>x.toLocaleDateString("en-CA",z),now=new Date(),y=new Date(now-864e5);
  const hm=d.toLocaleTimeString("nl-NL",{...z,hour:"2-digit",minute:"2-digit"});
- const ar=l==="ar",w=day(d)===day(now)?(ar?"تم الفحص اليوم":"Vandaag gecontroleerd"):day(d)===day(y)?(ar?"آخر فحص: أمس":"Laatst gecontroleerd: gisteren"):(ar?"آخر فحص: ":"Laatst gecontroleerd: ")+new Intl.DateTimeFormat(ar?"ar-NL":"nl-NL",{...z,day:"numeric",month:"long"}).format(d);
+ const ar=l==="ar",W={ar:["تم الفحص اليوم","آخر فحص: أمس","آخر فحص: "],nl:["Vandaag gecontroleerd","Laatst gecontroleerd: gisteren","Laatst gecontroleerd: "],en:["Checked today","Last checked: yesterday","Last checked: "]}[l];
+ const w=day(d)===day(now)?W[0]:day(d)===day(y)?W[1]:W[2]+new Intl.DateTimeFormat(LOCALE[l],{...z,day:"numeric",month:"long"}).format(d);
  return `<span class="us-chk">${w} · <bdi dir="ltr">${hm}</bdi></span>`;
 }
 function render(news){

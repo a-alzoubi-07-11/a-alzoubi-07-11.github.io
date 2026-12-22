@@ -4,6 +4,7 @@ Run:  python3 tools/tool_tiles.py   (rewrites the tile block in both tools pages
 Edit TILES to add or reorder a tool; colours: blue, green, orange, red.
 """
 import re
+import runpy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -171,6 +172,7 @@ def write_menu_json() -> None:
 
 if __name__ == "__main__":
     write_menu_json()
+    runpy.run_path(str(ROOT / ".github/scripts/build_links_page.py"))
     update_tools_page(ROOT / "tools.html", "ar")
     update_tools_page(ROOT / "nl/tools.html", "nl")
     if (ROOT / "en/tools.html").exists():

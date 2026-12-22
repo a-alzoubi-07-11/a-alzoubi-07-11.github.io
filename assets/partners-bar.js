@@ -7,15 +7,16 @@
    - The visitor can close it for this browser session. No tracking, no cookies. */
 (()=>{"use strict";
 if(window.__partnersBar)return;window.__partnersBar=true;
-const HOME=/^\/(nl\/)?(index\.html)?$/.test(location.pathname);
-const nl=(document.documentElement.lang||"ar").slice(0,2)==="nl";
-const T=nl?{pause:"Strook pauzeren",play:"Strook afspelen",ad:"Advertentie",code:"Code",close:"Sluiten",visit:"Bekijk",wa:"App via WhatsApp",all:"Alle aanbiedingen"}
+const HOME=/^\/((nl|en)\/)?(index\.html)?$/.test(location.pathname);
+const lg=(document.documentElement.lang||"ar").slice(0,2),L=lg==="nl"||lg==="en"?lg:"ar",nl=L==="nl",en=L==="en",LTR=L!=="ar";
+const T=en?{pause:"Pause the strip",play:"Play the strip",ad:"Advertisement",code:"Code",close:"Close",visit:"View",wa:"Message on WhatsApp",all:"All offers"}
+            :nl?{pause:"Strook pauzeren",play:"Strook afspelen",ad:"Advertentie",code:"Code",close:"Sluiten",visit:"Bekijk",wa:"App via WhatsApp",all:"Alle aanbiedingen"}
             :{pause:"إيقاف حركة الشريط",play:"تشغيل حركة الشريط",ad:"إعلان",code:"كود الخصم",close:"إغلاق",visit:"زيارة",wa:"راسلهم واتساب",all:"كل العروض"};
 const KEY="gn-partners-closed";
 try{if(sessionStorage.getItem(KEY)==="1")return;}catch(_){}
 const today=new Date().toISOString().slice(0,10);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const okUrl=u=>/^https:\/\/[^\s"'<>]+$/i.test(u||"");const tag=(u,ref)=>/^https:\/\/www\.awin1\.com\//.test(u)&&!/[?&]clickref=/.test(u)?u+"&clickref="+ref+(nl?"-nl":"-ar"):u;
+const okUrl=u=>/^https:\/\/[^\s"'<>]+$/i.test(u||"");const tag=(u,ref)=>/^https:\/\/www\.awin1\.com\//.test(u)&&!/[?&]clickref=/.test(u)?u+"&clickref="+ref+"-"+L:u;
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const SPEED=30; // px per second: calm reading speed
 const LOOPS=3;  // then it stands still (moving content must not run forever)
@@ -51,20 +52,21 @@ const css=`
 const PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
 const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 function item(o){
-  const name=nl&&o.partner_nl?o.partner_nl:o.partner,title=(o.title&&(o.title[nl?"nl":"ar"]||o.title.ar||o.title.nl))||"",kind=(o.kind&&(o.kind[nl?"nl":"ar"]||o.kind.ar))||"";
+  const name=LTR&&o.partner_nl?o.partner_nl:o.partner,title=(o.title&&(o.title[L]||o.title.nl||o.title.ar))||"",kind=(o.kind&&(o.kind[L]||o.kind.nl||o.kind.ar))||"";
   // strip_link "whatsapp": the strip opens a WhatsApp chat with the partner, with a ready message naming the site and the code
   const wa=o.strip_link==="whatsapp"&&/^\d{8,15}$/.test(o.whatsapp||"");
-  const msg=nl?`Hallo, ik kom via Gids Nederland (gidsnederland.nl)${o.code?` en wil graag de korting met code ${o.code}`:""}.`
+  const msg=en?`Hello, I found you through Gids Nederland (gidsnederland.nl)${o.code?` and would like the discount with code ${o.code}`:""}.`
+              :nl?`Hallo, ik kom via Gids Nederland (gidsnederland.nl)${o.code?` en wil graag de korting met code ${o.code}`:""}.`
               :`مرحباً، وصلت إليكم من موقع دليل هولندا بالعربية (gidsnederland.nl)${o.code?` وأريد الاستفادة من الخصم بالكود ${o.code}`:""}.`;
   const href=wa?`https://wa.me/${o.whatsapp}?text=${encodeURIComponent(msg)}`:tag(o.url,"gn-bar");
-  return `<a class="pt-item" dir="${nl?"ltr":"rtl"}" href="${esc(href)}" target="_blank" rel="sponsored noopener">`
+  return `<a class="pt-item" dir="${LTR?"ltr":"rtl"}" href="${esc(href)}" target="_blank" rel="sponsored noopener">`
     +`<span class="pt-name">${esc(name)}</span>`+(kind?`<span class="pt-kind">${esc(kind)}</span>`:"")+`<span class="pt-sep">·</span><span>${esc(title)}</span>`
     +(o.code?`<span class="pt-sep">·</span><span>${T.code}</span><span class="pt-code">${esc(o.code)}</span>`:"")
-    +`<span class="pt-sep">·</span><span class="pt-go">${wa?T.wa:T.visit} ${nl?"→":"←"}</span></a><span class="pt-dot" aria-hidden="true"></span>`;
+    +`<span class="pt-sep">·</span><span class="pt-go">${wa?T.wa:T.visit} ${LTR?"→":"←"}</span></a><span class="pt-dot" aria-hidden="true"></span>`;
 }
 function render(items){
   const st=document.createElement("style");st.textContent=css;document.head.append(st);
-  const bar=document.createElement("aside");bar.className="pt";bar.dir=nl?"ltr":"rtl";bar.setAttribute("aria-label",T.ad);
+  const bar=document.createElement("aside");bar.className="pt";bar.dir=LTR?"ltr":"rtl";bar.setAttribute("aria-label",T.ad);
   const one=items.map(item).join("");
   bar.innerHTML=`<span class="pt-ad">${T.ad}</span><div class="pt-view"><div class="pt-track"><div class="pt-copy">${one}</div></div></div>`
     +`<button type="button" class="pt-p" aria-pressed="false" aria-label="${T.pause}">${PAUSE}</button>`
@@ -84,7 +86,7 @@ function render(items){
     if(reduce){bar.classList.add("pt-static");return}
     const twin=copy.cloneNode(true);twin.setAttribute("aria-hidden","true");twin.querySelectorAll("a").forEach(a=>a.tabIndex=-1);track.append(twin);
     const w=copy.getBoundingClientRect().width,dur=w/SPEED*1000;
-    const frames=nl?[{transform:"translateX(0)"},{transform:`translateX(${-w}px)`}]   // Dutch: right-to-left
+    const frames=LTR?[{transform:"translateX(0)"},{transform:`translateX(${-w}px)`}]   // Dutch: right-to-left
                    :[{transform:`translateX(${-w}px)`},{transform:"translateX(0)"}];  // Arabic: left-to-right
     anim=track.animate(frames,{duration:dur,iterations:LOOPS,easing:"linear"});
     anim.onfinish=()=>{anim=null;bar.classList.add("pt-static");track.style.transform="none"};

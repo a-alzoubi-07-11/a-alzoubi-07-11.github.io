@@ -1,8 +1,9 @@
 /* KNM practice quiz. Questions: assets/knm-questions.js. Score stays in this browser only. */
 (function(){'use strict';
 var root=document.getElementById('knm');if(!root||!window.GN_KNM)return;
-var D=window.GN_KNM,nl=(document.documentElement.lang||'').slice(0,2)==='nl',L=nl?1:0;
-var T=nl?{pick:'Kies een onderwerp',all:'Alle onderwerpen',start:'Start (10 vragen)',q:'Vraag',of:'van',next:'Volgende vraag',finish:'Bekijk je score',right:'Goed!',wrong:'Niet goed.',ans:'Het goede antwoord:',score:'Je score',best:'Je beste score op dit apparaat',again:'Opnieuw oefenen',other:'Ander onderwerp',review:'Deze vragen had je fout',none:'Alles goed. Probeer een ander onderwerp.',count:'vragen'}
+var D=window.GN_KNM,lg=(document.documentElement.lang||'').slice(0,2),nl=lg==='nl',en=lg==='en',L=en?2:nl?1:0;
+var T=en?{pick:'Choose a topic',all:'All topics',start:'Start (10 questions)',q:'Question',of:'of',next:'Next question',finish:'See your score',right:'Correct!',wrong:'Not correct.',ans:'The right answer:',score:'Your score',best:'Your best score on this device',again:'Practise again',other:'Another topic',review:'Questions you got wrong',none:'All correct. Try another topic.',count:'questions'}
+     :nl?{pick:'Kies een onderwerp',all:'Alle onderwerpen',start:'Start (10 vragen)',q:'Vraag',of:'van',next:'Volgende vraag',finish:'Bekijk je score',right:'Goed!',wrong:'Niet goed.',ans:'Het goede antwoord:',score:'Je score',best:'Je beste score op dit apparaat',again:'Opnieuw oefenen',other:'Ander onderwerp',review:'Deze vragen had je fout',none:'Alles goed. Probeer een ander onderwerp.',count:'vragen'}
           :{pick:'اختر موضوعاً',all:'كل المواضيع',start:'ابدأ (10 أسئلة)',q:'السؤال',of:'من',next:'السؤال التالي',finish:'اعرض نتيجتك',right:'صحيح!',wrong:'غير صحيح.',ans:'الجواب الصحيح:',score:'نتيجتك',best:'أفضل نتيجة لك على هذا الجهاز',again:'تدرّب من جديد',other:'موضوع آخر',review:'أسئلة أخطأت فيها',none:'كل الإجابات صحيحة. جرّب موضوعاً آخر.',count:'سؤالاً'};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}

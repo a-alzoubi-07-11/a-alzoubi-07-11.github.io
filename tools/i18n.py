@@ -86,30 +86,32 @@ def en_title(rel):
     return re.sub(r'</?span>', '', m.group(1)).strip() if m else None
 
 
-LINK = re.compile(r'<a href="(?:https://gidsnederland\.nl)?/nl/([^"#?]*)([#?][^"]*)?"([^>]*)>(.*?)</a>', re.S)
+LINK = re.compile(r'<a ([^>]*?)href="(?:https://gidsnederland\.nl)?/nl/([^"#?]*)([#?][^"]*)?"([^>]*)>(.*?)</a>', re.S)
 
 
 def localize_links(s):
     """English pages: point internal links at the English twin when it exists (else stay on the Dutch page).
     Related-guide link texts take the English page title."""
     def fix(m):
-        path, tail, attrs, inner = m.group(1), m.group(2) or '', m.group(3), m.group(4)
+        pre, path, tail, attrs, inner = m.group(1), m.group(2), m.group(3) or '', m.group(4), m.group(5)
         target = path if path and not path.endswith('/') else path + 'index.html'
         if not (ROOT / 'en' / target).exists():
             return m.group(0)
-        if 'hreflang=' in attrs:      # language buttons are handled elsewhere
+        if 'hreflang=' in pre + attrs:      # language buttons are handled elsewhere
             return m.group(0)
-        if path.startswith('articles/') and re.fullmatch(r'(<span>)?[^<>]*(</span>)?', inner) and 'class=' not in attrs:
+        if path.startswith('articles/') and re.fullmatch(r'(<span>)?[^<>]*(</span>)?', inner) and 'class=' not in pre + attrs:
             t = en_title('en/' + target)
             if t and not tail:
                 inner = t
-        return f'<a href="/en/{path}{tail}"{attrs}>{inner}</a>'
+        return f'<a {pre}href="/en/{path}{tail}"{attrs}>{inner}</a>'
     return LINK.sub(fix, s)
 
 
 def rewrite(rel, s):
     if lang_of(rel) == 'en':
         s = localize_links(s)
+        # English text must not be tagged as Dutch (screen readers, translation, search engines).
+        s = s.replace('<div lang="nl" dir="ltr">', '<div lang="en" dir="ltr">').replace('class="cv-guide" lang="nl"', 'class="cv-guide" lang="en"')
     tw = twins(rel)
     if len(tw) < 2:
         return s

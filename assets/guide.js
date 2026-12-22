@@ -8,7 +8,7 @@ document.getElementById('guide-search')?.addEventListener('input',filter);docume
 /* 🔊 Dutch pronunciation buttons: glossary tables (header «النطق» or «Begrip») and any [data-say] element.
    Uses the browser's own speech engine (speechSynthesis, nl-NL); nothing is sent to us. */
 (function(){if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance!=='function')return;
-var ar=(document.documentElement.lang||'').slice(0,2)!=='nl',label=ar?'استمع للفظ بالهولندي':'Luister naar de uitspraak',voice=null;
+var lg=(document.documentElement.lang||'ar').slice(0,2),label=lg==='nl'?'Luister naar de uitspraak':lg==='en'?'Listen to the pronunciation':'استمع للفظ بالهولندي',voice=null;
 function pick(){var v=speechSynthesis.getVoices().filter(function(x){return /^nl(-|_|$)/i.test(x.lang)});voice=v.filter(function(x){return /nl.NL/i.test(x.lang)})[0]||v[0]||null}
 pick();if(speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',pick);
 function say(t,btn){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t.replace(/[…«»"]/g,' ').trim());u.lang='nl-NL';u.rate=.85;if(voice)u.voice=voice;
@@ -20,26 +20,26 @@ if(h.indexOf('النطق')<0&&h[0]!=='Begrip')return;t.querySelectorAll('tbody t
 document.querySelectorAll('[data-say]').forEach(function(el){add(el,el.getAttribute('data-say')||el.textContent.trim())});})();
 /* checklist: ticks are kept in this browser only */
 (function(){var lists=document.querySelectorAll('.gn-check[data-key]');if(!lists.length)return;
-var ar=(document.documentElement.lang||'ar').slice(0,2)!=='nl';
+var lg=(document.documentElement.lang||'ar').slice(0,2),T=function(a,n,e){return lg==='nl'?n:lg==='en'?e:a};
 lists.forEach(function(ul){var key='gn_chk_'+ul.getAttribute('data-key'),st={};try{st=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
 var boxes=ul.querySelectorAll('input[type=checkbox]');var bar=document.createElement('p');bar.className='gn-check-bar';var cnt=document.createElement('span');
-var rs=document.createElement('button');rs.type='button';rs.className='tool-button secondary';rs.textContent=ar?'امسح العلامات':'Vinkjes wissen';
-var pr=document.createElement('button');pr.type='button';pr.className='tool-button secondary';pr.textContent=ar?'اطبع القائمة':'Lijst printen';
-function upd(){var n=0;boxes.forEach(function(b){if(b.checked)n++});cnt.textContent=(ar?'جاهز: ':'Klaar: ')+n+' / '+boxes.length;try{localStorage.setItem(key,JSON.stringify(st))}catch(e){}}
+var rs=document.createElement('button');rs.type='button';rs.className='tool-button secondary';rs.textContent=T('امسح العلامات','Vinkjes wissen','Clear ticks');
+var pr=document.createElement('button');pr.type='button';pr.className='tool-button secondary';pr.textContent=T('اطبع القائمة','Lijst printen','Print list');
+function upd(){var n=0;boxes.forEach(function(b){if(b.checked)n++});cnt.textContent=(T('جاهز: ','Klaar: ','Done: '))+n+' / '+boxes.length;try{localStorage.setItem(key,JSON.stringify(st))}catch(e){}}
 boxes.forEach(function(b,i){b.checked=!!st[i];b.addEventListener('change',function(){st[i]=b.checked;upd()})});
 rs.addEventListener('click',function(){st={};boxes.forEach(function(b){b.checked=false});upd()});pr.addEventListener('click',function(){window.print()});
 bar.appendChild(cnt);bar.appendChild(rs);bar.appendChild(pr);ul.parentNode.insertBefore(bar,ul);upd()})})();
 /* reading aid: a slim "you are here" bar that opens the contents (one tap to any section),
    and a copy-link button on every section title */
 (function(){var toc=document.querySelector('nav.toc');if(!toc)return;
-var ar=(document.documentElement.lang||'ar').slice(0,2)!=='nl';
+var lg=(document.documentElement.lang||'ar').slice(0,2),T=function(a,n,e){return lg==='nl'?n:lg==='en'?e:a};
 var links=[].slice.call(toc.querySelectorAll('a[href^="#"]')),items=[];
 links.forEach(function(a){var h=document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));if(h)items.push({a:a,h:h,t:a.textContent.trim()})});
 if(items.length<3)return;
 var LINK='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>';
 var OK='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='gn-anchor';
-var lbl=ar?'انسخ رابط هالفقرة':'Kopieer de link naar dit deel';b.setAttribute('aria-label',lbl);b.title=lbl;b.innerHTML=LINK;
+var lbl=T('انسخ رابط هالفقرة','Kopieer de link naar dit deel','Copy the link to this section');b.setAttribute('aria-label',lbl);b.title=lbl;b.innerHTML=LINK;
 b.addEventListener('click',function(){var u=location.href.split('#')[0]+'#'+it.h.id;history.replaceState(null,'','#'+it.h.id);
 var done=function(){b.innerHTML=OK;b.classList.add('ok');setTimeout(function(){b.innerHTML=LINK;b.classList.remove('ok')},1600)};
 if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(done,done);else done()});

@@ -80,14 +80,16 @@ available, otherwise WebFetch/WebSearch. The shell usually cannot reach these si
   "source": "SZW",
   "publishedAt": "2026-09-29",
   "firstSeen": "2026-10-04",
-  "category": {"ar": "طاقة ودخل", "nl": "Energie"},
+  "category": {"ar": "طاقة ودخل", "nl": "Energie", "en": "..."},
   "status": "announced",
-  "title": {"ar": "...", "nl": "..."},
-  "summary": {"ar": "...", "nl": "..."},
+  "title": {"ar": "...", "nl": "...", "en": "..."},
+  "summary": {"ar": "...", "nl": "...", "en": "..."},
   "url": "https://www.rijksoverheid.nl/actueel/nieuws/..."
 }
 ```
 
+- Add "en" (plain English, same facts) to title, summary, category and sourceName. An item without
+  "en" is not shown on the English site.
 - Title is at most 140 characters, summary at most 220, category at most 30.
 - Arabic must be plain Modern Standard Arabic. Keep Dutch official terms in Latin script
   where readers need them (for example Huurcommissie, Noodfonds Energie, WIA).
