@@ -84,36 +84,37 @@
   const send = $("#gids-chat-send");
   const history = [];
 
-  function isDutch() {
+  function uiLang() {
     const stored = (() => { try { return localStorage.getItem("mbo_site_lang"); } catch (_) { return ""; } })();
-    return (document.documentElement.lang || stored || "ar").toLowerCase().startsWith("nl");
+    const l = (document.documentElement.lang || stored || "ar").slice(0, 2).toLowerCase();
+    return l === "nl" || l === "en" ? l : "ar";
   }
+  const t = (nl, ar, en) => ({ nl, ar, en })[uiLang()];
+  const welcomeText = () => t(
+    "Welkom! Stel je vraag in het Nederlands of Arabisch. Antwoorden zijn automatisch en geen juridisch of financieel advies; controleer belangrijke informatie altijd bij de officiële bron.",
+    "أهلاً بك! اسأل بالعربية أو الهولندية. الردود آلية وليست استشارة قانونية أو مالية؛ تحقّق من المعلومات المهمة دائماً عبر المصدر الرسمي.",
+    "Welcome! Ask your question in English, Dutch or Arabic. Answers are automated and are not legal or financial advice; always check important information with the official source.");
 
   function localize() {
-    const nl = isDutch();
-    root.lang = nl ? "nl" : "ar";
-    root.dir = nl ? "ltr" : "rtl";
-    panel.setAttribute("aria-label", nl ? "Gids Nederland chat" : "محادثة مساعد Gids Nederland");
-    launcher.setAttribute("aria-label", nl ? "Chat openen" : "افتح المحادثة");
+    root.lang = uiLang();
+    root.dir = t("ltr", "rtl", "ltr");
+    panel.setAttribute("aria-label", t("Gids Nederland chat", "محادثة مساعد Gids Nederland", "Gids Nederland chat"));
+    launcher.setAttribute("aria-label", t("Chat openen", "افتح المحادثة", "Open chat"));
     const welcome = feed.querySelector("[data-gids-welcome]");
-    if (welcome) welcome.textContent = nl
-      ? "Welkom! Stel je vraag in het Nederlands of Arabisch. Antwoorden zijn automatisch en geen juridisch of financieel advies; controleer belangrijke informatie altijd bij de officiële bron."
-      : "أهلاً بك! اسأل بالعربية أو الهولندية. الردود آلية وليست استشارة قانونية أو مالية؛ تحقّق من المعلومات المهمة دائماً عبر المصدر الرسمي.";
-    $(".gids-chat-launch-label").textContent = nl ? "Chat met ons" : "اسأل المساعد";
-    $(".gids-chat-title").textContent = nl ? "Gids Nederland assistent" : "مساعد Gids Nederland";
-    $(".gids-chat-subtitle").textContent = nl ? "Vragen over Nederland? Stel ze hier." : "اسأل عن الدراسة والحياة في هولندا";
-    $(".gids-chat-privacy").textContent = nl
-      ? "De chat wordt naar Cloudflare AI gestuurd. Deel geen persoonlijke gegevens."
-      : "تُرسل رسالتك إلى Cloudflare AI. لا ترسل بيانات شخصية.";
-    $("#gids-chat-close").setAttribute("aria-label", nl ? "Chat sluiten" : "إغلاق المحادثة");
-    input.placeholder = nl ? "Typ je vraag…" : "اكتب سؤالك هنا…";
-    send.textContent = nl ? "Verstuur" : "إرسال";
+    if (welcome) welcome.textContent = welcomeText();
+    $(".gids-chat-launch-label").textContent = t("Chat met ons", "اسأل المساعد", "Ask the assistant");
+    $(".gids-chat-title").textContent = t("Gids Nederland assistent", "مساعد Gids Nederland", "Gids Nederland assistant");
+    $(".gids-chat-subtitle").textContent = t("Vragen over Nederland? Stel ze hier.", "اسأل عن الدراسة والحياة في هولندا", "Questions about the Netherlands? Ask here.");
+    $(".gids-chat-privacy").textContent = t("De chat wordt naar Cloudflare AI gestuurd. Deel geen persoonlijke gegevens.", "تُرسل رسالتك إلى Cloudflare AI. لا ترسل بيانات شخصية.", "Your message is sent to Cloudflare AI. Do not share personal data.");
+    $("#gids-chat-close").setAttribute("aria-label", t("Chat sluiten", "إغلاق المحادثة", "Close chat"));
+    input.placeholder = t("Typ je vraag…", "اكتب سؤالك هنا…", "Type your question…");
+    send.textContent = t("Verstuur", "إرسال", "Send");
   }
 
   // Replies are plain text; only real http(s) links in the reply become clickable (no generated links).
   function linkify(text) {
     const frag = document.createDocumentFragment();
-    const re = /(https?:\/\/[^\s<>"'()]+[^\s<>"'().,،؛:!?])|((?:^|\s)(\/(?:nl\/)?(?:articles|calculators|categories)\/[a-z0-9-]+\.html|\/beroep\/|\/cv\.html|\/tools\.html))/g;
+    const re = /(https?:\/\/[^\s<>"'()]+[^\s<>"'().,،؛:!?])|((?:^|\s)(\/(?:(?:nl|en)\/)?(?:articles|calculators|categories)\/[a-z0-9-]+\.html|\/beroep\/|\/cv\.html|\/tools\.html))/g;
     let last = 0, m;
     while ((m = re.exec(text))) {
       const url = m[1] || m[3], start = m[1] ? m.index : m.index + m[2].indexOf(url);
@@ -144,7 +145,7 @@
   async function related(question, box, title) {
     try {
       await loadSearch();
-      const res = window.SiteSearch.search(question, isDutch() ? "nl" : "ar", 3).results;
+      const res = window.SiteSearch.search(question, uiLang(), 3).results;
       if (!res.length) return false;
       const wrap = document.createElement("div");
       wrap.className = "gids-chat-related";
@@ -178,12 +179,7 @@
   }
 
   localize();
-  addMessage(
-    isDutch()
-      ? "Welkom! Stel je vraag in het Nederlands of Arabisch. Antwoorden zijn automatisch en geen juridisch of financieel advies; controleer belangrijke informatie altijd bij de officiële bron."
-      : "أهلاً بك! اسأل بالعربية أو الهولندية. الردود آلية وليست استشارة قانونية أو مالية؛ تحقّق من المعلومات المهمة دائماً عبر المصدر الرسمي.",
-    "bot"
-  );
+  addMessage(welcomeText(), "bot");
 
   feed.firstElementChild?.setAttribute("data-gids-welcome", "");
   const langObserver = new MutationObserver(localize);
@@ -212,11 +208,11 @@
     history.push({ role: "user", content: text });
     addMessage(text, "user");
     send.disabled = true;
-    send.textContent = isDutch() ? "…" : "…";
+    send.textContent = "…";
 
     const pending = document.createElement("div");
     pending.className = "gids-chat-message bot";
-    pending.textContent = isDutch() ? "Even zoeken…" : "لحظة، أجهز الإجابة…";
+    pending.textContent = t("Even zoeken…", "لحظة، أجهز الإجابة…", "One moment…");
     feed.appendChild(pending);
     feed.scrollTop = feed.scrollHeight;
 
@@ -226,25 +222,25 @@
       history.push({ role: "assistant", content: reply });
       const msg = addMessage(reply, "bot");
       const context = history.filter(m => m.role === "user").slice(-2).map(m => m.content).join(" ");
-      related(context, msg, isDutch() ? "Gidsen op deze site:" : "أدلة من الموقع:");
+      related(context, msg, t("Gidsen op deze site:", "أدلة من الموقع:", "Guides on this site:"));
     } catch (err) {
       history.pop();   // a failed question must not stay in the history (two user turns in a row break the next request)
       const why = {
-        timeout: ["De assistent reageert nu te traag.", "المساعد يتأخر في الرد الآن."],
-        busy: ["De assistent is nu druk.", "المساعد مشغول الآن."],
-        network: ["Geen verbinding met de assistent.", "لا يوجد اتصال بالمساعد."],
-      }[err && err.code] || ["De assistent kan nu niet antwoorden.", "تعذّر الحصول على رد من المساعد الآن."];
-      pending.textContent = (isDutch() ? why[0] + " Probeer het later opnieuw. Misschien helpt een van deze gidsen:" : why[1] + " حاول بعد قليل. قد يفيدك أحد هذه الأدلة:");
+        timeout: ["De assistent reageert nu te traag.", "المساعد يتأخر في الرد الآن.", "The assistant is responding too slowly."],
+        busy: ["De assistent is nu druk.", "المساعد مشغول الآن.", "The assistant is busy."],
+        network: ["Geen verbinding met de assistent.", "لا يوجد اتصال بالمساعد.", "No connection to the assistant."],
+      }[err && err.code] || ["De assistent kan nu niet antwoorden.", "تعذّر الحصول على رد من المساعد الآن.", "The assistant cannot answer right now."];
+      pending.textContent = t(why[0] + " Probeer het later opnieuw. Misschien helpt een van deze gidsen:", why[1] + " حاول بعد قليل. قد يفيدك أحد هذه الأدلة:", why[2] + " Try again later. One of these guides may help:");
       const found = await related(text, pending, "");
       if (!found) {
         const a = document.createElement("a");
-        a.href = isDutch() ? "/nl/articles.html" : "/articles.html";
-        a.textContent = isDutch() ? "Alle gidsen bekijken" : "تصفح كل الأدلة";
+        a.href = t("/nl/articles.html", "/articles.html", "/en/articles.html");
+        a.textContent = t("Alle gidsen bekijken", "تصفح كل الأدلة", "See all guides");
         pending.append(document.createElement("br"), a);
       }
     } finally {
       send.disabled = false;
-      send.textContent = isDutch() ? "Verstuur" : "إرسال";
+      send.textContent = t("Verstuur", "إرسال", "Send");
       input.focus();
     }
   });

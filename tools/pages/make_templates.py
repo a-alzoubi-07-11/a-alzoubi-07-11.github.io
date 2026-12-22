@@ -6,7 +6,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page  # noqa: E402
 
-HEAD = '<link rel="stylesheet" href="/assets/letter-templates.css?v=1"><script src="/assets/letter-templates.js?v=1" defer></script>'
+HEAD = '<link rel="stylesheet" href="/assets/letter-templates.css?v=1"><script src="/assets/letter-templates.js?v=2" defer></script>'
 AR = dict(title='نماذج رسائل هولندية جاهزة', desc='نماذج رسائل بالهولندية مع شرح عربي: طلب موعد، طلب وثائق، سؤال للبلدية، إلغاء اشتراك، ورسالة لصاحب العمل. املأ الحقول وانسخ الرسالة.',
   main=('<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="مسار التنقل / Kruimelpad"><ol><li><a href="/"><span>الرئيسية</span></a></li>'
         '<li><a href="/tools.html"><span>الأدوات</span></a></li><li aria-current="page"><span>نماذج رسائل</span></li></ol></nav><article class="reader"><h1><span>نماذج رسائل هولندية جاهزة</span></h1>'

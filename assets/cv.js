@@ -3,7 +3,8 @@
 (() => {
   'use strict';
   const S = window.CvSuggestions, T = window.CvTranslate;
-  const ui = (document.documentElement.dataset.fixedLanguage || document.documentElement.lang) === 'nl' ? 'nl' : 'ar';
+  const uiCode = document.documentElement.dataset.fixedLanguage || document.documentElement.lang;
+  const ui = uiCode === 'nl' || uiCode === 'en' ? uiCode : 'ar';
   const LEVELS = ['native', 'C2', 'C1', 'B2', 'B1', 'A2', 'A1'];
   const LEVEL_BARS = { native: 5, C2: 5, C1: 4, B2: 4, B1: 3, A2: 2, A1: 1 };
   const TEMPLATES = ['modern', 'classic', 'compact'];
@@ -50,6 +51,43 @@
       saved: 'محفوظة على جهازك تلقائياً', saveError: 'تعذّر الحفظ على الجهاز. احفظ نسخة احتياطية أو PDF قبل إغلاق الصفحة.', clear: 'مسح البيانات', undo: 'استعادة البيانات', restore: 'استعادة المسودة المحفوظة', emptyHint: 'الأمثلة الباهتة للتوضيح فقط؛ اكتب بياناتك للبدء.',
       required: 'أدخل اسمك بالأحرف اللاتينية كما في وثائقك.', emailInvalid: 'تحقق من البريد الإلكتروني.', needName: 'أضف اسمك في الخطوة الأولى قبل تحميل PDF.',
       placeholders: { name: 'Jan de Vries', title: 'مثال: عامل مستودع', city: 'روتردام / Rotterdam', phone: '06 00000000', email: 'naam@example.com', linkedin: 'linkedin.com/in/…', role: 'مثال: كاشير', company: 'Albert Heijn', place: 'Utrecht', tasks: 'مثال: ساعدت الزبائن عند الصندوق\nرتّبت الرفوف', programme: 'مثال: بكالوريوس محاسبة', school: 'Universiteit van Damascus', langName: 'مثال: العربية', interests: 'مثال: كرة القدم، الطبخ' }
+    },
+    en: {
+      title: 'Make your CV', intro: 'Pick suggestions or type your own text. Your CV is ready in English or Dutch, and you see it take shape as you go.',
+      privacy: 'Your draft and photo stay on this device. Arabic text is sent automatically to a translation service; name, phone, email and photo are not. Other text appears exactly as you type it. See the privacy policy.', privacyLink: 'Privacy policy',
+      steps: ['Your details', 'Profile', 'Experience', 'Education', 'Skills and languages', 'Design and download'],
+      next: 'Next', previous: 'Back', optional: 'optional', add: 'Add', remove: 'Remove', moveUp: 'Move up', moveDown: 'Move down', edit: 'Edit', done: 'Done',
+      name: 'Full name in Latin letters', nameHint: 'Write your name as it appears on your documents.', jobTitle: 'Job you are looking for', city: 'Where you live', phone: 'Phone', email: 'Email', linkedin: 'LinkedIn profile', license: 'Driving licence',
+      photo: 'Profile photo', photoTip: 'A photo is optional in the Netherlands. If you add one, choose a clear photo with a calm background.', choosePhoto: 'Add photo', changePhoto: 'Change photo', removePhoto: 'Remove photo', photoAlt: 'CV profile photo', photoLoading: 'Preparing photo…', photoError: 'Choose a JPG, PNG or WebP under 10 MB.', photoReady: 'Photo added.',
+      profile: 'A short description of yourself', profileHint: '3 to 5 sentences: who you are, your experience, your strengths and the work you want.', profilePlaceholder: 'Example: warehouse worker with two years of order picking experience. I work accurately, I am punctual and I am looking for a full-time job in Rotterdam.',
+      generate: 'Write a profile for me', generateHint: 'Based on your job, experience, skills and languages. Edit it afterwards so it sounds like you.', words: 'words', replaceProfile: 'This replaces your current text. “Restore” brings it back.', restoreProfile: 'Restore previous text',
+      workEmpty: 'No work experience yet? No problem. Add volunteering or an internship, or go to the next step.', addWork: 'Add work', newWork: 'New job', role: 'Job title', company: 'Company or organisation', companyHint: 'Write the company name as it is.', place: 'City', from: 'From', to: 'To', current: 'I work here now', month: 'Month', year: 'Year',
+      tasks: 'Tasks and results', tasksHint: 'One task per line. Start with a verb: helped, arranged, drove…', taskIdeas: 'Task ideas', field: 'Field',
+      eduEmpty: 'Add your education or language course. Education from your home country counts too.', addEdu: 'Add education', newEdu: 'New education', programme: 'Programme or diploma', school: 'School or university', schoolHint: 'Write the name in Latin letters if possible.', status: 'Status', statuses: { done: 'Diploma obtained', ongoing: 'Still studying', none: 'Not completed' },
+      certs: 'Certificates and courses', certPlaceholder: 'Example: VCA certificate', examples: 'Examples',
+      skills: 'Skills', skillsHint: 'Choose 4 to 8 skills that fit the job.', customSkill: 'Another skill', customSkillPlaceholder: 'Example: MIG welding',
+      languages: 'Languages', addLang: 'Add language', langName: 'Language', level: 'Level', chooseLevel: 'Choose level', levels: { native: 'Native', C2: 'C2 – proficient', C1: 'C1 – advanced', B2: 'B2 – upper intermediate', B1: 'B1 – intermediate', A2: 'A2 – elementary', A1: 'A1 – beginner' }, quickLangs: 'Quick add',
+      interests: 'Hobbies and interests', interestsHint: 'Optional. Separate with commas.', references: 'Add “References available on request”',
+      design: 'Design', templates: { modern: ['Modern', 'Coloured side column for contact and skills'], classic: ['Classic', 'Calm and formal, for office and care'], compact: ['Compact', 'A lot of information on one page'] },
+      color: 'Colour', accents: ['Delft blue', 'Polder green', 'Brick red', 'Grey', 'Purple'], outLang: 'CV language', outNames: { nl: 'Dutch', en: 'English' },
+      quality: 'Quality check', ready: 'ready', checks: {
+        contact: ['Name and contact', 'Add your name in Latin letters and a phone number or email.', 0],
+        title: ['Desired job', 'Write the job you are looking for.', 0],
+        profile: ['Profile of a good length', 'A good profile has 25 to 110 words.', 1],
+        history: ['Work or education', 'Add at least one job or one education.', 2],
+        dates: ['Dates complete', 'Add a start date to every job and education.', 2],
+        tasks: ['Tasks for each job', 'Write two or three tasks per job.', 2],
+        skills: ['3 or more skills', 'Choose at least 3 skills.', 4],
+        dutch: ['Dutch language level', 'Employers always ask for it. Add Dutch and your level.', 4],
+        translated: ['Translation complete', 'Wait for the translation or edit it yourself.', null]
+      },
+      fix: 'Fix', print: 'Download CV as PDF', printHint: 'Choose “Save as PDF” in the print window. On an iPhone, share the print preview to Files.',
+      backup: 'Save a backup', importBackup: 'Open a backup', backupHint: 'The backup is a small file on your device. Open it later to continue, also on another device.', importError: 'This file is not a valid CV backup.', importDone: 'Backup opened.',
+      preview: 'View CV', closePreview: 'Close preview', livePreview: 'Live preview',
+      translatedTo: { nl: 'In Dutch', en: 'In English' }, translating: 'Translating…', translationError: 'Translation failed. Try again or type the translation yourself.', retry: 'Try again', manual: 'Type the translation', pendingSummary: 'Preparing the translation… You can keep working.', errorSummary: 'A translation is not finished. Try again or edit the text before downloading the PDF.',
+      saved: 'Saved on this device automatically', saveError: 'Could not save on this device. Save a backup or PDF before closing the page.', clear: 'Clear data', undo: 'Restore data', restore: 'Restore saved draft', emptyHint: 'The faded examples are for illustration only; type your own details to start.',
+      required: 'Enter your name in Latin letters as on your documents.', emailInvalid: 'Check your email address.', needName: 'Add your name in step 1 before downloading the PDF.',
+      placeholders: { name: 'Jan de Vries', title: 'Example: warehouse worker', city: 'Rotterdam', phone: '06 00000000', email: 'name@example.com', linkedin: 'linkedin.com/in/…', role: 'Example: cashier', company: 'Albert Heijn', place: 'Utrecht', tasks: 'Example: Helped customers at the checkout\nStocked shelves', programme: 'Example: Bachelor of Accounting', school: 'University of Damascus', langName: 'Example: Arabic', interests: 'Example: football, cooking' }
     },
     nl: {
       title: 'Maak je cv', intro: 'Schrijf in het Arabisch of kies suggesties. Je cv is klaar in het Nederlands of Engels, en je ziet het meteen ontstaan.',
@@ -98,7 +136,7 @@
       levels: { native: 'Native', C2: 'C2 – proficient', C1: 'C1 – advanced', B2: 'B2 – upper intermediate', B1: 'B1 – intermediate', A2: 'A2 – elementary', A1: 'A1 – beginner' }, status: { done: '', ongoing: 'in progress', none: 'not completed' } }
   };
   const x = COPY[ui];
-  const MONTHS_UI = ui === 'ar' ? ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'] : ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
+  const MONTHS_UI = ui === 'en' ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] : ui === 'ar' ? ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'] : ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
 
   /* ---------- helpers ---------- */
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -112,7 +150,7 @@
   const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function blank() {
-    return { version: 2, name: '', title: '', city: '', phone: '', email: '', linkedin: '', license: [], photo: '', profile: '', experience: [], education: [], certificates: [], skills: [], customSkills: [], languages: [], interests: '', references: true, profileAuto: false, template: 'modern', accent: ACCENTS[0], outLang: 'nl', translations: {} };
+    return { version: 2, name: '', title: '', city: '', phone: '', email: '', linkedin: '', license: [], photo: '', profile: '', experience: [], education: [], certificates: [], skills: [], customSkills: [], languages: [], interests: '', references: true, profileAuto: false, template: 'modern', accent: ACCENTS[0], outLang: ui === 'en' ? 'en' : 'nl', translations: {} };
   }
   function migrate(r) { // v1 drafts: single free-text fields
     const d = blank(), s = k => str(r[k], 1600).trim();
@@ -145,7 +183,7 @@
     d.references = r.references !== false; d.profileAuto = Boolean(r.profileAuto);
     d.template = TEMPLATES.includes(r.template) ? r.template : 'modern';
     d.accent = ACCENTS.includes(r.accent) ? r.accent : ACCENTS[0];
-    d.outLang = r.outLang === 'en' ? 'en' : 'nl';
+    d.outLang = r.outLang === 'en' || (!r.outLang && ui === 'en') ? 'en' : 'nl';
     if (r.translations && typeof r.translations === 'object' && !Array.isArray(r.translations)) {
       for (const [k, t] of Object.entries(r.translations)) if (/^[\w.-]+@(nl|en)$/.test(k) && t && typeof t.source === 'string' && typeof t.value === 'string') d.translations[k] = { source: t.source.slice(0, 1600), value: t.value.slice(0, 4000) };
     }
@@ -253,7 +291,7 @@
     return `<fieldset class="date-pick"${disabled ? ' disabled' : ''}><legend>${label}</legend><div class="date-row"><select id="${id}-m" data-date="${esc(path)}" data-part="m" aria-label="${label}: ${x.month}"><option value="">${x.month}</option>${MONTHS_UI.map((n, i) => { const mm = String(i + 1).padStart(2, '0'); return `<option value="${mm}" ${m === mm ? 'selected' : ''}>${n}</option>`; }).join('')}</select><select id="${id}-y" data-date="${esc(path)}" data-part="y" aria-label="${label}: ${x.year}"><option value="">${x.year}</option>${years.map(n => `<option value="${n}" ${y === String(n) ? 'selected' : ''}>${n}</option>`).join('')}</select></div></fieldset>`;
   }
   const entryTools = (list, id, i, n) => `<div class="entry-tools"><button type="button" class="icon-button" data-action="move" data-list="${list}" data-id="${id}" data-dir="-1" ${i === 0 ? 'disabled' : ''} aria-label="${x.moveUp}" title="${x.moveUp}">↑</button><button type="button" class="icon-button" data-action="move" data-list="${list}" data-id="${id}" data-dir="1" ${i === n - 1 ? 'disabled' : ''} aria-label="${x.moveDown}" title="${x.moveDown}">↓</button><button type="button" class="text-button danger" data-action="remove" data-list="${list}" data-id="${id}">${x.remove}</button></div>`;
-  const uiLabel = r => ui === 'ar' ? r[0] : r[1];
+  const uiLabel = r => ui === 'ar' ? r[0] : ui === 'en' ? r[2] || r[1] : r[1];
   const guessCategory = v => { const n = T.normalize(v); if (!n) return ''; const r = S.role.find(row => [row[0], row[1], row[2]].some(c => T.normalize(c) === n)); return r ? r[3] : ''; };
 
   function stepPersonal() {
@@ -278,7 +316,7 @@
         <div class="grid-3 dates">${field(`exp.${e.id}.city`, x.place, { suggest: 'city', placeholder: x.placeholders.place })}${datePick(`exp.${e.id}.start`, x.from)}${datePick(`exp.${e.id}.end`, x.to, e.current)}</div>
         <label class="check"><input type="checkbox" data-current="${e.id}" ${e.current ? 'checked' : ''}><span>${x.current}</span></label>
         ${field(`exp.${e.id}.tasks`, x.tasks, { multiline: true, rows: 4, suggest: 'tasks', hint: x.tasksHint, placeholder: x.placeholders.tasks })}
-        <details class="ideas"><summary>${x.taskIdeas}</summary><label class="question compact"><span>${x.field}</span><select data-category="${e.id}">${S.categories.map(c => `<option value="${c[0]}" ${cat === c[0] ? 'selected' : ''}>${esc(ui === 'ar' ? c[1] : c[2])}</option>`).join('')}</select></label><div class="chips">${tasks.map(t => `<button type="button" class="chip add-chip" data-action="add-task" data-id="${e.id}" data-value="${esc(data.outLang === 'en' ? t[2] : t[1])}">＋ ${esc(uiLabel(t))}</button>`).join('')}</div></details></article>`;
+        <details class="ideas"><summary>${x.taskIdeas}</summary><label class="question compact"><span>${x.field}</span><select data-category="${e.id}">${S.categories.map(c => `<option value="${c[0]}" ${cat === c[0] ? 'selected' : ''}>${esc(ui === 'ar' ? c[1] : ui === 'en' ? c[3] : c[2])}</option>`).join('')}</select></label><div class="chips">${tasks.map(t => `<button type="button" class="chip add-chip" data-action="add-task" data-id="${e.id}" data-value="${esc(data.outLang === 'en' ? t[2] : t[1])}">＋ ${esc(uiLabel(t))}</button>`).join('')}</div></details></article>`;
     }).join('') + `<button type="button" class="add-entry" data-action="add-work">＋ ${x.addWork}</button>`;
   }
   function stepEducation() {
@@ -293,7 +331,7 @@
         <p class="hint">${x.examples}</p><div class="chips">${S.cert.filter(r => !data.certificates.some(c => T.normalize(c.text) === T.normalize(r[1]) || T.normalize(c.text) === T.normalize(r[2]))).map(r => `<button type="button" class="chip add-chip" data-action="quick-cert" data-value="${esc(data.outLang === 'en' ? r[2] : r[1])}">＋ ${esc(uiLabel(r))}</button>`).join('')}</div></section>`;
   }
   function stepSkills() {
-    const groups = S.skillGroups.map(g => `<div class="skill-group"><h4>${esc(ui === 'ar' ? g[1] : g[2])}</h4><div class="chips">${S.skills.filter(s => s[4] === g[0]).map(s => `<label class="chip"><input type="checkbox" data-skill="${s[0]}" ${data.skills.includes(s[0]) ? 'checked' : ''}><span>${esc(ui === 'ar' ? s[1] : s[2])}</span></label>`).join('')}</div></div>`).join('');
+    const groups = S.skillGroups.map(g => `<div class="skill-group"><h4>${esc(ui === 'ar' ? g[1] : ui === 'en' ? g[3] : g[2])}</h4><div class="chips">${S.skills.filter(s => s[4] === g[0]).map(s => `<label class="chip"><input type="checkbox" data-skill="${s[0]}" ${data.skills.includes(s[0]) ? 'checked' : ''}><span>${esc(ui === 'ar' ? s[1] : s[2])}</span></label>`).join('')}</div></div>`).join('');
     const quick = S.langName.slice(0, 3).filter(r => !data.languages.some(l => [r[0], r[1], r[2]].some(c => T.normalize(c) === T.normalize(l.name))));
     return `<fieldset class="chips-set"><legend>${x.skills} <span class="skill-count" id="skill-count">${data.skills.length + data.customSkills.length}</span></legend><p class="hint">${x.skillsHint}</p>${groups}</fieldset>
       <section class="subsection"><h3>${x.customSkill} <small>(${x.optional})</small></h3>${data.customSkills.map(c => field(`skill.${c.id}`, x.customSkill, { suggest: 'skills', cls: 'inline-item', after: `<button type="button" class="text-button danger" data-action="remove" data-list="customSkills" data-id="${c.id}">${x.remove}</button>` })).join('')}

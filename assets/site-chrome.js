@@ -114,5 +114,5 @@ if(!document.querySelector('script[src*="motion.js"]')){const ms=document.create
 if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=3";es.defer=true;document.head.append(es);}
 
 /* ---- partner offers bar (only when assets/partners.json has an active offer) ---- */
-if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=11";ps.defer=true;document.head.append(ps);}
+if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=12";ps.defer=true;document.head.append(ps);}
 })();
