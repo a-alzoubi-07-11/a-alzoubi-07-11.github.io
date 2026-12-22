@@ -20,6 +20,13 @@ def _url(p):
     return SITE + '/' + p
 
 
+def tool_head(name, icon, color, h1, summary, links):
+    """Own header for a tool, so it reads as a site of its own. links: [(href, text)]. Needs /assets/tool-app.css in head_extra."""
+    nav = ''.join(f'<a href="{h}">{x}</a>' for h, x in links)
+    return (f'<header class="tk-head" style="--c:{color}"><p class="tk-name"><i class="{icon}" aria-hidden="true"></i>{name}</p><h1><span>{h1}</span></h1>'
+            f'<p class="tk-sum">{summary}</p><nav class="tk-nav" aria-label="{name}">{nav}</nav></header>')
+
+
 def page(lang, path, twin, title, desc, main, head_extra='', jsonld=None, og_type='website', en=None):
     src = 'tools.html' if lang == 'ar' else 'nl/tools.html'
     s = open(os.path.join(REPO, src), encoding='utf-8').read()

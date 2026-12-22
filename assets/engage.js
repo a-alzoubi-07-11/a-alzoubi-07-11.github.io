@@ -61,7 +61,7 @@ function buttons(small){const h=hrefs(),t=s=>small?`<span class="eg-t">${s}</spa
 const top=document.createElement("div");top.className="eg-top";top.setAttribute("role","group");top.setAttribute("aria-label",T.share);
 top.innerHTML=`<span class="eg-lbl">${T.shareShort}</span>${buttons(true)}<span class="eg-st" role="status" aria-live="polite"></span>`;
 const h1=reader.querySelector("h1"),sum=reader.querySelector("h1 + .summary, h1 ~ p.summary");
-if(sum)sum.after(top);else if(h1)h1.after(top);
+if(sum)sum.after(top);else if(h1)(h1.closest('.tk-head')||h1).after(top);
 // end box
 const box=document.createElement("section");box.className="eg";box.setAttribute("aria-label",T.share);
 box.innerHTML=`<h2>${T.share}</h2><div class="eg-row eg-share">${buttons(false)}</div>

@@ -33,3 +33,27 @@ a.ta-btn{display:inline-flex;align-items:center;text-decoration:none;color:#fff}
 #taal audio{max-width:100%}
 .ta-clock{white-space:nowrap;font-weight:700;color:#1d1d1f}
 @media(max-width:480px){.ta-row{gap:6px}.ta-row button{padding:0 11px;min-width:44px}.ta-sk button{font-size:14.5px;padding:0 10px}}
+
+/* start screen: level, subject, exercise */
+#taal{scroll-margin-top:90px}
+.ta-step{display:flex;align-items:center;gap:10px;font-size:20px!important;margin:22px 0 10px!important;outline:none}
+.ta-step span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#1d1d1f;color:#fff;font-size:15px;flex:none}
+.ta-levels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ta-lv{--c:#0b5cad;font:inherit;text-align:start;cursor:pointer;border:2px solid transparent;border-radius:16px;padding:12px 14px;min-height:92px;color:#1d1d1f;background:color-mix(in srgb,var(--c) 11%,#fff);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ta-lv b{font-size:24px;line-height:1.1;color:var(--c)}.ta-lv span{font-size:14px;line-height:1.4}
+.ta-lv:hover{border-color:var(--c)}.ta-lv[aria-pressed=true]{background:var(--c);color:#fff}.ta-lv[aria-pressed=true] b{color:#fff}
+.ta-a1{--c:#1b7a43}.ta-a2{--c:#0b5cad}.ta-b1{--c:#a34a00}.ta-b2{--c:#a81e4b}.ta-b2p{--c:#0b6b75}.ta-c1{--c:#5b3a9e}
+.ta-help{margin:10px 0 0}.ta-help a{display:inline-flex;align-items:center;min-height:44px}
+.ta-subs{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.ta-subs button{font:inherit;cursor:pointer;border:2px solid #e3e3e8;border-radius:16px;background:#fff;color:#1d1d1f;padding:12px 6px;min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.ta-subs i{font-size:24px}.ta-subs span{font-size:13px;color:#5e5e63}
+.ta-subs button:hover{border-color:#1d1d1f}.ta-subs button[aria-pressed=true]{border-color:#1d1d1f;background:#f0f0f3}
+.ta-less{list-style:none;padding:0!important;margin:0 0 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ta-less li{margin:0!important}
+.ta-less button{font:inherit;width:100%;height:100%;min-height:60px;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:start;border:1px solid #d2d2d7;border-radius:14px;background:#fff;color:#1d1d1f;padding:10px 14px}
+.ta-less button:hover{border-color:#15803d;background:#f3faf5}
+.ta-less i{font-style:normal;font-weight:700;width:30px;height:30px;border-radius:9px;background:#f0f0f3;display:grid;place-items:center;flex:none}
+.ta-lt{flex:1;min-width:0;font-weight:600;line-height:1.45}.ta-ls{font-size:13.5px;color:#5e5e63;white-space:nowrap}.ta-ls em{font-style:normal;font-weight:700;color:#1d6b36}
+.ta-back{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #c7c7cc;background:#fff;color:#1d1d1f;cursor:pointer}
+@media(max-width:760px){.ta-subs{grid-template-columns:repeat(3,1fr)}.ta-less{grid-template-columns:1fr}}
+@media(max-width:480px){.ta-levels{grid-template-columns:1fr 1fr}}

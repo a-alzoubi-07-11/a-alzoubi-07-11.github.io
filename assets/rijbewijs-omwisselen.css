@@ -1,0 +1,8 @@
+/* Exchange check; the basic form styles come from bezwaartermijn.css */
+.rb-sel{direction:inherit}
+.rb-sel select{border:0;background:transparent;font:inherit;font-size:1.1rem;min-height:52px;width:100%;color:var(--text)}
+[data-q][hidden]{display:none}
+.rb-out h3{margin:1.2rem 0 .4rem}
+.rb-out li{margin:.35rem 0}
+.rb-out p a.rb-go{display:inline-block;background:#15803d;color:#fff;border-radius:999px;padding:.75rem 1.4rem;font-weight:700;text-decoration:none}
+.rb-out p a.rb-go:hover{background:#116530;color:#fff}
