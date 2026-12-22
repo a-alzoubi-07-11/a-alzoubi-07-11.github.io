@@ -41,6 +41,7 @@ jobs:
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           GSC_PROPERTY: 'https://gidsnederland.nl/'   # verified Search Console property is URL-prefix, not sc-domain
+          GSC_LIMIT: ${{ github.event_name == 'workflow_run' && '0' || '200' }}
           BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
         run: |
           set +e

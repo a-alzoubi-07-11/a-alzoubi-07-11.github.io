@@ -116,16 +116,20 @@ def inspect_one(session, url, prop):
             time.sleep(2 ** (attempt + 1))
 
 
-def inspect_urls(session, urls, prop, limit=400):
+def inspect_urls(session, urls, prop, limit=400, workers=1):
+    """Inspect in small batches; an authorization/quota refusal stops all later batches."""
+    allowed = urls[:min(max(limit, 0), 1800)]
     rows = []
     halted = False
-    for i, url in enumerate(urls):
-        if halted or i >= min(max(limit, 0), 1800):
-            rows.append({'url': url, 'status': 'unknown', 'error': 'Authorization/quota stopped inspection' if halted else 'Inspection limit reached'})
-            continue
-        row = inspect_one(session, url, prop)
-        rows.append(row)
-        halted = row.get('http_status') in (401, 403, 429)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        for start in range(0, len(allowed), workers):
+            if halted:
+                break
+            batch = list(pool.map(lambda url: inspect_one(session, url, prop), allowed[start:start + workers]))
+            rows += batch
+            halted = any(r.get('http_status') in (401, 403, 429) for r in batch)
+    reason = 'Authorization/quota stopped inspection' if halted else 'Inspection limit reached'
+    rows += [{'url': url, 'status': 'unknown', 'error': reason} for url in urls[len(rows):]]
     pending = [r for r in rows if r['status'] == 'not_indexed']
     errors = [r for r in rows if r['status'] == 'unknown']
     return {'status': 'partial' if errors else 'ok', 'checked': sum('checked_at' in r for r in rows),
@@ -251,7 +255,7 @@ def main():
         credentials = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=['https://www.googleapis.com/auth/webmasters'])
         session = AuthorizedSession(credentials)
         prop = os.environ.get('GSC_PROPERTY', SITE + '/')
-        result = inspect_urls(session, urls, prop, int(os.environ.get('GSC_LIMIT', '400')))
+        result = inspect_urls(session, urls, prop, int(os.environ.get('GSC_LIMIT', '400')), workers=8)
         # Never submit a sitemap containing intentionally non-indexable pages.
         submission = submit_sitemap(session, prop, entries, previous.get('submission', {})) if not report['excluded'] else {'status': 'blocked', 'note': 'Remove intentional noindex URLs from sitemap first.'}
     except Exception as exc:

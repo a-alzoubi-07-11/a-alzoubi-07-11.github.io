@@ -138,11 +138,13 @@ def check_google(urls):
         return {'status': 'not_configured', 'how': 'Add repo secret GSC_SERVICE_ACCOUNT_JSON (service account added as user in Search Console).'}
     from google.oauth2 import service_account
     from google.auth.transport.requests import AuthorizedSession
+    if os.environ.get('GSC_LIMIT') == '0':
+        return {'status': 'skipped', 'how': 'checked on the daily run only, to protect the Search Console daily quota'}
     creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=['https://www.googleapis.com/auth/webmasters.readonly'])
     s = AuthorizedSession(creds)
     prop = os.environ.get('GSC_PROPERTY', 'sc-domain:gidsnederland.nl')
     from google_indexing import inspect_urls
-    return inspect_urls(s, urls, prop, int(os.environ.get('GSC_LIMIT', '200')))
+    return inspect_urls(s, urls, prop, int(os.environ.get('GSC_LIMIT', '200')), workers=8)
 
 def check_bing(urls):
     key = os.environ.get('BING_WEBMASTER_API_KEY', '').strip()
