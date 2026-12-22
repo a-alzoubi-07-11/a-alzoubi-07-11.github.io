@@ -147,6 +147,11 @@ def pages():
         yield rel, p
 
 
+def noindex(rel):
+    p = ROOT / rel
+    return p.is_file() and bool(re.search(r'<meta name="robots" content="[^"]*noindex', p.read_text(encoding='utf-8')))
+
+
 def sitemap():
     p = ROOT / 'sitemap.xml'
     s = p.read_text(encoding='utf-8')
@@ -164,6 +169,8 @@ def sitemap():
         rel = loc[len(SITE) + 1:] or 'index.html'
         if rel.endswith('/'):
             rel += 'index.html'
+        if noindex(rel):
+            return ''
         tw = twins(rel)
         if len(tw) < 2:
             return m.group(0)
@@ -173,7 +180,7 @@ def sitemap():
     have = set(re.findall(r'<loc>' + re.escape(SITE) + r'/([^<]*)</loc>', s2))
     add = ''
     for rel, _ in pages():
-        if lang_of(rel) != 'en':
+        if lang_of(rel) != 'en' or noindex(rel):
             continue
         key = url(rel)[len(SITE) + 1:]
         tw = twins(rel)

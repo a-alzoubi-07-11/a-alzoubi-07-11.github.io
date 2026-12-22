@@ -32,6 +32,15 @@ class InspectionTests(unittest.TestCase):
         self.assertEqual(result['status'], 'partial')
         self.assertEqual(session.post.call_count, 3)  # no repeated unauthorized calls
 
+    def test_parallel_refusal_stops_later_batches(self):
+        session = Mock()
+        session.post.return_value = response(429)
+        with patch.object(g.time, 'sleep'):
+            result = g.inspect_urls(session, [URL + str(i) for i in range(10)], g.SITE + '/', workers=2)
+        self.assertEqual(session.post.call_count, 6)  # first batch only, three attempts each
+        self.assertEqual(result['total'], 10)
+        self.assertEqual(len(result['errors']), 10)
+
     def test_empty_success_body_is_unknown(self):
         session = Mock()
         session.post.return_value = Mock(status_code=200, json=Mock(return_value={}))

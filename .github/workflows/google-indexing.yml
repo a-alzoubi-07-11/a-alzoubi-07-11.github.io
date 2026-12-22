@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['sitemap.xml', '**/*.html', '.github/scripts/google_indexing.py', '.github/workflows/google-indexing.yml', 'tests/test_google_indexing.py']
+    paths: ['.github/scripts/google_indexing.py', '.github/workflows/google-indexing.yml', 'tests/test_google_indexing.py']
   pull_request:
     paths: ['.github/scripts/google_indexing.py', '.github/scripts/health_agent.py', '.github/workflows/google-indexing.yml', 'tests/test_google_indexing.py']
 
