@@ -29,8 +29,8 @@ NEW = {
 
 NEW.update({
  'cbr-driving-license-netherlands': dict(tpl='health-insurance-newcomers', cat='housing', listing='life',
-   ar=('رخصة القيادة في هولندا: CBR والتكاليف والتبديل', 'امتحان النظري والعملي وأسعار 2026، لغات الامتحان، 185 يوماً، أي رخص أجنبية تُبدَّل، ولماذا يحتاج السوريون للامتحان.'),
-   nl=('Rijbewijs halen of omwisselen in Nederland', 'Theorie- en praktijkexamen en tarieven 2026, examentalen, de 185-dagenregel, welke buitenlandse rijbewijzen je kunt omwisselen.'),
+   ar=('رخصة القيادة في هولندا: CBR والتكاليف والتبديل', 'امتحان النظري والعملي وأسعار 2027، لغات الامتحان، 185 يوماً، أي رخص أجنبية تُبدَّل، ولماذا يحتاج السوريون للامتحان.'),
+   nl=('Rijbewijs halen of omwisselen in Nederland', 'Theorie- en praktijkexamen en tarieven 2027, examentalen, de 185-dagenregel, welke buitenlandse rijbewijzen je kunt omwisselen.'),
    related=['bsn-municipality-registration', 'digid-registration-guide', 'change-address-netherlands', 'trending-jobs-2026']),
  'kvk-zzp-business-netherlands': dict(tpl='employment-contracts-labor-law-2026', cat='work', listing='work',
    ar=('العمل الحر في هولندا: التسجيل في KvK والضرائب', 'رسوم التسجيل، من يحق له العمل الحر، الضريبة المضافة وKOR، خصومات 2026 وما يتغير 2027، وقانون DBA.'),
@@ -206,13 +206,23 @@ NEW.update({
    nl=('Gids Enschede voor nieuwkomers', 'Inschrijven op afspraak in het Stadskantoor, wonen via WoningHuren.nl zonder urgentie, laag inkomen tot 120%, inkomenstoeslag, Kindpakket, gemeentepolis en gratis hulp, met voorbeelden.'),
    related=['bsn-municipality-registration', 'social-housing-sociale-huurwoning', 'special-assistance-bijzondere-bijstand', 'municipal-taxes-exemption-kwijtschelding']),
 })
+NEW.update({
+ 'cbr-exam-booking': dict(tpl='cbr-driving-license-netherlands', cat='housing', listing='life',
+   ar=('حجز امتحان القيادة CBR: النظري والعملي', 'حجز النظري بـ9 خطوات في Mijn CBR، تفويض المدرسة للعملي، تغيير الموعد، استرداد المبلغ، وماذا تأخذ معك يوم الامتحان.'),
+   nl=('CBR-examen reserveren: theorie en praktijk', 'Theorie reserveren in 9 stappen, je rijschool machtigen, verzetten, geld terug en wat je meeneemt op de examendag.'),
+   related=['cbr-driving-license-netherlands', 'renew-manage-driving-licence', 'foreign-driving-license-exchange', 'bsn-municipality-registration']),
+ 'renew-manage-driving-licence': dict(tpl='cbr-driving-license-netherlands', cat='housing', listing='life',
+   ar=('تجديد رخصة القيادة وضياعها والنقاط والفئات', 'التجديد أونلاين خلال يومي عمل، الرخصة الضائعة أو المسروقة، إفادة الصحة، نقاط المبتدئ، سحب الرخصة، والمقطورات.'),
+   nl=('Rijbewijs verlengen, kwijt, punten en categorieën', 'Online verlengen in 2 werkdagen, verlies en diefstal, Gezondheidsverklaring, beginnerspunten, invordering en aanhangers.'),
+   related=['cbr-driving-license-netherlands', 'cbr-exam-booking', 'foreign-driving-license-exchange', 'traffic-fines-cjib']),
+})
 
 def short_titles():
     m = {}
     for lang, pat in (('ar', 'categories/*.html'), ('nl', 'nl/categories/*.html')):
         for f in glob.glob(f'{REPO}/{pat}'):
-            for s, t in re.findall(r'<h2><a href="/(?:nl/)?articles/([a-z0-9-]+)\.html">(.*?)</a></h2>', open(f, encoding='utf-8').read()):
-                m[(s, lang)] = re.sub('<[^>]+>', '', t)
+            for s, t in re.findall(r'<a href="/(?:nl/)?articles/([a-z0-9-]+)\.html">(.*?)</a>', open(f, encoding='utf-8').read()):
+                m.setdefault((s, lang), re.sub('<[^>]+>', '', t))
     for s, c in NEW.items():
         m[(s, 'ar')], m[(s, 'nl')] = c['ar'][0], c['nl'][0]
     return m

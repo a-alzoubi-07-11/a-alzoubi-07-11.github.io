@@ -102,7 +102,7 @@ EN = {
 def en_href(nl_href: str) -> str:
     """English page when it exists, else the Dutch one."""
     if nl_href.startswith("#"):
-        return "/nl/tools.html" + nl_href
+        return "/en/tools.html" + nl_href
     en = "/en/" + nl_href[len("/nl/"):]
     p = ROOT / (en.lstrip("/") + ("index.html" if en.endswith("/") else ""))
     return en if p.exists() else nl_href
@@ -158,7 +158,7 @@ def write_menu_json() -> None:
         rows.append({"i": icon, "c": col, "new": is_new,
                      "ar": [("/tools.html" + ah) if ah.startswith("#") else ah, at, asub],
                      "nl": [("/nl/tools.html" + nh) if nh.startswith("#") else nh, nt, nsub],
-                     "en": list(tile_texts("en", ah, at, asub, nh, nt, nsub)[:3])})
+                     "en": [("/en/tools.html" + nh) if nh.startswith("#") else en_href(nh), *EN[nh]]})
     (ROOT / "assets/tools-menu.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("updated assets/tools-menu.json", len(rows))
 

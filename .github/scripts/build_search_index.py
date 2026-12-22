@@ -132,6 +132,8 @@ ALIASES = {
  'health-insurance-2027':'تأمين 2027 تغيير التأمين zorgverzekering 2027 ارخص تأمين تأمين السنة الجديدة قسط التأمين التحمل الذاتي 2027 premie 2027 overstappen basispakket aanvullende verzekering',
  'huisarts-registration':'طبيب العائلة الدكتور طبيب هاوس ارتس huisarts دكتور',
  'change-address-netherlands':'تغيير العنوان انتقال نقل السكن verhuizen adres نقل العنوان تغيير البيت الانتقال لبيت جديد تسجيل العنوان الجديد verhuizing doorgeven adreswijziging gemeente',
+ 'cbr-exam-booking':'حجز امتحان السواقة حجز النظري حجز العملي موعد السواقة تغيير موعد الامتحان الغاء الامتحان استرداد تفويض مدرسة السواقة theorie-examen reserveren praktijkexamen verzetten opleider machtigen mijn cbr examengeld terug tussentijdse toets',
+ 'renew-manage-driving-licence':'تجديد الرخصة تجديد رخصة السواقة رخصة منتهية ضاعت الرخصة سرقة الرخصة نقاط السائق المبتدئ سحب الرخصة مقطورة كرفان فئات الرخصة rijbewijs verlengen rijbewijs kwijt gestolen verlopen beginnersrijbewijs punten aanhanger BE gezondheidsverklaring EMG LEMA',
  'cbr-driving-license-netherlands':'رخصة سواقة رخصة القيادة شوفيرية rijbewijs CBR',
  'energy-contracts-saving-2026':'كهرباء غاز فاتورة الطاقة energie stroom gas توفير الكهرباء توفير الغاز عقد ثابت عقد متغير فاتورة الطاقة الشهرية vast contract variabel contract energieleverancier besparen',
  'annual-tax-return-2026':'الضريبة الضرائب البلاستينغ بلاستينغ دينست belastingdienst aangifte الإقرار الضريبي ارجاع الضريبة إقرار ضريبي ارجاع ضريبة اعادة الضريبة blauwe envelop aangifte inkomstenbelasting voorlopige aanslag',
