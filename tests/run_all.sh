@@ -9,4 +9,5 @@ node tests/letters.test.js | tail -1
 node tests/motivation.test.js | tail -1
 node tests/knm.test.js
 node tests/taal.test.js
+node tests/rijbewijs.test.js
 if curl -s -o /dev/null http://localhost:8765/; then NODE_PATH=$(npm root -g) node tests/permres.e2e.js; else echo "skip permres.e2e.js (start: python3 -m http.server 8765)"; fi

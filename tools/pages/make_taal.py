@@ -2,9 +2,9 @@
 Bank: assets/taal/*.js (checked by tests/taal.test.js). Run: python3 tools/pages/make_taal.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from build_page import page, SITE  # noqa: E402
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=4"><script src="/assets/taal/a.js?v=1" defer></script>'
-        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal.js?v=3" defer></script>')
+from build_page import page, tool_head, SITE  # noqa: E402
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=5"><script src="/assets/taal/a.js?v=1" defer></script>'
+        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal/b2c1.js?v=1" defer></script><script src="/assets/taal/thema.js?v=1" defer></script><script src="/assets/taal.js?v=4" defer></script>')
 DUO = 'https://www.inburgeren.nl/examen-doen/inhoud-taalexamens-a2-b1-b2.jsp'
 OEF = 'https://www.inburgeren.nl/examen-doen/oefenen.jsp'
 COE = 'https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions'
@@ -48,7 +48,7 @@ X = {
  'h1': ('تدريب الهولندية من A1 إلى C1', 'Nederlands oefenen van A1 tot C1'),
  'desc': ('تدرّب مجاناً على القراءة والاستماع والكتابة والمحادثة والقواعد من A1 إلى C1. بعد كل جواب ترى القاعدة، ولماذا اختيارك خطأ، ولماذا الصحيح صحيح.',
           'Oefen gratis lezen, luisteren, schrijven, spreken en grammatica van A1 tot C1. Bij elk antwoord zie je de regel, waarom jouw keuze fout is en waarom het goede antwoord klopt.'),
- 'sum': ('أجب، وسترى تحت كل سؤال القاعدة وسبب الخطأ وسبب الصواب. لا تعرف مستواك؟ اضغط «حدد مستواي». ولتجرّب ضغط الوقت اختر «امتحان بمؤقت».', 'Geef antwoord en zie direct de regel, waarom een keuze fout is en waarom het andere antwoord klopt. Weet je je niveau niet? Kies Bepaal mijn niveau. Oefenen onder tijdsdruk? Kies Proefexamen.'),
+ 'sum': ('اختر المستوى والمادة والتدريب وابدأ. بعد كل جواب ترى القاعدة، ولماذا الخطأ خطأ والصحيح صحيح.', 'Kies je niveau, een onderdeel en een oefening en begin. Na elk antwoord zie je de regel, waarom een keuze fout is en waarom het goede antwoord klopt.'),
  'own': ('هذه أسئلة تدريب كتبها الموقع، وليست أسئلة امتحان رسمية.', 'Deze oefenvragen zijn door deze site geschreven. Het zijn geen officiële examenvragen.'),
 }
 
@@ -64,7 +64,7 @@ def build(i):
     exam = ''.join(f'<tr><td>{n[i]}</td><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for n, a, b, c in EXAM)
     tips = ''.join(f'<h3>{h[i]}</h3><ul>{"".join(f"<li>{x[i]}</li>" for x in l)}</ul>' for h, l in TIPS)
     main = (f'<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{pre}/"><span>{t("الرئيسية", "Home")}</span></a></li><li><a href="{pre}/tools.html"><span>{t("الأدوات", "Hulpmiddelen")}</span></a></li>'
-      f'<li aria-current="page"><span>{X["h1"][i]}</span></li></ol></nav><article class="reader"><h1><span>{X["h1"][i]}</span></h1><p class="summary">{X["sum"][i]}</p>'
+      f'<li aria-current="page"><span>{X["h1"][i]}</span></li></ol></nav><article class="reader">' + tool_head(t("مدرّب الهولندية", "Nederlands oefenen"), "gi-chat", "#0b5cad", X["h1"][i], X["sum"][i], [("#taal", t("التدريبات", "Oefeningen")), (f"{pre}/niveautest.html", t("حدد مستواي", "Niveautest")), ("#exam", t("مدة الامتحانات", "Duur examens")), ("#tips", t("نصائح النجاح", "Examentips")), ("#plan", t("المنهج", "Leerplan")), (f"{pre}/exam-samples.html", t("نماذج رسمية", "Officiële voorbeelden"))]) +
       f'<div id="taal"><noscript><p>{t("هذه الأداة تحتاج JavaScript.", "Dit hulpmiddel heeft JavaScript nodig.")}</p></noscript></div><p class="muted">{X["own"][i]}</p>'
       f'<section class="tool-section" id="exam"><h2>{t("مدة امتحانات اللغة عند DUO (بالدقائق)", "Hoe lang duren de taalexamens van DUO? (minuten)")}</h2><div class="table-scroll"><table><thead><tr><th>{t("المهارة", "Onderdeel")}</th><th>A2</th><th>B1</th><th>B2</th></tr></thead><tbody>{exam}</tbody></table></div>'
       f'<p>{t("مدة المحادثة في B1 وB2 تقريبية. المصدر:", "De duur van spreken op B1 en B2 is bij benadering. Bron:")} <a href="{DUO}" rel="noopener" target="_blank">DUO, inburgeren.nl</a>. {t("تدرّب أيضاً على", "Oefen ook met de")} <a href="{pre}/exam-samples.html">{t("النماذج الرسمية", "officiële oefenexamens")}</a>.</p></section>'
@@ -105,7 +105,7 @@ def placement(i):
            ('المستوى العام هو الأوسط بين القواعد والقراءة والاستماع.', 'Je algemene niveau is het middelste van grammatica, lezen en luisteren.'),
            ('الكتابة والمحادثة مهمة واحدة لكل منهما، وتقيّمها بنفسك بقائمة نقاط ونموذج.', 'Schrijven en spreken is elk één opdracht. Die beoordeel je zelf met een lijst en een voorbeeld.')]
     main = (f'<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{pre}/"><span>{t("الرئيسية", "Home")}</span></a></li><li><a href="{pre}/tools.html"><span>{t("الأدوات", "Hulpmiddelen")}</span></a></li>'
-      f'<li aria-current="page"><span>{P["h1"][i]}</span></li></ol></nav><article class="reader"><h1><span>{P["h1"][i]}</span></h1><p class="summary">{P["sum"][i]}</p>'
+      f'<li aria-current="page"><span>{P["h1"][i]}</span></li></ol></nav><article class="reader">' + tool_head(t("امتحان المستوى", "Niveautest"), "gi-target", "#5b3a9e", P["h1"][i], P["sum"][i], [("#taal", t("ابدأ الامتحان", "Start de test")), ("#how", t("كيف نحسب", "Zo rekenen we")), ("#levels", t("معنى المستويات", "De niveaus")), (f"{pre}/taal-oefenen.html", t("التدريبات", "Oefeningen"))]) +
       f'<div id="taal" data-test><noscript><p>{t("هذه الأداة تحتاج JavaScript.", "Dit hulpmiddel heeft JavaScript nodig.")}</p></noscript></div><p class="muted">{X["own"][i]}</p>'
       f'<section class="tool-section" id="how"><h2>{t("كيف نحسب مستواك؟", "Hoe bepalen we je niveau?")}</h2><ul>{"".join(f"<li>{x[i]}</li>" for x in how)}</ul></section>'
       f'<section class="tool-section" id="levels"><h2>{t("ماذا يعني كل مستوى؟", "Wat betekent elk niveau?")}</h2><div class="table-scroll"><table><tbody>{lv}</tbody></table></div><p>{t("ملخص منا لوصف الإطار الأوروبي. المستوى <bdi dir=ltr>B2+</bdi> بين B2 وC1.", "Onze samenvatting van het Europees Referentiekader. B2+ ligt tussen B2 en C1.")}</p></section>'

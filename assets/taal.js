@@ -1,11 +1,11 @@
-/* Dutch practice tool A1–C1. Bank: assets/taal/a.js, b.js and a2b1.js. Answers, mistakes and recordings stay on this device. */
+/* Dutch practice tool A1–C1. Bank: assets/taal/*.js. Start screen: level, subject, exercise. Answers, mistakes and recordings stay on this device. */
 (function(){'use strict';
 var root=document.getElementById('taal'),B=window.GN_TAAL;if(!root||!B)return;
 var N=(document.documentElement.lang||'').slice(0,2)==='nl'?1:0;
 function t(ar,nl){return N?nl:ar}
 var LV=[['a1','A1'],['a2','A2'],['b1','B1'],['b2','B2'],['b2p','B2+'],['c1','C1']];
-var SK=[['mix',t('كل المهارات','Alle vaardigheden')],['g',t('القواعد','Grammatica')],['r',t('القراءة','Lezen')],['l',t('الاستماع','Luisteren')],['w',t('الكتابة','Schrijven')],['s',t('المحادثة','Spreken')],['ex',t('امتحان بمؤقت','Proefexamen')],['fout',t('أخطائي','Mijn fouten')]];
-var KEY='gn-taal-fout',lv='a2',sk='mix',set=[],idx=0,good=0,count=0,opts=[],rec=null,chunks=[],recUrl='',run=0,exam=null,clock=0,PL='test' in root.dataset,HOME=N?'/nl/':'/';
+var SK=[['mix',t('كل المهارات','Alle vaardigheden')],['g',t('القواعد','Grammatica')],['v',t('المفردات','Woorden')],['r',t('القراءة','Lezen')],['l',t('الاستماع','Luisteren')],['w',t('الكتابة','Schrijven')],['s',t('المحادثة','Spreken')],['ex',t('امتحان بمؤقت','Proefexamen')],['fout',t('أخطائي','Mijn fouten')]];
+var KEY='gn-taal-fout',DONE='gn-taal-klaar',SUB=['g','v','r','l','w','s'],IC={g:'gi-tool',v:'gi-book',r:'gi-doc',l:'gi-music',w:'gi-pen',s:'gi-mic'},no=0,tab='g',lv='a2',sk='mix',set=[],idx=0,good=0,count=0,opts=[],rec=null,chunks=[],recUrl='',run=0,exam=null,clock=0,PL='test' in root.dataset,HOME=N?'/nl/':'/';
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 function nl(s){return '<span lang="nl" dir="ltr">'+esc(s)+'</span>'}
 function name(l){return '<bdi dir="ltr">'+LV.filter(function(x){return x[0]===l})[0][1]+'</bdi>'}
@@ -17,12 +17,39 @@ function flat(l,k){var p=B[l][k];return k==='r'||k==='l'?[].concat(p).reduce(fun
 function items(l,k){return flat(l,k).map(function(f,i){return{l:l,k:k,i:i,n:f.n}})}
 function oneText(l,k){var a=items(l,k),n=Math.floor(Math.random()*(a[a.length-1].n+1));return a.filter(function(x){return x.n===n})}
 function idOf(x){return x.l+'.'+x.k+'.'+x.i}
+/* exercises of one subject: [title, items]; grammar has topics first, then mixed sets of six */
+function lessons(l,k){
+ var a=items(l,k),out=[];
+ if(k==='g'||k==='v'){
+  var S=(B[l].sets||[]).filter(function(s){return s.k===k}),base=S.length?S[0].from:a.length;
+  S.forEach(function(s){out.push([s.t[N],a.slice(s.from,s.from+s.n)])});
+  for(var i=0,j=1;i<base;i+=6,j++)out.push([t('قواعد منوعة ','Gemengd ')+j,a.slice(i,i+6)]);
+ }else if(k==='r'||k==='l')[].concat(B[l][k]).forEach(function(P,n){out.push(['<span lang="nl" dir="ltr">'+esc(P.t)+'</span>',a.filter(function(x){return x.n===n})])});
+ else a.forEach(function(x){out.push([esc(B[l][k][x.i].t[N]),[x]])});
+ return out;
+}
+function done(){try{var d=JSON.parse(localStorage.getItem(DONE)||'{}');return d&&typeof d==='object'?d:{}}catch(e){return{}}}
+function finish(){if(!no)return;try{var d=done(),id=lv+'-'+sk+'-'+no,o=d[id];if(!o||good>=o[0])d[id]=[good,count];localStorage.setItem(DONE,JSON.stringify(d))}catch(e){}}
+var WHO={a1:t('مبتدئ: كلمات وجمل قصيرة','Beginner: woorden en korte zinnen'),a2:t('امتحان الاندماج A2','Inburgeringsexamen A2'),b1:t('امتحان الدولة NT2 مستوى B1','Staatsexamen Nt2, B1'),b2:t('امتحان الدولة NT2 مستوى B2','Staatsexamen Nt2, B2'),b2p:t('لغة الرعاية الصحية','Taal in de zorg'),c1:t('دراسة ومهن عليا','Studie en hogere functies')};
+function menu(focus){
+ hush();if(rec&&rec.state==='recording')rec.stop();exam=null;clearInterval(clock);no=0;set=[];
+ var D=done(),L=lessons(lv,tab),fout=wrongs().filter(function(x){return x.indexOf(lv+'.')===0}).length;
+ function cnt(k){return lessons(lv,k).length}
+ root.innerHTML='<h2 class="ta-step" tabindex="-1"><span>1</span> '+t('اختر المستوى','Kies je niveau')+'</h2><div class="ta-levels" role="group" aria-label="'+t('المستوى','Niveau')+'">'+LV.map(function(l){return '<button type="button" class="ta-lv ta-'+l[0]+'" data-lv="'+l[0]+'" aria-pressed="'+(l[0]===lv)+'"><b><bdi dir="ltr">'+l[1]+'</bdi></b><span>'+WHO[l[0]]+'</span></button>'}).join('')+'</div>'
+ +'<p class="ta-help"><a href="'+HOME+'niveautest.html">'+t('لا تعرف مستواك؟ حدّده بامتحان','Weet je je niveau niet? Doe de niveautest')+'</a></p>'
+ +'<h2 class="ta-step"><span>2</span> '+t('اختر المادة','Kies een onderdeel')+'</h2><div class="ta-subs" role="group" aria-label="'+t('المادة','Onderdeel')+'">'+SUB.map(function(k){var n=cnt(k);return '<button type="button" data-tab="'+k+'" aria-pressed="'+(k===tab)+'"><i class="'+IC[k]+'" aria-hidden="true"></i><b>'+SK.filter(function(s){return s[0]===k})[0][1]+'</b><span>'+(N?n+(n===1?' oefening':' oefeningen'):'التدريبات: '+n)+'</span></button>'}).join('')+'</div>'
+ +'<h2 class="ta-step"><span>3</span> '+t('اختر التدريب','Kies een oefening')+'</h2><ol class="ta-less">'+L.map(function(x,i){var r=D[lv+'-'+tab+'-'+(i+1)],q=x[1].length;return '<li><button type="button" data-les="'+(i+1)+'"><i>'+(i+1)+'</i><span class="ta-lt">'+x[0]+'</span><span class="ta-ls">'+(r?'<em>✓'+(r[1]?' <bdi dir="ltr">'+r[0]+'/'+r[1]+'</bdi>':'')+'</em>':/[ws]/.test(tab)?t('مهمة','1 opdracht'):t('الأسئلة: '+q,q+' vragen'))+'</span></button></li>'}).join('')+'</ol>'
+ +'<div class="ta-play"><button type="button" class="ta-btn ta-next" data-sk="ex">⏱ '+t('امتحان بمؤقت','Proefexamen')+'&nbsp;'+name(lv)+'</button><button type="button" class="ta-btn ta-ghost" data-sk="mix">'+t('خليط من كل المواد','Mix van alles')+'</button>'+(fout?'<button type="button" class="ta-btn ta-ghost" data-sk="fout">'+t('أخطائي','Mijn fouten')+' ('+fout+')</button>':'')+'</div>';
+ if(focus)top();
+}
+function top(){var y=root.getBoundingClientRect().top;if(y<0||y>innerHeight*.6)root.scrollIntoView({block:'start'})}
 function build(){
  exam=null;clearInterval(clock);
  if(sk==='ex'){startExam();return}
  if(sk==='mix')set=shuffle(items(lv,'g')).slice(0,6).concat(oneText(lv,'r'),oneText(lv,'l'),shuffle(items(lv,'w')).slice(0,1),shuffle(items(lv,'s')).slice(0,1));
- else if(sk==='fout')set=wrongs().map(function(s){var a=s.split('.');return{l:a[0],k:a[1],i:+a[2]}}).filter(function(x){return x.l===lv&&/^[grl]$/.test(x.k)&&items(x.l,x.k)[x.i]});
- else set=sk==='g'?shuffle(items(lv,'g')):items(lv,sk);
+ else if(sk==='fout')set=wrongs().map(function(s){var a=s.split('.');return{l:a[0],k:a[1],i:+a[2]}}).filter(function(x){return x.l===lv&&/^[gvrl]$/.test(x.k)&&items(x.l,x.k)[x.i]});
+ else if(no&&lessons(lv,sk)[no-1])set=lessons(lv,sk)[no-1][1];
+ else{no=0;set=sk==='g'?shuffle(items(lv,'g')):items(lv,sk)}
  idx=good=count=0;
 }
 /* timed exam: reading, listening, one writing and one speaking task; explanations only at the end */
@@ -75,12 +102,10 @@ function player(){return '<div class="ta-play"><button type="button" class="ta-b
 function text(p){return '<div class="ta-text" lang="nl" dir="ltr">'+esc(p.x).replace(/\n/g,'<br>')+'</div>'}
 function nav(){
  if(PL)return '';
- return '<div class="ta-row" role="group" aria-label="'+t('المستوى','Niveau')+'">'+LV.map(function(l){return '<button type="button" data-lv="'+l[0]+'" aria-pressed="'+(l[0]===lv)+'"><bdi dir="ltr">'+l[1]+'</bdi></button>'}).join('')
- +'<a class="ta-test" href="'+HOME+'niveautest.html">'+t('حدد مستواي','Bepaal mijn niveau')+'</a></div>'
- +'<div class="ta-row ta-sk" role="group" aria-label="'+t('المهارة','Vaardigheid')+'">'+SK.map(function(s){return '<button type="button" data-sk="'+s[0]+'" aria-pressed="'+(s[0]===sk)+'">'+s[1]+'</button>'}).join('')+'</div>';
+ return '<div class="ta-bar"><button type="button" class="ta-back" data-menu>'+t('→ كل التدريبات','← Alle oefeningen')+'</button></div>';
 }
 function paint(h,focus){hush();if(rec&&rec.state==='recording')rec.stop();root.innerHTML=nav()+'<div class="ta-card">'+h+'</div>';if(focus){var f=root.querySelector('[tabindex="-1"]');if(f){f.focus({preventScroll:true});var y=root.querySelector('.ta-card').getBoundingClientRect().top;if(y<0||y>innerHeight*.6)root.querySelector('.ta-card').scrollIntoView({block:'start'})}}}
-function meta(x){return '<p class="ta-meta">'+(PL?t('الجزء ','Deel ')+(PK.concat('w','s').indexOf(x.k)+1)+t(' من 5: ',' van 5: ')+PN[PK.concat('w','s').indexOf(x.k)]+' · '+t('السؤال ','vraag ')+(idx+1):name(x.l)+' · '+SK.filter(function(s){return s[0]===x.k})[0][1]+' · '+(idx+1)+' / '+set.length)+(exam?' · <span class="ta-clock" role="timer">⏱ <bdi dir="ltr" data-clock>'+left()+'</bdi></span>':'')+'</p>'}
+function meta(x){return '<p class="ta-meta">'+(PL?t('الجزء ','Deel ')+(PK.concat('w','s').indexOf(x.k)+1)+t(' من 5: ',' van 5: ')+PN[PK.concat('w','s').indexOf(x.k)]+' · '+t('السؤال ','vraag ')+(idx+1):name(x.l)+(no?' · '+(lessons(lv,sk)[no-1]||[''])[0]:'')+' · '+SK.filter(function(s){return s[0]===x.k})[0][1]+' · '+(idx+1)+' / '+set.length)+(exam?' · <span class="ta-clock" role="timer">⏱ <bdi dir="ltr" data-clock>'+left()+'</bdi></span>':'')+'</p>'}
 function ask(focus){
  if(!set.length){paint('<h2 tabindex="-1">'+t('لا أخطاء محفوظة في هذا المستوى','Geen fouten bewaard op dit niveau')+'</h2><p>'+t('كل سؤال تخطئ فيه يُحفظ هنا على جهازك حتى تجيب عنه صحيحاً.','Elke vraag die je fout hebt, blijft hier op je apparaat staan tot je hem goed hebt.')+'</p>',focus);return}
  var x=set[idx],f=flat(x.l,x.k)[x.i],P=f.P,q=f.q;
@@ -97,7 +122,7 @@ function answer(i){
  [].forEach.call(root.querySelectorAll('.ta-opt'),function(b,k){b.disabled=true;if(opts[k]===0)b.classList.add('ok');else if(k===i)b.classList.add('bad')});
  var last=idx===set.length-1;
  root.querySelector('.ta-fb').innerHTML=(ok?'':box(q,'bad',t('اختيارك خطأ:','Jouw antwoord is fout:'),o))+box(q,'ok',ok?t('صحيح:','Goed:'):t('الصحيح:','Goed is:'),0)
-  +'<div class="ta-why rule"><b>'+(x.k==='g'?t('القاعدة','De regel'):t('استراتيجية الامتحان','Zo pak je het aan'))+'</b><p>'+esc(q[2][N])+'</p></div>'
+  +'<div class="ta-why rule"><b>'+(x.k==='g'||x.k==='v'?t('القاعدة','De regel'):t('استراتيجية الامتحان','Zo pak je het aan'))+'</b><p>'+esc(q[2][N])+'</p></div>'
   +'<details class="ta-tr"><summary>'+(third.length>1?t('لماذا الخياران الآخران خطأ؟','Waarom zijn de andere twee fout?'):t('ولماذا الخيار الثالث خطأ؟','En waarom is de derde fout?'))+'</summary>'+third.map(function(n){return box(q,'',t('الخيار:','Antwoord:'),n)}).join('')+'</details>'
   +'<button type="button" class="ta-btn ta-next">'+(last?t('النتيجة','Resultaat'):t('التالي','Volgende'))+'</button>';
  root.querySelector('.ta-next').focus({preventScroll:true});
@@ -140,7 +165,7 @@ function record(b){
 }
 function fout(x,n){
  var f=flat(x.l,x.k)[x.i],q=f.q,o=exam.a[n];
- return '<details class="ta-tr"><summary><span lang="nl" dir="ltr">'+esc(q[0])+'</span></summary>'+(f.P?text(f.P):'')+(o==null?'<p>'+t('لم تجب عن هذا السؤال.','Deze vraag heb je niet beantwoord.')+'</p>':box(q,'bad',t('اختيارك خطأ:','Jouw antwoord is fout:'),o))+box(q,'ok',t('الصحيح:','Goed is:'),0)+'<div class="ta-why rule"><b>'+(x.k==='g'?t('القاعدة','De regel'):t('استراتيجية الامتحان','Zo pak je het aan'))+'</b><p>'+esc(q[2][N])+'</p></div></details>';
+ return '<details class="ta-tr"><summary><span lang="nl" dir="ltr">'+esc(q[0])+'</span></summary>'+(f.P?text(f.P):'')+(o==null?'<p>'+t('لم تجب عن هذا السؤال.','Deze vraag heb je niet beantwoord.')+'</p>':box(q,'bad',t('اختيارك خطأ:','Jouw antwoord is fout:'),o))+box(q,'ok',t('الصحيح:','Goed is:'),0)+'<div class="ta-why rule"><b>'+(x.k==='g'||x.k==='v'?t('القاعدة','De regel'):t('استراتيجية الامتحان','Zo pak je het aan'))+'</b><p>'+esc(q[2][N])+'</p></div></details>';
 }
 function openTask(k,h){
  var q=set.filter(function(x){return x.k===k}).map(function(x){return flat(x.l,k)[x.i].q})[0];if(!q)return '';
@@ -180,16 +205,19 @@ function examResult(){
   +'<div class="ta-play">'+(H?'<button type="button" class="ta-btn ta-next" data-sk="fout">'+t('أعد أخطائي','Mijn fouten opnieuw')+'</button>':'')+'<button type="button" class="ta-btn ta-ghost" data-again>'+t('امتحان جديد','Nieuw examen')+'</button></div>',true);
 }
 function result(){
+ if(!exam)finish();
  if(exam){if(exam.place)placeResult();else examResult();return}
- paint('<h2 tabindex="-1">'+(count?t('نتيجتك: ','Je score: ')+'<bdi dir="ltr">'+good+' / '+count+'</bdi>':t('أنهيت التدريب','Klaar met oefenen'))+'</h2><p>'+(count&&good<count?t('أخطاؤك محفوظة. أعدها الآن وأنت تتذكر الشرح.','Je fouten zijn bewaard. Doe ze nu opnieuw, nu je de uitleg nog weet.'):t('جرّب مهارة أخرى أو المستوى التالي.','Probeer een andere vaardigheid of het volgende niveau.'))+'</p><div class="ta-play">'+(count&&good<count?'<button type="button" class="ta-btn ta-next" data-sk="fout">'+t('أعد أخطائي','Mijn fouten opnieuw')+'</button>':'')+'<button type="button" class="ta-btn ta-ghost" data-again>'+t('تدريب جديد','Nieuwe oefening')+'</button></div>',true);
+ paint('<h2 tabindex="-1">'+(count?t('نتيجتك: ','Je score: ')+'<bdi dir="ltr">'+good+' / '+count+'</bdi>':t('أنهيت التدريب','Klaar met oefenen'))+'</h2><p>'+(count&&good<count?t('أخطاؤك محفوظة. أعدها الآن وأنت تتذكر الشرح.','Je fouten zijn bewaard. Doe ze nu opnieuw, nu je de uitleg nog weet.'):t('جرّب مهارة أخرى أو المستوى التالي.','Probeer een andere vaardigheid of het volgende niveau.'))+'</p><div class="ta-play">'+(count&&good<count?'<button type="button" class="ta-btn ta-next" data-sk="fout">'+t('أعد أخطائي','Mijn fouten opnieuw')+'</button>':'')+'<button type="button" class="ta-btn ta-ghost" data-again>'+t('أعد التدريب','Opnieuw')+'</button>'+(no&&lessons(lv,sk)[no]?'<button type="button" class="ta-btn '+(good<count?'ta-ghost':'ta-next')+'" data-les="'+(no+1)+'">'+t('التدريب التالي','Volgende oefening')+'</button>':'<button type="button" class="ta-btn ta-ghost" data-menu>'+t('كل التدريبات','Alle oefeningen')+'</button>')+'</div>',true);
 }
 function next(){if(exam)keep();if(idx>=set.length-1&&!(exam&&exam.place&&placeNext()))result();else{idx++;ask(true)}}
-function hash(){history.replaceState(null,'','#'+lv+(sk==='mix'?'':'-'+sk))}
-function fromHash(){var m=/^#(a1|a2|b1|b2p|b2|c1)(?:-(g|r|l|w|s|ex|fout))?$/.exec(location.hash);if(m){lv=m[1];sk=m[2]||'mix'}return !!m}
+function hash(m){history.replaceState(null,'','#'+lv+(m?'':'-'+sk+(no?'-'+no:'')))}
+function fromHash(){var m=/^#(a1|a2|b1|b2p|b2|c1)(?:-(g|v|r|l|w|s|ex|fout|mix)(?:-(\d+))?)?$/.exec(location.hash);if(!m)return 0;lv=m[1];sk=m[2]||'mix';no=+m[3]||0;if(SUB.indexOf(sk)>=0)tab=sk;return m[2]?2:1}
 root.addEventListener('click',function(e){
  var b=e.target.closest('button');if(!b)return;var d=b.dataset;
- if(d.lv){lv=d.lv;build();hash();ask(b.classList.contains('ta-next'))}
- else if(d.sk){sk=d.sk;build();hash();ask(b.classList.contains('ta-next'))}
+ if(d.lv||d.tab){if(d.lv)lv=d.lv;else tab=d.tab;menu();hash(1);root.querySelector(d.lv?'[data-lv="'+d.lv+'"]':'[data-tab="'+d.tab+'"]').focus({preventScroll:true})}
+ else if('menu' in d){menu(true);hash(1)}
+ else if(d.les){if(!/^(g|v|r|l|w|s)$/.test(sk)||!no)sk=tab;no=+d.les;build();hash();ask(true)}
+ else if(d.sk){sk=d.sk;no=0;build();hash();ask(true)}
  else if('skip' in d)skipListen();
  else if('print' in d)print();
  else if('again' in d){if(PL){startPlace();return}build();ask(true)}
@@ -203,6 +231,7 @@ root.addEventListener('input',function(e){if(e.target.classList.contains('ta-in'
 if(synth&&synth.addEventListener)synth.addEventListener('voiceschanged',function(){var n=root.querySelector('[data-novoice]');if(n&&voices().length)n.remove()});
 addEventListener('pagehide',hush);
 if(PL){startPlace();return}
-addEventListener('hashchange',function(){if(fromHash()){build();ask(true)}});
-var linked=fromHash();build();ask(linked);
+function route(){var h=fromHash();if(h===2){build();ask(true)}else menu(h===1)}
+addEventListener('hashchange',function(){if(/^#(a|b|c)[12]/.test(location.hash))route()});
+route();
 })();
