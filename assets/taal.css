@@ -3,7 +3,7 @@
 a.ta-test{display:inline-flex;align-items:center;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;background:#15803d;color:#fff;text-decoration:none}a.ta-test:hover{background:#116530;color:#fff}
 a.ta-btn{display:inline-flex;align-items:center;text-decoration:none;color:#fff}
 .ta-tab{width:100%;border-collapse:collapse;margin:14px 0}.ta-tab th,.ta-tab td{text-align:start;padding:12px 8px;border-bottom:1px solid #d2d2d7}.ta-tab a{display:inline-flex;align-items:center;min-height:44px}
-@media print{body:has(.ta-report){height:100vh;overflow:hidden}body:has(.ta-report) *{visibility:hidden}body:has(.ta-report) .ta-report,body:has(.ta-report) .ta-report *{visibility:visible}.ta-report{position:absolute;inset:0 0 auto}}
+@media print{body:has(.ta-report) :not(:has(.ta-report)):not(.ta-report):not(.ta-report *){display:none!important}}
 .ta-row button{font:inherit;font-weight:600;min-height:44px;min-width:48px;padding:0 16px;border-radius:12px;border:1px solid #c7c7cc;background:#fff;color:#1d1d1f;cursor:pointer}
 .ta-sk button{font-size:15px;font-weight:500;border-color:transparent;background:#f0f0f3}
 .ta-row button[aria-pressed=true]{background:#1d1d1f;border-color:#1d1d1f;color:#fff}
