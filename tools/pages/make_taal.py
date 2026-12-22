@@ -3,8 +3,8 @@ Bank: assets/taal/*.js (checked by tests/taal.test.js). Run: python3 tools/pages
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, SITE  # noqa: E402
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=1"><script src="/assets/taal/a.js?v=1" defer></script>'
-        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal.js?v=1" defer></script>')
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=2"><script src="/assets/taal/a.js?v=1" defer></script>'
+        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal.js?v=2" defer></script>')
 DUO = 'https://www.inburgeren.nl/examen-doen/inhoud-taalexamens-a2-b1-b2.jsp'
 OEF = 'https://www.inburgeren.nl/examen-doen/oefenen.jsp'
 COE = 'https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions'
@@ -48,7 +48,7 @@ X = {
  'h1': ('تدريب الهولندية من A1 إلى C1', 'Nederlands oefenen van A1 tot C1'),
  'desc': ('تدرّب مجاناً على القراءة والاستماع والكتابة والمحادثة والقواعد من A1 إلى C1. بعد كل جواب ترى القاعدة، ولماذا اختيارك خطأ، ولماذا الصحيح صحيح.',
           'Oefen gratis lezen, luisteren, schrijven, spreken en grammatica van A1 tot C1. Bij elk antwoord zie je de regel, waarom jouw keuze fout is en waarom het goede antwoord klopt.'),
- 'sum': ('أجب، وسترى تحت كل سؤال القاعدة وسبب الخطأ وسبب الصواب. لا تعرف مستواك؟ اضغط «حدد مستواي».', 'Geef antwoord en zie direct de regel, waarom een keuze fout is en waarom het andere antwoord klopt. Weet je je niveau niet? Kies Bepaal mijn niveau.'),
+ 'sum': ('أجب، وسترى تحت كل سؤال القاعدة وسبب الخطأ وسبب الصواب. لا تعرف مستواك؟ اضغط «حدد مستواي». ولتجرّب ضغط الوقت اختر «امتحان بمؤقت».', 'Geef antwoord en zie direct de regel, waarom een keuze fout is en waarom het andere antwoord klopt. Weet je je niveau niet? Kies Bepaal mijn niveau. Oefenen onder tijdsdruk? Kies Proefexamen.'),
  'own': ('هذه أسئلة تدريب كتبها الموقع، وليست أسئلة امتحان رسمية.', 'Deze oefenvragen zijn door deze site geschreven. Het zijn geen officiële examenvragen.'),
 }
 

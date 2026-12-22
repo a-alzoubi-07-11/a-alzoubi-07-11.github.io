@@ -27,4 +27,5 @@
 .ta-list{list-style:none;padding:0;margin:0 0 8px;line-height:1.9}.ta-list .y{color:#1d6b36}.ta-list .n{color:#a1182b}
 #taal button:focus-visible,#taal textarea:focus-visible,#taal summary:focus-visible{outline:3px solid #0071e3;outline-offset:2px}
 #taal audio{max-width:100%}
+.ta-clock{white-space:nowrap;font-weight:700;color:#1d1d1f}
 @media(max-width:480px){.ta-row{gap:6px}.ta-row button{padding:0 11px;min-width:44px}.ta-sk button{font-size:14.5px;padding:0 10px}}
