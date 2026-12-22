@@ -14,7 +14,7 @@ MODULES = ["content_2026_11_ing", "content_2026_11_telecom", "content_2026_11_tr
 # Usage: publish_new_guides.py [YYYY-MM-DD module ...] publishes only the named modules with that date
 if len(sys.argv) > 2:
     TODAY, MODULES = sys.argv[1], sys.argv[2:]
-TOPIC = {"content_2026_12_sponsor": "immigration", "content_2026_12_study": "education", "content_2026_12_uaf": "education", "content_2026_11_ing": "support", "content_2026_11_telecom": "life", "content_2026_11_transport": "life"}
+TOPIC = {"content_2026_12_premaster": "education", "content_2026_12_sponsor": "immigration", "content_2026_12_study": "education", "content_2026_12_uaf": "education", "content_2026_11_ing": "support", "content_2026_11_telecom": "life", "content_2026_11_transport": "life"}
 LISTING = {"ar": ROOT / "articles.html", "nl": ROOT / "nl/articles.html"}
 CHECK = {"ar": "تحقق من المصادر: ", "nl": "Broncontrole: "}
 

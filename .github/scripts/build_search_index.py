@@ -48,6 +48,7 @@ TOPIC_LABEL = {
 }
 TOPIC_ALIASES = {
  'ind-recognised-sponsor-work-permit-route':'كفيل شركة كفالة سبونسر اقامة عمل دعوة شركة تأشيرة عمل فيزا عمل هولندا IND recognised sponsor erkend referent GVVA kennismigrant blauwe kaart zoekjaar',
+ 'pre-master-schakeljaar-ects-credits':'بري ماستر بريماستر ماستر ماجستير سنة تحضيرية سنة انتقالية سنة تحويلية نقاط نظام النقاط كريدت pre-master premaster schakeljaar schakelprogramma ects ec studiepunten bsa collegegeld master',
  'study-in-netherlands-universities-costs-international':'دراسة في هولندا جامعات معاهد ماجستير طلاب دوليين تكاليف رسوم دراسة collegegeld universiteit hogeschool studievisum اقامة دراسة',
  'uaf-study-work-programmes-refugees':'UAF لاجئين دراسة عمل اطباء مهندسين زورخ زورغ تحضير دراسي برامج مجانية vluchtelingstudent studiefinanciering',
  'enschede-twente-guide':'انسخيده انسخدة انشخيده إنسخيده اينسخيده بلدية انسخيده بلدية إنسخيده تونته توينتي تفينته twente enschede السكن في انسخيده بيت في انسخيده بيوت انسخيده woninghuren وونينغ هورن دومين domijn de woonplaats ons huis ستادسكانتور stadskantoor wijkwijzer فايكفايزر مساعدة البلدية انسخيده الاضافة الفردية انسخيده kindpakket gemeentepolis انسخيده الحياة في انسخيده gids enschede wonen enschede gemeente enschede inschrijven enschede huurwoning enschede hulp enschede minima enschede',
@@ -197,6 +198,13 @@ SITE_PAGES = [
  ('articles.html', 'page', 'المقالات كل المقالات جميع الأدلة تصفح artikelen alle artikelen gidsen overzicht'),
  ('tools.html', 'page', 'الأدوات كل الأدوات جميع الحاسبات حاسبات الموقع tools hulpmiddelen rekenhulpen calculators'),
  ('beroep/index.html', 'tool', 'الطعن طعن رسالة الطعن طعن على رفض رفض الإقامة رفض الاقامة الدائمة رفض الإقامة الدائمة رفض اللجوء استئناف المحكمة beroep beroepschrift beroep instellen afwijzing asiel onbepaalde tijd rechtbank'),
+ ('organisations.html', 'page', 'منظمات منظمة مساعدة لاجئين UAF VluchtelingenWerk Juridisch Loket organisaties hulp vluchtelingen nieuwkomers'),
+ ('careers.html', 'page', 'خريطة طريق خرائط مهنة مهن شغل طبيب ممرض معلم مدرب قيادة معادلة شهادة beroep stappenplan career roadmap'),
+ ('careers/doctor.html', 'page', 'طبيب دكتور طب معادلة شهادة الطب بيغ BIG BI-toets assessment اطباء اجانب arts dokter geneeskunde buitenlandse arts doctor'),
+ ('careers/nurse.html', 'page', 'ممرض ممرضة تمريض معادلة شهادة التمريض BIG VIG helpende verpleegkundige verzorgende zorg nurse nursing'),
+ ('careers/teacher.html', 'page', 'معلم معلمة مدرس مدرسة استاذ تدريس تعليم معادلة شهادة leraar docent zij-instromer PDG lesbevoegdheid pabo teacher'),
+ ('careers/driving-instructor.html', 'page', 'مدرب قيادة معلم سواقة مدرب سواقة مدرسة سواقة WRM IBKI rijinstructeur rijschool driving instructor'),
+ ('exam-samples.html', 'page', 'نماذج امتحان نماذج امتحانات اسئلة امتحان تدريب امتحان اوفن اكسامن oefenexamen oefenexamens voorbeeldexamen A2 B1 B2 NT2 KNM IBKI CBR BI-toets practice exam sample'),
  ('about.html', 'page', 'من نحن عن الموقع صاحب الموقع أحمد الزعبي احمد الزعبي over ons over de website Ahmad Alzoubi'),
  ('contact.html', 'page', 'تواصل التواصل اتصل بنا مراسلة بريد إلكتروني ايميل اقتراح تصحيح contact contactformulier e-mail email bericht'),
  ('editorial-policy.html', 'page', 'سياسة المحتوى المصادر المراجعة تصحيح الأخطاء منهج المراجعة redactiebeleid bronnen correcties redactioneel beleid'),
