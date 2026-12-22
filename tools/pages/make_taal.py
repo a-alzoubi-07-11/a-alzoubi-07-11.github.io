@@ -1,10 +1,10 @@
-"""Build /taal-oefenen.html and /nl/taal-oefenen.html: Dutch practice A1-C1 plus study plan and exam tips.
+"""Build taal-oefenen.html (practice A1-C1, study plan, exam tips) and niveautest.html (placement test), in Arabic and Dutch.
 Bank: assets/taal/*.js (checked by tests/taal.test.js). Run: python3 tools/pages/make_taal.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, SITE  # noqa: E402
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=2"><script src="/assets/taal/a.js?v=1" defer></script>'
-        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal.js?v=2" defer></script>')
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=3"><script src="/assets/taal/a.js?v=1" defer></script>'
+        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal.js?v=3" defer></script>')
 DUO = 'https://www.inburgeren.nl/examen-doen/inhoud-taalexamens-a2-b1-b2.jsp'
 OEF = 'https://www.inburgeren.nl/examen-doen/oefenen.jsp'
 COE = 'https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions'
@@ -79,5 +79,45 @@ def build(i):
     page(lang=lang, path=rel if i == 0 else 'nl/' + rel, twin='nl/' + rel if i == 0 else rel, title=X['title'][i], desc=X['desc'][i], main=main, head_extra=HEAD, jsonld=ld)
 
 
+# What each level means; our short summary of the CEFR descriptions (source: COE)
+LEVELS = [('A1', 'تعرّف بنفسك وتفهم جملاً قصيرة إذا تكلم الآخر ببطء.', 'Je stelt jezelf voor en begrijpt korte zinnen als iemand langzaam praat.'),
+ ('A2', 'تتدبر مواقف يومية بسيطة: التسوق، الموعد، العائلة.', 'Je redt je in eenvoudige dagelijkse situaties: winkelen, een afspraak, familie.'),
+ ('B1', 'تفهم الفكرة الرئيسية في كلام واضح، وتحكي عن تجربة وتبرر رأيك باختصار.', 'Je begrijpt de hoofdlijn van duidelijke taal, vertelt over ervaringen en geeft kort je mening.'),
+ ('B2', 'تفهم نصوصاً معقدة وتتكلم بطلاقة مع أهل اللغة.', 'Je begrijpt complexe teksten en spreekt vlot met moedertaalsprekers.'),
+ ('C1', 'تفهم المعنى الضمني وتستعمل اللغة بمرونة في الدراسة والعمل.', 'Je begrijpt ook wat impliciet is en gebruikt de taal soepel in studie en werk.')]
+P = {
+ 'title': ('امتحان تحديد مستوى الهولندية A1 إلى C1 مجاناً', 'Gratis niveautest Nederlands: A1 tot C1'),
+ 'h1': ('امتحان تحديد مستوى اللغة الهولندية', 'Niveautest Nederlands'),
+ 'desc': ('امتحان تحديد مستوى مجاني في الهولندية: قواعد وقراءة واستماع وكتابة ومحادثة. الأسئلة تتغير حسب أجوبتك، وفي النهاية ترى مستوى كل مهارة والصف المناسب.',
+          'Gratis niveautest Nederlands met grammatica, lezen, luisteren, schrijven en spreken. De vragen passen zich aan. Je ziet per onderdeel je niveau en welke cursus past.'),
+ 'sum': ('أجب عن الأسئلة وسترى مستواك في كل مهارة والصف المناسب لك. الوقت المتاح ساعة ويبدأ مع أول جواب. لا تعرف الجواب؟ اضغط «لا أعرف» ولا تخمّن، فالنتيجة تصير أدق.',
+         'Beantwoord de vragen en zie per onderdeel je niveau en welke cursus past. Je hebt een uur, vanaf je eerste antwoord. Weet je iets niet? Kies Weet ik niet en gok niet, dan klopt de uitslag beter.'),
+}
+
+
+def placement(i):
+    lang, pre = ('ar', '') if i == 0 else ('nl', '/nl')
+    t = lambda ar, nl: (ar, nl)[i]
+    lv = ''.join(f'<tr><th scope="row"><bdi dir="ltr">{n}</bdi></th><td>{(a, b)[i]}</td></tr>' for n, a, b in LEVELS)
+    how = [('القواعد أولاً، ثم القراءة والاستماع. تبدأ القواعد من A2.', 'Eerst grammatica, dan lezen en luisteren. Grammatica begint op A2.'),
+           ('أجبت عن 70% أو أكثر من أسئلة المستوى؟ تصعد مستوى. أقل من ذلك؟ تنزل مستوى.', 'Heb je op een niveau 70% of meer goed, dan ga je een niveau omhoog. Heb je minder goed, dan ga je omlaag.'),
+           ('مستوى المهارة هو أعلى مستوى نجحت فيه.', 'Je niveau per onderdeel is het hoogste niveau dat je hebt gehaald.'),
+           ('المستوى العام هو الأوسط بين القواعد والقراءة والاستماع.', 'Je algemene niveau is het middelste van grammatica, lezen en luisteren.'),
+           ('الكتابة والمحادثة مهمة واحدة لكل منهما، وتقيّمها بنفسك بقائمة نقاط ونموذج.', 'Schrijven en spreken is elk één opdracht. Die beoordeel je zelf met een lijst en een voorbeeld.')]
+    main = (f'<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{pre}/"><span>{t("الرئيسية", "Home")}</span></a></li><li><a href="{pre}/tools.html"><span>{t("الأدوات", "Hulpmiddelen")}</span></a></li>'
+      f'<li aria-current="page"><span>{P["h1"][i]}</span></li></ol></nav><article class="reader"><h1><span>{P["h1"][i]}</span></h1><p class="summary">{P["sum"][i]}</p>'
+      f'<div id="taal" data-test><noscript><p>{t("هذه الأداة تحتاج JavaScript.", "Dit hulpmiddel heeft JavaScript nodig.")}</p></noscript></div><p class="muted">{X["own"][i]}</p>'
+      f'<section class="tool-section" id="how"><h2>{t("كيف نحسب مستواك؟", "Hoe bepalen we je niveau?")}</h2><ul>{"".join(f"<li>{x[i]}</li>" for x in how)}</ul></section>'
+      f'<section class="tool-section" id="levels"><h2>{t("ماذا يعني كل مستوى؟", "Wat betekent elk niveau?")}</h2><div class="table-scroll"><table><tbody>{lv}</tbody></table></div><p>{t("ملخص منا لوصف الإطار الأوروبي. المستوى <bdi dir=ltr>B2+</bdi> بين B2 وC1.", "Onze samenvatting van het Europees Referentiekader. B2+ ligt tussen B2 en C1.")}</p></section>'
+      f'<section class="tool-section" id="official"><h2>{t("هل تكفي هذه النتيجة؟", "Is deze uitslag genoeg?")}</h2><p>{t("تكفي لتعرف من أين تبدأ. أما الاندماج أو الدراسة أو الجنسية فتحتاج امتحاناً رسمياً:", "Genoeg om te weten waar je begint. Voor inburgering, studie of naturalisatie heb je een officieel examen nodig:")} <a href="{pre}/taal-oefenen.html#exam">{t("مدة امتحانات DUO", "duur van de DUO-examens")}</a> · <a href="{pre}/exam-samples.html">{t("النماذج الرسمية", "officiële oefenexamens")}</a> · <a href="{pre}/articles/nt2-b1-exam-guide.html">{t("دليل امتحان NT2", "gids Staatsexamen Nt2")}</a></p></section>'
+      f'<section class="tool-section" id="sources"><h2>{t("المصادر الرسمية", "Officiële bronnen")}</h2><ul><li><a href="{COE}" rel="noopener" target="_blank">Council of Europe: The CEFR Levels</a></li><li><a href="{DUO}" rel="noopener" target="_blank">DUO: Taalexamens A2, B1, B2</a></li></ul></section>'
+      f'<p class="muted">{t("مراجعة الناشر أحمد الزعبي، والأرقام مأخوذة من المصادر الرسمية المذكورة في الصفحة.", "Gecontroleerd door uitgever Ahmad Alzoubi. De cijfers komen uit de officiële bronnen op deze pagina.")}</p></article></main>')
+    rel = 'niveautest.html'
+    ld = {'@context': 'https://schema.org', '@type': 'Quiz', 'name': P['h1'][i], 'description': P['desc'][i], 'inLanguage': [lang, 'nl'], 'isAccessibleForFree': True,
+          'educationalLevel': 'A1, A2, B1, B2, C1', 'url': f'{SITE}{pre}/{rel}'}
+    page(lang=lang, path=rel if i == 0 else 'nl/' + rel, twin='nl/' + rel if i == 0 else rel, title=P['title'][i], desc=P['desc'][i], main=main, head_extra=HEAD, jsonld=ld)
+
+
 if __name__ == '__main__':
-    build(0); build(1)
+    for i in (0, 1):
+        build(i); placement(i)
