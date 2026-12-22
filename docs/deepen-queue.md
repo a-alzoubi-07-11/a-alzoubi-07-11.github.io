@@ -37,7 +37,7 @@
 - [x] annual-tax-return-2026 (2026-12-20)
 - [x] asylum-family-reunification (2026-12-21)
 - [x] bsn-municipality-registration (2026-12-21)
-- [ ] cbr-driving-license-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_cbr.py
+- [x] cbr-driving-license-netherlands (2026-12-22)
 - [x] debt-help-schuldhulp (2026-12-21)
 - [ ] digid-registration-guide | FAQ 6 | examples 0 | (no module: edit the HTML of both languages directly)
 - [ ] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
