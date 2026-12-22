@@ -35,10 +35,10 @@
 - [x] zorgtoeslag-guide (2026-12-19)
 - [x] single-parent-support (2026-12-20)
 - [x] annual-tax-return-2026 (2026-12-20)
-- [ ] asylum-family-reunification | FAQ 6 | examples 0 | tools/articles/modules/a_nareis.py
-- [ ] bsn-municipality-registration | FAQ 6 | examples 0 | tools/articles/modules/a_bsn.py
+- [x] asylum-family-reunification (2026-12-21)
+- [x] bsn-municipality-registration (2026-12-21)
 - [ ] cbr-driving-license-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_cbr.py
-- [ ] debt-help-schuldhulp | FAQ 6 | examples 0 | tools/articles/modules/a_schuld.py
+- [x] debt-help-schuldhulp (2026-12-21)
 - [ ] digid-registration-guide | FAQ 6 | examples 0 | (no module: edit the HTML of both languages directly)
 - [ ] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
 - [ ] energy-contracts-saving-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_energy.py
@@ -46,12 +46,12 @@
 - [ ] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py
 - [ ] kvk-zzp-business-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_kvk.py
 - [ ] municipal-taxes-exemption-kwijtschelding | FAQ 6 | examples 0 | tools/articles/modules/a_kwijt.py
-- [ ] nt2-b1-exam-guide | FAQ 6 | examples 0 | tools/articles/modules/a_nt2.py
+- [x] nt2-b1-exam-guide (2026-12-21)
 - [ ] prinsjesdag-2026-changes | FAQ 6 | examples 0 | tools/articles/modules/a_prinsjesdag.py
 - [ ] social-assistance-bijstand | FAQ 6 | examples 0 | tools/articles/modules/a_bijstand.py
 - [ ] temporary-agency-work-rights | FAQ 6 | examples 0 | tools/articles/modules/a_uitzend.py
 - [ ] toeslagen-income-update | FAQ 6 | examples 0 | tools/articles/modules/a_toeslag_income.py
-- [ ] unemployment-benefit-ww | FAQ 6 | examples 0 | tools/articles/modules/a_ww.py
+- [x] unemployment-benefit-ww (2026-12-21)
 - [ ] zero-hours-contract | FAQ 6 | examples 0 | tools/articles/modules/a_zero_hours.py
 - [ ] permanent-residence-asylum-route | FAQ 6 | examples 1 | tools/articles/modules/a_permres_asiel.py
 - [ ] dutch-payslip-explained | FAQ 6 | examples 2 | tools/articles/modules/a_payslip.py
