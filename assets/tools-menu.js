@@ -49,8 +49,8 @@
     '.tm-x:hover{background:#e6e6eb}' +
     '.tm-find{grid-column:1/-1;margin-top:12px;width:100%;box-sizing:border-box;padding:.7rem 1rem;border:1px solid #dcdce1;border-radius:14px;font:inherit;font-size:1rem;background:#fafafc}' +
     '.tm-find:focus{outline:none;border-color:#0071e3;box-shadow:0 0 0 4px rgba(0,113,227,.15);background:#fff}' +
-    '.tm-grid{list-style:none;margin:0;padding:18px 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;overflow:auto;overscroll-behavior:contain}' +
-    '.tm-grid li{opacity:0;transform:translateY(10px);animation:tm-in .4s cubic-bezier(.2,.8,.2,1) forwards}' +
+    '.tm-grid{list-style:none;margin:0;padding:18px 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));grid-auto-rows:max-content;gap:10px;overflow:auto;overscroll-behavior:contain}' +
+    '.tm-grid li{margin:0;padding:0;opacity:0;transform:translateY(10px);animation:tm-in .4s cubic-bezier(.2,.8,.2,1) forwards}' +
     '@keyframes tm-in{to{opacity:1;transform:none}}' +
     '.tm-card{position:relative;display:grid;grid-template-columns:44px 1fr;gap:2px 12px;align-items:center;height:100%;box-sizing:border-box;padding:14px;border-radius:16px;' +
     'text-decoration:none!important;color:#1d1d1f!important;background:var(--s);border:1px solid transparent;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}' +
@@ -58,7 +58,7 @@
     '.tm-ico{grid-row:1/3;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#fff;color:var(--c);font-size:22px}' +
     '.tm-card strong{font-size:.98rem;line-height:1.35}' +
     '.tm-card small{color:#5b5b60;font-size:.84rem;line-height:1.4}' +
-    '.tm-new{position:absolute;top:8px;inset-inline-end:10px;font-size:.7rem;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:1px 8px}' +
+    '.tm-new{position:absolute;top:8px;inset-inline-end:8px;font-size:0;width:9px;height:9px;background:var(--c);border-radius:999px}' +
     '.tm-blue{--c:#0071e3;--s:#eef5ff}.tm-green{--c:#15803d;--s:#eaf7ef}.tm-orange{--c:#e05a0c;--s:#fff1e6}.tm-red{--c:#c2264b;--s:#fdecf0}' +
     '.tm-none{grid-column:1/-1;text-align:center;color:#6e6e73;padding:24px}' +
     '.tm-foot{padding:14px 24px 20px;border-top:1px solid #eef0f3;text-align:center}' +
@@ -66,7 +66,10 @@
     '.tm-foot a:hover{background:#dcebff}' +
     'body.tm-lock{overflow:hidden}' +
     '@media(max-width:640px){.tm-ov{align-items:flex-end;padding:0}.tm-panel{max-height:88vh;border-radius:24px 24px 0 0;transform:translateY(40px)}' +
-    '.tm-head{padding:18px 16px 12px}.tm-grid{padding:14px 16px;grid-template-columns:1fr;gap:10px}.tm-foot{padding:12px 16px 18px}}' +
+    '.tm-head{padding:18px 16px 12px}.tm-grid{padding:12px;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tm-foot{padding:8px 16px 14px}' +
+    '.tm-panel{max-height:94vh}.tm-find{margin-top:8px;padding:.55rem .9rem}.tm-card{grid-template-columns:1fr;justify-items:center;align-content:start;text-align:center;gap:6px;padding:10px 4px}' +
+    '.tm-ico{grid-row:auto;width:38px;height:38px;font-size:20px}.tm-card strong{font-size:.8rem;line-height:1.3;overflow-wrap:anywhere;hyphens:auto}.tm-card small{display:none}' +
+    '.tm-new{top:4px;inset-inline-end:4px}}' +
     '@media(prefers-reduced-motion:reduce){.tm-btn::before,.tm-btn::after,.tm-btn .tm-spark,.tm-grid li{animation:none!important}.tm-grid li{opacity:1;transform:none}' +
     '.tm-ov,.tm-panel,.tm-card{transition:none!important}}' +
     '@media print{.tm-ov{display:none!important}}';
@@ -83,7 +86,7 @@
   function load() {
     if (data) return Promise.resolve(data);
     if (!loading) {
-      loading = fetch("/assets/tools-menu.json?v=1", { credentials: "same-origin" })
+      loading = fetch("/assets/tools-menu.json", { credentials: "same-origin", cache: "no-cache" })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
         .then(function (d) { data = d; return d; })
         .catch(function () { loading = null; throw 0; });
@@ -103,7 +106,7 @@
     panel.dir = nl ? "ltr" : "rtl";
 
     var head = el("div", "tm-head");
-    var h = el("h2", "", T.title); h.id = "tmTitle";
+    var h = el("h2", "", T.title + " (" + rows.length + ")"); h.id = "tmTitle";
     var p = el("p", "", T.sub);
     var x = el("button", "tm-x", "×"); x.type = "button"; x.setAttribute("aria-label", T.close);
     var find = el("input", "tm-find"); find.type = "search"; find.placeholder = T.find; find.setAttribute("aria-label", T.find); find.autocomplete = "off";

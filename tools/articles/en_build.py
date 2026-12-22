@@ -10,7 +10,7 @@ from i18n_chrome import nl_to_en  # noqa: E402
 from trilingual_check import check_module  # noqa: E402
 
 for name in sys.argv[1:]:
-    bad = check_module(name)
+    bad = [b for b in check_module(name) if not b[1].startswith('page not built: en/')]   # that page is what we build here
     if bad:
         raise SystemExit('refused: %s is not complete in all three languages: %s' % (name, bad))
     mod = importlib.import_module(name)
