@@ -89,7 +89,7 @@ T = {
 
 def build(lang):
     L = T[lang]; i = {'ar': 0, 'nl': 1, 'en': 2}[lang]
-    pre = {'ar': '', 'nl': '/nl', 'en': '/en'}[lang]
+    pre = {'ar': '', 'nl': '/nl', 'en': '/nl'}[lang]  # guides have no English version yet: link the Dutch one
     chips = ''.join(f'<a class="chip" href="#need-{k}">{v[i]}</a> ' for k, v in NEEDS.items())
     cards = ''
     for oid, url, name, tx, needs in ORGS:
