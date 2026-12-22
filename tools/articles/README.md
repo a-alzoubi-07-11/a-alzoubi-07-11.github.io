@@ -5,6 +5,14 @@ Every guide is written as a Python module in `modules/a_<name>.py` with `SLUG`, 
 Rules: official sources only; verify every figure; hedge anything not final; illustrative examples must be labelled
 ("أمثلة توضيحية وليست حالات أشخاص حقيقيين" / "illustratief, geen echte personen"); never invent people, reviews or quotes; always both languages.
 
+## Three languages, always (rule)
+Every guide is Arabic, Dutch and English. One guide = three parts in one module set:
+- `modules/a_<name>.py`: `AR` and `NL` dicts
+- `en/en_a_<name>.py`: `EN` dict, with the same keys, the same number of FAQ items, and `src_labels` with one English label per source (same order)
+
+`python3 trilingual_check.py` checks this for every guide (and `site_guard` runs it). `en_build.py` refuses to build an English page that is incomplete. Gaps that are known and accepted are listed in `known_gaps.json`; a new guide may not add one.
+Steps for a new guide: write the AR/NL module and the EN module in the same session, then run `run_batch.py` and `en_build.py`, then `trilingual_check.py`.
+
 ## Publish a NEW guide
 1. Write `modules/a_x.py`. Then fix missing `+` before headings:
    `python3 -c "import re,sys;p=sys.argv[1];s=open(p).read();open(p,'w').write(re.sub(r'(\]\)\n)(\'<h2)',r'\1+\2',s))" modules/a_x.py`

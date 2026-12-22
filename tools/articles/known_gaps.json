@@ -1,4 +1,3 @@
 {
-  "enschede-twente-guide": "No English module yet (en/en_a_enschede.py). The Arabic and Dutch versions are complete. Needs a full English translation before it can be listed as trilingual.",
   "dutch-government-terms-glossary": "English is built from the translation memory in tools/i18n/pages/glossary.json, not from a module. Needs a module with the same structure before it is counted as trilingual."
 }
