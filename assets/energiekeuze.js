@@ -310,7 +310,7 @@
   function init() {
     var root = document.querySelector('#energiekeuze .zk-app');
     if (!root) return;
-    fetch('/assets/energie/tarieven.json?v=3').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
+    fetch('/assets/energie/tarieven.json?v=4').then(function (r) { return r.json(); }).then(function (d) { D = d; ask(root, 0); })
       .catch(function () { root.innerHTML = '<p class="notice">' + (AR ? 'تعذّر تحميل البيانات.' : EN ? 'The data could not be loaded.' : 'De gegevens konden niet worden geladen.') + '</p>'; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

@@ -12,7 +12,7 @@ SLUG = 'energiecontract-vergelijken'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/zorgkeuze.css?v=8">'
-        '<script src="/assets/energiekeuze.js?v=8" defer></script>')
+        '<script src="/assets/energiekeuze.js?v=9" defer></script>')
 
 SOURCES = [
     ('Energievergelijk.nl · Prijzen per leverancier (dagelijks bijgewerkt)', 'https://www.energievergelijk.nl/energieprijzen'),

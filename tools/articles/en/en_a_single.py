@@ -13,3 +13,29 @@ faq=[('Does a single parent get extra?','Yes, the single-parent supplement in th
 src_labels=['Dienst Toeslagen · Changes to allowances 2026 (Dutch)','Rijksoverheid · What changes on 1 January 2026 (Dutch)','Dienst Toeslagen · Maximum assets child budget (Dutch)','Belastingdienst · Income-related combination tax credit 2026 (Dutch)','Belastingdienst · Conditions for the income-related combination tax credit (Dutch)','Rijksoverheid · New bijstand rules 2026 and 2027 (Dutch)','Dienst Toeslagen · Allowances trial calculation (Dutch)'],
 src_note='Checked with the Belastingdienst, Dienst Toeslagen and Rijksoverheid on 5 October 2026. We could not read the 2026 amount tables for the child budget and child benefit directly; use the trial calculation. Examples are illustrative.',
 )
+
+# --- completed to match all 15 Dutch FAQ items and all 10 sources (same order) ---
+EN['faq'] = EN['faq'] + [
+("What is the IACK in 2027?","11.45% of employment income above €6,336, maximum €2,927. Your child must have been born after 31 December 2014 and be under 12 on 1 January 2027."),
+("Must I apply for the IACK?","No. The Belastingdienst calculates it automatically in your return; the amount appears under 'Heffingskortingen' (tax credits)."),
+("My child is with the other parent half of the time. Do I get the IACK?","Yes, if the child stays at least 156 days a year with each of you, even if the child is registered at the other parent's address."),
+("Who gets the child budget after a divorce?","The parent who has the child benefit (kinderbijslag) registered in their name with the SVB."),
+("What is the asset limit for the child budget in 2027?","€119,122 on 1 January 2027 without a benefits partner, and €158,748 with one. In 2026 it was €146,011 and €184,633."),
+("I live with my adult brother and my child. Is he my benefits partner in 2027?","From 1 January 2027 this situation alone (another adult plus a minor child of one of you at the address) no longer makes you benefits partners. Another reason may still apply; see the benefits partner guide."),
+("When does the child budget rise with age?","At 12 and at 16 years, starting after the month in which your child reaches that age."),
+("I am on bijstand and do not get the ALO supplement. What now?","If that is because the Belastingdienst sees a benefits partner and you have too little left, ask your municipality about the higher bijstand that has been possible since 2026."),
+("What is the maximum hourly rate for childcare in 2027?","Day care €11.60, after-school care (bso) €10.31 and host-family care €8.77 per hour."),
+("I inherit halfway through the year. Do I lose the child budget?","Not for that year, because only 1 January counts. If the amount on 1 January of the next year is above the limit, you have no entitlement that year."),
+]
+EN['src_labels'] = [
+"Dienst Toeslagen · What changes in 2027 for your allowances (Dutch)",
+"Dienst Toeslagen · Can I get the child budget? (Dutch)",
+"Dienst Toeslagen · How much child budget can I get? (Dutch)",
+"Belastingdienst · Income-related combination tax credit 2027 (Dutch)",
+"Rijksoverheid · What changes on 1 January 2026 (Dutch)",
+"Dienst Toeslagen · Maximum assets child budget (Dutch)",
+"Belastingdienst · Income-related combination tax credit 2026 (Dutch)",
+"Belastingdienst · Conditions for the income-related combination tax credit (Dutch)",
+"Rijksoverheid · New bijstand rules 2026 and 2027 (Dutch)",
+"Dienst Toeslagen · Allowances trial calculation (Dutch)",
+]

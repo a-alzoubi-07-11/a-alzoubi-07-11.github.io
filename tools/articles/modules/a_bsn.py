@@ -74,44 +74,90 @@ NL['body']+='<p><strong>Een woord in uw brief niet begrepen?</strong> Zoek het o
 
 AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/calculators/mijn-gemeente.html">بلديتي</a>: اكتب رمزك البريدي وشوف بلديتك وروابط التسجيل فيها.</p>'
 NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/calculators/mijn-gemeente.html">Mijn gemeente</a>: vul je postcode in en zie je gemeente en de inschrijflinks.</p>'
-#deepen-2026-12-21 (Rijksoverheid-pagina's over BRP-inschrijving, bsn en uittreksel herlezen 21-12-2026; rvig.nl en nederlandwereldwijd.nl niet bereikbaar)
-AR['body']+='''<h2 id="examples">أمثلة توضيحية: ماذا أفعل في وضعي؟</h2>
-<p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> هذه حالات افتراضية تشرح القواعد المنشورة في <a href="#sources">Rijksoverheid</a>، ولا تغني عن مراجعة موقع بلديتك.</p>
-<ul><li><strong>وصلتُ لأسكن مع عائلتي لمدة طويلة:</strong> ستبقى أكثر من 4 أشهر، فعليك التسجيل كمقيم في BRP <strong>خلال 5 أيام من وصولك</strong>. إن جاء شريكك وأطفالك معك فعليهم الحضور معك إلى مبنى البلدية. التسجيل مجاني، وبعده تحصل على BSN.</li><li><strong>سأبقى 3 أشهر فقط للعمل الموسمي:</strong> أقل من 4 أشهر، فتسجّل كـ«غير مقيم» في BRP بعنوان خارج هولندا، وتحصل أيضاً على BSN.</li><li><strong>أنتظر قرار الإقامة:</strong> إن لم يكن لديك وضع إقامة صالح بعد وكنت تنتظره، فلا يلزمك التسجيل خلال 5 أيام.</li><li><strong>لا أستطيع إثبات هويتي بعد:</strong> قد يلزم تحقيق إضافي. يمكنك انتظار نتيجته، ثم عليك التسجيل بعدها.</li><li><strong>ليس لي عنوان ثابت:</strong> يمكن التسجيل على عنوان بريدي (briefadres) في حالات مثل من يعيش على قارب أو في مؤسسة، وتقرر البلدية إن كان مسموحاً لك.</li></ul>
-<h2 id="bsn-facts">معلومات عن BSN يجهلها كثيرون</h2>
-<ul><li>BSN هو رقمك الشخصي للتعامل مع الحكومة (الضرائب والرعاية). تحصل عليه حين تُسجَّل في BRP، <strong>ويبقى لك دائماً ولا تنتهي صلاحيته</strong>.</li><li>يتكون من <strong>9 أرقام</strong> وهو مكتوب على جواز السفر ورخصة القيادة وبطاقة الهوية.</li><li>إن كان لديك إثبات هوية وليس عليه BSN، فتطلبه من البلدية.</li><li>المولود الجديد يحصل على BSN تلقائياً عند الإعلان عن ولادته إن كانت الأم تسكن في هولندا.</li><li>يمكن لمن يسكن خارج هولندا أو يبقى أقل من 4 أشهر طلب BSN، مثلاً للـAOW أو البدلات أو الدراسة أو الضرائب.</li></ul>
-<h2 id="change">تغيير بياناتك أو تصحيحها</h2>
-<ul><li>إن انتقلت إلى بلدية أخرى فأبلغ <strong>البلدية التي تنتقل إليها</strong>.</li><li>الزواج وولادة طفل في هولندا تُسجَّلان في BRP تلقائياً.</li><li>لتصحيح بيان خاطئ، تطلب من <strong>بلدية سكنك</strong> وتُحضر الإثبات (شهادة ميلاد أو عقد زواج مثلاً). وإن لم تتفقا فاتصل بـ<strong>Meldpunt Fouten in Overheidsregistraties (MFO)</strong>.</li><li>غير المقيم يتوجه إلى مكتب RNI لتغيير بياناته.</li></ul>
-<h2 id="uittreksel-detail">المستخرج: اذكر السبب دائماً</h2>
-<p>المستخرج العادي فيه الاسم والعنوان ومكان السكن وتاريخ الميلاد. تقول Rijksoverheid إن عليك ذكر سبب الطلب (زواج، امتحان، سكن)، لأن هناك مستخرجات فيها بيانات أكثر مثل العناوين السابقة والجنسية. ويمكنك طلب مستخرج لشخص آخر، فاسأل بلديتك عن المستندات المطلوبة. من لا يسكن في هولندا يطلبه عبر RNI.</p>'''
-AR['faq']+=[
-('أنا قادم مع زوجتي وأطفالي، هل يسجَّلون معي؟','نعم. تقول Rijksoverheid إن على الشريك والأطفال الحضور معك إلى مبنى البلدية خلال 5 أيام من الوصول.'),
-('هل أسجّل إن بقيت أقل من 4 أشهر؟','لا يلزمك كمقيم. يمكنك التسجيل كـ«غير مقيم» بعنوان خارج هولندا، وتحصل أيضاً على BSN إن احتجته.'),
-('أنتظر قرار الإقامة، هل أسجّل خلال 5 أيام؟','إن لم يكن لديك وضع إقامة صالح وكنت تنتظره فلا يلزمك التسجيل خلال 5 أيام.'),
-('لا أملك إثبات هوية الآن، ماذا أفعل؟','قد يلزم تحقيق إضافي. يمكنك انتظار نتيجته، ثم تسجّل بعدها.'),
-('أين أجد رقم BSN؟','على جواز السفر ورخصة القيادة وبطاقة الهوية، وهو مكوّن من 9 أرقام. إن لم يكن عليها فاطلبه من البلدية.'),
-('هل ينتهي BSN؟','لا. يبقى لك دائماً وصلاحيته غير محدودة.'),
-('ماذا عن BSN لمولودي الجديد؟','يحصل عليه تلقائياً عند تسجيل الولادة إن كانت الأم تسكن في هولندا.'),
-('انتقلت إلى بلدية أخرى، ماذا أفعل؟','أبلغ بالانتقال البلدية التي ستسكن فيها، لا البلدية القديمة.'),
-('هل يمكنني طلب مستخرج BRP لشخص آخر؟','نعم، لكن اسأل بلديتك عن المستندات المطلوبة. واذكر دائماً سبب الطلب.')]
-AR['src_note']='راجعنا ثلاث صفحات من Rijksoverheid (التسجيل في BRP، الحصول على BSN، مستخرج BRP) في 21 ديسمبر 2026. لم نستطع إعادة قراءة rvig.nl وnederlandwereldwijd.nl في هذا التاريخ، وبقية الأقسام من مراجعة 5 أكتوبر 2026. الوثائق وطريقة الحجز تختلف بين البلديات؛ راجع موقع بلديتك.'
-NL['body']+='''<h2 id="examples">Illustratieve voorbeelden: wat moet ik doen in mijn situatie?</h2>
-<p><strong>Illustratief, geen echte personen.</strong> Dit zijn fictieve situaties bij de regels van <a href="#sources">Rijksoverheid</a>; kijk altijd ook op de website van je gemeente.</p>
-<ul><li><strong>Ik kom langer in Nederland wonen:</strong> je verblijft langer dan 4 maanden, dus je schrijft je als ingezetene in de BRP in <strong>binnen 5 dagen na aankomst</strong>. Zijn je partner en kinderen meegekomen, dan komen zij mee naar het gemeentehuis. Inschrijven is gratis en daarna krijg je een bsn.</li><li><strong>Ik werk 3 maanden seizoenswerk:</strong> korter dan 4 maanden, dus je laat je inschrijven als niet-ingezetene met een adres buiten Nederland. Ook dan krijg je een bsn.</li><li><strong>Ik wacht op een verblijfsvergunning:</strong> heb je nog geen geldige verblijfsstatus en wacht je erop, dan hoef je je niet binnen 5 dagen in te schrijven.</li><li><strong>Ik kan mijn identiteit nog niet bewijzen:</strong> er kan extra onderzoek nodig zijn. Je mag de uitkomst afwachten en moet je daarna alsnog inschrijven.</li><li><strong>Ik heb geen vast woonadres:</strong> inschrijven kan op een briefadres, bijvoorbeeld bij schippers of in een instelling. De gemeente bepaalt of dat mag.</li></ul>
-<h2 id="bsn-facts">Wat je over je bsn moet weten</h2>
-<ul><li>Het bsn is je eigen persoonsnummer voor contact met de overheid, zoals zorg en belastingzaken. Je krijgt het zodra je in de BRP staat; het blijft <strong>voor altijd van jou en is onbeperkt geldig</strong>.</li><li>Het bestaat uit <strong>9 cijfers</strong> en staat op je paspoort, rijbewijs en identiteitskaart.</li><li>Staat je bsn niet op je identiteitsbewijs? Vraag het bij de gemeente.</li><li>Een pasgeboren kind krijgt automatisch een bsn bij de geboorteaangifte, als de moeder in Nederland woont.</li><li>Woon je buiten Nederland of kom je korter dan 4 maanden? Dan kun je een bsn aanvragen, bijvoorbeeld voor AOW, toeslagen, studiefinanciering en belastingen.</li></ul>
-<h2 id="change">Gegevens wijzigen of corrigeren</h2>
-<ul><li>Verhuis je naar een andere gemeente? Geef het door aan de <strong>gemeente waar je naartoe verhuist</strong>.</li><li>Trouwen of een kind krijgen in Nederland wordt automatisch in de BRP ingeschreven.</li><li>Kloppen je gegevens niet? Vraag de <strong>gemeente waar je woont</strong> om een wijziging en neem bewijsstukken mee, zoals een geboorteakte of huwelijksakte. Komen jullie er niet uit, neem dan contact op met het <strong>Meldpunt Fouten in Overheidsregistraties (MFO)</strong>.</li><li>Niet-ingezetenen gaan naar een RNI-loket.</li></ul>
-<h2 id="uittreksel-detail">Uittreksel: vermeld altijd waarvoor</h2>
-<p>Op het standaarduittreksel staan je naam, adres, woonplaats en geboortedatum. Volgens Rijksoverheid geef je bij je aanvraag altijd aan waarvoor je het nodig hebt (bijvoorbeeld een huwelijk, examen of woning), want er bestaan ook uittreksels met meer gegevens, zoals eerdere adressen of nationaliteit. Je mag een uittreksel voor iemand anders aanvragen; vraag de gemeente welke documenten je meeneemt. Woon je niet in Nederland, dan kan het via de RNI.</p>'''
-NL['faq']+=[
-('Moeten mijn partner en kinderen meekomen om in te schrijven?','Ja. Volgens Rijksoverheid komen ze mee naar het gemeentehuis, binnen 5 dagen na aankomst.'),
-('Moet ik inschrijven als ik korter dan 4 maanden blijf?','Als ingezetene niet. Je kunt je inschrijven als niet-ingezetene met een adres buiten Nederland en krijgt dan ook een bsn.'),
-('Ik wacht op mijn verblijfsvergunning. Moet ik binnen 5 dagen inschrijven?','Heb je nog geen geldige verblijfsstatus en wacht je erop, dan hoef je je niet binnen 5 dagen in te schrijven.'),
-('Ik kan mijn identiteit niet bewijzen. Wat nu?','Er kan extra onderzoek nodig zijn. Je mag de uitkomst afwachten en daarna schrijf je je alsnog in.'),
-('Waar vind ik mijn bsn?','Op je paspoort, rijbewijs en identiteitskaart; het zijn 9 cijfers. Staat het er niet op, vraag het dan bij de gemeente.'),
-('Verloopt een bsn?','Nee. Het blijft voor altijd van jou en is onbeperkt geldig.'),
-('Hoe krijgt mijn pasgeboren kind een bsn?','Automatisch bij de geboorteaangifte, als de moeder in Nederland woont.'),
-('Ik ben verhuisd naar een andere gemeente. Wat moet ik doen?','Geef het door aan de gemeente waar je naartoe verhuist.'),
-('Mag ik een uittreksel BRP voor iemand anders aanvragen?','Ja, maar vraag je gemeente welke documenten je meeneemt. Geef altijd aan waarvoor je het uittreksel nodig hebt.')]
-NL['src_note']='Drie Rijksoverheid-pagina’s (inschrijven in de BRP, bsn krijgen, uittreksel BRP) geraadpleegd op 21 december 2026. rvig.nl en nederlandwereldwijd.nl konden die dag niet opnieuw worden gelezen; de rest komt uit de controle van 5 oktober 2026. Documenten en afspraken verschillen per gemeente; kijk op de website van je gemeente.'
+#deepen-2026-12-21 (Rijksoverheid, RvIG and Nederland Wereldwijd pages re-read 21-12-2026)
+AR['body']+=('<h2 id="appointment">ماذا تحضر معك إلى موعد التسجيل الأول؟</h2><ul>'
+'<li><strong>الأصول</strong> لا النسخ: جواز السفر، وإثبات أنك تستطيع السكن في هولندا (إقامة أو رسالة IND) إن لزم.</li>'
+'<li>شهادات الميلاد (لك ولأطفالك)، وعقود الزواج، <strong>ومنها عقود الزيجات السابقة</strong>.</li>'
+'<li><strong>زوجك وأطفالك</strong> الذين جاؤوا معك يجب أن يحضروا معك إلى البلدية.</li>'
+'<li>بلا عنوان ثابت (مثلاً لأنك في مؤسسة أو تعمل على سفينة) يمكن التسجيل على <strong>عنوان بريدي</strong> (briefadres)، والبلدية تقرر إن كان مسموحاً.</li></ul>'
+'<h2 id="exceptions">متى لا يلزمك التسجيل خلال 5 أيام؟</h2>'
++T([['تنتظر قرار إقامة (لا إقامة سارية بعد)','لا يلزمك التسجيل خلال 5 أيام. تسجّل بعد الحصول على الإقامة.'],
+['هويتك قيد التحقق','يمكنك انتظار نتيجة التحقق، ثم التسجيل.'],
+['طالب لجوء يسكن في مركز COA','يسجّل COA إقامتك في الأشهر الستة الأولى. بعدها، أو إن سكنت خارج المركز قبل ذلك، تسجّل في «BRP-straat»؛ البلدية تشرح لك.'],
+['تقيم أقل من 4 أشهر','تسجيل «غير مقيم» (RNI) بعنوان خارج هولندا، وتحصل أيضاً على BSN. يكفي جواز أو هوية سارية.']],['وضعك','ما تفعله'])
++'<h2 id="duties">واجباتك بعد التسجيل</h2>'
++T([['الانتقال داخل هولندا','أبلغ البلدية الجديدة بين <strong>4 أسابيع قبل</strong> الانتقال و<strong>5 أيام بعده</strong>.'],
+['السفر أكثر من 8 أشهر خلال سنة','أبلغ بلديتك <strong>خلال 5 أيام قبل</strong> السفر، ويجب إلغاء تسجيلك حتى لو احتفظت ببيتك.'],
+['تغيّرت بياناتك في الخارج (زواج، ولادة)','عند عودتك أحضر الوثائق الأصلية.'],
+['التعامل مع الحكومة','يجب أن تثبت هويتك بوثيقة سارية، وأن تعطي البلدية معلومات إضافية إن طلبتها.']],['الحالة','الواجب'])
++'<p>حسب RvIG يمكن للبلدية فرض <strong>غرامة إدارية حتى 325 يورو</strong> إن خالفت قانون BRP، مثلاً إن تأخرت في الإبلاغ عن الانتقال. كل بلدية تقرر إن كانت تفرضها، ويمكنك الاعتراض على قرار الغرامة.</p>'
+'<h2 id="data-rights">حقوقك في بياناتك</h2><ul>'
+'<li>عند التسجيل الأول (أو العودة للسكن في هولندا) تحصل على <strong>نظرة عامة مجانية</strong> على بياناتك. الاطلاع لدى البلدية مجاني، والنسخة الورقية مدفوعة غالباً.</li>'
+'<li>رقم BSN مكتوب على جواز السفر ورخصة القيادة وبطاقة الهوية الهولندية. إن لم يكن موجوداً تطلبه من البلدية.</li>'
+'<li>منذ 6 يناير 2014 لا يسجل BRP الجنسيات المتعددة؛ يسجل فقط إن كانت لديك جنسية هولندية أو أجنبية.</li>'
+'<li>يمكنك أن تسأل بلديتك مجاناً: أي جهات تلقت بياناتك؟ الرد خلال شهر. أو انظر في MijnOverheid تحت «Gedeelde persoonsgegevens».</li>'
+'<li>الجهات الحكومية (مثل Belastingdienst) تتلقى بياناتك دائماً. حالياً الجهة الوحيدة التي يمكنك إيقاف تزويدها بالبيانات بطلب «verstrekkingsbeperking» هي SILA (إدارة عضوية الكنائس).</li>'
+'<li>إن لم تُحل مشكلة بيانات خاطئة مع البلدية فتواصل مع <strong>Meldpunt Fouten in Overheidsregistraties (MFO)</strong>.</li>'
+'<li>المولود الجديد يحصل على BSN تلقائياً عند تسجيل الولادة إن كانت الأم تسكن في هولندا.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong></p>'
++T([['وصلت يوم الاثنين بإقامة سارية لسنتين، مع زوجتك وطفلين','سجّلوا خلال 5 أيام عمل، أي حتى الاثنين التالي. يحضر الجميع، ومعكم الجوازات وشهادات الميلاد وعقد الزواج الأصلية.'],
+['عامل موسمي لـ 3 أشهر','لا تسجيل كمقيم. تسجيل في RNI في أحد مكاتب البلديات الـ 19 بجواز سارٍ، فتحصل على BSN.'],
+['تنتظر قرار IND على طلب إقامتك','لا يلزمك التسجيل خلال 5 أيام الآن. سجّل بعد الحصول على الإقامة.'],
+['تنتقل إلى بيت جديد في 1 مارس 2027','أبلغ البلدية الجديدة بين 1 فبراير و6 مارس 2027. التأخير قد يكلفك غرامة حتى 325 يورو.'],
+['ستعمل 9 أشهر في الخارج وتحتفظ بشقتك','يجب إلغاء تسجيلك والإبلاغ خلال 5 أيام قبل السفر، رغم الاحتفاظ بالشقة. رقم BSN يبقى صالحاً.'],
+['اسمك مكتوب بحرف خطأ','اطلب التصحيح من البلدية مع الإثبات (مثل شهادة الميلاد). القرار خلال شهر. وإن لم تُحل المشكلة فتواصل مع MFO.']],['الحالة','ما تفعله'])
+)
+AR['faq']+=[('هل يجب أن تأتي عائلتي معي إلى البلدية؟','نعم، الزوج والأطفال الذين جاؤوا معك يجب أن يحضروا التسجيل معك.'),
+('ما الوثائق الأصلية التي أحضرها؟','جواز السفر، وإثبات الإقامة إن لزم، وشهادات الميلاد لك ولأطفالك، وعقود الزواج ومنها السابقة.'),
+('أنتظر قرار الإقامة، هل يجب التسجيل خلال 5 أيام؟','لا. حسب Rijksoverheid لا يلزمك التسجيل خلال 5 أيام وأنت تنتظر الإقامة. تسجّل بعدها.'),
+('أسكن في مركز COA، هل أسجل في البلدية؟','يسجّل COA إقامتك في الأشهر الستة الأولى. بعدها، أو إن سكنت خارج المركز، تسجّل في BRP-straat.'),
+('متى أبلغ عن الانتقال داخل هولندا؟','بين 4 أسابيع قبل الانتقال و5 أيام بعده، للبلدية التي تنتقل إليها.'),
+('ما الغرامة إن تأخرت؟','حسب RvIG يمكن للبلدية فرض غرامة إدارية حتى 325 يورو، وكل بلدية تقرر إن كانت تفرضها. يمكنك الاعتراض.'),
+('سأسافر سنة للعمل في الخارج، ماذا أفعل؟','إن بقيت أكثر من 8 أشهر خلال سنة في الخارج فألغِ تسجيلك، وأبلغ خلال 5 أيام قبل السفر، حتى لو احتفظت ببيتك.'),
+('أين أجد رقم BSN؟','على جواز السفر أو رخصة القيادة أو بطاقة الهوية الهولندية. وإن لم يكن مكتوباً فاسأل البلدية.'),
+('لدي جنسيتان، هل تُسجّلان كلتاهما؟','لا. منذ 6 يناير 2014 يسجل BRP فقط إن كانت لديك جنسية هولندية أو أجنبية.'),
+('كيف أعرف من حصل على بياناتي؟','اسأل بلديتك مجاناً (الرد خلال شهر)، أو انظر في MijnOverheid تحت «Gedeelde persoonsgegevens».')]
+AR['src_note']='راجعنا صفحات Rijksoverheid وRvIG وNederland Wereldwijd في 21 ديسمبر 2026. الوثائق وطريقة الحجز تختلف قليلاً بين البلديات؛ راجع موقع بلديتك.'
+NL['body']+=('<h2 id="appointment">Wat neem je mee naar de eerste inschrijving?</h2><ul>'
+'<li><strong>Originelen</strong>, geen kopieën: je paspoort en zo nodig bewijs dat je in Nederland mag wonen (verblijfsdocument of IND-brief).</li>'
+'<li>Geboorteakten (van jezelf en je kinderen) en huwelijksakten, <strong>ook van eerdere huwelijken</strong>.</li>'
+'<li><strong>Partner en kinderen</strong> die meekwamen, moeten mee naar het gemeentehuis.</li>'
+'<li>Geen vast woonadres (bijvoorbeeld in een instelling of als schipper)? Dan een <strong>briefadres</strong>; de gemeente bepaalt of dat mag.</li></ul>'
+'<h2 id="exceptions">Wanneer hoef je je niet binnen 5 dagen in te schrijven?</h2>'
++T([['Je wacht nog op een verblijfsvergunning','Je hoeft je niet binnen 5 dagen in te schrijven. Daarna wel.'],
+['Je identiteit wordt onderzocht','Je mag de uitkomst afwachten en schrijft je daarna in.'],
+['Asielzoeker in een COA-azc','Het COA registreert je verblijf de eerste zes maanden. Daarna, of als je eerder buiten het azc woont, schrijf je je in bij een BRP-straat.'],
+['Korter dan 4 maanden in Nederland','Inschrijving als niet-ingezetene (RNI) met een adres buiten Nederland, ook met een BSN. Een geldig identiteitsdocument is genoeg.']],['Situatie','Wat je doet'])
++'<h2 id="duties">Je plichten na inschrijving</h2>'
++T([['Verhuizen binnen Nederland','Geef het door aan je nieuwe gemeente tussen <strong>4 weken vóór</strong> en <strong>5 dagen na</strong> de verhuizing.'],
+['Meer dan 8 maanden per jaar in het buitenland','Geef het <strong>binnen 5 dagen vóór vertrek</strong> door; uitschrijven moet, ook als je je huis aanhoudt.'],
+['Gegevens veranderd in het buitenland (huwelijk, kind)','Laat bij terugkeer de originele documenten zien.'],
+['Contact met de overheid','Je moet je kunnen identificeren met een geldig document en de gemeente nadere inlichtingen geven als zij dat vraagt.']],['Situatie','Plicht'])
++'<p>Volgens de RvIG kan de gemeente een <strong>bestuurlijke boete tot € 325</strong> opleggen bij een overtreding van de Wet BRP, bijvoorbeeld als je je verhuizing niet op tijd doorgeeft. Elke gemeente kiest zelf of ze een boete oplegt; je kunt bezwaar maken.</p>'
+'<h2 id="data-rights">Je rechten over je gegevens</h2><ul>'
+'<li>Bij eerste inschrijving (of terugkeer naar Nederland) krijg je een <strong>gratis overzicht</strong> van je gegevens. Inzien bij de gemeente is gratis; een papieren afschrift meestal niet.</li>'
+'<li>Je BSN staat op je paspoort, rijbewijs en identiteitskaart. Staat het er niet op, vraag het dan op bij de gemeente.</li>'
+'<li>Sinds 6 januari 2014 registreert de BRP geen meerdere nationaliteiten meer; alleen of je een Nederlandse of buitenlandse nationaliteit hebt.</li>'
+'<li>Je kunt je gemeente gratis vragen aan welke instanties je gegevens zijn verstrekt (antwoord binnen een maand), of kijken in MijnOverheid onder ‘Gedeelde persoonsgegevens’.</li>'
+'<li>Overheidsinstanties (zoals de Belastingdienst) krijgen je gegevens altijd. Op dit moment kun je met een verstrekkingsbeperking alleen de verstrekking aan de SILA (kerkelijke ledenadministratie) stopzetten.</li>'
+'<li>Kom je er met de gemeente niet uit over foute gegevens, neem dan contact op met het <strong>Meldpunt Fouten in Overheidsregistraties (MFO)</strong>.</li>'
+'<li>Een pasgeboren kind krijgt automatisch een BSN bij de geboorteaangifte als de moeder in Nederland woont.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong></p>'
++T([['Maandag aangekomen met een verblijfsvergunning voor 2 jaar, met partner en 2 kinderen','Inschrijven binnen 5 werkdagen, dus uiterlijk de maandag erna. Iedereen gaat mee, met originele paspoorten, geboorteakten en huwelijksakte.'],
+['Seizoenwerker voor 3 maanden','Geen inschrijving als ingezetene. Inschrijving in de RNI bij een van de 19 RNI-gemeenten met een geldig paspoort; je krijgt een BSN.'],
+['Je wacht op een IND-besluit over je verblijf','Je hoeft je nu niet binnen 5 dagen in te schrijven. Schrijf je in na het krijgen van de vergunning.'],
+['Verhuizing naar een nieuwe woning op 1 maart 2027','Doorgeven aan de nieuwe gemeente tussen 1 februari en 6 maart 2027. Te laat kan een boete tot € 325 opleveren.'],
+['9 maanden werken in het buitenland, woning aanhouden','Uitschrijven en binnen 5 dagen vóór vertrek doorgeven, ook al houd je je woning aan. Je BSN blijft geldig.'],
+['Je naam staat met een verkeerde letter in de BRP','Vraag correctie aan bij de gemeente met bewijs (bijvoorbeeld je geboorteakte). Besluit binnen een maand; lukt het niet, neem contact op met het MFO.']],['Situatie','Wat je doet'])
+)
+NL['faq']+=[('Moet mijn gezin mee naar de gemeente?','Ja, partner en kinderen die met je meekwamen, moeten mee naar het gemeentehuis.'),
+('Welke originele documenten neem ik mee?','Je paspoort, zo nodig bewijs van verblijfsrecht, geboorteakten van jezelf en je kinderen en huwelijksakten, ook van eerdere huwelijken.'),
+('Ik wacht op mijn verblijfsvergunning. Moet ik me binnen 5 dagen inschrijven?','Nee. Volgens de Rijksoverheid hoeft dat niet zolang je op je vergunning wacht. Daarna wel.'),
+('Ik woon in een azc. Moet ik me inschrijven?','Het COA registreert je verblijf de eerste zes maanden. Daarna, of als je eerder buiten het azc woont, schrijf je je in bij een BRP-straat.'),
+('Wanneer geef ik een verhuizing binnen Nederland door?','Tussen 4 weken vóór en 5 dagen na de verhuizing, bij je nieuwe gemeente.'),
+('Wat is de boete als ik te laat ben?','Volgens de RvIG kan de gemeente een bestuurlijke boete tot € 325 opleggen; elke gemeente kiest zelf. Je kunt bezwaar maken.'),
+('Ik ga een jaar in het buitenland werken. Wat moet ik doen?','Ben je meer dan 8 maanden per jaar weg, schrijf je dan uit en geef het binnen 5 dagen vóór vertrek door, ook als je je huis aanhoudt.'),
+('Waar vind ik mijn BSN?','Op je paspoort, rijbewijs of identiteitskaart. Staat het er niet op, vraag het dan op bij de gemeente.'),
+('Ik heb twee nationaliteiten. Staan die allebei in de BRP?','Nee. Sinds 6 januari 2014 staat in de BRP alleen of je de Nederlandse of een buitenlandse nationaliteit hebt.'),
+('Hoe zie ik wie mijn gegevens heeft gekregen?','Vraag het gratis aan je gemeente (antwoord binnen een maand) of kijk in MijnOverheid onder ‘Gedeelde persoonsgegevens’.')]
+NL['src_note']='Gecontroleerd bij Rijksoverheid, RvIG en Nederland Wereldwijd op 21 december 2026. Documenten en afspraakroute verschillen per gemeente; check de site van je gemeente.'
