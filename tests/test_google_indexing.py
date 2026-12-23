@@ -150,6 +150,8 @@ class DailyBatchTests(unittest.TestCase):
             root = Path(directory)
             rows = [pending(f'{i:02}.html') for i in range(15)]
             entries = {r['url']: '2026-12-01' for r in rows}
+            # A request Google accepted at an unknown time has no date in the hand-kept list.
+            (root / 'manual-requests.json').write_text(json.dumps({'accepted_requests': [{'url': rows[14]['url'], 'requested_at': None}, {'url': rows[14]['url'], 'requested_at': '2026-12-01'}]}))
             first = g.prepare_daily(rows, entries, [], '2026-12-24', root, root)
             self.assertEqual(g.prepare_daily(rows, entries, [], '2026-12-24', root, root), first)
             xml = (root / 'sitemap-daily.xml').read_text()
