@@ -1,0 +1,17 @@
+{
+ "name": "Gids Nederland API",
+ "version": 1,
+ "documentation": "https://gidsnederland.nl/nl/koppelen.html",
+ "openapi": "https://gidsnederland.nl/api/v1/openapi.json",
+ "widget": "https://gidsnederland.nl/api/widget.js",
+ "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
+ "endpoints": [
+  "https://gidsnederland.nl/api/v1/ar/guides.json",
+  "https://gidsnederland.nl/api/v1/ar/tools.json",
+  "https://gidsnederland.nl/api/v1/nl/guides.json",
+  "https://gidsnederland.nl/api/v1/nl/tools.json",
+  "https://gidsnederland.nl/api/v1/en/guides.json",
+  "https://gidsnederland.nl/api/v1/en/tools.json",
+  "https://gidsnederland.nl/api/v1/facts.json"
+ ]
+}

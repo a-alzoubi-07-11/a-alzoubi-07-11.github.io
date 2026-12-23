@@ -1,0 +1,209 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "Gids Nederland API",
+  "version": "1",
+  "description": "Guides and tools for newcomers in the Netherlands, in Arabic, Dutch and English. Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
+  "contact": {
+   "url": "https://gidsnederland.nl/nl/contact.html"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://gidsnederland.nl/api/v1"
+  }
+ ],
+ "paths": {
+  "/{lang}/guides.json": {
+   "get": {
+    "summary": "All guides in one language",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Guides"
+        }
+       }
+      }
+     }
+    }
+   },
+   "parameters": [
+    {
+     "name": "lang",
+     "in": "path",
+     "required": true,
+     "schema": {
+      "type": "string",
+      "enum": [
+       "ar",
+       "nl",
+       "en"
+      ]
+     }
+    }
+   ]
+  },
+  "/{lang}/tools.json": {
+   "get": {
+    "summary": "All tools in one language",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Tools"
+        }
+       }
+      }
+     }
+    }
+   },
+   "parameters": [
+    {
+     "name": "lang",
+     "in": "path",
+     "required": true,
+     "schema": {
+      "type": "string",
+      "enum": [
+       "ar",
+       "nl",
+       "en"
+      ]
+     }
+    }
+   ]
+  },
+  "/facts.json": {
+   "get": {
+    "summary": "Official figures with source and the date they were checked",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Facts"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Guides": {
+    "type": "object",
+    "properties": {
+     "language": {
+      "type": "string"
+     },
+     "count": {
+      "type": "integer"
+     },
+     "terms": {
+      "type": "string"
+     },
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "summary": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string",
+         "format": "uri"
+        },
+        "languages": {
+         "type": "object",
+         "additionalProperties": {
+          "type": "string"
+         }
+        },
+        "topic": {
+         "type": "string"
+        },
+        "topic_label": {
+         "type": "string"
+        },
+        "updated": {
+         "type": "string",
+         "format": "date"
+        }
+       }
+      }
+     }
+    }
+   },
+   "Tools": {
+    "type": "object",
+    "properties": {
+     "language": {
+      "type": "string"
+     },
+     "count": {
+      "type": "integer"
+     },
+     "terms": {
+      "type": "string"
+     },
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "summary": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string",
+         "format": "uri"
+        },
+        "languages": {
+         "type": "object",
+         "additionalProperties": {
+          "type": "string"
+         }
+        },
+        "group": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   },
+   "Facts": {
+    "type": "object",
+    "properties": {
+     "facts": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object"
+      }
+     }
+    }
+   }
+  }
+ }
+}

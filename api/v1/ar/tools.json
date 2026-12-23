@@ -1,0 +1,343 @@
+{
+ "language": "ar",
+ "count": 28,
+ "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
+ "items": [
+  {
+   "id": "toeslagen-check",
+   "title": "شو بيطلعلك من بدلات؟",
+   "summary": "كل البدلات بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
+   "url": "https://gidsnederland.nl/calculators/toeslagen-check.html",
+   "group": "المال والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/toeslagen-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/toeslagen-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/toeslagen-check.html"
+   }
+  },
+  {
+   "id": "zorgtoeslag",
+   "title": "حاسبة zorgtoeslag",
+   "summary": "كم بدل التأمين الصحي الذي قد تحصل عليه؟",
+   "url": "https://gidsnederland.nl/calculators/zorgtoeslag.html",
+   "group": "المال والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/zorgtoeslag.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/zorgtoeslag.html",
+    "en": "https://gidsnederland.nl/en/calculators/zorgtoeslag.html"
+   }
+  },
+  {
+   "id": "kindgebonden-budget",
+   "title": "حاسبة kindgebonden budget",
+   "summary": "تقدير بدل الأطفال الشهري",
+   "url": "https://gidsnederland.nl/calculators/kindgebonden-budget.html",
+   "group": "المال والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/kindgebonden-budget.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/kindgebonden-budget.html",
+    "en": "https://gidsnederland.nl/en/calculators/kindgebonden-budget.html"
+   }
+  },
+  {
+   "id": "maandbudget",
+   "title": "مخطط الميزانية الشهرية",
+   "summary": "الفائض أو العجز ونصايح للتوفير",
+   "url": "https://gidsnederland.nl/calculators/maandbudget.html",
+   "group": "المال والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/maandbudget.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/maandbudget.html",
+    "en": "https://gidsnederland.nl/en/calculators/maandbudget.html"
+   }
+  },
+  {
+   "id": "werk-route",
+   "title": "طريقك للشغل",
+   "summary": "خطوتك الجاية والبرامج والدعم، ورسالة جاهزة بالهولندي",
+   "url": "https://gidsnederland.nl/calculators/werk-route.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/werk-route.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/werk-route.html",
+    "en": "https://gidsnederland.nl/en/calculators/werk-route.html"
+   }
+  },
+  {
+   "id": "netto-salaris",
+   "title": "حاسبة الراتب الصافي",
+   "summary": "من bruto إلى netto لـ 2026 و2027",
+   "url": "https://gidsnederland.nl/calculators/netto-salaris.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/netto-salaris.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/netto-salaris.html",
+    "en": "https://gidsnederland.nl/en/calculators/netto-salaris.html"
+   }
+  },
+  {
+   "id": "contract-check",
+   "title": "فاحص عقد العمل",
+   "summary": "هل الأجر وفترة المواءمة والبنود سليمة قبل التوقيع؟",
+   "url": "https://gidsnederland.nl/calculators/contract-check.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/contract-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/contract-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/contract-check.html"
+   }
+  },
+  {
+   "id": "cv",
+   "title": "أنشئ سيرتك الذاتية",
+   "summary": "CV بالهولندي في 6 خطوات مع ترجمة",
+   "url": "https://gidsnederland.nl/cv.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/cv.html",
+    "nl": "https://gidsnederland.nl/nl/cv.html",
+    "en": "https://gidsnederland.nl/en/cv.html"
+   }
+  },
+  {
+   "id": "careers",
+   "title": "خريطة طريق لمهنتك",
+   "summary": "طبيب، ممرض، معلم، مدرب قيادة: الخطوات والتكلفة وPDF",
+   "url": "https://gidsnederland.nl/careers.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/careers.html",
+    "nl": "https://gidsnederland.nl/nl/careers.html",
+    "en": "https://gidsnederland.nl/en/careers.html"
+   }
+  },
+  {
+   "id": "niveautest",
+   "title": "حدد مستواك بالهولندية",
+   "summary": "امتحان لكل المهارات من A1 إلى C1 مع تقرير",
+   "url": "https://gidsnederland.nl/niveautest.html",
+   "group": "الهولندي والدراسة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/niveautest.html",
+    "nl": "https://gidsnederland.nl/nl/niveautest.html",
+    "en": "https://gidsnederland.nl/en/niveautest.html"
+   }
+  },
+  {
+   "id": "taal-oefenen",
+   "title": "تدريب الهولندية A1–C1",
+   "summary": "كل المهارات، مع شرح سبب كل خطأ",
+   "url": "https://gidsnederland.nl/taal-oefenen.html",
+   "group": "الهولندي والدراسة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/taal-oefenen.html",
+    "nl": "https://gidsnederland.nl/nl/taal-oefenen.html",
+    "en": "https://gidsnederland.nl/en/taal-oefenen.html"
+   }
+  },
+  {
+   "id": "vaktaal",
+   "title": "هولندي المهن",
+   "summary": "مصطلحات IT والطب والهندسة مع امتحان",
+   "url": "https://gidsnederland.nl/vaktaal.html",
+   "group": "الهولندي والدراسة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/vaktaal.html",
+    "nl": "https://gidsnederland.nl/nl/vaktaal.html",
+    "en": "https://gidsnederland.nl/en/vaktaal.html"
+   }
+  },
+  {
+   "id": "knm-oefenen",
+   "title": "تدريب KNM",
+   "summary": "أسئلة عن المجتمع الهولندي مع الشرح",
+   "url": "https://gidsnederland.nl/knm-oefenen.html",
+   "group": "الهولندي والدراسة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/knm-oefenen.html",
+    "nl": "https://gidsnederland.nl/nl/knm-oefenen.html",
+    "en": "https://gidsnederland.nl/en/knm-oefenen.html"
+   }
+  },
+  {
+   "id": "exam-samples",
+   "title": "نماذج امتحانات رسمية",
+   "summary": "A2 وNT2 وKNM ومدرب القيادة وامتحانات الرعاية",
+   "url": "https://gidsnederland.nl/exam-samples.html",
+   "group": "الهولندي والدراسة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/exam-samples.html",
+    "nl": "https://gidsnederland.nl/nl/exam-samples.html",
+    "en": "https://gidsnederland.nl/en/exam-samples.html"
+   }
+  },
+  {
+   "id": "studentensoftware",
+   "title": "عدّة الطالب",
+   "summary": "البرامج اللي بتلزمك لاختصاصك ومن وين تاخدها ببلاش",
+   "url": "https://gidsnederland.nl/calculators/studentensoftware.html",
+   "group": "الهولندي والدراسة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/studentensoftware.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/studentensoftware.html",
+    "en": "https://gidsnederland.nl/en/calculators/studentensoftware.html"
+   }
+  },
+  {
+   "id": "permanent-residence-check",
+   "title": "فاحص الإقامة والجنسية",
+   "summary": "متى تستحق الإقامة الدائمة أو الجنسية؟",
+   "url": "https://gidsnederland.nl/calculators/permanent-residence-check.html",
+   "group": "الإقامة والرسائل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/permanent-residence-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/permanent-residence-check.html"
+   }
+  },
+  {
+   "id": "bezwaartermijn",
+   "title": "مهلة الاعتراض",
+   "summary": "تاريخ الرسالة ← آخر يوم للاعتراض",
+   "url": "https://gidsnederland.nl/calculators/bezwaartermijn.html",
+   "group": "الإقامة والرسائل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/bezwaartermijn.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/bezwaartermijn.html",
+    "en": "https://gidsnederland.nl/en/calculators/bezwaartermijn.html"
+   }
+  },
+  {
+   "id": "beroep",
+   "title": "رسالة الطعن",
+   "summary": "على رفض الإقامة الدائمة — جاهزة للنسخ والإرسال",
+   "url": "https://gidsnederland.nl/beroep/",
+   "group": "الإقامة والرسائل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/beroep/",
+    "nl": "https://gidsnederland.nl/nl/beroep/",
+    "en": "https://gidsnederland.nl/en/beroep/"
+   }
+  },
+  {
+   "id": "templates",
+   "title": "نماذج رسائل",
+   "summary": "طلب موعد، وثائق، إلغاء اشتراك… بالهولندية",
+   "url": "https://gidsnederland.nl/templates.html",
+   "group": "الإقامة والرسائل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/templates.html",
+    "nl": "https://gidsnederland.nl/nl/templates.html",
+    "en": "https://gidsnederland.nl/en/templates.html"
+   }
+  },
+  {
+   "id": "organisations",
+   "title": "منظمات تساعدك",
+   "summary": "UAF وVluchtelingenWerk وغيرها: الدراسة والعمل واللجوء",
+   "url": "https://gidsnederland.nl/organisations.html",
+   "group": "الإقامة والرسائل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/organisations.html",
+    "nl": "https://gidsnederland.nl/nl/organisations.html",
+    "en": "https://gidsnederland.nl/en/organisations.html"
+   }
+  },
+  {
+   "id": "mijn-gemeente",
+   "title": "بلديتي",
+   "summary": "من رمزك البريدي: البلدية وأقرب محطة وخطة أول 30 يوم",
+   "url": "https://gidsnederland.nl/calculators/mijn-gemeente.html",
+   "group": "البيت والعيلة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/mijn-gemeente.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/mijn-gemeente.html",
+    "en": "https://gidsnederland.nl/en/calculators/mijn-gemeente.html"
+   }
+  },
+  {
+   "id": "energiecontract-vergelijken",
+   "title": "أنسب عقد كهربا وغاز",
+   "summary": "قارن 20 شركة: الأرخص لاستهلاكك وليش",
+   "url": "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html",
+   "group": "البيت والعيلة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html",
+    "en": "https://gidsnederland.nl/en/calculators/energiecontract-vergelijken.html"
+   }
+  },
+  {
+   "id": "stroomprijs-vandaag",
+   "title": "أرخص ساعات الكهرباء",
+   "summary": "سعر الكهرباء كل ساعة اليوم وبكرا",
+   "url": "https://gidsnederland.nl/calculators/stroomprijs-vandaag.html",
+   "group": "البيت والعيلة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/stroomprijs-vandaag.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html",
+    "en": "https://gidsnederland.nl/en/calculators/stroomprijs-vandaag.html"
+   }
+  },
+  {
+   "id": "zorgverzekering-2027",
+   "title": "أنسب تأمين صحي 2027",
+   "summary": "10 أسئلة: أرخص بوليصة بتناسبك وقديش بتوفّر",
+   "url": "https://gidsnederland.nl/calculators/zorgverzekering-2027.html",
+   "group": "البيت والعيلة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/zorgverzekering-2027.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html",
+    "en": "https://gidsnederland.nl/en/calculators/zorgverzekering-2027.html"
+   }
+  },
+  {
+   "id": "schoolvakanties",
+   "title": "العطل المدرسية",
+   "summary": "العطلة الجاية بمنطقتك وكل المواعيد حتى 2030",
+   "url": "https://gidsnederland.nl/calculators/schoolvakanties.html",
+   "group": "البيت والعيلة",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/schoolvakanties.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/schoolvakanties.html",
+    "en": "https://gidsnederland.nl/en/calculators/schoolvakanties.html"
+   }
+  },
+  {
+   "id": "rijbewijs-omwisselen",
+   "title": "رخصتي: تبديل أم امتحان؟",
+   "summary": "آخر يوم تقود فيه برخصتك، والتكلفة والخطوات",
+   "url": "https://gidsnederland.nl/calculators/rijbewijs-omwisselen.html",
+   "group": "السيارة والمواصلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/rijbewijs-omwisselen.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/rijbewijs-omwisselen.html",
+    "en": "https://gidsnederland.nl/en/calculators/rijbewijs-omwisselen.html"
+   }
+  },
+  {
+   "id": "kenteken-check",
+   "title": "فحص السيارة",
+   "summary": "من رقم اللوحة: الفحص الدوري والعداد قبل الشراء",
+   "url": "https://gidsnederland.nl/calculators/kenteken-check.html",
+   "group": "السيارة والمواصلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/kenteken-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/kenteken-check.html"
+   }
+  },
+  {
+   "id": "ov-reiskosten",
+   "title": "حاسبة المواصلات",
+   "summary": "قطار أو باص؟ كم السعر وأي اشتراك يوفّر عليك",
+   "url": "https://gidsnederland.nl/calculators/ov-reiskosten.html",
+   "group": "السيارة والمواصلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/ov-reiskosten.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/ov-reiskosten.html",
+    "en": "https://gidsnederland.nl/en/calculators/ov-reiskosten.html"
+   }
+  }
+ ]
+}

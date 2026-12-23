@@ -57,6 +57,7 @@ sh tests/run_all.sh
 python3 .github/scripts/build_search_index.py
 python3 .github/scripts/build_llms_txt.py
 python3 tools/tool_tiles.py
+python3 tools/build_api.py                  # الـ API العام في /api/v1/
 python3 tools/i18n.py                       # ربط اللغات الثلاث (hreflang وأزرار اللغة والروابط)
 ```
 

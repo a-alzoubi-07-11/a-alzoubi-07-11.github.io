@@ -1,0 +1,343 @@
+{
+ "language": "nl",
+ "count": 28,
+ "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
+ "items": [
+  {
+   "id": "toeslagen-check",
+   "title": "Welke toeslagen krijg je?",
+   "summary": "Alles in één check: bedrag per maand en waar je het aanvraagt",
+   "url": "https://gidsnederland.nl/nl/calculators/toeslagen-check.html",
+   "group": "Geld en toeslagen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/toeslagen-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/toeslagen-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/toeslagen-check.html"
+   }
+  },
+  {
+   "id": "zorgtoeslag",
+   "title": "Zorgtoeslag berekenen",
+   "summary": "Hoeveel zorgtoeslag kun je krijgen?",
+   "url": "https://gidsnederland.nl/nl/calculators/zorgtoeslag.html",
+   "group": "Geld en toeslagen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/zorgtoeslag.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/zorgtoeslag.html",
+    "en": "https://gidsnederland.nl/en/calculators/zorgtoeslag.html"
+   }
+  },
+  {
+   "id": "kindgebonden-budget",
+   "title": "Kindgebonden budget",
+   "summary": "Schat je maandelijkse bedrag",
+   "url": "https://gidsnederland.nl/nl/calculators/kindgebonden-budget.html",
+   "group": "Geld en toeslagen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/kindgebonden-budget.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/kindgebonden-budget.html",
+    "en": "https://gidsnederland.nl/en/calculators/kindgebonden-budget.html"
+   }
+  },
+  {
+   "id": "maandbudget",
+   "title": "Maandbudget planner",
+   "summary": "Overschot of tekort en bespaartips",
+   "url": "https://gidsnederland.nl/nl/calculators/maandbudget.html",
+   "group": "Geld en toeslagen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/maandbudget.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/maandbudget.html",
+    "en": "https://gidsnederland.nl/en/calculators/maandbudget.html"
+   }
+  },
+  {
+   "id": "werk-route",
+   "title": "Route naar werk",
+   "summary": "Je volgende stap, programma's en een kant-en-klaar bericht",
+   "url": "https://gidsnederland.nl/nl/calculators/werk-route.html",
+   "group": "Werk",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/werk-route.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/werk-route.html",
+    "en": "https://gidsnederland.nl/en/calculators/werk-route.html"
+   }
+  },
+  {
+   "id": "netto-salaris",
+   "title": "Netto salaris berekenen",
+   "summary": "Van bruto naar netto, 2026 en 2027",
+   "url": "https://gidsnederland.nl/nl/calculators/netto-salaris.html",
+   "group": "Werk",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/netto-salaris.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/netto-salaris.html",
+    "en": "https://gidsnederland.nl/en/calculators/netto-salaris.html"
+   }
+  },
+  {
+   "id": "contract-check",
+   "title": "Check arbeidscontract",
+   "summary": "Loon, proeftijd en risico's voor je tekent",
+   "url": "https://gidsnederland.nl/nl/calculators/contract-check.html",
+   "group": "Werk",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/contract-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/contract-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/contract-check.html"
+   }
+  },
+  {
+   "id": "cv",
+   "title": "Maak je cv",
+   "summary": "Nederlands cv in 6 stappen",
+   "url": "https://gidsnederland.nl/nl/cv.html",
+   "group": "Werk",
+   "languages": {
+    "ar": "https://gidsnederland.nl/cv.html",
+    "nl": "https://gidsnederland.nl/nl/cv.html",
+    "en": "https://gidsnederland.nl/en/cv.html"
+   }
+  },
+  {
+   "id": "careers",
+   "title": "Stappenplan per beroep",
+   "summary": "Arts, verpleegkundige, leraar, rijinstructeur: stappen, kosten, pdf",
+   "url": "https://gidsnederland.nl/nl/careers.html",
+   "group": "Werk",
+   "languages": {
+    "ar": "https://gidsnederland.nl/careers.html",
+    "nl": "https://gidsnederland.nl/nl/careers.html",
+    "en": "https://gidsnederland.nl/en/careers.html"
+   }
+  },
+  {
+   "id": "niveautest",
+   "title": "Niveautest Nederlands",
+   "summary": "Alle vaardigheden, A1 tot C1, met uitslag per onderdeel",
+   "url": "https://gidsnederland.nl/nl/niveautest.html",
+   "group": "Nederlands en studie",
+   "languages": {
+    "ar": "https://gidsnederland.nl/niveautest.html",
+    "nl": "https://gidsnederland.nl/nl/niveautest.html",
+    "en": "https://gidsnederland.nl/en/niveautest.html"
+   }
+  },
+  {
+   "id": "taal-oefenen",
+   "title": "Nederlands oefenen A1–C1",
+   "summary": "Alle vaardigheden, met uitleg bij elke fout",
+   "url": "https://gidsnederland.nl/nl/taal-oefenen.html",
+   "group": "Nederlands en studie",
+   "languages": {
+    "ar": "https://gidsnederland.nl/taal-oefenen.html",
+    "nl": "https://gidsnederland.nl/nl/taal-oefenen.html",
+    "en": "https://gidsnederland.nl/en/taal-oefenen.html"
+   }
+  },
+  {
+   "id": "vaktaal",
+   "title": "Vaktaal per beroep",
+   "summary": "IT, zorg en bouw: vakwoorden met test",
+   "url": "https://gidsnederland.nl/nl/vaktaal.html",
+   "group": "Nederlands en studie",
+   "languages": {
+    "ar": "https://gidsnederland.nl/vaktaal.html",
+    "nl": "https://gidsnederland.nl/nl/vaktaal.html",
+    "en": "https://gidsnederland.nl/en/vaktaal.html"
+   }
+  },
+  {
+   "id": "knm-oefenen",
+   "title": "KNM oefenen",
+   "summary": "Vragen over de Nederlandse maatschappij",
+   "url": "https://gidsnederland.nl/nl/knm-oefenen.html",
+   "group": "Nederlands en studie",
+   "languages": {
+    "ar": "https://gidsnederland.nl/knm-oefenen.html",
+    "nl": "https://gidsnederland.nl/nl/knm-oefenen.html",
+    "en": "https://gidsnederland.nl/en/knm-oefenen.html"
+   }
+  },
+  {
+   "id": "exam-samples",
+   "title": "Officiële oefenexamens",
+   "summary": "A2, Nt2, KNM, rijinstructeur en zorg",
+   "url": "https://gidsnederland.nl/nl/exam-samples.html",
+   "group": "Nederlands en studie",
+   "languages": {
+    "ar": "https://gidsnederland.nl/exam-samples.html",
+    "nl": "https://gidsnederland.nl/nl/exam-samples.html",
+    "en": "https://gidsnederland.nl/en/exam-samples.html"
+   }
+  },
+  {
+   "id": "studentensoftware",
+   "title": "Studentensoftware per studie",
+   "summary": "Welke programma's je nodig hebt en waar gratis",
+   "url": "https://gidsnederland.nl/nl/calculators/studentensoftware.html",
+   "group": "Nederlands en studie",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/studentensoftware.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/studentensoftware.html",
+    "en": "https://gidsnederland.nl/en/calculators/studentensoftware.html"
+   }
+  },
+  {
+   "id": "permanent-residence-check",
+   "title": "Check verblijf en naturalisatie",
+   "summary": "Wanneer kun je permanent verblijf krijgen?",
+   "url": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/permanent-residence-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/permanent-residence-check.html"
+   }
+  },
+  {
+   "id": "bezwaartermijn",
+   "title": "Bezwaartermijn berekenen",
+   "summary": "Datum brief → laatste dag voor bezwaar",
+   "url": "https://gidsnederland.nl/nl/calculators/bezwaartermijn.html",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/bezwaartermijn.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/bezwaartermijn.html",
+    "en": "https://gidsnederland.nl/en/calculators/bezwaartermijn.html"
+   }
+  },
+  {
+   "id": "beroep",
+   "title": "Beroepschrift",
+   "summary": "Tegen afwijzing asiel onbepaalde tijd",
+   "url": "https://gidsnederland.nl/nl/beroep/",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/beroep/",
+    "nl": "https://gidsnederland.nl/nl/beroep/",
+    "en": "https://gidsnederland.nl/en/beroep/"
+   }
+  },
+  {
+   "id": "templates",
+   "title": "Voorbeeldbrieven",
+   "summary": "Afspraak, documenten, opzeggen en meer",
+   "url": "https://gidsnederland.nl/nl/templates.html",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/templates.html",
+    "nl": "https://gidsnederland.nl/nl/templates.html",
+    "en": "https://gidsnederland.nl/en/templates.html"
+   }
+  },
+  {
+   "id": "organisations",
+   "title": "Organisaties die helpen",
+   "summary": "UAF, VluchtelingenWerk en meer: studie, werk, asiel",
+   "url": "https://gidsnederland.nl/nl/organisations.html",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/organisations.html",
+    "nl": "https://gidsnederland.nl/nl/organisations.html",
+    "en": "https://gidsnederland.nl/en/organisations.html"
+   }
+  },
+  {
+   "id": "mijn-gemeente",
+   "title": "Mijn gemeente",
+   "summary": "Gemeente, station en eerste 30 dagen",
+   "url": "https://gidsnederland.nl/nl/calculators/mijn-gemeente.html",
+   "group": "Huis en gezin",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/mijn-gemeente.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/mijn-gemeente.html",
+    "en": "https://gidsnederland.nl/en/calculators/mijn-gemeente.html"
+   }
+  },
+  {
+   "id": "energiecontract-vergelijken",
+   "title": "Energiecontract vergelijken",
+   "summary": "20 leveranciers: goedkoopste voor jouw verbruik",
+   "url": "https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html",
+   "group": "Huis en gezin",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html",
+    "en": "https://gidsnederland.nl/en/calculators/energiecontract-vergelijken.html"
+   }
+  },
+  {
+   "id": "stroomprijs-vandaag",
+   "title": "Stroomprijs vandaag",
+   "summary": "Goedkoopste uren vandaag en morgen",
+   "url": "https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html",
+   "group": "Huis en gezin",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/stroomprijs-vandaag.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html",
+    "en": "https://gidsnederland.nl/en/calculators/stroomprijs-vandaag.html"
+   }
+  },
+  {
+   "id": "zorgverzekering-2027",
+   "title": "Zorgverzekering 2027 kiezen",
+   "summary": "10 vragen: goedkoopste passende polis",
+   "url": "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html",
+   "group": "Huis en gezin",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/zorgverzekering-2027.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html",
+    "en": "https://gidsnederland.nl/en/calculators/zorgverzekering-2027.html"
+   }
+  },
+  {
+   "id": "schoolvakanties",
+   "title": "Schoolvakanties",
+   "summary": "Volgende vakantie in jouw regio, tot 2030",
+   "url": "https://gidsnederland.nl/nl/calculators/schoolvakanties.html",
+   "group": "Huis en gezin",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/schoolvakanties.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/schoolvakanties.html",
+    "en": "https://gidsnederland.nl/en/calculators/schoolvakanties.html"
+   }
+  },
+  {
+   "id": "rijbewijs-omwisselen",
+   "title": "Rijbewijs: omwisselen of examen?",
+   "summary": "Tot welke dag je mag rijden, kosten en stappen",
+   "url": "https://gidsnederland.nl/nl/calculators/rijbewijs-omwisselen.html",
+   "group": "Auto en ov",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/rijbewijs-omwisselen.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/rijbewijs-omwisselen.html",
+    "en": "https://gidsnederland.nl/en/calculators/rijbewijs-omwisselen.html"
+   }
+  },
+  {
+   "id": "kenteken-check",
+   "title": "Kentekencheck",
+   "summary": "APK, tellerstand en terugroepacties",
+   "url": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
+   "group": "Auto en ov",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/kenteken-check.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
+    "en": "https://gidsnederland.nl/en/calculators/kenteken-check.html"
+   }
+  },
+  {
+   "id": "ov-reiskosten",
+   "title": "OV-reiskosten",
+   "summary": "Trein of bus? Prijs en voordeligste abonnement",
+   "url": "https://gidsnederland.nl/nl/calculators/ov-reiskosten.html",
+   "group": "Auto en ov",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/ov-reiskosten.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/ov-reiskosten.html",
+    "en": "https://gidsnederland.nl/en/calculators/ov-reiskosten.html"
+   }
+  }
+ ]
+}

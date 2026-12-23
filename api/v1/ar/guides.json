@@ -1,0 +1,1163 @@
+{
+ "language": "ar",
+ "count": 82,
+ "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
+ "topics": {
+  "housing": "السكن والحياة اليومية",
+  "residence": "الإقامة ولمّ الشمل",
+  "work": "العمل والراتب",
+  "education": "الدراسة والتعليم",
+  "benefits": "الإعانات والبدلات",
+  "money": "المال والضرائب"
+ },
+ "items": [
+  {
+   "id": "adult-learning-finance",
+   "title": "تمويل الدراسة للكبار في هولندا 2026",
+   "summary": "قرض Levenlanglerenkrediet من DUO لمن يدرس بعد الثلاثين: حتى 5 أضعاف الرسوم القانونية سنوياً، فائدة 2.33% في 2026، وسداد على 15 سنة، مع أمثلة وبدائل.",
+   "url": "https://gidsnederland.nl/articles/adult-learning-finance.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/adult-learning-finance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/adult-learning-finance.html",
+    "en": "https://gidsnederland.nl/en/articles/adult-learning-finance.html"
+   },
+   "updated": "2026-10-23"
+  },
+  {
+   "id": "annual-tax-return-2026",
+   "title": "الإقرار الضريبي في هولندا 2026",
+   "summary": "الإقرار الضريبي aangifte لدخل 2025: من الملزم به، غرامة التأخر 469 يورو، التصحيح حتى 5 سنوات للخلف، والاعتراض على القرار خلال 6 أسابيع.",
+   "url": "https://gidsnederland.nl/articles/annual-tax-return-2026.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/annual-tax-return-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/annual-tax-return-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/annual-tax-return-2026.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "aow-aio-pension",
+   "title": "التقاعد الحكومي AOW والتكملة AIO للمهاجرين 2026",
+   "summary": "سن AOW هو 67 في 2026 و67 وثلاثة أشهر من 2028. تُبنى AOW بنسبة 2% سنوياً، ويمكن شراء السنوات الناقصة خلال 10 سنوات من الوصول، وتكمل AIO دخلك.",
+   "url": "https://gidsnederland.nl/articles/aow-aio-pension.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/aow-aio-pension.html",
+    "nl": "https://gidsnederland.nl/nl/articles/aow-aio-pension.html",
+    "en": "https://gidsnederland.nl/en/articles/aow-aio-pension.html"
+   },
+   "updated": "2026-10-28"
+  },
+  {
+   "id": "asylum-family-reunification",
+   "title": "لم شمل عائلة اللاجئ (Nareis) في هولندا 2026",
+   "summary": "لم شمل اللاجئين عبر nareis في 2026: قدّم خلال 3 أشهر من إقامة اللجوء. من يحق له المجيء، نظام الحالتين منذ 12 يونيو، والطلبات التي جمّدها IND.",
+   "url": "https://gidsnederland.nl/articles/asylum-family-reunification.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/asylum-family-reunification.html",
+    "nl": "https://gidsnederland.nl/nl/articles/asylum-family-reunification.html",
+    "en": "https://gidsnederland.nl/en/articles/asylum-family-reunification.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "asylum-residence-hub",
+   "title": "مركز أدلة اللجوء والإقامة في هولندا 2026",
+   "summary": "كل أدلة اللجوء والإقامة ولمّ الشمل والجنسية في مكان واحد، مع جدول «وضعي ← أي دليل أقرأ» وأين تجد مساعدة بشرية مجانية.",
+   "url": "https://gidsnederland.nl/articles/asylum-residence-hub.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/asylum-residence-hub.html",
+    "nl": "https://gidsnederland.nl/nl/articles/asylum-residence-hub.html",
+    "en": "https://gidsnederland.nl/en/articles/asylum-residence-hub.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "asylum-two-status-system-2026",
+   "title": "نظام الحالتين للجوء في هولندا 2026",
+   "summary": "ما الذي يغيّره نظام الحالتين منذ 12 يونيو 2026: إقامة اللجوء 3 سنوات، الحاملون الحاليون، وأثره على لمّ الشمل. مصادر IND الرسمية.",
+   "url": "https://gidsnederland.nl/articles/asylum-two-status-system-2026.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/asylum-two-status-system-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/asylum-two-status-system-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/asylum-two-status-system-2026.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "bezwaar-objection-letter",
+   "title": "الاعتراض على قرار حكومي في هولندا (bezwaar) 2026",
+   "summary": "الاعتراض (bezwaar) على قرار من Toeslagen أو UWV أو البلدية: مهلة 6 أسابيع، ما يجب أن تحتويه الرسالة، الغرامة اليومية حتى 1,442 يورو، مع نموذج رسالة جاهز.",
+   "url": "https://gidsnederland.nl/articles/bezwaar-objection-letter.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bezwaar-objection-letter.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bezwaar-objection-letter.html",
+    "en": "https://gidsnederland.nl/en/articles/bezwaar-objection-letter.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "birth-parental-leave",
+   "title": "إجازة الحمل والولادة والأبوة في هولندا 2026",
+   "summary": "إجازة الحمل والولادة في هولندا 2026: 16 أسبوعاً للأم بأجر كامل، أسبوع للشريك ثم حتى 5 أسابيع بـ70%، و9 أسابيع إجازة أهل مدفوعة عبر UWV.",
+   "url": "https://gidsnederland.nl/articles/birth-parental-leave.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/birth-parental-leave.html",
+    "nl": "https://gidsnederland.nl/nl/articles/birth-parental-leave.html",
+    "en": "https://gidsnederland.nl/en/articles/birth-parental-leave.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "bol-bbl-comparison",
+   "title": "BOL أم BBL؟ مقارنة الدراسة والتدريب والعمل: الوقت، الراتب، التكلفة، والتمويل",
+   "summary": "BOL أم BBL في MBO؟ قارن أيام المدرسة والراتب والعقد: BOL يدفع lesgeld 1,511 يورو وBBL يدفع cursusgeld 314 أو 762 يورو (2026/27)، مع حد أجر BBL.",
+   "url": "https://gidsnederland.nl/articles/bol-bbl-comparison.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bol-bbl-comparison.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bol-bbl-comparison.html",
+    "en": "https://gidsnederland.nl/en/articles/bol-bbl-comparison.html"
+   },
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "bsn-municipality-registration",
+   "title": "التسجيل في البلدية والحصول على BSN في هولندا 2026",
+   "summary": "رقم BSN والتسجيل في البلدية (BRP): سجّل خلال 5 أيام إن كنت ستقيم أكثر من 4 أشهر، الوثائق المطلوبة، وتسجيل RNI للإقامات القصيرة.",
+   "url": "https://gidsnederland.nl/articles/bsn-municipality-registration.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bsn-municipality-registration.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bsn-municipality-registration.html",
+    "en": "https://gidsnederland.nl/en/articles/bsn-municipality-registration.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "cbr-driving-license-netherlands",
+   "title": "رخصة القيادة في هولندا 2027",
+   "summary": "رخصة القيادة في هولندا 2027: النظري لدى CBR بـ52.20 يورو والعملي 148.45، الامتحان بالإنجليزية أو مع مترجم، وقاعدة 185 يوماً للرخصة الأجنبية.",
+   "url": "https://gidsnederland.nl/articles/cbr-driving-license-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/cbr-driving-license-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/cbr-driving-license-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/cbr-driving-license-netherlands.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "cbr-exam-booking",
+   "title": "حجز امتحان القيادة لدى CBR",
+   "summary": "كيف تحجز امتحان السواقة النظري في Mijn CBR بـ9 خطوات، وكيف تفوّض المدرسة لحجز العملي، وتغيير الموعد قبل 7 أيام، واسترداد المبلغ، ويوم الامتحان.",
+   "url": "https://gidsnederland.nl/articles/cbr-exam-booking.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/cbr-exam-booking.html",
+    "nl": "https://gidsnederland.nl/nl/articles/cbr-exam-booking.html",
+    "en": "https://gidsnederland.nl/en/articles/cbr-exam-booking.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "change-address-netherlands",
+   "title": "تغيير العنوان والانتقال في هولندا 2026",
+   "summary": "تغيير العنوان في هولندا: أبلغ البلدية الجديدة من 4 أسابيع قبل الانتقال حتى 5 أيام بعده، وإلا فقد تُغرَّم حتى 325 يورو. الوثائق ومن تبلغه بنفسك.",
+   "url": "https://gidsnederland.nl/articles/change-address-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/change-address-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/change-address-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/change-address-netherlands.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "changes-1-january-2027",
+   "title": "ماذا يتغيّر في هولندا من 1 يناير 2027؟ الأجور والإيجار والتأمين الصحي والجوازات والطاقة والدراسة",
+   "summary": "كل التغييرات الرسمية من 1 يناير 2027: الحد الأدنى للأجور، الإعانات، الإيجار وتكاليف الخدمات، eigen risico 400 يورو، الجواز، الطاقة الشمسية، والمنحة الدراسية.",
+   "url": "https://gidsnederland.nl/articles/changes-1-january-2027.html",
+   "topic": "other",
+   "topic_label": "",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/changes-1-january-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/changes-1-january-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/changes-1-january-2027.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "childcare-allowance-kinderopvangtoeslag",
+   "title": "Kinderopvangtoeslag 2026",
+   "summary": "بدل الحضانة kinderopvangtoeslag 2026: السعر الأقصى 11.23 يورو للساعة للحضانة، وتعويض 96% حتى دخل مشترك نحو 56,412 يورو، مع مثال محسوب وخطوات الطلب.",
+   "url": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
+    "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
+    "en": "https://gidsnederland.nl/en/articles/childcare-allowance-kinderopvangtoeslag.html"
+   },
+   "updated": "2026-10-23"
+  },
+  {
+   "id": "debt-help-schuldhulp",
+   "title": "مساعدة الديون المجانية في هولندا 2026",
+   "summary": "مساعدة الديون (schuldhulp) من البلدية مجانية: موعد خلال 4 أسابيع، أو 3 أيام عند خطر الطرد، مع فترة تنفس 6 أشهر والحد المحمي من الحجز.",
+   "url": "https://gidsnederland.nl/articles/debt-help-schuldhulp.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/debt-help-schuldhulp.html",
+    "nl": "https://gidsnederland.nl/nl/articles/debt-help-schuldhulp.html",
+    "en": "https://gidsnederland.nl/en/articles/debt-help-schuldhulp.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "dental-care-children-adults",
+   "title": "طبيب الأسنان في هولندا",
+   "summary": "علاج الأسنان في هولندا: مجاني تقريباً للأطفال دون 18 من التأمين الأساسي، وللكبار فقط حالات خاصة وطقم الأسنان بمساهمة 25%. التقويم والتكميلي والأسعار.",
+   "url": "https://gidsnederland.nl/articles/dental-care-children-adults.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dental-care-children-adults.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html",
+    "en": "https://gidsnederland.nl/en/articles/dental-care-children-adults.html"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "digid-registration-guide",
+   "title": "إنشاء حساب DigiD وتفعيله في هولندا: دليل عملي بالعربية",
+   "summary": "دليل إنشاء DigiD وتفعيله في هولندا: البيانات المطلوبة، الفرق بين الرموز، التطبيق وفحص الهوية، وحلول الأخطاء والمساعدة الآمنة بروابط المصادر الرسمية.",
+   "url": "https://gidsnederland.nl/articles/digid-registration-guide.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/digid-registration-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/digid-registration-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/digid-registration-guide.html"
+   },
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "diploma-evaluation-sbb",
+   "title": "معادلة الشهادة الأجنبية في هولندا 2026 (IDW",
+   "summary": "معادلة الشهادة الأجنبية عبر IDW (Nuffic وSBB): مجانية مرة للاجئين والمندمجين، 148.83 يورو لكل شهادة لغيرهم، 6 أسابيع للاجئين وحتى 4 أشهر لغيرهم.",
+   "url": "https://gidsnederland.nl/articles/diploma-evaluation-sbb.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/diploma-evaluation-sbb.html",
+    "nl": "https://gidsnederland.nl/nl/articles/diploma-evaluation-sbb.html",
+    "en": "https://gidsnederland.nl/en/articles/diploma-evaluation-sbb.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "diploma-recognition-by-education-level",
+   "title": "شهادتي تعادل ماذا في هولندا؟ معادلة الشهادة حسب مستواك الدراسي 2026",
+   "summary": "معادلة الشهادة الأجنبية حسب مستواك: ابتدائي، إعدادي، بكالوريا، معهد، إجازة، ماجستير، دكتوراه أو بلا وثائق، ومن يقيّم والخطوة التالية.",
+   "url": "https://gidsnederland.nl/articles/diploma-recognition-by-education-level.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/diploma-recognition-by-education-level.html",
+    "nl": "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html",
+    "en": "https://gidsnederland.nl/en/articles/diploma-recognition-by-education-level.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "dutch-government-terms-glossary",
+   "title": "قاموس المصطلحات الحكومية الهولندية بالعربي",
+   "summary": "141 مصطلحاً من رسائل الحكومة الهولندية (beschikking، bezwaar، aanmaning…) مع النطق والمعنى بالعربية وماذا تفعل عند وصولها.",
+   "url": "https://gidsnederland.nl/articles/dutch-government-terms-glossary.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-government-terms-glossary.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-government-terms-glossary.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "dutch-naturalisation-guide",
+   "title": "الجنسية الهولندية بالتجنس 2026",
+   "summary": "التجنس naturalisatie في هولندا: 5 سنوات إقامة متواصلة واستثناءاتها، شرط الاندماج A2، رسوم 2026 بين 847 و1,454 يورو، وقرار خلال 12 شهراً.",
+   "url": "https://gidsnederland.nl/articles/dutch-naturalisation-guide.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-naturalisation-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-naturalisation-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-naturalisation-guide.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "dutch-payslip-explained",
+   "title": "قسيمة الراتب في هولندا (loonstrook) 2026 سطراً سطراً",
+   "summary": "شرح قسيمة الراتب (loonstrook) سطراً سطراً: من الإجمالي إلى الصافي، loonheffingskorting عند صاحب عمل واحد فقط، بدل العطلة 8%، وكيف تكتشف الأخطاء.",
+   "url": "https://gidsnederland.nl/articles/dutch-payslip-explained.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-payslip-explained.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-payslip-explained.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-payslip-explained.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "dutch-school-system-basisschool",
+   "title": "المدرسة الابتدائية في هولندا 2026",
+   "summary": "المدرسة الابتدائية basisschool: الدخول من 4 سنوات والتعليم إلزامي من 5 حتى 16. التبرع الطوعي، الإجازة خارج العطلة (حتى 10 أيام)، واختبار المجموعة 8.",
+   "url": "https://gidsnederland.nl/articles/dutch-school-system-basisschool.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-school-system-basisschool.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-school-system-basisschool.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-school-system-basisschool.html"
+   },
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "employment-contracts-labor-law-2026",
+   "title": "عقد العمل في هولندا 2026",
+   "summary": "عقد العمل arbeidscontract في هولندا 2026: فترة التجربة، متى يصبح العقد المؤقت دائماً، مهل الإنهاء، تعويض الفصل حتى 102,000 يورو، وقائمة أسئلة قبل التوقيع.",
+   "url": "https://gidsnederland.nl/articles/employment-contracts-labor-law-2026.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/employment-contracts-labor-law-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/employment-contracts-labor-law-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/employment-contracts-labor-law-2026.html"
+   },
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "energy-contracts-saving-2026",
+   "title": "عقد الكهرباء والغاز في هولندا 2026–2027",
+   "summary": "عقد الكهرباء والغاز في هولندا: ثابت أم متغير أم ديناميكي، غرامة الإلغاء قد تكون 0 يورو، نهاية المقاصة في 1 يناير 2027، وصندوق الطاقة حتى 1,800 يورو.",
+   "url": "https://gidsnederland.nl/articles/energy-contracts-saving-2026.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/energy-contracts-saving-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/energy-contracts-saving-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/energy-contracts-saving-2026.html"
+   },
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "energy-emergency-fund-2027",
+   "title": "صندوق الطوارئ للطاقة (Noodfonds Energie) 2027",
+   "summary": "Noodfonds Energie 2027: التقديم من 4 يناير حتى 7 مايو 2027. حدود الدخل الإجمالي، والمساعدة نصف تكاليف الطاقة فوق 8% أو 10%، بين 120 و1,800 يورو.",
+   "url": "https://gidsnederland.nl/articles/energy-emergency-fund-2027.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/energy-emergency-fund-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/energy-emergency-fund-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/energy-emergency-fund-2027.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "enschede-twente-guide",
+   "title": "دليل إنسخيده (Enschede) للقادمين الجدد",
+   "summary": "دليل إنسخيده للقادمين: التسجيل في Stadskantoor، السكن عبر WoningHuren.nl، حد الدخل المنخفض 120%، الإضافة الفردية والدعم المحلي، ومراكز Wijkwijzer.",
+   "url": "https://gidsnederland.nl/articles/enschede-twente-guide.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/enschede-twente-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/enschede-twente-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/enschede-twente-guide.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "essential-apps-netherlands",
+   "title": "تطبيقات لازم تنزّلها أول ما توصل هولندا: DigiD والحكومة والمواصلات والصحة والطوارئ",
+   "summary": "أهم التطبيقات للقادمين الجدد في هولندا: تطبيق DigiD وMijnOverheid و9292 وNS وOVpay وThuisarts وNL-Alert، شو بتعمل فيها وأول إعداد لازم تعمله، مع تنبيهات مهمة.",
+   "url": "https://gidsnederland.nl/articles/essential-apps-netherlands.html",
+   "topic": "other",
+   "topic_label": "",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/essential-apps-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/essential-apps-netherlands.html"
+   },
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "eu-permanent-residence-netherlands",
+   "title": "الإقامة الأوروبية الدائمة في هولندا 2026",
+   "summary": "الإقامة الأوروبية الدائمة EU-langdurig ingezetene خطوة بخطوة: الشروط، الدخل 1.635,90 يورو، الأوراق، الاستمارة 6009 أو 6011، الرسوم 254 يورو، وما بعد التقديم.",
+   "url": "https://gidsnederland.nl/articles/eu-permanent-residence-netherlands.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/eu-permanent-residence-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/eu-permanent-residence-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/eu-permanent-residence-netherlands.html"
+   },
+   "updated": "2026-11-26"
+  },
+  {
+   "id": "family-reunification-mvv-ind",
+   "title": "لمّ الشمل مع الشريك في هولندا: الدخل المطلوب 2026، الرسوم، MVV، وكيف تحضّر طلبك",
+   "summary": "لمّ الشمل مع الشريك في هولندا: الدخل المطلوب من IND 2,337 يورو إجمالي شهرياً من 1 يوليو 2026، رسوم 254 يورو، MVV واختبار الاندماج في الخارج.",
+   "url": "https://gidsnederland.nl/articles/family-reunification-mvv-ind.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/family-reunification-mvv-ind.html",
+    "nl": "https://gidsnederland.nl/nl/articles/family-reunification-mvv-ind.html",
+    "en": "https://gidsnederland.nl/en/articles/family-reunification-mvv-ind.html"
+   },
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "foreign-driving-license-exchange",
+   "title": "تبديل رخصة القيادة الأجنبية في هولندا 2026",
+   "summary": "تبديل رخصة القيادة الأجنبية عبر البلدية وRDW: رخص خارج أوروبا تقود بها 185 يوماً فقط، والدول المسموحة، ولماذا تحتاج الرخصة السورية لامتحان CBR.",
+   "url": "https://gidsnederland.nl/articles/foreign-driving-license-exchange.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/foreign-driving-license-exchange.html",
+    "nl": "https://gidsnederland.nl/nl/articles/foreign-driving-license-exchange.html",
+    "en": "https://gidsnederland.nl/en/articles/foreign-driving-license-exchange.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "hbo-wo-university-newcomers",
+   "title": "الدراسة في HBO والجامعة (WO) للقادمين الجدد 2026",
+   "summary": "الدراسة في HBO والجامعة للقادمين الجدد: Studielink قبل 1 مايو (15 يناير للأعداد المحدودة)، معادلة الشهادة، لغة B2، رسوم 2,694 يورو، التمويل وUAF.",
+   "url": "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html",
+    "nl": "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html",
+    "en": "https://gidsnederland.nl/en/articles/hbo-wo-university-newcomers.html"
+   },
+   "updated": "2026-11-18"
+  },
+  {
+   "id": "health-insurance-2027",
+   "title": "التأمين الصحي في هولندا 2027",
+   "summary": "التأمين الصحي zorgverzekering 2027: المخاطرة الذاتية 400 يورو، أقساط الشركات الكبرى بين نحو 165 و177 يورو شهرياً، وكيف تبدّل تأمينك قبل 31 ديسمبر.",
+   "url": "https://gidsnederland.nl/articles/health-insurance-2027.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/health-insurance-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/health-insurance-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/health-insurance-2027.html"
+   },
+   "updated": "2026-11-13"
+  },
+  {
+   "id": "health-insurance-newcomers",
+   "title": "التأمين الصحي عند الوصول إلى هولندا",
+   "summary": "التأمين الصحي الإلزامي للقادمين الجدد: مهلة 4 أشهر، رسالة CAK والغرامات، أصحاب الإقامة بأثر رجعي، eigen risico 385 يورو في 2026 و400 في 2027، مع أمثلة.",
+   "url": "https://gidsnederland.nl/articles/health-insurance-newcomers.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/health-insurance-newcomers.html",
+    "nl": "https://gidsnederland.nl/nl/articles/health-insurance-newcomers.html",
+    "en": "https://gidsnederland.nl/en/articles/health-insurance-newcomers.html"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "housing-rent-allowance-2026",
+   "title": "Huurtoeslag 2026",
+   "summary": "بدل الإيجار huurtoeslag 2026: لا سقف للإيجار كشرط بعد الآن، لكن الحساب على إيجار أقصى 932.93 يورو، وحد الأصول 38,479 يورو للساكن. الشروط والأمثلة.",
+   "url": "https://gidsnederland.nl/articles/housing-rent-allowance-2026.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/housing-rent-allowance-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/housing-rent-allowance-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/housing-rent-allowance-2026.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "huisarts-registration",
+   "title": "الطبيب العام (Huisarts) في هولندا 2026",
+   "summary": "الطبيب العام huisarts في هولندا: كيف تسجّل، ماذا تفعل إن كانت العيادة ممتلئة، ومتى تتصل بـ112 أو huisartsenpost. الزيارة لا تُخصم من المخاطرة الذاتية.",
+   "url": "https://gidsnederland.nl/articles/huisarts-registration.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/huisarts-registration.html",
+    "nl": "https://gidsnederland.nl/nl/articles/huisarts-registration.html",
+    "en": "https://gidsnederland.nl/en/articles/huisarts-registration.html"
+   },
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "huisartsenpost-hap-out-of-hours-care",
+   "title": "Huisartsenpost (HAP): كيف تحصل على طبيب ليلاً وفي العطلة في هولندا، ومتى تتصل بـ112",
+   "summary": "مرضت ليلاً أو في العطلة في هولندا؟ اتصل بـ Huisartsenpost قبل المستشفى: متى تتصل، ماذا يحدث، هل تدفع، ومتى تطلب 112، مع جمل هولندية جاهزة.",
+   "url": "https://gidsnederland.nl/articles/huisartsenpost-hap-out-of-hours-care.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/huisartsenpost-hap-out-of-hours-care.html",
+    "nl": "https://gidsnederland.nl/nl/articles/huisartsenpost-hap-out-of-hours-care.html",
+    "en": "https://gidsnederland.nl/en/articles/huisartsenpost-hap-out-of-hours-care.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "inburgering-integration-law-2026",
+   "title": "الاندماج في هولندا (Inburgering) 2026",
+   "summary": "الاندماج (inburgering) في 2026: المقابلة الشاملة وخطة PIP، المسارات الثلاثة، مهلة 3 سنوات، امتحانات بـ50 يورو، وأثره على الإقامة الدائمة والجنسية.",
+   "url": "https://gidsnederland.nl/articles/inburgering-integration-law-2026.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/inburgering-integration-law-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/inburgering-integration-law-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/inburgering-integration-law-2026.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "ind-income-requirement-bruto-netto",
+   "title": "شرط الدخل عند IND",
+   "summary": "IND تحسب الدخل بالـbruto (sv-loon) وليس netto. المبلغ للشريك 2,337 يورو bruto شهرياً، أو 2,523.96 مع أموال العطلة. شرح كامل مع الجداول.",
+   "url": "https://gidsnederland.nl/articles/ind-income-requirement-bruto-netto.html",
+   "topic": "other",
+   "topic_label": "",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ind-income-requirement-bruto-netto.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ind-income-requirement-bruto-netto.html",
+    "en": "https://gidsnederland.nl/en/articles/ind-income-requirement-bruto-netto.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "ind-recognised-sponsor-work-permit-route",
+   "title": "الشركات والجهات الكفيلة في هولندا (Recognised Sponsor): كيف تتحقق منها وكيف تحصل على إقامة عمل أو دراسة",
+   "summary": "ما هو الكفيل المعتمد لدى IND، كيف تتأكد أن شركتك أو جامعتك مسجلة في السجل الرسمي، مدة القرار، أنواع الإقامة والرسوم الرسمية (عمل 423 يورو، دراسة 254 يورو، سنة بحث عن عمل 254 يورو).",
+   "url": "https://gidsnederland.nl/articles/ind-recognised-sponsor-work-permit-route.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ind-recognised-sponsor-work-permit-route.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ind-recognised-sponsor-work-permit-route.html",
+    "en": "https://gidsnederland.nl/en/articles/ind-recognised-sponsor-work-permit-route.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "ing-bank-app-card-guide",
+   "title": "تطبيق ING في هولندا: التفعيل ونقله لهاتف جديد وحظر البطاقة وحماية حسابك",
+   "summary": "دليل عملي بالعربية لتطبيق ING: التفعيل بالهوية، نقل التطبيق إلى هاتف جديد برمز QR، حظر البطاقة، حدود السحب، الإشعارات، وكيف تحمي حسابك من الاحتيال.",
+   "url": "https://gidsnederland.nl/articles/ing-bank-app-card-guide.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ing-bank-app-card-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/ing-bank-app-card-guide.html"
+   },
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "internet-phone-contract-cancel",
+   "title": "إلغاء اشتراك الإنترنت أو الهاتف في هولندا: مدة العقد وموعد الإلغاء وإرجاع الراوتر",
+   "summary": "متى تستطيع إلغاء اشتراك الإنترنت أو الهاتف أو التلفاز في هولندا دون تكلفة؟ مدة الإشعار، الإلغاء المبكر، الانتقال لبيت جديد، وإرجاع الراوتر، بحسب ACM ConsuWijzer.",
+   "url": "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
+    "nl": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
+    "en": "https://gidsnederland.nl/en/articles/internet-phone-contract-cancel.html"
+   },
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "kinderbijslag-guide",
+   "title": "Kinderbijslag 2026: مبالغ مخصصات الأطفال من SVB وكيف تطلبها",
+   "summary": "مخصصات الأطفال kinderbijslag 2026: من 298.40 إلى 426.29 يورو لكل طفل في الربع حسب العمر. مواعيد الدفع، شروط عمر 16 و17، والطلب عبر Mijn SVB.",
+   "url": "https://gidsnederland.nl/articles/kinderbijslag-guide.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/kinderbijslag-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/kinderbijslag-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/kinderbijslag-guide.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "kindgebonden-budget-guide",
+   "title": "Kindgebonden budget 2026: من يستحقه، حدود الأصول، وكيف يتغير المبلغ مع عمر الطفل",
+   "summary": "ميزانية الطفل kindgebonden budget 2026: الشروط، حد الأصول 146,011 يورو (184,633 مع الشريك)، والزيادة عند 12 و16 سنة وللوالد الوحيد.",
+   "url": "https://gidsnederland.nl/articles/kindgebonden-budget-guide.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/kindgebonden-budget-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/kindgebonden-budget-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/kindgebonden-budget-guide.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "kvk-zzp-business-netherlands",
+   "title": "العمل الحر (ZZP) في هولندا 2026",
+   "summary": "العمل الحر (ZZP) في هولندا 2026: التسجيل في KvK برسوم 85.15 يورو، الإعفاء KOR تحت 20,000 يورو، وخصم المبتدئ 2,123 يورو مع شرط 1,225 ساعة.",
+   "url": "https://gidsnederland.nl/articles/kvk-zzp-business-netherlands.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/kvk-zzp-business-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/kvk-zzp-business-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/kvk-zzp-business-netherlands.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "legal-aid-lawyer-toevoeging",
+   "title": "المحامي المدعوم (toevoeging) في هولندا 2026 و2027",
+   "summary": "المحامي المدعوم (toevoeging) 2026: حد الدخل 35,400 يورو للأعزب و50,000 للمتزوج، مساهمة ذاتية من 257 يورو مع خصم 69 يورو، ونصيحة مجانية على 0800-8020.",
+   "url": "https://gidsnederland.nl/articles/legal-aid-lawyer-toevoeging.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/legal-aid-lawyer-toevoeging.html",
+    "nl": "https://gidsnederland.nl/nl/articles/legal-aid-lawyer-toevoeging.html",
+    "en": "https://gidsnederland.nl/en/articles/legal-aid-lawyer-toevoeging.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "liability-home-insurance",
+   "title": "تأمين المسؤولية المدنية (AVP) وتأمين محتويات البيت في هولندا",
+   "summary": "تأمين المسؤولية AVP وتأمين المحتويات inboedel في هولندا: ما الإلزامي، مسؤولية الأهل عن الأطفال حسب العمر، المستأجر، وخطوات المطالبة والشكوى.",
+   "url": "https://gidsnederland.nl/articles/liability-home-insurance.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/liability-home-insurance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/liability-home-insurance.html",
+    "en": "https://gidsnederland.nl/en/articles/liability-home-insurance.html"
+   },
+   "updated": "2026-10-28"
+  },
+  {
+   "id": "mbo-conditions",
+   "title": "شروط الدراسة في MBO",
+   "summary": "شروط القبول في MBO: ما تحتاجه لكل مستوى من 1 إلى 4، الشهادة الأجنبية، وlesgeld بقيمة 1,511 يورو في 2026/27 مع cursusgeld لـBBL.",
+   "url": "https://gidsnederland.nl/articles/mbo-conditions.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-conditions.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-conditions.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-conditions.html"
+   },
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "mbo-dutch-language-options",
+   "title": "اللغة الهولندية ودراسة MBO للقادمين الجدد 2026",
+   "summary": "دراسة MBO للقادمين الجدد: المستوى 1 دون شهادة من سن 16، الهولندية 2F أو 3F عند التخرج، دور امتحان NT2 B1، والتسجيل قبل 1 أبريل لضمان القبول.",
+   "url": "https://gidsnederland.nl/articles/mbo-dutch-language-options.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-dutch-language-options.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-dutch-language-options.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-dutch-language-options.html"
+   },
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "mbo-hbo-wo-comparison",
+   "title": "MBO وHBO وWO: الفرق بين المسارات، والقبول، والتكلفة، وكيف تنتقل بينها",
+   "summary": "الفرق بين MBO وHBO وWO: المدة وشروط القبول (havo أو vwo أو MBO-4)، والرسوم (collegegeld 2,694 يورو في 2026/27)، وكيف تنتقل بين المسارات.",
+   "url": "https://gidsnederland.nl/articles/mbo-hbo-wo-comparison.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-hbo-wo-comparison.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-hbo-wo-comparison.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-hbo-wo-comparison.html"
+   },
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "minimum-wage-netherlands",
+   "title": "الحد الأدنى للأجر في هولندا 2026: الأجر الساعي حسب العمر، وكيف تحسب راتبك الشهري",
+   "summary": "الحد الأدنى للأجر minimumloon في هولندا من 1 يوليو 2026: 14.99 يورو إجمالي للساعة لمن عمره 21+، مع جدول الأعمار وBBL وتحويله إلى راتب شهري.",
+   "url": "https://gidsnederland.nl/articles/minimum-wage-netherlands.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/minimum-wage-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/minimum-wage-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/minimum-wage-netherlands.html"
+   },
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "municipal-taxes-exemption-kwijtschelding",
+   "title": "الإعفاء من ضرائب البلدية والمياه في هولندا (Kwijtschelding) 2026",
+   "summary": "الإعفاء من ضرائب البلدية وهيئة المياه (kwijtschelding) 2026: من يستحقه، حد السيارة 3,350 يورو، المستندات، ومهلة 10 أيام فقط للاستئناف إن رُفض طلبك.",
+   "url": "https://gidsnederland.nl/articles/municipal-taxes-exemption-kwijtschelding.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/municipal-taxes-exemption-kwijtschelding.html",
+    "nl": "https://gidsnederland.nl/nl/articles/municipal-taxes-exemption-kwijtschelding.html",
+    "en": "https://gidsnederland.nl/en/articles/municipal-taxes-exemption-kwijtschelding.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "ns-train-ov-chipkaart-ovpay",
+   "title": "القطار والمواصلات في هولندا: تذاكر NS وOV-chipkaart وOVpay والدراجة في القطار",
+   "summary": "دليل المواصلات في هولندا: الدفع بالبطاقة البنكية عبر OVpay، الفرق بين OV-chipkaart المجهولة والشخصية، تذكرة NS، والدراجة في القطار.",
+   "url": "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html",
+    "en": "https://gidsnederland.nl/en/articles/ns-train-ov-chipkaart-ovpay.html"
+   },
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "nt2-b1-exam-guide",
+   "title": "امتحان الدولة للغة الهولندية NT2 (B1 وB2) في 2026",
+   "summary": "امتحان الدولة NT2 (staatsexamen) B1 وB2: أربعة أجزاء على الحاسوب، 50 يورو لكل جزء، التسجيل عبر Mijn DUO قبل نحو 8 أسابيع، والنتيجة بعد نحو 5 أسابيع.",
+   "url": "https://gidsnederland.nl/articles/nt2-b1-exam-guide.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/nt2-b1-exam-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/nt2-b1-exam-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "permanent-residence-asylum-route",
+   "title": "من إقامة اللجوء إلى الإقامة الدائمة 2026",
+   "summary": "منذ 12 يونيو 2026 لا يمكن طلب asiel onbepaalde tijd. كيف يصل حامل إقامة اللجوء إلى EU-langdurig ingezetene: الاندماج، الدخل، 5 سنوات، والنموذج 6011.",
+   "url": "https://gidsnederland.nl/articles/permanent-residence-asylum-route.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/permanent-residence-asylum-route.html",
+    "nl": "https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html",
+    "en": "https://gidsnederland.nl/en/articles/permanent-residence-asylum-route.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "permanent-residence-regular-route",
+   "title": "الإقامة الدائمة لأصحاب الإقامة العادية (regulier) 2026",
+   "summary": "لأصحاب إقامة الشريك أو العمل أو kennismigrant: الفرق بين EU-langdurig ingezetene وregulier onbepaalde tijd، الإعفاءات من شرط الدخل، الاستمارة 6009 وملاحقها.",
+   "url": "https://gidsnederland.nl/articles/permanent-residence-regular-route.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/permanent-residence-regular-route.html",
+    "nl": "https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html",
+    "en": "https://gidsnederland.nl/en/articles/permanent-residence-regular-route.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "pre-master-schakeljaar-ects-credits",
+   "title": "السنة الانتقالية (schakeljaar / pre-master) والماجستير ونظام النقاط في الجامعات الهولندية",
+   "summary": "متى تحتاج سنة انتقالية قبل الماجستير، كم تكلف (44,90 € لكل نقطة في 2026-2027)، ما هي النقطة ECTS (28 ساعة)، النصيحة الملزمة BSA، والتمويل من DUO.",
+   "url": "https://gidsnederland.nl/articles/pre-master-schakeljaar-ects-credits.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/pre-master-schakeljaar-ects-credits.html",
+    "nl": "https://gidsnederland.nl/nl/articles/pre-master-schakeljaar-ects-credits.html",
+    "en": "https://gidsnederland.nl/en/articles/pre-master-schakeljaar-ects-credits.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "pregnancy-newborn-care",
+   "title": "الحمل والولادة في هولندا 2026",
+   "summary": "الحمل والولادة في هولندا: متى تتصلين بالقابلة (verloskundige)، الفحوصات المجانية، kraamzorg بـ5.70 يورو للساعة، وتسجيل المولود خلال 3 أيام.",
+   "url": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
+    "nl": "https://gidsnederland.nl/nl/articles/pregnancy-newborn-care.html",
+    "en": "https://gidsnederland.nl/en/articles/pregnancy-newborn-care.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "prinsjesdag-2026-changes",
+   "title": "Prinsjesdag 2026",
+   "summary": "خطط Prinsjesdag (15 سبتمبر 2026) لعام 2027: الضرائب، البدلات، المخاطرة الذاتية 400 يورو، نهاية المقاصة للألواح الشمسية، وما ينتظر موافقة البرلمان.",
+   "url": "https://gidsnederland.nl/articles/prinsjesdag-2026-changes.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/prinsjesdag-2026-changes.html",
+    "nl": "https://gidsnederland.nl/nl/articles/prinsjesdag-2026-changes.html",
+    "en": "https://gidsnederland.nl/en/articles/prinsjesdag-2026-changes.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "renew-manage-driving-licence",
+   "title": "إدارة رخصة القيادة في هولندا",
+   "summary": "تجديد رخصة القيادة أونلاين خلال يومي عمل، ماذا تفعل إن ضاعت أو سُرقت، متى تلزم إفادة الصحة، نقاط السائق المبتدئ، سحب الرخصة، والفئات والمقطورات.",
+   "url": "https://gidsnederland.nl/articles/renew-manage-driving-licence.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/renew-manage-driving-licence.html",
+    "nl": "https://gidsnederland.nl/nl/articles/renew-manage-driving-licence.html",
+    "en": "https://gidsnederland.nl/en/articles/renew-manage-driving-licence.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "scams-phishing-netherlands",
+   "title": "الاحتيال والتصيّد في هولندا 2026",
+   "summary": "الاحتيال والتصيّد (phishing) في هولندا: رسائل Belastingdienst وDigiD المزيفة و«هاي ماما». وقعت في الفخ؟ اتصل ببنكك ثم Fraudehelpdesk على 088 786 73 72.",
+   "url": "https://gidsnederland.nl/articles/scams-phishing-netherlands.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/scams-phishing-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/scams-phishing-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "sick-pay-ziektewet-wia",
+   "title": "المرض والعجز عن العمل في هولندا 2026",
+   "summary": "راتب المرض وZiektewet وWIA في 2026: صاحب العمل يدفع حتى 104 أسابيع 70% على الأقل، الحد الأقصى للأجر اليومي 309.91 يورو، ثم WIA ومهلة قرار 16 أسبوعاً.",
+   "url": "https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html",
+    "nl": "https://gidsnederland.nl/nl/articles/sick-pay-ziektewet-wia.html",
+    "en": "https://gidsnederland.nl/en/articles/sick-pay-ziektewet-wia.html"
+   },
+   "updated": "2026-11-18"
+  },
+  {
+   "id": "single-parent-support",
+   "title": "دعم الوالد الوحيد في هولندا 2026",
+   "summary": "دعم الوالد الوحيد في هولندا 2026: إضافة الوالد الوحيد في ميزانية الأطفال، خصم IACK حتى 3,032 يورو، بدل حضانة حتى 96%، ومساعدة اجتماعية أعلى.",
+   "url": "https://gidsnederland.nl/articles/single-parent-support.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/single-parent-support.html",
+    "nl": "https://gidsnederland.nl/nl/articles/single-parent-support.html",
+    "en": "https://gidsnederland.nl/en/articles/single-parent-support.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "social-assistance-bijstand",
+   "title": "المساعدة الاجتماعية (Bijstand) في هولندا 2026",
+   "summary": "المساعدة الاجتماعية bijstand 2026: من 1 يوليو 1,419.46 يورو شهرياً للشخص الوحيد و2,027.79 للزوجين، حد المدخرات 8,000 يورو، الالتزامات وشرط اللغة 1F.",
+   "url": "https://gidsnederland.nl/articles/social-assistance-bijstand.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/social-assistance-bijstand.html",
+    "nl": "https://gidsnederland.nl/nl/articles/social-assistance-bijstand.html",
+    "en": "https://gidsnederland.nl/en/articles/social-assistance-bijstand.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "social-housing-sociale-huurwoning",
+   "title": "السكن الاجتماعي في هولندا 2026",
+   "summary": "السكن الاجتماعي sociale huurwoning 2026: حد الدخل 51,537 لشخص و56,910 لأسرة شرط وليس ضماناً، كيف تسجّل، كيف تُوزَّع البيوت، الانتظار، والأولوية.",
+   "url": "https://gidsnederland.nl/articles/social-housing-sociale-huurwoning.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/social-housing-sociale-huurwoning.html",
+    "nl": "https://gidsnederland.nl/nl/articles/social-housing-sociale-huurwoning.html",
+    "en": "https://gidsnederland.nl/en/articles/social-housing-sociale-huurwoning.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "special-assistance-bijzondere-bijstand",
+   "title": "المساعدة الخاصة (Bijzondere bijstand) وبدل الدخل الفردي من البلدية 2026: لمن، لأي تكاليف، كيف تُحسب «القدرة على الدفع»، كيف تطلب، وأمثلة بالأرقام",
+   "summary": "المساعدة الخاصة (bijzondere bijstand) للتكاليف الضرورية المفاجئة: الشروط، القدرة على الدفع، الطلب قبل الشراء، وبدل الدخل الفردي (إنسخيدة 2026: 120 يورو).",
+   "url": "https://gidsnederland.nl/articles/special-assistance-bijzondere-bijstand.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/special-assistance-bijzondere-bijstand.html",
+    "nl": "https://gidsnederland.nl/nl/articles/special-assistance-bijzondere-bijstand.html",
+    "en": "https://gidsnederland.nl/en/articles/special-assistance-bijzondere-bijstand.html"
+   },
+   "updated": "2026-10-23"
+  },
+  {
+   "id": "student-finance",
+   "title": "تمويل الدراسة من DUO في 2026: الشروط والمبالغ وكيف تحسب ما ستحصل عليه",
+   "summary": "تمويل الدراسة studiefinanciering من DUO في 2026: من يستحقه، والمبالغ حتى 1,054.50 يورو شهرياً لطالب MBO، والفرق بين المنحة والقرض، وقاعدة الـ10 سنوات.",
+   "url": "https://gidsnederland.nl/articles/student-finance.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/student-finance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/student-finance.html",
+    "en": "https://gidsnederland.nl/en/articles/student-finance.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "study-in-netherlands-universities-costs-international",
+   "title": "الدراسة في هولندا للطلاب الدوليين والمحليين: الجامعات والمعاهد المعتمدة، التكاليف، وإقامة الدراسة",
+   "summary": "قائمة الجامعات والمعاهد (hogescholen) المسجلة لدى IND لاستقدام الطلاب، رسوم الدراسة القانونية 2026-2027 (2.694 يورو) ومتى تدفع رسماً أعلى، رسوم إقامة الدراسة 254 يورو، العمل أثناء الدراسة وسنة البحث عن عمل.",
+   "url": "https://gidsnederland.nl/articles/study-in-netherlands-universities-costs-international.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/study-in-netherlands-universities-costs-international.html",
+    "nl": "https://gidsnederland.nl/nl/articles/study-in-netherlands-universities-costs-international.html",
+    "en": "https://gidsnederland.nl/en/articles/study-in-netherlands-universities-costs-international.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "syrian-documents-legalisation-translation",
+   "title": "الوثائق السورية في هولندا 2026",
+   "summary": "كيف تستخدم وثائقك السورية في هولندا: التصديق (legalisatie)، الترجمة المحلفة، وتسجيلها في البلدية. خطوات ومصادر رسمية.",
+   "url": "https://gidsnederland.nl/articles/syrian-documents-legalisation-translation.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/syrian-documents-legalisation-translation.html",
+    "nl": "https://gidsnederland.nl/nl/articles/syrian-documents-legalisation-translation.html",
+    "en": "https://gidsnederland.nl/en/articles/syrian-documents-legalisation-translation.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "temporary-agency-work-rights",
+   "title": "العمل عبر وكالات التوظيف (Uitzendbureau) في هولندا 2026",
+   "summary": "العمل عبر وكالة توظيف uitzendbureau في 2026: المساواة في الأجر، ما لا يحق للوكالة أخذه منك، المرض وبند الوكالة، والترخيص الإلزامي للوكالات من 1 يناير 2027.",
+   "url": "https://gidsnederland.nl/articles/temporary-agency-work-rights.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/temporary-agency-work-rights.html",
+    "nl": "https://gidsnederland.nl/nl/articles/temporary-agency-work-rights.html",
+    "en": "https://gidsnederland.nl/en/articles/temporary-agency-work-rights.html"
+   },
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "tenant-rights-netherlands",
+   "title": "حقوق المستأجر في هولندا 2026",
+   "summary": "حقوق المستأجر في هولندا 2026: زيادة الإيجار الاجتماعي 4.1% أو 25/50/100 يورو حسب الإيجار والدخل، 6.1% متوسط و4.4% حر، مهل الاعتراض، والكفالة.",
+   "url": "https://gidsnederland.nl/articles/tenant-rights-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/tenant-rights-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/tenant-rights-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/tenant-rights-netherlands.html"
+   },
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "toeslagen-income-update",
+   "title": "تحديث دخلك في Toeslagen 2026",
+   "summary": "كيف تحدّث دخلك في Toeslagen 2026: أبلغ كل تغيير خلال 4 أسابيع، احسب toetsingsinkomen من قسيمة الراتب، وإن طُلب الاسترداد فخطة سداد حتى 24 شهراً.",
+   "url": "https://gidsnederland.nl/articles/toeslagen-income-update.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/toeslagen-income-update.html",
+    "nl": "https://gidsnederland.nl/nl/articles/toeslagen-income-update.html",
+    "en": "https://gidsnederland.nl/en/articles/toeslagen-income-update.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "toeslagpartner-guide",
+   "title": "شريك البدلات (Toeslagpartner) في هولندا 2026",
+   "summary": "شريك البدلات toeslagpartner: الزوج دائماً شريك، ومتى يصبح المساكن شريكاً (6 حالات)، الزوج في الخارج أو بلا إقامة، الانفصال، ومهلة 4 أسابيع للإبلاغ.",
+   "url": "https://gidsnederland.nl/articles/toeslagpartner-guide.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/toeslagpartner-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/toeslagpartner-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/toeslagpartner-guide.html"
+   },
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "traffic-fines-cjib",
+   "title": "المخالفات المرورية وCJIB في 2026",
+   "summary": "مخالفة مرورية من CJIB: مهلة الدفع 8 أسابيع ثم زيادة ×1.5 و×3، الاعتراض خلال 6 أسابيع، والتقسيط من 75 يورو حتى 36 شهراً، مع أمثلة محسوبة.",
+   "url": "https://gidsnederland.nl/articles/traffic-fines-cjib.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/traffic-fines-cjib.html",
+    "nl": "https://gidsnederland.nl/nl/articles/traffic-fines-cjib.html",
+    "en": "https://gidsnederland.nl/en/articles/traffic-fines-cjib.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "trending-jobs-2026",
+   "title": "المهن المطلوبة في هولندا 2026–2027",
+   "summary": "المهن المطلوبة في هولندا 2026–2027: 375 ألف شاغر و95 لكل 100 عاطل، أمثلة من قائمة UWV في الرعاية والتقنية والبناء، ومعادلة الشهادة مجاناً للاجئين.",
+   "url": "https://gidsnederland.nl/articles/trending-jobs-2026.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/trending-jobs-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/trending-jobs-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/trending-jobs-2026.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "uaf-study-work-programmes-refugees",
+   "title": "برامج UAF للاجئين في هولندا: الدراسة والتدريب والعمل، وطريق الأطباء والمهندسين والباحثين والمهن",
+   "summary": "ما الذي يقدمه UAF فعلاً للاجئين: الشروط، دعم الدراسة والمصاريف، UAF Academy المجانية، طريق BIG للأطباء وأهل الزورخ، برنامج الباحثين، وتقييم الشهادات للمهن، مع المصادر.",
+   "url": "https://gidsnederland.nl/articles/uaf-study-work-programmes-refugees.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/uaf-study-work-programmes-refugees.html",
+    "nl": "https://gidsnederland.nl/nl/articles/uaf-study-work-programmes-refugees.html",
+    "en": "https://gidsnederland.nl/en/articles/uaf-study-work-programmes-refugees.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "unemployment-benefit-ww",
+   "title": "إعانة البطالة WW في هولندا 2026",
+   "summary": "إعانة البطالة WW 2026 من UWV: شرط 26 أسبوع عمل من آخر 36، المدة حتى 24 شهراً، 75% ثم 70% من الأجر، واطلبها خلال أسبوع من أول يوم بطالة.",
+   "url": "https://gidsnederland.nl/articles/unemployment-benefit-ww.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/unemployment-benefit-ww.html",
+    "nl": "https://gidsnederland.nl/nl/articles/unemployment-benefit-ww.html",
+    "en": "https://gidsnederland.nl/en/articles/unemployment-benefit-ww.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "wmo-home-support",
+   "title": "دعم البلدية في البيت (Wmo) 2026",
+   "summary": "دعم Wmo من البلدية 2026: مساعدة منزلية وكرسي متحرك وتعديل البيت، بحث خلال 6 أسابيع، مساهمة 21.80 يورو شهرياً، واعتراض خلال 6 أسابيع.",
+   "url": "https://gidsnederland.nl/articles/wmo-home-support.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/wmo-home-support.html",
+    "nl": "https://gidsnederland.nl/nl/articles/wmo-home-support.html",
+    "en": "https://gidsnederland.nl/en/articles/wmo-home-support.html"
+   },
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "year-end-checklist-2026",
+   "title": "قائمة نهاية السنة 2026",
+   "summary": "قائمة نهاية السنة 2026 في هولندا: غيّر التأمين الصحي قبل 31 ديسمبر، حدّث دخل 2027 في البدلات، وحضّر لصندوق الطاقة (التقديم 4 يناير – 7 مايو 2027).",
+   "url": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/year-end-checklist-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/year-end-checklist-2026.html"
+   },
+   "updated": "2026-11-13"
+  },
+  {
+   "id": "zero-hours-contract",
+   "title": "عقد الاستدعاء وعقد صفر ساعات في هولندا 2026",
+   "summary": "عقد الاستدعاء oproepcontract وعقد صفر ساعات: مهلة الاستدعاء 4 أيام، 3 ساعات أجر على الأقل لكل استدعاء، وعرض ساعات ثابتة بعد 12 شهراً.",
+   "url": "https://gidsnederland.nl/articles/zero-hours-contract.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/zero-hours-contract.html",
+    "nl": "https://gidsnederland.nl/nl/articles/zero-hours-contract.html",
+    "en": "https://gidsnederland.nl/en/articles/zero-hours-contract.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "zorgtoeslag-guide",
+   "title": "Zorgtoeslag 2026: هل تستحقها؟ حدود الدخل والأصول والمبالغ الفعلية بالجدول",
+   "summary": "بدل الرعاية الصحية (zorgtoeslag) 2026: حد الدخل 40,857 يورو للأعزب و51,142 مع الشريك، حد الأصول، الجدول الرسمي للمبلغ الشهري وأمثلة محسوبة.",
+   "url": "https://gidsnederland.nl/articles/zorgtoeslag-guide.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/zorgtoeslag-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/zorgtoeslag-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/zorgtoeslag-guide.html"
+   },
+   "updated": "2026-12-20"
+  }
+ ]
+}
