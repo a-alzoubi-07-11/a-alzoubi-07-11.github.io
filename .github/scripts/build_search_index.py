@@ -143,6 +143,7 @@ ALIASES = {
 
 TOOLS = {
  'ar': [
+  ('/calculators/werk-route.html','طريقك للشغل','خطوتك الجاية للشغل والبرامج والدعم حسب وضعك، مع رسالة جاهزة بالهولندي','شغل عمل وظيفة بدي شغل كيف لاقي شغل كيف الاقي شغل ابحث عن عمل دعم اللاجئين للعمل برامج العمل startbaan ستارت بان proefplaatsing werkcentrum TWV تصريح عمل لاجئ لجوء شغل اللاجئين'),
   ('/calculators/toeslagen-check.html','شو بيطلعلك من بدلات؟','كل البدلات بمكان واحد: التأمين الصحي والسكن والأطفال، والمبلغ بالشهر','بدلات البدلات كل البدلات توسلاخ تسلاخ toeslag toeslagen huurtoeslag بدل السكن حساب بدل السكن حاسبة البدلات zorgtoeslag كم بيطلعلي مساعدة مالية'),
   ('/calculators/zorgtoeslag.html','حاسبة zorgtoeslag 2027','قدّر بدل التأمين الصحي حسب دخلك وأصولك','حاسبة بدل التأمين الصحي zorgtoeslag حساب بدل الصحة toeslag calculator'),
   ('/calculators/permanent-residence-check.html','فاحص الإقامة الدائمة والجنسية','متى تستحق الإقامة الدائمة أو الجنسية؟ تقييم ملفك وخريطة طريق بالتواريخ','فاحص اقامة دائمة جنسية تجنس الجنسية الهولندية naturalisatie اقامة اوروبية تقييم عقد العمل نسبة القبول IND لجوء ريخولير asiel regulier EU-langdurig onbepaalde tijd 6009 6011'),
@@ -169,6 +170,7 @@ TOOLS = {
   ('/#salaries','الرواتب حسب المهنة','رواتب تقديرية بعد التخرج','رواتب'),
  ],
  'nl': [
+  ('/nl/calculators/werk-route.html','Route naar werk','Je volgende stap naar werk, programma’s en hulp voor vluchtelingen','werk zoeken werk vinden baan vluchteling statushouder asielzoeker startbaan proefplaatsing werkcentrum TWV tewerkstellingsvergunning find a job refugee work permit'),
   ('/nl/calculators/toeslagen-check.html','Welke toeslagen krijg je?','Zorgtoeslag, huurtoeslag en kindgebonden budget in één check','toeslagen berekenen alle toeslagen toeslagencheck huurtoeslag berekenen proefberekening allowances calculator rent allowance'),
   ('/nl/calculators/zorgtoeslag.html','Zorgtoeslag berekenen 2027','Schat uw zorgtoeslag op basis van inkomen en vermogen','zorgtoeslag berekenen rekenhulp calculator'),
   ('/nl/calculators/permanent-residence-check.html','Check permanent verblijf en naturalisatie','Wanneer kun je permanent verblijf of het Nederlanderschap krijgen?','naturalisatie nederlanderschap permanent verblijf check EU-langdurig ingezetene onbepaalde tijd asiel regulier 6009 6011 arbeidscontract IND'),
