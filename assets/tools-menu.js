@@ -38,7 +38,7 @@
     '@keyframes tm-tw{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(1.35) rotate(20deg);opacity:.7}}' +
     '.tm-ov{position:fixed;inset:0;z-index:2147483600;background:rgba(15,23,42,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);' +
     'display:flex;align-items:flex-start;justify-content:center;padding:clamp(12px,6vh,72px) 16px 16px;opacity:0;transition:opacity .25s ease}' +
-    '.tm-ov.on{opacity:1}' +
+    '.tm-ov[hidden]{display:none}.tm-ov.on{opacity:1}' +
     '.tm-panel{width:100%;max-width:920px;max-height:calc(100vh - clamp(24px,10vh,110px));display:flex;flex-direction:column;background:#fff;' +
     'border-radius:24px;box-shadow:0 30px 80px rgba(15,23,42,.25);transform:translateY(18px) scale(.98);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow:hidden}' +
     '.tm-ov.on .tm-panel{transform:none}' +
