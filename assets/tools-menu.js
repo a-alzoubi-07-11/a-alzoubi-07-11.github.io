@@ -22,9 +22,15 @@
   };
 
   var CSS = '' +
-    '.tm-btn{font-weight:600!important;opacity:1!important;color:#0a58c2!important;background:#eaf3ff!important;border-radius:999px!important;' +
-    'padding-inline:.8rem!important;box-shadow:inset 0 0 0 1.5px #0071e3;transition:background .15s}' +
-    '.tm-btn:hover{background:#d8e9ff!important}.tm-btn .tm-spark{display:inline-flex;margin-inline-start:.4em}.tm-btn svg{width:13px;height:13px;fill:currentColor}' +
+    /* a line of light circles the button; only transform moves, so it costs no repainting */
+    '.tm-btn.tm-btn.tm-btn{position:relative;isolation:isolate;overflow:hidden!important;flex:none;font-weight:600!important;opacity:1!important;color:#0a58c2!important;' +
+    'background:#bcd9ff!important;border-radius:999px!important}' +
+    '.tm-btn::before{content:"";position:absolute;z-index:-2;top:50%;left:50%;width:240px;height:240px;margin:-120px 0 0 -120px;' +
+    'background:conic-gradient(rgba(0,113,227,0) 0 50%,#0071e3 74%,#e05a0c 92%,#ffb072 99%,rgba(0,113,227,0));animation:tm-spin 3.2s linear infinite}' +
+    '.tm-btn::after{content:"";position:absolute;z-index:-1;inset:2.5px;border-radius:inherit;background:rgba(238,245,255,.93)}' +
+    '.tm-btn:hover::after{background:rgba(222,236,255,.95)}' +
+    '.tm-btn .tm-spark{display:inline-flex;flex:none;margin-inline-start:.4em;animation:tm-tw 3.2s ease-in-out infinite}.tm-btn svg{width:13px;height:13px;fill:currentColor}' +
+    '@keyframes tm-spin{to{transform:rotate(1turn)}}@keyframes tm-tw{0%,70%,100%{transform:none}85%{transform:scale(1.3) rotate(90deg)}}' +
     '.tm-ov{position:fixed;inset:0;z-index:2147483600;background:rgba(15,23,42,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);' +
     'display:flex;align-items:flex-start;justify-content:center;padding:clamp(12px,6vh,72px) 16px 16px;opacity:0;transition:opacity .25s ease}' +
     '.tm-ov[hidden]{display:none}.tm-ov.on{opacity:1}' +

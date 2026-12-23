@@ -126,5 +126,49 @@ class SitemapTests(unittest.TestCase):
             self.assertFalse(json.loads((root / 'report.json').read_text())['all_indexed'])
 
 
+def pending(path, **extra):
+    return {'url': g.SITE + '/' + path, 'status': 'not_indexed', 'state': 'Discovered', **extra}
+
+
+class DailyBatchTests(unittest.TestCase):
+    def test_batch_is_ten_healthy_pages_in_order(self):
+        rows = [pending(f'en/articles/{i}.html') for i in range(12)]
+        rows += [pending('articles/a.html'), pending('niveautest.html'), pending('nl/tools.html'), pending('articles/lost.html', last_crawl='x'),
+                 pending('articles/blocked.html', live_issues=['HTTP 404']), {**pending('articles/ok.html'), 'status': 'indexed'}]
+        urls = g.pick_daily(rows, {}, '2026-12-24', lost=[g.SITE + '/articles/lost.html'])
+        self.assertEqual(len(urls), 10)
+        self.assertEqual([u[len(g.SITE) + 1:] for u in urls[:4]], ['articles/lost.html', 'niveautest.html', 'articles/a.html', 'nl/tools.html'])
+        self.assertNotIn(g.SITE + '/articles/blocked.html', urls)
+
+    def test_page_rests_fourteen_days(self):
+        rows = [pending('a.html')]
+        self.assertEqual(g.pick_daily(rows, {rows[0]['url']: '2026-12-11T09:00:00Z'}, '2026-12-24'), [])
+        self.assertEqual(len(g.pick_daily(rows, {rows[0]['url']: '2026-12-10T09:00:00Z'}, '2026-12-24')), 1)
+
+    def test_one_batch_per_day_and_failed_batches_are_retried(self):
+        with tempfile.TemporaryDirectory() as directory, patch('builtins.print'), patch.object(g.time, 'sleep'):
+            root = Path(directory)
+            rows = [pending(f'{i:02}.html') for i in range(15)]
+            entries = {r['url']: '2026-12-01' for r in rows}
+            first = g.prepare_daily(rows, entries, [], '2026-12-24', root, root)
+            self.assertEqual(g.prepare_daily(rows, entries, [], '2026-12-24', root, root), first)
+            xml = (root / 'sitemap-daily.xml').read_text()
+            self.assertEqual(len(g.sitemap_entries(xml)), 10)
+            session = Mock()
+            session.put.return_value = Mock(status_code=403)
+            with patch.object(g, 'request_text', return_value=(200, g.DAILY_SITEMAP, {}, xml)):
+                self.assertEqual(g.submit_daily(session, g.SITE + '/', root, root), 1)
+            second = g.prepare_daily(rows, entries, [], '2026-12-25', root, root)
+            self.assertEqual(second['urls'], first['urls'])  # refused by Google, so not counted
+            session.put.return_value = Mock(status_code=204)
+            missing = g.urllib.error.HTTPError(g.DAILY_SITEMAP, 404, 'Not found', {}, None)
+            with patch.object(g, 'request_text', side_effect=[missing, (200, '', {}, (root / 'sitemap-daily.xml').read_text())]):
+                self.assertEqual(g.submit_daily(session, g.SITE + '/', root, root), 0)
+            self.assertIn('sitemap-daily.xml', session.put.call_args.args[0])
+            third = g.prepare_daily(rows, entries, [], '2026-12-26', root, root)
+            self.assertEqual(len(third['urls']), 5)
+            self.assertFalse(set(third['urls']) & set(second['urls']))
+
+
 if __name__ == '__main__':
     unittest.main()

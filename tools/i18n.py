@@ -11,6 +11,7 @@ Run:  python3 tools/i18n.py          (rewrite)
       python3 tools/i18n.py --check  (exit 1 if anything is out of date; used by site_guard)
 """
 import re, sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -182,12 +183,12 @@ def sitemap():
     have = set(re.findall(r'<loc>' + re.escape(SITE) + r'/([^<]*)</loc>', s2))
     add = ''
     for rel, _ in pages():
-        if lang_of(rel) != 'en' or noindex(rel):
+        if noindex(rel):
             continue
         key = url(rel)[len(SITE) + 1:]
         tw = twins(rel)
         if key not in have and len(tw) >= 2:
-            add += blk(rel, tw, '2026-12-19')
+            add += blk(rel, tw, date.today().isoformat())
     s2 = s2.replace('</urlset>', add + '</urlset>')
     return s, s2
 
