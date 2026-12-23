@@ -20,8 +20,8 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Check error accounting, submission and cooldowns
@@ -35,10 +35,10 @@ jobs:
       contents: write
     steps:
       # A queued run must read the report saved by the preceding run.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Validate current main scripts
@@ -55,7 +55,7 @@ jobs:
         run: python .github/scripts/google_indexing.py
       - name: Keep complete indexing reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: google-indexing-report
           path: docs/indexing/
