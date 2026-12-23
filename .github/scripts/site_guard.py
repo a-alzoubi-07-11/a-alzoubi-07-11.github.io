@@ -198,6 +198,19 @@ def check_search_index() -> None:
             bad("search", "assets/search-index.json", f"entry points to missing page: {url}")
 
 
+def check_api() -> None:
+    """Public API (api/v1): other sites depend on it, so every file parses and every address in it exists."""
+    for rel in ["index.json", "openapi.json", "facts.json"] + [f"{l}/{n}.json" for l in ("ar", "nl", "en") for n in ("guides", "tools")]:
+        try:
+            data = json.loads((ROOT / "api/v1" / rel).read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            bad("api", "api/v1/" + rel, f"missing or unreadable ({e}); run python3 tools/build_api.py")
+            continue
+        for x in data.get("items", []):
+            if not {"id", "title", "summary", "url", "languages"} <= x.keys() or not exists(urlsplit(x["url"]).path):
+                bad("api", "api/v1/" + rel, f"broken entry {x.get('id')}; run python3 tools/build_api.py")
+
+
 def check_facts() -> None:
     r = subprocess.run([sys.executable, "tools/check_facts.py"], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
@@ -264,6 +277,7 @@ def main() -> int:
     check_search_index()
     check_ticker()
     check_facts()
+    check_api()
     check_trilingual()
     check_ads_robots()
     check_domain()

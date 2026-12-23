@@ -40,6 +40,11 @@ Publisher: Ahmad Alzoubi (independent, not a government body). Content is inform
 ## Dutch guides (Nederlands)
 {section('nl', 'guide')}
 
+## API
+- [API and widget documentation]({SITE}/en/koppelen.html): free JSON of all guides, tools and checked official figures
+- [API index]({SITE}/api/v1/index.json)
+- [OpenAPI]({SITE}/api/v1/openapi.json)
+
 ## Optional
 - [All articles (AR)]({SITE}/articles.html)
 - [Alle artikelen (NL)]({SITE}/nl/articles.html)

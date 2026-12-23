@@ -42,7 +42,8 @@ jobs:
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           cat build.log >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
-          if git diff --quiet -- assets/search-index.json; then
+          python tools/build_api.py   # public API uses the index
+          if git diff --quiet -- assets/search-index.json api; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -54,7 +55,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           added=$(grep -c '^  + ' build.log || true)
           removed=$(grep -c '^  - ' build.log || true)
-          git add assets/search-index.json
+          git add assets/search-index.json api
           git commit -m "Search index bot: update site search (+${added} / -${removed})"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && break

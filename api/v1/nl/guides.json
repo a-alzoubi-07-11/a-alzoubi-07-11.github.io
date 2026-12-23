@@ -1,0 +1,1163 @@
+{
+ "language": "nl",
+ "count": 82,
+ "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
+ "topics": {
+  "housing": "Wonen en dagelijks leven",
+  "residence": "Verblijf en gezinshereniging",
+  "work": "Werk en salaris",
+  "education": "Studie en onderwijs",
+  "benefits": "Toeslagen en uitkeringen",
+  "money": "Geld en belastingen"
+ },
+ "items": [
+  {
+   "id": "adult-learning-finance",
+   "title": "Studiefinanciering voor volwassenen 2026",
+   "summary": "Levenlanglerenkrediet van DUO: leen tot 5× het wettelijk collegegeld of lesgeld per jaar, rente 2,33% in 2026, aflossen in 15 jaar. Met rekenvoorbeelden.",
+   "url": "https://gidsnederland.nl/nl/articles/adult-learning-finance.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/adult-learning-finance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/adult-learning-finance.html",
+    "en": "https://gidsnederland.nl/en/articles/adult-learning-finance.html"
+   },
+   "updated": "2026-10-23"
+  },
+  {
+   "id": "annual-tax-return-2026",
+   "title": "Aangifte inkomstenbelasting 2026",
+   "summary": "Aangifte inkomstenbelasting over 2025: moet je aangifte doen, verzuimboete van € 469 bij te laat, verbeteren tot 5 jaar terug en bezwaar binnen 6 weken.",
+   "url": "https://gidsnederland.nl/nl/articles/annual-tax-return-2026.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/annual-tax-return-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/annual-tax-return-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/annual-tax-return-2026.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "aow-aio-pension",
+   "title": "AOW en AIO-aanvulling voor migranten in 2026",
+   "summary": "AOW-leeftijd 67 in 2026 en 67 jaar en 3 maanden vanaf 2028, opbouw 2% per jaar, inkopen binnen 10 jaar na aankomst en de AIO-aanvulling van de SVB.",
+   "url": "https://gidsnederland.nl/nl/articles/aow-aio-pension.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/aow-aio-pension.html",
+    "nl": "https://gidsnederland.nl/nl/articles/aow-aio-pension.html",
+    "en": "https://gidsnederland.nl/en/articles/aow-aio-pension.html"
+   },
+   "updated": "2026-10-28"
+  },
+  {
+   "id": "asylum-family-reunification",
+   "title": "Nareis (gezinshereniging asiel) in 2026",
+   "summary": "Nareis in 2026: vraag binnen 3 maanden na je asielvergunning aan. Wie mag komen, het tweestatusstelsel sinds 12 juni en welke aanvragen de IND aanhoudt.",
+   "url": "https://gidsnederland.nl/nl/articles/asylum-family-reunification.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/asylum-family-reunification.html",
+    "nl": "https://gidsnederland.nl/nl/articles/asylum-family-reunification.html",
+    "en": "https://gidsnederland.nl/en/articles/asylum-family-reunification.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "asylum-residence-hub",
+   "title": "Hub asiel en verblijf 2026",
+   "summary": "Alle gidsen over asiel, verblijf, gezinshereniging en naturalisatie op één plek, met “mijn situatie → welke gids” en waar u gratis hulp vindt.",
+   "url": "https://gidsnederland.nl/nl/articles/asylum-residence-hub.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/asylum-residence-hub.html",
+    "nl": "https://gidsnederland.nl/nl/articles/asylum-residence-hub.html",
+    "en": "https://gidsnederland.nl/en/articles/asylum-residence-hub.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "asylum-two-status-system-2026",
+   "title": "Tweestatusstelsel asiel 2026",
+   "summary": "Wat het tweestatusstelsel sinds 12 juni 2026 verandert: asielvergunning van 3 jaar, huidige statushouders en gevolgen voor nareis. Bronnen: IND.",
+   "url": "https://gidsnederland.nl/nl/articles/asylum-two-status-system-2026.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/asylum-two-status-system-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/asylum-two-status-system-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/asylum-two-status-system-2026.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "bezwaar-objection-letter",
+   "title": "Bezwaar maken tegen een besluit van de overheid in 2026",
+   "summary": "Bezwaar maken tegen een besluit van Toeslagen, UWV of gemeente: 6 weken termijn, inhoud van je bezwaarschrift, dwangsom tot € 1.442 en een voorbeeldbrief.",
+   "url": "https://gidsnederland.nl/nl/articles/bezwaar-objection-letter.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bezwaar-objection-letter.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bezwaar-objection-letter.html",
+    "en": "https://gidsnederland.nl/en/articles/bezwaar-objection-letter.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "birth-parental-leave",
+   "title": "Zwangerschaps-, geboorte- en ouderschapsverlof in 2026",
+   "summary": "Zwangerschapsverlof 2026: minimaal 16 weken op 100%, partner 1 week plus tot 5 weken op 70%, en 9 weken betaald ouderschapsverlof via UWV.",
+   "url": "https://gidsnederland.nl/nl/articles/birth-parental-leave.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/birth-parental-leave.html",
+    "nl": "https://gidsnederland.nl/nl/articles/birth-parental-leave.html",
+    "en": "https://gidsnederland.nl/en/articles/birth-parental-leave.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "bol-bbl-comparison",
+   "title": "Bol of bbl? Leren, werken en verdienen vergeleken",
+   "summary": "Bol of bbl in het mbo? Vergelijk schooldagen, loon en contract: bol kost € 1.511 lesgeld, bbl € 314 of € 762 cursusgeld (2026-2027).",
+   "url": "https://gidsnederland.nl/nl/articles/bol-bbl-comparison.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bol-bbl-comparison.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bol-bbl-comparison.html",
+    "en": "https://gidsnederland.nl/en/articles/bol-bbl-comparison.html"
+   },
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "bsn-municipality-registration",
+   "title": "Inschrijven bij de gemeente en een BSN krijgen in 2026",
+   "summary": "BSN aanvragen en inschrijven bij de gemeente: binnen 5 dagen als je langer dan 4 maanden blijft, welke documenten je nodig hebt en RNI bij kort verblijf.",
+   "url": "https://gidsnederland.nl/nl/articles/bsn-municipality-registration.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bsn-municipality-registration.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bsn-municipality-registration.html",
+    "en": "https://gidsnederland.nl/en/articles/bsn-municipality-registration.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "cbr-driving-license-netherlands",
+   "title": "Rijbewijs in Nederland 2027",
+   "summary": "Rijbewijs halen in 2027: CBR-theorie € 52,20 en praktijk € 148,45, examen in het Engels of met tolk, en de 185-dagenregel voor je buitenlandse rijbewijs.",
+   "url": "https://gidsnederland.nl/nl/articles/cbr-driving-license-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/cbr-driving-license-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/cbr-driving-license-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/cbr-driving-license-netherlands.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "cbr-exam-booking",
+   "title": "CBR-examen reserveren",
+   "summary": "Theorie-examen reserveren in Mijn CBR in 9 stappen, je rijschool machtigen voor het praktijkexamen, verzetten binnen 7 dagen, geld terug en de examendag.",
+   "url": "https://gidsnederland.nl/nl/articles/cbr-exam-booking.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/cbr-exam-booking.html",
+    "nl": "https://gidsnederland.nl/nl/articles/cbr-exam-booking.html",
+    "en": "https://gidsnederland.nl/en/articles/cbr-exam-booking.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "change-address-netherlands",
+   "title": "Verhuizen en adres wijzigen in 2026",
+   "summary": "Verhuizing doorgeven aan de nieuwe gemeente: van 4 weken vóór tot 5 dagen na de verhuisdatum, anders een boete tot € 325. Documenten en wat je zelf regelt.",
+   "url": "https://gidsnederland.nl/nl/articles/change-address-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/change-address-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/change-address-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/change-address-netherlands.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "changes-1-january-2027",
+   "title": "Wat verandert er per 1 januari 2027? Minimumloon, huur, zorgverzekering, paspoort, energie en studiefinanciering",
+   "summary": "Wat verandert er per 1 januari 2027? Minimumloon, uitkeringen, huurverhoging en servicekosten, eigen risico € 400, paspoort, salderen en studiefinanciering.",
+   "url": "https://gidsnederland.nl/nl/articles/changes-1-january-2027.html",
+   "topic": "other",
+   "topic_label": "",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/changes-1-january-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/changes-1-january-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/changes-1-january-2027.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "childcare-allowance-kinderopvangtoeslag",
+   "title": "Kinderopvangtoeslag 2026",
+   "summary": "Kinderopvangtoeslag 2026: maximale uurprijs € 11,23 voor dagopvang, 96% vergoeding tot circa € 56.412 gezamenlijk inkomen, rekenvoorbeeld en aanvragen.",
+   "url": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
+    "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
+    "en": "https://gidsnederland.nl/en/articles/childcare-allowance-kinderopvangtoeslag.html"
+   },
+   "updated": "2026-10-23"
+  },
+  {
+   "id": "debt-help-schuldhulp",
+   "title": "Gratis schuldhulp in 2026",
+   "summary": "Gratis schuldhulp van de gemeente: gesprek binnen 4 weken, bij dreigende uitzetting binnen 3 dagen. Plus adempauze, beslagvrije voet en Wsnp.",
+   "url": "https://gidsnederland.nl/nl/articles/debt-help-schuldhulp.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/debt-help-schuldhulp.html",
+    "nl": "https://gidsnederland.nl/nl/articles/debt-help-schuldhulp.html",
+    "en": "https://gidsnederland.nl/en/articles/debt-help-schuldhulp.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "dental-care-children-adults",
+   "title": "Tandarts in Nederland",
+   "summary": "Tandarts en zorgverzekering: kinderen onder 18 grotendeels vergoed; volwassenen alleen kaakchirurgie en kunstgebit (25% eigen bijdrage). Beugel, tarieven.",
+   "url": "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dental-care-children-adults.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dental-care-children-adults.html",
+    "en": "https://gidsnederland.nl/en/articles/dental-care-children-adults.html"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "digid-registration-guide",
+   "title": "DigiD aanvragen en activeren: praktische Gids Nederland",
+   "summary": "Vraag DigiD aan, activeer je account en herken de juiste codes. Praktische stappen, veilige hulp en uitleg over de app en ID-check, met officiële bronnen.",
+   "url": "https://gidsnederland.nl/nl/articles/digid-registration-guide.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/digid-registration-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/digid-registration-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/digid-registration-guide.html"
+   },
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "diploma-evaluation-sbb",
+   "title": "Buitenlands diploma laten waarderen in 2026 (IDW",
+   "summary": "Diplomawaardering via IDW (Nuffic en SBB): eenmalig gratis voor vluchtelingen en inburgeraars, anders € 148,83 per diploma, doorlooptijd tot 4 maanden.",
+   "url": "https://gidsnederland.nl/nl/articles/diploma-evaluation-sbb.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/diploma-evaluation-sbb.html",
+    "nl": "https://gidsnederland.nl/nl/articles/diploma-evaluation-sbb.html",
+    "en": "https://gidsnederland.nl/en/articles/diploma-evaluation-sbb.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "diploma-recognition-by-education-level",
+   "title": "Wat is mijn buitenlandse diploma waard in Nederland? Per opleidingsniveau, van basisschool tot doctoraat (2026)",
+   "summary": "Wat is uw buitenlandse diploma waard in Nederland? Per niveau: basisschool tot doctoraat of zonder papieren, met NLQF, wie waardeert en de volgende stap.",
+   "url": "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/diploma-recognition-by-education-level.html",
+    "nl": "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html",
+    "en": "https://gidsnederland.nl/en/articles/diploma-recognition-by-education-level.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "dutch-government-terms-glossary",
+   "title": "Overheidstaal uitgelegd",
+   "summary": "141 begrippen uit overheidsbrieven (beschikking, bezwaar, aanmaning…) in eenvoudig Nederlands, met het Arabische woord en wat u moet doen.",
+   "url": "https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-government-terms-glossary.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-government-terms-glossary.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "dutch-naturalisation-guide",
+   "title": "Nederlander worden door naturalisatie in 2026",
+   "summary": "Naturalisatie in 2026: 5 jaar onafgebroken verblijf en uitzonderingen, inburgering A2, leges € 847–€ 1.454 en een besluit binnen 12 maanden.",
+   "url": "https://gidsnederland.nl/nl/articles/dutch-naturalisation-guide.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-naturalisation-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-naturalisation-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-naturalisation-guide.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "dutch-payslip-explained",
+   "title": "Je loonstrook regel voor regel (2026)",
+   "summary": "Je loonstrook regel voor regel: van bruto naar netto, loonheffingskorting bij maar één werkgever, minimaal 8% vakantiegeld en een checklist voor fouten.",
+   "url": "https://gidsnederland.nl/nl/articles/dutch-payslip-explained.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-payslip-explained.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-payslip-explained.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-payslip-explained.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "dutch-school-system-basisschool",
+   "title": "De basisschool in Nederland 2026",
+   "summary": "De basisschool uitgelegd: naar school vanaf 4, leerplicht van 5 tot 16. Vrijwillige ouderbijdrage, verlof (max. 10 dagen per jaar) en de doorstroomtoets.",
+   "url": "https://gidsnederland.nl/nl/articles/dutch-school-system-basisschool.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-school-system-basisschool.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-school-system-basisschool.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-school-system-basisschool.html"
+   },
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "employment-contracts-labor-law-2026",
+   "title": "Arbeidscontract in Nederland 2026",
+   "summary": "Arbeidscontract 2026: maximale proeftijd, wanneer tijdelijk vast wordt, opzegtermijnen, transitievergoeding tot € 102.000 en een checklist vóór je tekent.",
+   "url": "https://gidsnederland.nl/nl/articles/employment-contracts-labor-law-2026.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/employment-contracts-labor-law-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/employment-contracts-labor-law-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/employment-contracts-labor-law-2026.html"
+   },
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "energy-contracts-saving-2026",
+   "title": "Energiecontract 2026–2027",
+   "summary": "Energiecontract kiezen: vast, variabel of dynamisch. Opzegvergoeding vaak € 0, einde salderen op 1 januari 2027 en Noodfonds Energie tot € 1.800.",
+   "url": "https://gidsnederland.nl/nl/articles/energy-contracts-saving-2026.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/energy-contracts-saving-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/energy-contracts-saving-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/energy-contracts-saving-2026.html"
+   },
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "energy-emergency-fund-2027",
+   "title": "Noodfonds Energie 2027",
+   "summary": "Noodfonds Energie 2027: aanvragen van 4 januari t/m 7 mei 2027. Inkomensgrenzen, berekening (helft boven 8% of 10%), € 120 tot € 1.800 en wat je klaarzet.",
+   "url": "https://gidsnederland.nl/nl/articles/energy-emergency-fund-2027.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/energy-emergency-fund-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/energy-emergency-fund-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/energy-emergency-fund-2027.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "enschede-twente-guide",
+   "title": "Gids Enschede voor nieuwkomers",
+   "summary": "Gids Enschede: inschrijven in het Stadskantoor, wonen via WoningHuren.nl, laag inkomen tot 120%, inkomenstoeslag, Kindpakket en hulp bij de Wijkwijzer.",
+   "url": "https://gidsnederland.nl/nl/articles/enschede-twente-guide.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/enschede-twente-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/enschede-twente-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/enschede-twente-guide.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "essential-apps-netherlands",
+   "title": "Apps die je als nieuwkomer in Nederland meteen downloadt: DigiD, overheid, ov, gezondheid en noodgevallen",
+   "summary": "De belangrijkste apps voor nieuwkomers: DigiD app, MijnOverheid, 9292, NS, OVpay, Thuisarts en NL-Alert. Wat je ermee doet en wat je eerst instelt.",
+   "url": "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html",
+   "topic": "other",
+   "topic_label": "",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/essential-apps-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/essential-apps-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/essential-apps-netherlands.html"
+   },
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "eu-permanent-residence-netherlands",
+   "title": "EU-langdurig ingezetene aanvragen in 2026",
+   "summary": "EU-langdurig ingezetene aanvragen in 6 stappen: voorwaarden, inkomen € 1.635,90, documenten, formulier 6009 of 6011, leges € 254 en wat er daarna gebeurt.",
+   "url": "https://gidsnederland.nl/nl/articles/eu-permanent-residence-netherlands.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/eu-permanent-residence-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/eu-permanent-residence-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/eu-permanent-residence-netherlands.html"
+   },
+   "updated": "2026-11-26"
+  },
+  {
+   "id": "family-reunification-mvv-ind",
+   "title": "Gezinshereniging met een partner in Nederland",
+   "summary": "Gezinshereniging met partner: IND-inkomenseis € 2.337 bruto per maand vanaf 1 juli 2026, leges € 254, de mvv en het inburgeringsexamen in het buitenland.",
+   "url": "https://gidsnederland.nl/nl/articles/family-reunification-mvv-ind.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/family-reunification-mvv-ind.html",
+    "nl": "https://gidsnederland.nl/nl/articles/family-reunification-mvv-ind.html",
+    "en": "https://gidsnederland.nl/en/articles/family-reunification-mvv-ind.html"
+   },
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "foreign-driving-license-exchange",
+   "title": "Buitenlands rijbewijs omwisselen in 2026",
+   "summary": "Buitenlands rijbewijs omwisselen via gemeente en RDW: buiten Europa mag je 185 dagen rijden. Met de landenlijst en wanneer je toch CBR-examen doet.",
+   "url": "https://gidsnederland.nl/nl/articles/foreign-driving-license-exchange.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/foreign-driving-license-exchange.html",
+    "nl": "https://gidsnederland.nl/nl/articles/foreign-driving-license-exchange.html",
+    "en": "https://gidsnederland.nl/en/articles/foreign-driving-license-exchange.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "hbo-wo-university-newcomers",
+   "title": "Als nieuwkomer naar het hbo of de universiteit (2026)",
+   "summary": "Nieuwkomer naar hbo of wo: Studielink vóór 1 mei (numerus fixus 15 januari), buitenlands diploma, taaleis B2, collegegeld € 2.694, stufi en UAF.",
+   "url": "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html",
+    "nl": "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html",
+    "en": "https://gidsnederland.nl/en/articles/hbo-wo-university-newcomers.html"
+   },
+   "updated": "2026-11-18"
+  },
+  {
+   "id": "health-insurance-2027",
+   "title": "Zorgverzekering 2027",
+   "summary": "Zorgverzekering 2027: eigen risico € 400, premies van de grote verzekeraars tussen circa € 165 en € 177 per maand, overstappen vóór 31 december.",
+   "url": "https://gidsnederland.nl/nl/articles/health-insurance-2027.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/health-insurance-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/health-insurance-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/health-insurance-2027.html"
+   },
+   "updated": "2026-11-13"
+  },
+  {
+   "id": "health-insurance-newcomers",
+   "title": "Zorgverzekering voor nieuwkomers",
+   "summary": "Zorgverzekering voor nieuwkomers: binnen 4 maanden, CAK-brief en boetes, statushouders met terugwerkende kracht, eigen risico € 385 (2026) en € 400 (2027).",
+   "url": "https://gidsnederland.nl/nl/articles/health-insurance-newcomers.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/health-insurance-newcomers.html",
+    "nl": "https://gidsnederland.nl/nl/articles/health-insurance-newcomers.html",
+    "en": "https://gidsnederland.nl/en/articles/health-insurance-newcomers.html"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "housing-rent-allowance-2026",
+   "title": "Huurtoeslag 2026",
+   "summary": "Huurtoeslag 2026: geen maximale huurgrens meer, wel berekening over maximaal € 932,93 kale huur en een vermogensgrens van € 38.479 per bewoner.",
+   "url": "https://gidsnederland.nl/nl/articles/housing-rent-allowance-2026.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/housing-rent-allowance-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/housing-rent-allowance-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/housing-rent-allowance-2026.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "huisarts-registration",
+   "title": "Huisarts in Nederland 2026",
+   "summary": "Huisarts inschrijven: wat als de praktijk vol is, wanneer bel je 112 of de huisartsenpost, en waarom een huisartsbezoek niet van je eigen risico afgaat.",
+   "url": "https://gidsnederland.nl/nl/articles/huisarts-registration.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/huisarts-registration.html",
+    "nl": "https://gidsnederland.nl/nl/articles/huisarts-registration.html",
+    "en": "https://gidsnederland.nl/en/articles/huisarts-registration.html"
+   },
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "huisartsenpost-hap-out-of-hours-care",
+   "title": "Huisartsenpost (HAP): zo krijgt u 's avonds, 's nachts en in het weekend een huisarts, en wanneer u 112 belt",
+   "summary": "Ziek 's avonds of in het weekend in Nederland? Bel eerst de huisartsenpost, niet direct de spoedeisende hulp. Wanneer bellen, wat gebeurt er, kosten en 112.",
+   "url": "https://gidsnederland.nl/nl/articles/huisartsenpost-hap-out-of-hours-care.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/huisartsenpost-hap-out-of-hours-care.html",
+    "nl": "https://gidsnederland.nl/nl/articles/huisartsenpost-hap-out-of-hours-care.html",
+    "en": "https://gidsnederland.nl/en/articles/huisartsenpost-hap-out-of-hours-care.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "inburgering-integration-law-2026",
+   "title": "Inburgeren in 2026",
+   "summary": "Inburgeren in 2026: brede intake en PIP, B1-, onderwijs- en Z-route, termijn van 3 jaar, examens van € 50 en de gevolgen voor permanent verblijf.",
+   "url": "https://gidsnederland.nl/nl/articles/inburgering-integration-law-2026.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/inburgering-integration-law-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/inburgering-integration-law-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/inburgering-integration-law-2026.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "ind-income-requirement-bruto-netto",
+   "title": "Inkomenseis IND",
+   "summary": "De IND kijkt naar je bruto sv-loon, niet naar netto. Partner: € 2.337 bruto per maand, of € 2.523,96 met vakantiegeld. Uitleg met alle tabellen.",
+   "url": "https://gidsnederland.nl/nl/articles/ind-income-requirement-bruto-netto.html",
+   "topic": "other",
+   "topic_label": "",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ind-income-requirement-bruto-netto.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ind-income-requirement-bruto-netto.html",
+    "en": "https://gidsnederland.nl/en/articles/ind-income-requirement-bruto-netto.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "ind-recognised-sponsor-work-permit-route",
+   "title": "Erkend referent (recognised sponsor): zo controleer je je werkgever of school en regel je een verblijfsvergunning voor werk of studie",
+   "summary": "Wat een erkend referent is, hoe je in het openbare IND-register controleert of je werkgever of school erkend is, beslistermijn, soorten vergunningen en officiële leges (werk € 423, studie € 254, zoekjaar € 254).",
+   "url": "https://gidsnederland.nl/nl/articles/ind-recognised-sponsor-work-permit-route.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ind-recognised-sponsor-work-permit-route.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ind-recognised-sponsor-work-permit-route.html",
+    "en": "https://gidsnederland.nl/en/articles/ind-recognised-sponsor-work-permit-route.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "ing-bank-app-card-guide",
+   "title": "ING App in Nederland: activeren, overzetten naar een nieuwe telefoon, pas blokkeren en veilig bankieren",
+   "summary": "Gids voor de ING App: activeren met je ID, overzetten naar een nieuwe telefoon met QR-code, pas blokkeren, limieten, meldingen en fraude herkennen.",
+   "url": "https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ing-bank-app-card-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/ing-bank-app-card-guide.html"
+   },
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "internet-phone-contract-cancel",
+   "title": "Internet- of telefoonabonnement opzeggen: contractduur, opzegtermijn en modem terugsturen",
+   "summary": "Internet-, telefoon- of tv-abonnement kosteloos opzeggen? Opzegtermijn, eerder opzeggen, verhuizen en modem terugsturen, volgens ACM ConsuWijzer.",
+   "url": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
+    "nl": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
+    "en": "https://gidsnederland.nl/en/articles/internet-phone-contract-cancel.html"
+   },
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "kinderbijslag-guide",
+   "title": "Kinderbijslag 2026: bedragen van de SVB en hoe je het aanvraagt",
+   "summary": "Kinderbijslag 2026: € 298,40 tot € 426,29 per kind per kwartaal, naar leeftijd. Betaaldagen, regels bij 16 en 17 jaar en aanvragen via Mijn SVB.",
+   "url": "https://gidsnederland.nl/nl/articles/kinderbijslag-guide.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/kinderbijslag-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/kinderbijslag-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/kinderbijslag-guide.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "kindgebonden-budget-guide",
+   "title": "Kindgebonden budget 2026",
+   "summary": "Kindgebonden budget 2026: voorwaarden, vermogensgrens € 146.011 (€ 184.633 met toeslagpartner) en hogere bedragen bij 12 en 16 jaar en voor alleenstaanden.",
+   "url": "https://gidsnederland.nl/nl/articles/kindgebonden-budget-guide.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/kindgebonden-budget-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/kindgebonden-budget-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/kindgebonden-budget-guide.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "kvk-zzp-business-netherlands",
+   "title": "Zzp’er worden in 2026",
+   "summary": "Zzp’er worden in 2026: inschrijven bij KVK voor € 85,15, KOR onder € 20.000 omzet en startersaftrek € 2.123 bij 1.225 uur. Plus de Wet DBA.",
+   "url": "https://gidsnederland.nl/nl/articles/kvk-zzp-business-netherlands.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/kvk-zzp-business-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/kvk-zzp-business-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/kvk-zzp-business-netherlands.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "legal-aid-lawyer-toevoeging",
+   "title": "Advocaat met toevoeging in 2026 en 2027",
+   "summary": "Advocaat met toevoeging 2026: inkomensgrens € 35.400 alleenstaand en € 50.000 gehuwd, eigen bijdrage vanaf € 257 met € 69 korting, gratis advies 0800-8020.",
+   "url": "https://gidsnederland.nl/nl/articles/legal-aid-lawyer-toevoeging.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/legal-aid-lawyer-toevoeging.html",
+    "nl": "https://gidsnederland.nl/nl/articles/legal-aid-lawyer-toevoeging.html",
+    "en": "https://gidsnederland.nl/en/articles/legal-aid-lawyer-toevoeging.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "liability-home-insurance",
+   "title": "Aansprakelijkheidsverzekering (AVP) en inboedelverzekering in Nederland: wat is verplicht, wat is gedekt, kinderen en huisdieren, huurders en wat te doen bij schade — met voorbeelden",
+   "summary": "AVP en inboedelverzekering: wat verplicht is, aansprakelijkheid van ouders per leeftijd, huurder of verhuurder, schade claimen en klagen bij Kifid.",
+   "url": "https://gidsnederland.nl/nl/articles/liability-home-insurance.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/liability-home-insurance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/liability-home-insurance.html",
+    "en": "https://gidsnederland.nl/en/articles/liability-home-insurance.html"
+   },
+   "updated": "2026-10-28"
+  },
+  {
+   "id": "mbo-conditions",
+   "title": "Toelatingseisen mbo",
+   "summary": "Toelatingseisen mbo: welke vooropleiding je per niveau 1 tot 4 nodig hebt, wat met een buitenlands diploma, en lesgeld van € 1.511 in 2026-2027.",
+   "url": "https://gidsnederland.nl/nl/articles/mbo-conditions.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-conditions.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-conditions.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-conditions.html"
+   },
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "mbo-dutch-language-options",
+   "title": "Nederlands en mbo voor nieuwkomers in 2026",
+   "summary": "Mbo voor nieuwkomers: entree zonder diploma vanaf 16, taalniveau 2F of 3F, staatsexamen Nt2 B1, aanmelden vóór 1 april en lesgeld € 1.511 (bol 2026/2027).",
+   "url": "https://gidsnederland.nl/nl/articles/mbo-dutch-language-options.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-dutch-language-options.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-dutch-language-options.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-dutch-language-options.html"
+   },
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "mbo-hbo-wo-comparison",
+   "title": "Mbo, hbo en wo: verschillen, toelating, kosten en overstappen",
+   "summary": "Het verschil tussen mbo, hbo en wo: duur, toelating (havo, vwo of mbo-4), kosten (collegegeld € 2.694 in 2026-2027) en hoe je overstapt tussen de niveaus.",
+   "url": "https://gidsnederland.nl/nl/articles/mbo-hbo-wo-comparison.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-hbo-wo-comparison.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-hbo-wo-comparison.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-hbo-wo-comparison.html"
+   },
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "minimum-wage-netherlands",
+   "title": "Minimumloon 2026: minimumuurloon per leeftijd en wat het per maand betekent",
+   "summary": "Minimumloon vanaf 1 juli 2026: € 14,99 bruto per uur (21+). Tabellen per leeftijd en voor bbl, omrekening naar maandloon en plannen voor 2027.",
+   "url": "https://gidsnederland.nl/nl/articles/minimum-wage-netherlands.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/minimum-wage-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/minimum-wage-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/minimum-wage-netherlands.html"
+   },
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "municipal-taxes-exemption-kwijtschelding",
+   "title": "Kwijtschelding van gemeentelijke en waterschapsbelastingen 2026",
+   "summary": "Kwijtschelding van gemeentelijke en waterschapsbelastingen 2026: wie in aanmerking komt, autogrens € 3.350, documenten en maar 10 dagen voor beroep.",
+   "url": "https://gidsnederland.nl/nl/articles/municipal-taxes-exemption-kwijtschelding.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/municipal-taxes-exemption-kwijtschelding.html",
+    "nl": "https://gidsnederland.nl/nl/articles/municipal-taxes-exemption-kwijtschelding.html",
+    "en": "https://gidsnederland.nl/en/articles/municipal-taxes-exemption-kwijtschelding.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "ns-train-ov-chipkaart-ovpay",
+   "title": "Trein en ov in Nederland: NS-kaartjes, OV-chipkaart, OVpay en de fiets in de trein",
+   "summary": "Ov-gids: inchecken met je betaalpas via OVpay, anonieme of persoonlijke OV-chipkaart, een NS-kaartje kopen en de regels voor de Fietskaart Dal.",
+   "url": "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html",
+    "nl": "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html",
+    "en": "https://gidsnederland.nl/en/articles/ns-train-ov-chipkaart-ovpay.html"
+   },
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "nt2-b1-exam-guide",
+   "title": "Staatsexamen Nt2 (B1 en B2) in 2026",
+   "summary": "Staatsexamen Nt2 (B1 en B2): vier digitale onderdelen, € 50 per onderdeel, aanmelden via Mijn DUO ongeveer 8 weken vooraf en uitslag na circa 5 weken.",
+   "url": "https://gidsnederland.nl/nl/articles/nt2-b1-exam-guide.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/nt2-b1-exam-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/nt2-b1-exam-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "permanent-residence-asylum-route",
+   "title": "Van asielvergunning naar permanent verblijf 2026: de route stap voor stap",
+   "summary": "Sinds 12 juni 2026 geen asiel onbepaalde tijd meer. Zo kom je met een asielvergunning naar EU-langdurig ingezetene: inburgering, inkomen, 5 jaar en formulier 6011.",
+   "url": "https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/permanent-residence-asylum-route.html",
+    "nl": "https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html",
+    "en": "https://gidsnederland.nl/en/articles/permanent-residence-asylum-route.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "permanent-residence-regular-route",
+   "title": "Permanent verblijf met een reguliere vergunning 2026",
+   "summary": "Permanent verblijf via partner, gezin of werk: EU-langdurig ingezetene of regulier onbepaalde tijd, vrijstellingen van de inkomenseis en formulier 6009.",
+   "url": "https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/permanent-residence-regular-route.html",
+    "nl": "https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html",
+    "en": "https://gidsnederland.nl/en/articles/permanent-residence-regular-route.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "pre-master-schakeljaar-ects-credits",
+   "title": "Pre-master (schakeljaar), master en studiepunten: zo werkt het in Nederland",
+   "summary": "Wanneer heb je een pre-master nodig, wat kost die (€ 44,90 per EC in 2026-2027), wat is een studiepunt (28 uur), hoe werkt het BSA en wanneer krijg je studiefinanciering?",
+   "url": "https://gidsnederland.nl/nl/articles/pre-master-schakeljaar-ects-credits.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/pre-master-schakeljaar-ects-credits.html",
+    "nl": "https://gidsnederland.nl/nl/articles/pre-master-schakeljaar-ects-credits.html",
+    "en": "https://gidsnederland.nl/en/articles/pre-master-schakeljaar-ects-credits.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "pregnancy-newborn-care",
+   "title": "Zwanger en bevallen in Nederland 2026",
+   "summary": "Zwanger in Nederland: wanneer je de verloskundige belt, welke onderzoeken gratis zijn, kraamzorg à € 5,70 per uur en aangifte van de baby binnen 3 dagen.",
+   "url": "https://gidsnederland.nl/nl/articles/pregnancy-newborn-care.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
+    "nl": "https://gidsnederland.nl/nl/articles/pregnancy-newborn-care.html",
+    "en": "https://gidsnederland.nl/en/articles/pregnancy-newborn-care.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "prinsjesdag-2026-changes",
+   "title": "Prinsjesdag 2026",
+   "summary": "Prinsjesdag 2026 (15 september): de plannen voor 2027 voor belasting, toeslagen, eigen risico € 400 en einde salderen, en wat nog door het parlement moet.",
+   "url": "https://gidsnederland.nl/nl/articles/prinsjesdag-2026-changes.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/prinsjesdag-2026-changes.html",
+    "nl": "https://gidsnederland.nl/nl/articles/prinsjesdag-2026-changes.html",
+    "en": "https://gidsnederland.nl/en/articles/prinsjesdag-2026-changes.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "renew-manage-driving-licence",
+   "title": "Rijbewijs regelen",
+   "summary": "Rijbewijs online verlengen in 2 werkdagen, wat je doet bij verlies of diefstal, wanneer een gezondheidsverklaring nodig is, beginnerspunten en aanhangers.",
+   "url": "https://gidsnederland.nl/nl/articles/renew-manage-driving-licence.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/renew-manage-driving-licence.html",
+    "nl": "https://gidsnederland.nl/nl/articles/renew-manage-driving-licence.html",
+    "en": "https://gidsnederland.nl/en/articles/renew-manage-driving-licence.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "scams-phishing-netherlands",
+   "title": "Oplichting en phishing in Nederland 2026",
+   "summary": "Phishing en oplichting: valse berichten van Belastingdienst en DigiD, ‘hoi mam’- en bankhelpdeskfraude. Erin getuind? Bel je bank en de Fraudehelpdesk.",
+   "url": "https://gidsnederland.nl/nl/articles/scams-phishing-netherlands.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/scams-phishing-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/scams-phishing-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "sick-pay-ziektewet-wia",
+   "title": "Ziek en arbeidsongeschikt in 2026",
+   "summary": "Ziektewet en WIA 2026: loondoorbetaling tot 104 weken min. 70%, Ziektewet met maximumdagloon € 309,91, WIA-beslistermijn 16 weken en voorschot.",
+   "url": "https://gidsnederland.nl/nl/articles/sick-pay-ziektewet-wia.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html",
+    "nl": "https://gidsnederland.nl/nl/articles/sick-pay-ziektewet-wia.html",
+    "en": "https://gidsnederland.nl/en/articles/sick-pay-ziektewet-wia.html"
+   },
+   "updated": "2026-11-18"
+  },
+  {
+   "id": "single-parent-support",
+   "title": "Steun voor alleenstaande ouders in 2026",
+   "summary": "Steun voor alleenstaande ouders 2026: ALO-kop in het kindgebonden budget, IACK tot € 3.032, kinderopvangtoeslag tot 96% en hogere bijstand.",
+   "url": "https://gidsnederland.nl/nl/articles/single-parent-support.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/single-parent-support.html",
+    "nl": "https://gidsnederland.nl/nl/articles/single-parent-support.html",
+    "en": "https://gidsnederland.nl/en/articles/single-parent-support.html"
+   },
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "social-assistance-bijstand",
+   "title": "Bijstand in 2026",
+   "summary": "Bijstand 2026: per 1 juli € 1.419,46 per maand alleenstaand en € 2.027,79 gehuwd, vermogensgrens € 8.000, plichten, taaleis 1F en nieuwe regels 2027.",
+   "url": "https://gidsnederland.nl/nl/articles/social-assistance-bijstand.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/social-assistance-bijstand.html",
+    "nl": "https://gidsnederland.nl/nl/articles/social-assistance-bijstand.html",
+    "en": "https://gidsnederland.nl/en/articles/social-assistance-bijstand.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "social-housing-sociale-huurwoning",
+   "title": "Sociale huurwoning in 2026",
+   "summary": "Sociale huurwoning 2026: inkomensgrens € 51.537 (alleenstaand) of € 56.910 (meerpersoons). Inschrijven, toewijzing, wachttijd en urgentie.",
+   "url": "https://gidsnederland.nl/nl/articles/social-housing-sociale-huurwoning.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/social-housing-sociale-huurwoning.html",
+    "nl": "https://gidsnederland.nl/nl/articles/social-housing-sociale-huurwoning.html",
+    "en": "https://gidsnederland.nl/en/articles/social-housing-sociale-huurwoning.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "special-assistance-bijzondere-bijstand",
+   "title": "Bijzondere bijstand en individuele inkomenstoeslag in 2026",
+   "summary": "Bijzondere bijstand voor onvoorziene kosten: voorwaarden, draagkracht, vooraf aanvragen en de individuele inkomenstoeslag (Enschede 2026: € 120).",
+   "url": "https://gidsnederland.nl/nl/articles/special-assistance-bijzondere-bijstand.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/special-assistance-bijzondere-bijstand.html",
+    "nl": "https://gidsnederland.nl/nl/articles/special-assistance-bijzondere-bijstand.html",
+    "en": "https://gidsnederland.nl/en/articles/special-assistance-bijzondere-bijstand.html"
+   },
+   "updated": "2026-10-23"
+  },
+  {
+   "id": "student-finance",
+   "title": "Studiefinanciering van DUO in 2026",
+   "summary": "Studiefinanciering van DUO in 2026: wie recht heeft, bedragen tot € 1.054,50 per maand in het mbo, het verschil tussen beurs en lening en de 10-jaarsregel.",
+   "url": "https://gidsnederland.nl/nl/articles/student-finance.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/student-finance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/student-finance.html",
+    "en": "https://gidsnederland.nl/en/articles/student-finance.html"
+   },
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "study-in-netherlands-universities-costs-international",
+   "title": "Studeren in Nederland: erkende instellingen, collegegeld en verblijfsvergunning voor studie",
+   "summary": "Overzicht van universiteiten en hogescholen in het IND-register voor studie, wettelijk collegegeld 2026-2027 (€ 2.694) en instellingscollegegeld, leges € 254, werken naast je studie en het zoekjaar.",
+   "url": "https://gidsnederland.nl/nl/articles/study-in-netherlands-universities-costs-international.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/study-in-netherlands-universities-costs-international.html",
+    "nl": "https://gidsnederland.nl/nl/articles/study-in-netherlands-universities-costs-international.html",
+    "en": "https://gidsnederland.nl/en/articles/study-in-netherlands-universities-costs-international.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "syrian-documents-legalisation-translation",
+   "title": "Syrische documenten in Nederland 2026",
+   "summary": "Syrische documenten gebruiken in Nederland: legalisatie, beëdigde vertaling en inschrijving bij de gemeente. Stappen en officiële bronnen.",
+   "url": "https://gidsnederland.nl/nl/articles/syrian-documents-legalisation-translation.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/syrian-documents-legalisation-translation.html",
+    "nl": "https://gidsnederland.nl/nl/articles/syrian-documents-legalisation-translation.html",
+    "en": "https://gidsnederland.nl/en/articles/syrian-documents-legalisation-translation.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "temporary-agency-work-rights",
+   "title": "Werken via een uitzendbureau in 2026",
+   "summary": "Werken via een uitzendbureau in 2026: gelijke beloning, wat een bureau niet mag, ziekte en het uitzendbeding, en de toelatingsplicht vanaf 1 januari 2027.",
+   "url": "https://gidsnederland.nl/nl/articles/temporary-agency-work-rights.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/temporary-agency-work-rights.html",
+    "nl": "https://gidsnederland.nl/nl/articles/temporary-agency-work-rights.html",
+    "en": "https://gidsnederland.nl/en/articles/temporary-agency-work-rights.html"
+   },
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "tenant-rights-netherlands",
+   "title": "Huurrechten in Nederland 2026",
+   "summary": "Huurrechten 2026: sociale huurverhoging 4,1% of € 25/€ 50/€ 100 afhankelijk van huur en inkomen, 6,1% midden, 4,4% vrij, bezwaartermijnen en waarborgsom.",
+   "url": "https://gidsnederland.nl/nl/articles/tenant-rights-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/tenant-rights-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/tenant-rights-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/tenant-rights-netherlands.html"
+   },
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "toeslagen-income-update",
+   "title": "Inkomen doorgeven bij Toeslagen in 2026",
+   "summary": "Inkomen doorgeven bij Toeslagen: doe het binnen 4 weken, schat je toetsingsinkomen met je loonstrook en kies bij terugbetalen een regeling tot 24 maanden.",
+   "url": "https://gidsnederland.nl/nl/articles/toeslagen-income-update.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/toeslagen-income-update.html",
+    "nl": "https://gidsnederland.nl/nl/articles/toeslagen-income-update.html",
+    "en": "https://gidsnederland.nl/en/articles/toeslagen-income-update.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "toeslagpartner-guide",
+   "title": "Toeslagpartner in 2026",
+   "summary": "Toeslagpartner: je echtgenoot altijd; samenwoners in 6 situaties, partner in het buitenland of zonder vergunning, en 4 weken om wijzigingen te melden.",
+   "url": "https://gidsnederland.nl/nl/articles/toeslagpartner-guide.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/toeslagpartner-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/toeslagpartner-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/toeslagpartner-guide.html"
+   },
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "traffic-fines-cjib",
+   "title": "Verkeersboetes en het CJIB in 2026",
+   "summary": "Verkeersboete van het CJIB: 8 weken om te betalen, dan ×1,5 en ×3, beroep binnen 6 weken en een betalingsregeling vanaf € 75 tot 36 maanden.",
+   "url": "https://gidsnederland.nl/nl/articles/traffic-fines-cjib.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/traffic-fines-cjib.html",
+    "nl": "https://gidsnederland.nl/nl/articles/traffic-fines-cjib.html",
+    "en": "https://gidsnederland.nl/en/articles/traffic-fines-cjib.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "trending-jobs-2026",
+   "title": "Kansrijke beroepen in Nederland 2026–2027",
+   "summary": "Kansrijke beroepen 2026–2027: 375.000 vacatures en 95 per 100 werklozen, voorbeelden uit de UWV-lijst in zorg, techniek en bouw, routes voor nieuwkomers.",
+   "url": "https://gidsnederland.nl/nl/articles/trending-jobs-2026.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/trending-jobs-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/trending-jobs-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/trending-jobs-2026.html"
+   },
+   "updated": "2026-11-02"
+  },
+  {
+   "id": "uaf-study-work-programmes-refugees",
+   "title": "UAF-programma’s voor vluchtelingen in Nederland: studie, training en werk, ook voor artsen, ingenieurs, wetenschappers en vakmensen",
+   "summary": "Wat UAF echt biedt: voorwaarden, studiesteun en kosten, gratis UAF Academy, de BIG-route voor zorgprofessionals, het programma voor wetenschappers en diplomawaardering, met bronnen.",
+   "url": "https://gidsnederland.nl/nl/articles/uaf-study-work-programmes-refugees.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/uaf-study-work-programmes-refugees.html",
+    "nl": "https://gidsnederland.nl/nl/articles/uaf-study-work-programmes-refugees.html",
+    "en": "https://gidsnederland.nl/en/articles/uaf-study-work-programmes-refugees.html"
+   },
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "unemployment-benefit-ww",
+   "title": "WW-uitkering in 2026",
+   "summary": "WW-uitkering 2026: wekeneis 26 van 36 weken, duur tot 24 maanden, 75% en daarna 70% van je loon, en aanvragen uiterlijk een week na je eerste werkloze dag.",
+   "url": "https://gidsnederland.nl/nl/articles/unemployment-benefit-ww.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/unemployment-benefit-ww.html",
+    "nl": "https://gidsnederland.nl/nl/articles/unemployment-benefit-ww.html",
+    "en": "https://gidsnederland.nl/en/articles/unemployment-benefit-ww.html"
+   },
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "wmo-home-support",
+   "title": "Wmo: hulp van de gemeente thuis in 2026 — huishoudelijke hulp, rolstoel, woningaanpassing en begeleiding; melden, onderzoek binnen 6 weken, eigen bijdrage € 21,80 per maand en bezwaar",
+   "summary": "Wmo 2026: huishoudelijke hulp, rolstoel en woningaanpassing via de gemeente. Onderzoek binnen 6 weken, eigen bijdrage € 21,80 per maand en bezwaar.",
+   "url": "https://gidsnederland.nl/nl/articles/wmo-home-support.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/wmo-home-support.html",
+    "nl": "https://gidsnederland.nl/nl/articles/wmo-home-support.html",
+    "en": "https://gidsnederland.nl/en/articles/wmo-home-support.html"
+   },
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "year-end-checklist-2026",
+   "title": "Checklist jaareinde 2026",
+   "summary": "Checklist jaareinde 2026: zorgverzekering wisselen vóór 31 december, inkomen 2027 doorgeven bij Toeslagen en Noodfonds Energie (4 januari t/m 7 mei 2027).",
+   "url": "https://gidsnederland.nl/nl/articles/year-end-checklist-2026.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
+    "nl": "https://gidsnederland.nl/nl/articles/year-end-checklist-2026.html",
+    "en": "https://gidsnederland.nl/en/articles/year-end-checklist-2026.html"
+   },
+   "updated": "2026-11-13"
+  },
+  {
+   "id": "zero-hours-contract",
+   "title": "Oproepcontract en nulurencontract 2026",
+   "summary": "Oproepcontract of nulurencontract: 4 dagen oproeptermijn, minimaal 3 uur loon per oproep, aanbod voor vaste uren na 12 maanden en wat er in 2028 verandert.",
+   "url": "https://gidsnederland.nl/nl/articles/zero-hours-contract.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/zero-hours-contract.html",
+    "nl": "https://gidsnederland.nl/nl/articles/zero-hours-contract.html",
+    "en": "https://gidsnederland.nl/en/articles/zero-hours-contract.html"
+   },
+   "updated": "2026-10-16"
+  },
+  {
+   "id": "zorgtoeslag-guide",
+   "title": "Zorgtoeslag 2026",
+   "summary": "Zorgtoeslag 2026: inkomensgrens € 40.857 alleenstaand en € 51.142 met toeslagpartner, vermogensgrens, de officiële maandtabel en rekenvoorbeelden.",
+   "url": "https://gidsnederland.nl/nl/articles/zorgtoeslag-guide.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/zorgtoeslag-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/zorgtoeslag-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/zorgtoeslag-guide.html"
+   },
+   "updated": "2026-12-20"
+  }
+ ]
+}

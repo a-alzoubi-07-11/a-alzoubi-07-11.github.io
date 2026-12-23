@@ -6,7 +6,7 @@ from build_page import page, tool_head, SITE  # noqa: E402
 
 P = 'calculators/werk-route.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/toeslagen-check.css?v=1">'
-        '<link rel="stylesheet" href="/assets/werk-route.css?v=1"><script src="/assets/werk-route.js?v=1" defer></script>')
+        '<link rel="stylesheet" href="/assets/werk-route.css?v=2"><script src="/assets/werk-route.js?v=1" defer></script><script src="/assets/jobs.js?v=1" defer></script>')
 RO = 'https://www.rijksoverheid.nl/'
 SRC = [('Rijksoverheid · Mogen asielzoekers werken?', RO + 'documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken'),
        ('UWV · Werkvergunning asielzoeker', 'https://www.uwv.nl/nl/werkvergunning/asielzoeker'),
@@ -26,7 +26,7 @@ T = {
   name='طريقك للشغل', title='كيف يلاقي اللاجئ شغل بهولندا؟ البرامج والدعم حسب وضعك', h1='كيف تلاقي شغل بهولندا وإنت لاجئ؟',
   desc='اختار وضعك وشوف خطوتك الجاية للشغل بهولندا، وبرامج الحكومة والبلدية والمنظمات اللي إلك، مع رسالة جاهزة بالهولندي للبلدية أو لصاحب العمل.',
   sum='اختار وضعك، وبتطلعلك خطوتك الجاية والبرامج اللي إلك ورسالة جاهزة بالهولندي. كله مجاني، وأجوبتك بتضل على جهازك.',
-  form='خطوتك الجاية', nojs='هذه الأداة تحتاج JavaScript. القواعد الأساسية مكتوبة تحت.',
+  form='خطوتك الجاية', jobs='وظايف متاحة هلق', nojs='هذه الأداة تحتاج JavaScript. القواعد الأساسية مكتوبة تحت.',
   how='أهم القواعد', rules=['<b>معك إقامة لجوء؟</b> بتقدر تشتغل متل أي هولندي. صاحب العمل ما بدو أي تصريح، وفيك كمان تفتح شغلك.',
    '<b>ناطر قرار اللجوء؟</b> بتقدر تشتغل بعد 6 شهور من تقديم الطلب، إذا صاحب العمل طلع تصريح <bdi>TWV</bdi> من UWV.',
    '<b>اشتغلت وإنت على إعانة البلدية؟</b> خبّر البلدية فوراً، حتى لو كم ساعة. البلدية بتكمّل دخلك لحد مبلغ الإعانة، وإذا ما بلّغت بترجّع المصاري وممكن تاكل غرامة.',
@@ -42,7 +42,7 @@ T = {
   name='Route naar werk', title='Werk vinden als vluchteling: programma’s en hulp', h1='Hoe vind je als vluchteling werk in Nederland?',
   desc='Kies je situatie en zie je volgende stap naar werk, de hulp van gemeente, UWV en organisaties, en een bericht dat je meteen kunt versturen.',
   sum='Kies je situatie. Je ziet je volgende stap, de programma’s die voor jou gelden en een bericht dat je kunt versturen. Gratis; je antwoorden blijven op je eigen apparaat.',
-  form='Je volgende stap', nojs='Dit hulpmiddel heeft JavaScript nodig. De belangrijkste regels staan hieronder.',
+  form='Je volgende stap', jobs='Vacatures van nu', nojs='Dit hulpmiddel heeft JavaScript nodig. De belangrijkste regels staan hieronder.',
   how='De belangrijkste regels', rules=['<b>Heb je een verblijfsvergunning asiel?</b> Dan mag je werken zoals iedere Nederlander. Je werkgever heeft geen vergunning nodig en je mag ook een eigen bedrijf beginnen.',
    '<b>Wacht je nog op een besluit?</b> Dan mag je werken als je aanvraag minstens 6 maanden loopt en je werkgever een TWV van UWV heeft.',
    '<b>Werk je naast je bijstand?</b> Geef het meteen door aan de gemeente, ook bij een paar uur. De gemeente vult je inkomen aan tot de bijstandsnorm. Geef je het niet door, dan betaal je terug en kun je een boete krijgen.',
@@ -58,7 +58,7 @@ T = {
   name='Route to work', title='Finding work as a refugee in the Netherlands', h1='How do you find work in the Netherlands as a refugee?',
   desc='Choose your situation and see your next step to work in the Netherlands, the programmes and support you can use, and a ready message in Dutch to send.',
   sum='Choose your situation. You see your next step, the programmes that apply to you and a ready message in Dutch. Free; your answers stay on your own device.',
-  form='Your next step', nojs='This tool needs JavaScript. The main rules are below.',
+  form='Your next step', jobs='Vacancies now', nojs='This tool needs JavaScript. The main rules are below.',
   how='The main rules', rules=['<b>Do you have an asylum permit?</b> You may work like any Dutch citizen. Your employer needs no permit, and you may also start your own business.',
    '<b>Still waiting for a decision?</b> You may work once your application has been in process for 6 months and your employer has a TWV from UWV.',
    '<b>Working while on social assistance?</b> Tell the municipality straight away, even for a few hours. It tops up your income to the benefit level. If you do not report it, you pay back and may be fined.',
@@ -76,8 +76,9 @@ T = {
 def build(lang):
     L = T[lang]; path = (L['pre'] + '/' + P).lstrip('/'); url = f'{SITE}/{path}'
     main = (f'<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{L["home"]}"><span>{L["home_t"]}</span></a></li><li><a href="{L["tools"]}"><span>{L["tools_t"]}</span></a></li>'
-            f'<li aria-current="page"><span>{L["h1"]}</span></li></ol></nav><article class="reader">' + tool_head(L['name'], 'gi-briefcase', '#8a3b12', L['h1'], L['sum'], [('#route', L['form']), ('#rules', L['how']), ('#employers', L['emp']), ('#faq', L['faq_h']), ('#sources', L['src_h'])]) +
+            f'<li aria-current="page"><span>{L["h1"]}</span></li></ol></nav><article class="reader">' + tool_head(L['name'], 'gi-briefcase', '#8a3b12', L['h1'], L['sum'], [('#route', L['form']), ('#jobs', L['jobs']), ('#rules', L['how']), ('#employers', L['emp']), ('#faq', L['faq_h']), ('#sources', L['src_h'])]).replace('<a href="#jobs">', '<a href="#jobs" hidden>') +
             f'<section id="route" class="tool-section"><h2 class="tc-sr">{L["form"]}</h2><noscript><p class="notice">{L["nojs"]}</p></noscript><div id="tc-app" class="wr"></div></section>'
+            f'<section id="jobs" class="tool-section" hidden><h2>{L["jobs"]}</h2><div class="jb"></div></section>'  # shown by jobs.js when there are vacancies
             f'<section id="rules"><h2>{L["how"]}</h2><ul>{"".join(f"<li>{x}</li>" for x in L["rules"])}</ul></section>'
             f'<section id="employers"><h2>{L["emp"]}</h2><p>{L["emp_p"]}</p></section>'
             f'<section id="faq"><h2>{L["faq_h"]}</h2>{"".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in L["faq"])}</section>'

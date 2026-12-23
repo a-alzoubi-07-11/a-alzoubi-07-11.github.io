@@ -1,0 +1,16 @@
+{
+  "_help": "Where the vacancies on the site come from. .github/scripts/jobs_sync.py reads this file every 6 hours and writes assets/jobs.json. type: rss | xml | json (a partner's own feed) or jooble (needs the GitHub secret JOOBLE_KEY). A partner feed is only read when active is true AND approved says when and how the partner agreed in writing. Partner example: {\"id\": \"voorbeeld\", \"type\": \"json\", \"active\": false, \"name\": \"Voorbeeld BV\", \"site\": \"https://www.voorbeeld.nl/vacatures\", \"feed\": \"https://www.voorbeeld.nl/vacatures.json\", \"approved\": \"2027-01-05, e-mail\", \"items\": \"vacatures\", \"map\": {\"title\": \"titel\", \"place\": \"plaats\", \"url\": \"link\", \"employer\": \"bedrijf\", \"date\": \"datum\"}}. items = where the list sits (json: dotted path; xml: element name). map = their field names; leave out what already matches title, place, url, employer, date.",
+  "sources": [
+    {"id": "jooble", "type": "jooble", "active": false, "name": "Jooble", "site": "https://nl.jooble.org/"}
+  ],
+  "categories": [
+    {"id": "clean", "ar": "تنظيف", "nl": "Schoonmaak", "en": "Cleaning", "search": "schoonmaker", "match": "schoonma|glazenwass|huishoudelijk|clean"},
+    {"id": "food", "ar": "مطاعم وفنادق", "nl": "Horeca", "en": "Restaurants and hotels", "search": "keukenhulp", "match": "horeca|\\bkok\\b|keuken|afwas|bediening|barista|restaurant|hotel|catering"},
+    {"id": "logistics", "ar": "مستودعات وتوصيل", "nl": "Magazijn en bezorging", "en": "Warehouse and delivery", "search": "magazijnmedewerker", "match": "magazijn|logistiek|orderpicker|heftruck|reachtruck|bezorg|warehouse|inpak"},
+    {"id": "driver", "ar": "سواقة", "nl": "Chauffeur", "en": "Driving", "search": "buschauffeur", "match": "chauffeur|\\bdriver"},
+    {"id": "green", "ar": "زراعة وحدائق", "nl": "Tuinbouw en groen", "en": "Greenhouses and gardens", "search": "medewerker tuinbouw", "match": "tuinbouw|\\bkas\\b|hovenier|groenvoorz|gewas|kwekerij|plantsoen|agrari"},
+    {"id": "build", "ar": "بناء وتقنية", "nl": "Bouw en techniek", "en": "Building and technical work", "search": "leerling monteur", "match": "monteur|bouw|elektri|installat|lasser|timmer|schilder|metsel|loodgiet|stratenmaker|technisch|technicus|isolat"},
+    {"id": "care", "ar": "رعاية", "nl": "Zorg", "en": "Care", "search": "helpende zorg", "match": "zorg|verpleeg|helpende|thuishulp|\\bcare\\b"},
+    {"id": "it", "ar": "برمجة و IT", "nl": "ICT", "en": "IT", "search": "junior developer", "match": "developer|software|\\bict\\b|\\bit\\b|programmeur|systeembeheer|data engineer"}
+  ]
+}
