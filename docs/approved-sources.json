@@ -290,6 +290,24 @@
         "host": "gidsnederland.nl",
         "use": "This site"
       }
+    ],
+    "insurance_and_vehicles": [
+      {
+        "host": "www.consumentenbond.nl",
+        "use": "Consumentenbond: car insurance and consumer advice"
+      },
+      {
+        "host": "www.rdw.nl",
+        "use": "RDW: vehicles, fines, licences"
+      },
+      {
+        "host": "www.verzekeraars.nl",
+        "use": "Verbond van Verzekeraars: rules for insurers"
+      },
+      {
+        "host": "www.afm.nl",
+        "use": "AFM: supervision of financial services"
+      }
     ]
   }
 }

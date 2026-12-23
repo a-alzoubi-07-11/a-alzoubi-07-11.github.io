@@ -51,6 +51,8 @@ TILES = [
      "/nl/calculators/mijn-gemeente.html", "Mijn gemeente", "Gemeente, station en eerste 30 dagen", False),
     ("<i class=gi-check aria-hidden=true></i>", "blue", "/calculators/kenteken-check.html", "فحص السيارة", "من رقم اللوحة: الفحص الدوري والعداد قبل الشراء",
      "/nl/calculators/kenteken-check.html", "Kentekencheck", "APK, tellerstand en terugroepacties", False),
+    ("<i class=gi-shield aria-hidden=true></i>", "orange", "/calculators/autoverzekering.html", "أرخص تأمين سيارة", "شو بتختار ووين السعر، وقارن عروضك",
+     "/nl/calculators/autoverzekering.html", "Goedkoopste autoverzekering", "Welke dekking past en welke offerte wint", False),
     ("<i class=gi-calc aria-hidden=true></i>", "orange", "/calculators/ov-reiskosten.html", "حاسبة المواصلات", "قطار أو باص؟ كم السعر وأي اشتراك يوفّر عليك",
      "/nl/calculators/ov-reiskosten.html", "OV-reiskosten", "Trein of bus? Prijs en voordeligste abonnement", False),
     ("<i class=gi-mail aria-hidden=true></i>", "red", "/beroep/", "رسالة الطعن", "على رفض الإقامة الدائمة — جاهزة للنسخ والإرسال",
@@ -93,6 +95,7 @@ EN = {
     "/nl/calculators/schoolvakanties.html": ("School holidays", "Next holiday in your region, dates up to 2030"),
     "/nl/calculators/stroomprijs-vandaag.html": ("Electricity price today", "Cheapest hours today and tomorrow"),
     "/nl/calculators/mijn-gemeente.html": ("My municipality", "Municipality, station and your first 30 days"),
+    "/nl/calculators/autoverzekering.html": ("Cheapest car insurance", "Which cover fits and which quote wins"),
     "/nl/calculators/kenteken-check.html": ("Licence plate check", "MOT (APK), odometer and recalls"),
     "/nl/calculators/ov-reiskosten.html": ("Public transport costs", "Train or bus? Price and cheapest subscription"),
     "/nl/beroep/": ("Appeal letter", "Against refusal of a permanent asylum permit"),
@@ -120,7 +123,7 @@ GROUPS = [
     ("home", "gi-home", ("البيت والعيلة", "Huis en gezin", "Home and family"),
      [_C + "mijn-gemeente.html", _C + "energiecontract-vergelijken.html", _C + "stroomprijs-vandaag.html", _C + "zorgverzekering-2027.html", _C + "schoolvakanties.html"]),
     ("car", "gi-car", ("السيارة والمواصلات", "Auto en ov", "Car and transport"),
-     [_C + "rijbewijs-omwisselen.html", _C + "kenteken-check.html", _C + "ov-reiskosten.html"]),
+     [_C + "rijbewijs-omwisselen.html", _C + "autoverzekering.html", _C + "kenteken-check.html", _C + "ov-reiskosten.html"]),
 ]
 BY = {t[5]: t for t in TILES}
 assert sorted(h for g in GROUPS for h in g[3]) == sorted(BY) == sorted(EN), "every tool needs one group and one English text"

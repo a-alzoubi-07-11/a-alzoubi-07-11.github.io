@@ -16,4 +16,3 @@
 .pg-more{display:inline-block;padding:12px 0 2px;font-size:15px}
 .pg-rest{margin-top:22px}
 #tc-app.pg .pg-rest h3.pg-h{margin:0 0 10px;font-size:19px;font-weight:700}
-@media(prefers-color-scheme:dark){#tc-app.wr.pg{--s:#17323d}.pg-card dt{color:#9bd3e8}}
