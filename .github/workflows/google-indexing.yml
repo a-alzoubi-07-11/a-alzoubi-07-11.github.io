@@ -68,11 +68,28 @@ jobs:
           git config user.name "google-indexing-bot"
           git config user.email "google-indexing-bot@users.noreply.github.com"
           git add docs/indexing/
+          if [ -f sitemap-daily.xml ]; then git add sitemap-daily.xml; fi
           if ! git diff --cached --quiet; then
             git commit -m "Google indexing: update status and submission progress"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      # GitHub Pages must serve sitemap-daily.xml first; the script waits for that (10 minutes at most).
+      - name: Send today's 10 pages to Google
+        if: always() && steps.inspect.outcome != 'skipped'
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_PROPERTY: 'https://gidsnederland.nl/'
+        run: |
+          code=0
+          python .github/scripts/google_indexing.py --submit-daily || code=$?
+          git add docs/indexing/
+          if ! git diff --cached --quiet; then
+            git commit -m "Google indexing: daily batch result"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          exit $code
       - name: Surface API or permission failures
         if: always() && steps.inspect.outcome == 'failure'
         run: exit 1

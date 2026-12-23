@@ -12,6 +12,7 @@ from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -22,6 +23,9 @@ SITEMAP = SITE + '/sitemap.xml'
 INSPECT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect'
 ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = ROOT / 'docs/indexing'
+DAILY_SITEMAP = SITE + '/sitemap-daily.xml'  # today's batch, sent to Google on its own
+DAILY_SIZE = 10
+DAILY_REST_DAYS = 14  # Google: asking again for the same URL does not make it faster
 
 
 def now():
@@ -164,7 +168,7 @@ def live_audit(url):
     return url, issues
 
 
-def submit_sitemap(session, prop, entries, previous, current_time=None):
+def submit_sitemap(session, prop, entries, previous, current_time=None, sitemap=SITEMAP):
     timestamp = current_time or now()
     digest = hashlib.sha256(json.dumps(sorted(entries.items()), ensure_ascii=False).encode()).hexdigest()
     last = previous.get('submitted_at')
@@ -177,19 +181,91 @@ def submit_sitemap(session, prop, entries, previous, current_time=None):
     if previous.get('digest') == digest and recent:
         return {'status': 'cooldown', 'last_success': previous, 'note': 'Unchanged sitemap already accepted; no repeated submission needed.'}
     try:
-        code, _, _, live = request_text(SITEMAP)
+        code, _, _, live = request_text(sitemap)
         if code != 200 or sitemap_entries(live) != entries:
             return {'status': 'waiting_for_deploy', 'note': 'Live sitemap differs from the checked repository version.'}
         endpoint = ('https://www.googleapis.com/webmasters/v3/sites/' + urllib.parse.quote(prop, safe='') +
-                    '/sitemaps/' + urllib.parse.quote(SITEMAP, safe=''))
+                    '/sitemaps/' + urllib.parse.quote(sitemap, safe=''))
         response = session.put(endpoint, timeout=(10, 45))
         if response.status_code not in (200, 204):
             return {'status': 'error', 'error': f'HTTP {response.status_code}',
                     'note': 'Check that the service account has full-user/owner access to this Search Console property.'}
-        return {'status': 'submitted', 'last_success': {'digest': digest, 'submitted_at': timestamp, 'url': SITEMAP},
+        return {'status': 'submitted', 'last_success': {'digest': digest, 'submitted_at': timestamp, 'url': sitemap},
                 'note': 'Google accepted the sitemap submission. This does not confirm page indexing.'}
     except Exception as exc:
         return {'status': 'error', 'error': type(exc).__name__}
+
+
+def pick_daily(records, requested, today, lost=(), size=DAILY_SIZE):
+    """Today's pages to ask Google for: healthy, not indexed, and not asked for in the last 14 days."""
+    oldest = (dt.date.fromisoformat(today) - dt.timedelta(days=DAILY_REST_DAYS)).isoformat()
+
+    def rank(r):
+        path = r['url'][len(SITE) + 1:]
+        lang = {'nl': 1, 'en': 2}.get(path.split('/')[0], 0)
+        # Lost pages first, then pages Google never read; Arabic, Dutch, English; tools before articles.
+        return (r['url'] not in lost, bool(r.get('last_crawl')), lang, 'articles/' in path, path)
+    ready = [r for r in records if r['status'] == 'not_indexed' and not r.get('excluded')
+             and not r.get('local_issues') and not r.get('live_issues')
+             and requested.get(r['url'], '')[:10] <= oldest]
+    return [r['url'] for r in sorted(ready, key=rank)[:size]]
+
+
+def daily_xml(urls, entries):
+    rows = ''.join(f'  <url><loc>{u}</loc>' + (f'<lastmod>{entries[u]}</lastmod>' if entries.get(u) else '') + '</url>\n' for u in urls)
+    return '<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + '</urlset>\n'
+
+
+def prepare_daily(records, entries, lost, today, root=ROOT, output=OUTPUT):
+    """Write sitemap-daily.xml with a new batch, once per day. submit_daily() sends it after publishing."""
+    daily = load_json(output / 'daily-requests.json', {'days': []})
+    if daily['days'] and daily['days'][-1]['date'] == today:
+        return daily['days'][-1]
+    manual = load_json(output / 'manual-requests.json', {}).get('accepted_requests', [])
+    requested = {}
+    for url, date in [(x['url'], x['requested_at']) for x in manual] + [(u, d['date']) for d in daily['days'] if d['status'] == 'submitted' for u in d['urls']]:
+        requested[url] = max(requested.get(url, ''), date)
+    urls = pick_daily(records, requested, today, lost)
+    if not urls:
+        return None
+    day = {'date': today, 'status': 'waiting_for_deploy', 'urls': urls}
+    daily['days'] = (daily['days'] + [day])[-90:]
+    (root / 'sitemap-daily.xml').write_text(daily_xml(urls, entries), encoding='utf-8')
+    (output / 'daily-requests.json').write_text(json.dumps(daily, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return day
+
+
+def submit_daily(session, prop, root=ROOT, output=OUTPUT, tries=20, wait=30):
+    """Send today's batch once GitHub Pages serves it."""
+    daily = load_json(output / 'daily-requests.json', {'days': []})
+    if not daily['days'] or daily['days'][-1]['status'] == 'submitted':
+        print('Daily batch: nothing to send.')
+        return 0
+    day = daily['days'][-1]
+    entries = sitemap_entries((root / 'sitemap-daily.xml').read_text(encoding='utf-8'))
+    for attempt in range(tries):
+        result = submit_sitemap(session, prop, entries, {}, sitemap=DAILY_SITEMAP)
+        # Before the first deploy the file is a 404, which request_text raises as HTTPError.
+        if result['status'] != 'waiting_for_deploy' and result.get('error') != 'HTTPError':
+            break
+        if attempt < tries - 1:
+            time.sleep(wait)
+    day['status'] = result['status']
+    if result['status'] == 'submitted':
+        day['submitted_at'] = result['last_success']['submitted_at']
+    (output / 'daily-requests.json').write_text(json.dumps(daily, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print('Daily batch', day['date'], result['status'], result.get('error', ''), *day['urls'], sep='\n')
+    return int(result['status'] != 'submitted')
+
+
+def google_session():
+    raw = os.environ.get('GSC_SERVICE_ACCOUNT_JSON', '').strip()
+    if not raw:
+        raise ValueError('GSC_SERVICE_ACCOUNT_JSON is not configured')
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import AuthorizedSession
+    return AuthorizedSession(service_account.Credentials.from_service_account_info(
+        json.loads(raw), scopes=['https://www.googleapis.com/auth/webmasters']))
 
 
 def load_json(path, default):
@@ -218,6 +294,7 @@ def write_reports(report, state, output=OUTPUT):
              f"- All eligible URLs confirmed indexed: {report['all_indexed']}",
              f"- Sitemap submission: {report['submission']['status']}",
              f"- Newly indexed: {len(report['newly_indexed'])}; lost indexing: {len(report['lost_indexing'])}", '',
+             *(['## Today\'s batch sent to Google', '', *(f'- {u}' for u in report['daily']['urls']), ''] if report.get('daily') else []),
              'Sitemap submission is discovery, not a guarantee of indexing. Ordinary articles cannot use the Google Indexing API.',
              'No dates, page content, appeal-letter tools, or intentional noindex directives are changed by this workflow.', '',
              '## Remaining URLs (complete list)', '', '| Page | Google state / error | Technical issues |', '|---|---|---|']
@@ -247,13 +324,7 @@ def main():
     report = {'checked_at': now(), 'total': len(urls), 'excluded': len(entries) - len(urls), 'error': None}
     submission = {'status': 'not_attempted'}
     try:
-        raw = os.environ.get('GSC_SERVICE_ACCOUNT_JSON', '').strip()
-        if not raw:
-            raise ValueError('GSC_SERVICE_ACCOUNT_JSON is not configured')
-        from google.oauth2 import service_account
-        from google.auth.transport.requests import AuthorizedSession
-        credentials = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=['https://www.googleapis.com/auth/webmasters'])
-        session = AuthorizedSession(credentials)
+        session = google_session()
         prop = os.environ.get('GSC_PROPERTY', SITE + '/')
         result = inspect_urls(session, urls, prop, int(os.environ.get('GSC_LIMIT', '400')), workers=8)
         # Never submit a sitemap containing intentionally non-indexable pages.
@@ -274,10 +345,13 @@ def main():
                   newly_indexed=[u for u, s in current.items() if s == 'indexed' and before.get(u) == 'not_indexed'],
                   lost_indexing=[u for u, s in current.items() if s == 'not_indexed' and before.get(u) == 'indexed'])
     report['all_indexed'] = bool(urls) and report['indexed'] == len(urls) and report['unknown'] == 0 and report['excluded'] == 0
+    report['daily'] = prepare_daily(records, entries, report['lost_indexing'], report['checked_at'][:10])
     state = {'submission': submission.get('last_success', previous.get('submission', {})), 'statuses': current}
     write_reports(report, state)
     return int(bool(report['unknown'] or report['error'] or submission['status'] in ('error', 'blocked', 'waiting_for_deploy')))
 
 
 if __name__ == '__main__':
+    if '--submit-daily' in sys.argv:
+        raise SystemExit(submit_daily(google_session(), os.environ.get('GSC_PROPERTY', SITE + '/')))
     raise SystemExit(main())
