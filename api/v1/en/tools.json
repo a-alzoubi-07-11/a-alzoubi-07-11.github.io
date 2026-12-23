@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 28,
+ "count": 29,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -61,6 +61,18 @@
     "ar": "https://gidsnederland.nl/calculators/werk-route.html",
     "nl": "https://gidsnederland.nl/nl/calculators/werk-route.html",
     "en": "https://gidsnederland.nl/en/calculators/werk-route.html"
+   }
+  },
+  {
+   "id": "programmas-werk",
+   "title": "Work programmes",
+   "summary": "Which ones fit you and until when to sign up",
+   "url": "https://gidsnederland.nl/en/calculators/programmas-werk.html",
+   "group": "Work",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/programmas-werk.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/programmas-werk.html",
+    "en": "https://gidsnederland.nl/en/calculators/programmas-werk.html"
    }
   },
   {

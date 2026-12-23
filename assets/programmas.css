@@ -1,0 +1,19 @@
+/* Work programmes: own colour and cards; form and buttons come from toeslagen-check.css and werk-route.css */
+#tc-app.wr.pg{--c:#0f5c7a;--s:#e6f1f5}
+.pg .wr-bar{box-shadow:0 8px 22px rgba(15,92,122,.25)}
+.pg .tc-seg.pg-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pg .pg-res{scroll-margin-top:190px;min-width:0}
+#tc-app.pg .pg-list,#tc-app.pg .pg-rest>ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+#tc-app.pg .pg-card{margin:0;padding:18px;border-radius:20px;background:var(--s)}
+#tc-app.pg .pg-rest .pg-card{background:var(--ap-fill,#f3f3f5)}
+#tc-app.pg .pg-card h3{margin:0 0 4px;font-size:20px;font-weight:700;line-height:1.4}
+.pg-card p{margin:0 0 10px;font-size:16px;line-height:1.7}
+#tc-app.pg .pg-card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0 0 14px;font-size:15.5px;line-height:1.6}
+.pg-card dt{font-weight:700;color:var(--c)}
+.pg-card dd{margin:0}
+.pg-card .pg-miss{font-weight:700}
+#tc-app.pg .pg-card .tc-go{text-align:center}
+.pg-more{display:inline-block;padding:12px 0 2px;font-size:15px}
+.pg-rest{margin-top:22px}
+#tc-app.pg .pg-rest h3.pg-h{margin:0 0 10px;font-size:19px;font-weight:700}
+@media(prefers-color-scheme:dark){#tc-app.wr.pg{--s:#17323d}.pg-card dt{color:#9bd3e8}}
