@@ -4245,7 +4245,7 @@ const RENDERERS = {
     form.append(btn);
     frag.append(form);
     frag.append(el("div", { id:"cmpOut", class:"reveal", "aria-live":"polite" }));
-    frag.append(el("a", { href:"./tools.html#routes", class:"btn btn-ghost" }, state.lang === "ar" ? "مقارنة مبسّطة لـ MBO وHBO وWO" : "Eenvoudige vergelijking MBO, HBO en WO"));
+    frag.append(el("a", { href:"./articles/mbo-hbo-wo-comparison.html", class:"btn btn-ghost" }, state.lang === "ar" ? "مقارنة مبسّطة لـ MBO وHBO وWO" : "Eenvoudige vergelijking MBO, HBO en WO"));
     return frag;
   },
 
@@ -4253,7 +4253,7 @@ const RENDERERS = {
     const frag = document.createDocumentFragment();
     frag.append(el("h2", { class:"page-title reveal" }, state.lang === "ar" ? "تقدير الراتب لعام 2026" : "Salarisindicatie 2026"));
     frag.append(el("p", { class:"page-hint reveal" }, state.lang === "ar" ? "افتح الحاسبة المحدّثة مع الافتراضات والمصادر الرسمية وحدود التقدير." : "Open de bijgewerkte rekentool met aannames, officiële bronnen en beperkingen."));
-    frag.append(el("a", { class:"btn btn-primary", href:"./tools.html#salary" }, state.lang === "ar" ? "افتح حاسبة الراتب" : "Open de salaristool"));
+    frag.append(el("a", { class:"btn btn-primary", href:"./calculators/netto-salaris.html" }, state.lang === "ar" ? "افتح حاسبة الراتب" : "Open de salaristool"));
     return frag;
   },
 
@@ -4382,7 +4382,7 @@ window.openModal = openModal;
 /* ═══════════════════════════════════════════════════════════
    CALCULATOR — entry to the source-linked 2026 model
 ═══════════════════════════════════════════════════════════ */
-function calcSalary() { window.location.href = "./tools.html#salary"; }
+function calcSalary() { window.location.href = "./calculators/netto-salaris.html"; }
 window.calcSalary = calcSalary;
 
 /* ═══════════════════════════════════════════════════════════

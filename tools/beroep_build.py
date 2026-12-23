@@ -181,7 +181,7 @@ def page(L):
 <link rel="stylesheet" href="/assets/style.css?v=1">
 <link rel="stylesheet" href="/assets/guide.css?v=1">
 {'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if L == 'ar' else ''}<link rel="stylesheet" href="/assets/apple.css?v=10">
-<link rel="stylesheet" href="/assets/tool-tiles.css?v=3">
+<link rel="stylesheet" href="/assets/tool-tiles.css?v=4">
 <link rel="stylesheet" href="/beroep/beroep.css?v=4">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script>window.BEROEP_TXT={json.dumps(t['js'], ensure_ascii=False)};</script>
@@ -251,7 +251,7 @@ def page(L):
 
   <section class="panel" aria-labelledby="h-more">
     <h2 id="h-more">{t['more_h']}</h2>
-    {tiles_html(L, current=t['path'], page_local=False, base=t['crumbs'][1][0])}
+    {tiles_html(L, current=t['path'])}
     <h3>{t['read_h']}</h3>
     <nav class="more" aria-label="{t['read_h']}">{links(t['read'])}</nav>
   </section>

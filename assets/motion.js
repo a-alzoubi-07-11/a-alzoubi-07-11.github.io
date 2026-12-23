@@ -27,10 +27,10 @@
 .zk-res>*:nth-child(2),.prq-res>*:nth-child(2){animation-delay:70ms}.zk-res>*:nth-child(3),.prq-res>*:nth-child(3){animation-delay:140ms}
 .zk-res>*:nth-child(4),.prq-res>*:nth-child(4){animation-delay:210ms}.zk-res>*:nth-child(n+5),.prq-res>*:nth-child(n+5){animation-delay:260ms}
 .zk-card.best{box-shadow:0 14px 40px rgba(22,128,60,.14)}
-.tool-button,.zk-o,.prq-o,.sv-r,.adv-card,.hm-tool,.tt-card,.mb-seg button{transition:transform .18s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease}
+.tool-button,.zk-o,.prq-o,.sv-r,.tt-card,.mb-seg button{transition:transform .18s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease}
 .tool-button:active,.zk-o:active,.prq-o:active,.sv-r:active,.mb-seg button:active{transform:scale(.98)}
 .zk-o:hover,.prq-o:hover,.sv-r:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.06)}
-.tt-card:hover,.adv-card:hover,.hm-tool:hover{transform:translateY(-3px)}
+.tt-card:hover{transform:translateY(-3px)}
 :focus-visible{outline:3px solid rgba(0,113,227,.45);outline-offset:3px;border-radius:10px}
 .mo-progress{position:fixed;inset-inline:0;top:0;height:3px;z-index:400;pointer-events:none;background:transparent}
 .mo-progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#0071e3,#16a34a);transform:scaleX(0);transform-origin:${RTL ? 'right' : 'left'} center;transition:transform .12s linear}
@@ -40,13 +40,13 @@
 .mo-ask button,.mo-ask a.tool-button{border:0;border-radius:999px;background:#1d1d1f;color:#fff!important;padding:.7rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none!important;white-space:nowrap}
 .hm-hero{position:relative;isolation:isolate}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mo-ask{background:#1c1c1e;border-color:rgba(255,255,255,.08)}:root:not([data-theme=light]) .mo-ask button{background:#f5f5f7;color:#1d1d1f!important}}
-@media (prefers-reduced-motion: reduce){.mo{opacity:1!important;transform:none!important;transition:none!important}.zk-q,.prq-q,.zk-h,.prq-h,.zk-opts>*,.prq-opts>*,.zk-res>*,.prq-res>*,.sv-big,.mb-adv li{animation:none!important}.tool-button,.zk-o,.prq-o,.sv-r,.adv-card,.hm-tool,.tt-card{transition:none}}
+@media (prefers-reduced-motion: reduce){.mo{opacity:1!important;transform:none!important;transition:none!important}.zk-q,.prq-q,.zk-h,.prq-h,.zk-opts>*,.prq-opts>*,.zk-res>*,.prq-res>*,.sv-big,.mb-adv li{animation:none!important}.tool-button,.zk-o,.prq-o,.sv-r,.tt-card{transition:none}}
 @media print{.mo{opacity:1!important;transform:none!important}.mo-progress,.mo-ask{display:none}}`;
   const st = document.createElement('style'); st.id = 'gn-motion-css'; st.textContent = css; document.head.appendChild(st);
 
   /* 1. fade-up on scroll */
   if (!reduce && 'IntersectionObserver' in window) {
-    const SEL = '.reader>section,.reader>h2,.reader>.table-scroll,.reader>figure,.hm-section .hm-wrap>*,.adv-card,.tt-card,.box-rule,.box-tip,.box-open,.st-steps>li,.st-flow>div,.related-guides,.mo-ask';
+    const SEL = '.reader>section,.reader>h2,.reader>.table-scroll,.reader>figure,.hm-section .hm-wrap>*,.tt-card,.box-rule,.box-tip,.box-open,.st-steps>li,.st-flow>div,.related-guides,.mo-ask';
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('mo-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     const vh = innerHeight;
     const tag = (root) => {
@@ -55,7 +55,7 @@
         const r = el.getBoundingClientRect();
         if (r.top < vh * 0.92) return;               // visible already: never hide it
         const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
-        if (el.matches('.adv-card,.tt-card,.st-steps>li,.st-flow>div')) el.style.setProperty('--mo-d', Math.min(sib, 6) * 60 + 'ms');
+        if (el.matches('.tt-card,.st-steps>li,.st-flow>div')) el.style.setProperty('--mo-d', Math.min(sib, 6) * 60 + 'ms');
         el.classList.add('mo'); io.observe(el);
       });
     };

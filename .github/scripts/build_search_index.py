@@ -143,10 +143,8 @@ ALIASES = {
 
 TOOLS = {
  'ar': [
-  ('/tools.html#checklist','خطواتك الأولى','قائمة مرتبة بما تسجّله بعد الوصول','قائمة مهام بداية واصل جديد checklist'),
-  ('/tools.html#budget','ميزانية الشهر','دخلك ومصاريفك والبدلات في جدول واحد','ميزانية مصروف حساب المصاريف budget'),
-  ('/tools.html#salary','تقدير الراتب الصافي','من الإجمالي إلى الصافي لعام 2026','حاسبة الراتب حساب الصافي netto bruto calculator'),
-  ('/calculators/zorgtoeslag.html','حاسبة zorgtoeslag 2026','قدّر بدل التأمين الصحي حسب دخلك وأصولك','حاسبة بدل التأمين الصحي zorgtoeslag حساب بدل الصحة toeslag calculator'),
+  ('/calculators/toeslagen-check.html','شو بيطلعلك من بدلات؟','كل البدلات بمكان واحد: التأمين الصحي والسكن والأطفال، والمبلغ بالشهر','بدلات البدلات كل البدلات توسلاخ تسلاخ toeslag toeslagen huurtoeslag بدل السكن حساب بدل السكن حاسبة البدلات zorgtoeslag كم بيطلعلي مساعدة مالية'),
+  ('/calculators/zorgtoeslag.html','حاسبة zorgtoeslag 2027','قدّر بدل التأمين الصحي حسب دخلك وأصولك','حاسبة بدل التأمين الصحي zorgtoeslag حساب بدل الصحة toeslag calculator'),
   ('/calculators/permanent-residence-check.html','فاحص الإقامة الدائمة والجنسية','متى تستحق الإقامة الدائمة أو الجنسية؟ تقييم ملفك وخريطة طريق بالتواريخ','فاحص اقامة دائمة جنسية تجنس الجنسية الهولندية naturalisatie اقامة اوروبية تقييم عقد العمل نسبة القبول IND لجوء ريخولير asiel regulier EU-langdurig onbepaalde tijd 6009 6011'),
   ('/calculators/energiecontract-vergelijken.html','أنسب عقد كهربا وغاز','قارن أسعار شركات الكهربا والغاز وشوف الأرخص لاستهلاكك','كهربا كهرباء غاز عقد طاقة شركة كهربا ارخص كهربا مقارنة energie energiecontract vergelijken eneco essent vattenfall budget thuis vandebron greenchoice'),
   ('/calculators/zorgverzekering-2027.html','أنسب تأمين صحي 2027','قارن أسعار التأمين الصحي 2027 وشوف أرخص بوليصة بتناسبك','تأمين صحي تامين صحي زورغ zorgverzekering 2027 ارخص تأمين مقارنة تأمين تبديل التأمين vinkvink menzis cz vgz zilveren kruis dsw fbto eigen risico اسنان'),
@@ -158,7 +156,7 @@ TOOLS = {
   ('/calculators/rijbewijs-omwisselen.html','رخصتي: تبديل أم امتحان؟','هل تبدّل رخصتك الأجنبية أم تقدّم امتحان CBR، وآخر يوم تقود فيه','رخصة القيادة تبديل الرخصة شهادة السواقة رخصة سورية عراقية 185 يوم rijbewijs omwisselen'),
   ('/calculators/kenteken-check.html','فحص السيارة من رقم اللوحة','الفحص الدوري APK والعداد والاستدعاءات قبل شراء سيارة مستعملة','فحص سيارة رقم اللوحة نمرة السيارة كنتيكن kenteken check apk فحص دوري عداد الكيلومترات سيارة مستعملة شراء سيارة RDW ار دي في استدعاء تأمين السيارة tellerstand'),
   ('/calculators/ov-reiskosten.html','حاسبة المواصلات: القطار والباص','كم تكلّف رحلتك، أي شركة تشغّل كل جزء، وأي اشتراك يوفّر لك','مواصلات قطار قطارات باص ترام مترو تذكرة سعر التذكرة اشتراك NS ان اس OVpay اوفي باي OV-chipkaart اوف شيب كارت 9292 رحلة المدرسة طريق المدرسة توفير المواصلات ns abonnement reiskosten trein bus'),
-  ('/calculators/kindgebonden-budget.html','حاسبة kindgebonden budget 2026','قدّر بدل الأطفال حسب الدخل وعدد الأطفال','حاسبة بدل الأطفال kindgebonden budget kgb حساب بدل اولاد'),
+  ('/calculators/kindgebonden-budget.html','حاسبة kindgebonden budget 2027','قدّر بدل الأطفال حسب الدخل وعدد الأطفال','حاسبة بدل الأطفال kindgebonden budget kgb حساب بدل اولاد'),
   ('/cv.html','السيرة الذاتية CV','سيرة هولندية في ست خطوات','سي في سيرة ذاتية cv curriculum'),
   ('/knm-oefenen.html','تدريب على امتحان KNM','أسئلة عن المجتمع الهولندي مع شرح لكل جواب','KNM كي ان ام امتحان الاندماج اسئلة الاندماج تدريب اسئلة معرفة المجتمع الهولندي اختبار تجريبي inburgering examen oefenen kennis nederlandse maatschappij oefenexamen'),
   ('/templates.html','نماذج رسائل هولندية','طلب موعد، طلب وثائق، سؤال للبلدية، إلغاء اشتراك، رسالة لصاحب العمل','نموذج رسالة نماذج رسائل رسالة بالهولندي رسالة للبلدية الغاء اشتراك الغاء عقد موعد طلب وثيقة رسالة لصاحب العمل voorbeeldbrief brief opzeggen afspraak'),
@@ -171,10 +169,8 @@ TOOLS = {
   ('/#salaries','الرواتب حسب المهنة','رواتب تقديرية بعد التخرج','رواتب'),
  ],
  'nl': [
-  ('/nl/tools.html#checklist','Eerste stappen','Checklist voor je eerste weken','checklist start'),
-  ('/nl/tools.html#budget','Maandbudget','Inkomen, vaste lasten en toeslagen','budget kosten'),
-  ('/nl/tools.html#salary','Nettosalaris 2026','Van bruto naar netto, indicatief','salaris rekenen netto bruto'),
-  ('/nl/calculators/zorgtoeslag.html','Zorgtoeslag berekenen 2026','Schat uw zorgtoeslag op basis van inkomen en vermogen','zorgtoeslag berekenen rekenhulp calculator'),
+  ('/nl/calculators/toeslagen-check.html','Welke toeslagen krijg je?','Zorgtoeslag, huurtoeslag en kindgebonden budget in één check','toeslagen berekenen alle toeslagen toeslagencheck huurtoeslag berekenen proefberekening allowances calculator rent allowance'),
+  ('/nl/calculators/zorgtoeslag.html','Zorgtoeslag berekenen 2027','Schat uw zorgtoeslag op basis van inkomen en vermogen','zorgtoeslag berekenen rekenhulp calculator'),
   ('/nl/calculators/permanent-residence-check.html','Check permanent verblijf en naturalisatie','Wanneer kun je permanent verblijf of het Nederlanderschap krijgen?','naturalisatie nederlanderschap permanent verblijf check EU-langdurig ingezetene onbepaalde tijd asiel regulier 6009 6011 arbeidscontract IND'),
   ('/nl/calculators/energiecontract-vergelijken.html','Energiecontract vergelijken','Vergelijk 20 energieleveranciers op jouw verbruik','energie vergelijken energiecontract goedkoopste leverancier stroom gas vast variabel'),
   ('/nl/calculators/zorgverzekering-2027.html','Zorgverzekering 2027 kiezen','Goedkoopste passende basispolis 2027 en je besparing','zorgverzekering 2027 vergelijken goedkoopste overstappen premie eigen risico'),
@@ -186,11 +182,10 @@ TOOLS = {
   ('/nl/calculators/rijbewijs-omwisselen.html','Rijbewijs: omwisselen of examen?','Kun je je buitenlandse rijbewijs omwisselen, en tot welke dag mag je rijden?','rijbewijs omwisselen buitenlands rijbewijs 185 dagen examen CBR RDW'),
   ('/nl/calculators/kenteken-check.html','Kentekencheck','APK, tellerstand en terugroepacties voordat u een auto koopt','kenteken check kentekencheck apk tellerstand terugroepactie tweedehands auto kopen RDW verzekerd'),
   ('/nl/calculators/ov-reiskosten.html','OV-reiskosten berekenen','Wat kost uw reis, welke vervoerder rijdt elk deel en welk abonnement bespaart?','ov reiskosten trein bus tram metro kaartje prijs NS abonnement OVpay OV-chipkaart 9292 reisplanner school werk besparen'),
-  ('/nl/calculators/kindgebonden-budget.html','Kindgebonden budget berekenen 2026','Schat uw kindgebonden budget per jaar en maand','kindgebonden budget berekenen rekenhulp calculator'),
+  ('/nl/calculators/kindgebonden-budget.html','Kindgebonden budget berekenen 2027','Schat uw kindgebonden budget per jaar en maand','kindgebonden budget berekenen rekenhulp calculator'),
   ('/nl/cv.html','Maak je cv','Nederlands cv in zes stappen','cv curriculum sollicitatie'),
   ('/nl/knm-oefenen.html','KNM oefenen','Vragen over de Nederlandse maatschappij met uitleg','KNM oefenen oefenexamen inburgering examen kennis nederlandse maatschappij vragen'),
   ('/nl/templates.html','Voorbeeldbrieven','Afspraak, documenten opvragen, gemeente, opzeggen, werkgever','voorbeeldbrief brief schrijven opzeggen abonnement afspraak gemeente werkgever'),
-  ('/nl/tools.html#routes','Onderwijsroutes','Mbo, hbo en wo naast elkaar','onderwijs routes'),
  ],
 }
 
@@ -277,15 +272,7 @@ def build():
     for lang, tools in TOOLS.items():
         for u, t, d, k in tools:
             out.append({'u': u, 'l': lang, 'y': 'tool', 't': t, 'd': d, 'h': '', 'c': 'أداة' if lang == 'ar' else 'Hulpmiddel', 'k': k})
-    EN_ANCHORS = {'#checklist': ('First steps', 'Checklist for your first weeks'), '#budget': ('Monthly budget', 'Income, fixed costs and allowances'),
-                  '#salary': ('Net salary 2026', 'From gross to net, indicative'), '#routes': ('Education routes', 'MBO, HBO and WO side by side')}
     for u, t, d, k in TOOLS['nl']:
-        if '#' in u:
-            page, _, frag = u.partition('#')
-            if '#' + frag in EN_ANCHORS and (ROOT / 'en' / 'tools.html').exists():
-                et, ed = EN_ANCHORS['#' + frag]
-                out.append({'u': '/en/tools.html#' + frag, 'l': 'en', 'y': 'tool', 't': et, 'd': ed, 'h': '', 'c': '', 'k': k})
-            continue
         ep = ROOT / ('en' + u[len('/nl'):])
         if ep.exists():
             e = entry(ep, 'en', ep.stem, url='/en' + u[len('/nl'):], kind='tool', keywords=k)
@@ -311,6 +298,14 @@ def build():
             out.append(e)
             if not e['t']:
                 problems.append(f'{url}: no title found')
+    # every other tool of the one tools list (tools/tool_tiles.py)
+    have = {e['u'] for e in out}
+    for r in json.loads((ROOT / 'assets/tools-menu.json').read_text(encoding='utf-8')):
+        for lang in ('ar', 'nl', 'en'):
+            u, t, d = r[lang]
+            if u not in have and u.startswith('/en/') == (lang == 'en'):
+                page = {'ar': 'أداة', 'nl': 'Hulpmiddel', 'en': ''}[lang]
+                out.append({'u': u, 'l': lang, 'y': 'tool', 't': t, 'd': d, 'h': '', 'c': page, 'k': ' '.join((r['ar'][1], r['nl'][1], r['en'][1], ALIASES.get(u.rsplit('/', 1)[-1].removesuffix('.html'), '')))})
     no_alias = sorted({e['u'] for e in out if e['y'] == 'guide' and e['l'] == 'ar' and e['u'].split('/')[-1][:-5] not in ALIASES})
     return {'v': 1, 'items': out}, problems, no_alias
 
