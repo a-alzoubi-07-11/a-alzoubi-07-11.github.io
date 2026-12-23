@@ -77,6 +77,7 @@ python3 tools/i18n.py                       # ربط اللغات الثلاث (
 | `hallmark` | github.com/Nutlope/hallmark (04977e1) | تصميم واجهة بهوية متناسقة. توليد الصور بـ Together مدفوع: لا يُضبط `TOGETHER_API_KEY` أبداً. |
 | `cast`، `paint`، `kai`، `bunshin` (genjutsu) | github.com/AThevon/genjutsu (49f988c) | حركات وتأثيرات وهوية بصرية، مع الالتزام بقواعد القسم 2. |
 | `unslop-anything` | github.com/erkamyaman/unslop-anything (048f9c5) | كشف التصميم الذي يبدو مولّداً وإصلاحه. |
+| `yt-*` (11 مهارة يوتيوب) | github.com/Jakeschincariol/youtube-agent-skill (a2feb21) | سكريبت وعنوان وقص وتعليقات وShorts وتحليل لقناة يوتيوب. أدوات Python فيها تقرأ الإنجليزية. |
 
 مهارة خاصة بالمستودع: `nabsh` (`.claude/skills/nabsh/`) مع `tools/research/dig.py`. تُستعمل قبل كتابة أي مقال أو تعميقه: تزحف على المواقع الرسمية وتُظهر الأرقام الناقصة من مقالنا. بلا مكتبات خارجية ولا إرسال بيانات.
 
