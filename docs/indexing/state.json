@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "b8aa3d2519f0c3eee97720e64f4c30bdb04e0cf5922698e646d11aa9d1f0482a",
-    "submitted_at": "2026-12-22T13:12:34+00:00",
+    "digest": "b31a0991ee119f6ea1621cf8b1ea1052c6f22b1a7d1dc090a771ef20358cf84a",
+    "submitted_at": "2026-12-23T11:56:06+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -366,6 +366,15 @@
     "https://gidsnederland.nl/nl/articles/renew-manage-driving-licence.html": "not_indexed",
     "https://gidsnederland.nl/en/articles/cbr-exam-booking.html": "not_indexed",
     "https://gidsnederland.nl/en/articles/renew-manage-driving-licence.html": "not_indexed",
-    "https://gidsnederland.nl/en/calculators/rijbewijs-omwisselen.html": "not_indexed"
+    "https://gidsnederland.nl/en/calculators/rijbewijs-omwisselen.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/huisartsenpost-hap-out-of-hours-care.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/ind-recognised-sponsor-work-permit-route.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/pre-master-schakeljaar-ects-credits.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/study-in-netherlands-universities-costs-international.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/uaf-study-work-programmes-refugees.html": "not_indexed",
+    "https://gidsnederland.nl/en/calculators/contract-check.html": "not_indexed",
+    "https://gidsnederland.nl/en/niveautest.html": "not_indexed",
+    "https://gidsnederland.nl/en/taal-oefenen.html": "not_indexed",
+    "https://gidsnederland.nl/en/vaktaal.html": "not_indexed"
   }
 }
