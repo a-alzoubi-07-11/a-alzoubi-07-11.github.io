@@ -1,4 +1,4 @@
-.lsw{position:relative;display:inline-block;font:600 13px/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:inherit}
+.lsw{position:relative;display:inline-block;font:600 13px/1 var(--ap-font,system-ui,-apple-system,"Segoe UI",sans-serif);color:inherit}
 .lsw summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 28%,transparent);color:inherit;background:transparent;user-select:none;-webkit-tap-highlight-color:transparent}
 .lsw summary::-webkit-details-marker{display:none}
 .lsw summary:hover,.lsw[open] summary{background:color-mix(in srgb,currentColor 10%,transparent)}

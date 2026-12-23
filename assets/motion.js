@@ -34,12 +34,12 @@
 :focus-visible{outline:3px solid rgba(0,113,227,.45);outline-offset:3px;border-radius:10px}
 .mo-progress{position:fixed;inset-inline:0;top:0;height:3px;z-index:400;pointer-events:none;background:transparent}
 .mo-progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#0071e3,#16a34a);transform:scaleX(0);transform-origin:${RTL ? 'right' : 'left'} center;transition:transform .12s linear}
-.mo-ask{margin:1.6rem 0 .4rem;padding:1.1rem 1.2rem;border-radius:20px;background:linear-gradient(135deg,#eef4fd,#f3fbf6);border:1px solid rgba(0,0,0,.05);display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mo-ask{margin:1.6rem 0 .4rem;padding:1.1rem 1.2rem;border-radius:20px;background:#f5f5f7;border:1px solid rgba(0,0,0,.05);display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .mo-ask b{display:block;font-size:1.08rem;margin-bottom:.15rem}
 .mo-ask span{color:var(--muted,#6e6e73);font-size:.95rem}
 .mo-ask button,.mo-ask a.tool-button{border:0;border-radius:999px;background:#1d1d1f;color:#fff!important;padding:.7rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none!important;white-space:nowrap}
 .hm-hero{position:relative;isolation:isolate}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mo-ask{background:linear-gradient(135deg,#16243a,#132a1d);border-color:rgba(255,255,255,.08)}:root:not([data-theme=light]) .mo-ask button{background:#f5f5f7;color:#1d1d1f!important}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mo-ask{background:#1c1c1e;border-color:rgba(255,255,255,.08)}:root:not([data-theme=light]) .mo-ask button{background:#f5f5f7;color:#1d1d1f!important}}
 @media (prefers-reduced-motion: reduce){.mo{opacity:1!important;transform:none!important;transition:none!important}.zk-q,.prq-q,.zk-h,.prq-h,.zk-opts>*,.prq-opts>*,.zk-res>*,.prq-res>*,.sv-big,.mb-adv li{animation:none!important}.tool-button,.zk-o,.prq-o,.sv-r,.adv-card,.hm-tool,.tt-card{transition:none}}
 @media print{.mo{opacity:1!important;transform:none!important}.mo-progress,.mo-ask{display:none}}`;
   const st = document.createElement('style'); st.id = 'gn-motion-css'; st.textContent = css; document.head.appendChild(st);
@@ -96,7 +96,7 @@
     const sec = faqH.closest('section') || faqH.parentElement;
     const box = document.createElement('div'); box.className = 'mo-ask';
     box.innerHTML = '<div><b>' + (AR ? 'سؤالك مش موجود هون؟' : 'Staat je vraag er niet bij?') + '</b><span>' + (AR ? 'اسأل المساعد، أو ابعتلنا سؤالك ومنضيفه للصفحة.' : 'Vraag het de assistent of stuur ons je vraag; we vullen de pagina aan.') + '</span></div>'
-      + '<button type="button">' + (AR ? 'اسأل سؤالك ✦' : 'Stel je vraag ✦') + '</button>';
+      + '<button type="button">' + (AR ? 'اسأل سؤالك' : 'Stel je vraag') + '</button>';
     sec.appendChild(box);
     box.querySelector('button').addEventListener('click', () => {
       const l = document.getElementById('gids-chat-launcher');

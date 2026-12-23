@@ -25,7 +25,7 @@ function live(items){const path=location.pathname.toLowerCase();
     &&(!Array.isArray(o.topics)||!o.topics.length||o.topics.some(t=>{t=String(t).toLowerCase();return t==="home"?HOME:path.includes(t)})));}
 const css=`
 .pt{position:relative;display:flex;align-items:stretch;height:34px;width:100%;background:#1d1d1f;color:#f5f5f7;font-family:var(--ap-font,system-ui,sans-serif);font-size:13.5px;line-height:34px;overflow:hidden;z-index:5}
-.pt-ad{flex:none;display:flex;align-items:center;padding:0 12px;background:#ee731c;color:#fff;font-weight:700;font-size:12px;letter-spacing:.02em}
+.pt-ad{flex:none;display:flex;align-items:center;padding:0 12px;background:#ee731c;color:#1d1d1f;font-weight:700;font-size:12px;letter-spacing:.02em}
 .pt-view{position:relative;flex:1;min-width:0;overflow:hidden;direction:ltr;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
 .pt-track{display:inline-flex;white-space:nowrap;will-change:transform}

@@ -276,7 +276,7 @@
   /* ---------- form building blocks ---------- */
   function input(path, opts = {}) {
     const id = 'f-' + pid(path), val = getVal(path), ph = opts.placeholder ?? x.placeholders[path] ?? '';
-    const common = `id="${id}" data-path="${esc(path)}" dir="${opts.dir || 'auto'}" autocomplete="${opts.autocomplete || 'off'}" ${opts.suggest ? `data-suggest="${opts.suggest}" aria-controls="s-${id}" aria-expanded="false" aria-autocomplete="list"` : ''} placeholder="${esc(ph)}"`;
+    const common = `id="${id}" data-path="${esc(path)}" dir="${opts.dir || 'auto'}" autocomplete="${opts.autocomplete || 'off'}" ${opts.suggest ? `data-suggest="${opts.suggest}" aria-controls="s-${id}" role="combobox" aria-expanded="false" aria-autocomplete="list"` : ''} placeholder="${esc(ph)}"`;
     return opts.multiline
       ? `<textarea ${common} rows="${opts.rows || 4}" maxlength="1600">${esc(val)}</textarea>`
       : `<input ${common} type="${opts.type || 'text'}" maxlength="${opts.max || 160}" value="${esc(val)}" ${opts.type === 'tel' ? 'inputmode="tel"' : opts.type === 'email' ? 'inputmode="email" autocapitalize="none"' : ''} ${opts.spell === false ? 'spellcheck="false" autocorrect="off"' : ''}>`;
@@ -304,7 +304,7 @@
   }
   function stepProfile() {
     return field('profile', x.profile, { multiline: true, rows: 7, hint: x.profileHint, placeholder: x.profilePlaceholder, after: `<p class="hint word-count" id="profile-count">${words(data.profile)} ${x.words}</p>` })
-      + `<div class="generate-box"><button type="button" class="secondary" data-action="generate">✦ ${x.generate}</button><p class="hint">${x.generateHint}</p>${previousProfile !== null ? `<button type="button" class="text-button" data-action="restore-profile">${x.restoreProfile}</button>` : ''}</div>`;
+      + `<div class="generate-box"><button type="button" class="secondary" data-action="generate">${x.generate}</button><p class="hint">${x.generateHint}</p>${previousProfile !== null ? `<button type="button" class="text-button" data-action="restore-profile">${x.restoreProfile}</button>` : ''}</div>`;
   }
   function stepWork() {
     const n = data.experience.length;
@@ -327,7 +327,7 @@
         <label class="question compact"><strong>${x.status}</strong><select data-status="${e.id}">${STATUS.map(s => `<option value="${s}" ${e.status === s ? 'selected' : ''}>${x.statuses[s]}</option>`).join('')}</select></label></article>`).join('')
       + `<button type="button" class="add-entry" data-action="add-edu">＋ ${x.addEdu}</button>`
       + `<section class="subsection"><h3>${x.certs} <small>(${x.optional})</small></h3>${data.certificates.map(c => field(`cert.${c.id}`, x.certs, { suggest: 'cert', cls: 'inline-item', after: `<button type="button" class="text-button danger" data-action="remove" data-list="certificates" data-id="${c.id}">${x.remove}</button>` })).join('')}
-        <div class="field-group add-wrap"><div class="add-row"><input id="new-cert" dir="auto" maxlength="160" autocomplete="off" data-suggest="cert" aria-controls="s-new-cert" aria-expanded="false" aria-autocomplete="list" placeholder="${esc(x.certPlaceholder)}" aria-label="${x.certs}"><button type="button" class="small" data-action="add-cert">${x.add}</button></div><div class="sugg" id="s-new-cert" role="listbox" aria-label="${esc(x.certs)}" hidden></div></div>
+        <div class="field-group add-wrap"><div class="add-row"><input id="new-cert" dir="auto" maxlength="160" autocomplete="off" data-suggest="cert" aria-controls="s-new-cert" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="${esc(x.certPlaceholder)}" aria-label="${x.certs}"><button type="button" class="small" data-action="add-cert">${x.add}</button></div><div class="sugg" id="s-new-cert" role="listbox" aria-label="${esc(x.certs)}" hidden></div></div>
         <p class="hint">${x.examples}</p><div class="chips">${S.cert.filter(r => !data.certificates.some(c => T.normalize(c.text) === T.normalize(r[1]) || T.normalize(c.text) === T.normalize(r[2]))).map(r => `<button type="button" class="chip add-chip" data-action="quick-cert" data-value="${esc(data.outLang === 'en' ? r[2] : r[1])}">＋ ${esc(uiLabel(r))}</button>`).join('')}</div></section>`;
   }
   function stepSkills() {
@@ -335,7 +335,7 @@
     const quick = S.langName.slice(0, 3).filter(r => !data.languages.some(l => [r[0], r[1], r[2]].some(c => T.normalize(c) === T.normalize(l.name))));
     return `<fieldset class="chips-set"><legend>${x.skills} <span class="skill-count" id="skill-count">${data.skills.length + data.customSkills.length}</span></legend><p class="hint">${x.skillsHint}</p>${groups}</fieldset>
       <section class="subsection"><h3>${x.customSkill} <small>(${x.optional})</small></h3>${data.customSkills.map(c => field(`skill.${c.id}`, x.customSkill, { suggest: 'skills', cls: 'inline-item', after: `<button type="button" class="text-button danger" data-action="remove" data-list="customSkills" data-id="${c.id}">${x.remove}</button>` })).join('')}
-      <div class="field-group add-wrap"><div class="add-row"><input id="new-skill" dir="auto" maxlength="80" autocomplete="off" data-suggest="skills" aria-controls="s-new-skill" aria-expanded="false" aria-autocomplete="list" placeholder="${esc(x.customSkillPlaceholder)}" aria-label="${x.customSkill}"><button type="button" class="small" data-action="add-skill">${x.add}</button></div><div class="sugg" id="s-new-skill" role="listbox" aria-label="${esc(x.customSkill)}" hidden></div></div></section>
+      <div class="field-group add-wrap"><div class="add-row"><input id="new-skill" dir="auto" maxlength="80" autocomplete="off" data-suggest="skills" aria-controls="s-new-skill" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="${esc(x.customSkillPlaceholder)}" aria-label="${x.customSkill}"><button type="button" class="small" data-action="add-skill">${x.add}</button></div><div class="sugg" id="s-new-skill" role="listbox" aria-label="${esc(x.customSkill)}" hidden></div></div></section>
       <section class="subsection"><h3>${x.languages}</h3>${data.languages.map(l => `<div class="lang-row">${field(`lang.${l.id}`, x.langName, { suggest: 'langName', placeholder: x.placeholders.langName })}<label class="question"><strong>${x.level}</strong><select data-level="${l.id}"><option value="">${x.chooseLevel}</option>${LEVELS.map(v => `<option value="${v}" ${l.level === v ? 'selected' : ''}>${x.levels[v]}</option>`).join('')}</select></label><button type="button" class="text-button danger" data-action="remove" data-list="languages" data-id="${l.id}">${x.remove}</button></div>`).join('')}
       ${quick.length ? `<p class="hint">${x.quickLangs}</p><div class="chips">${quick.map(r => `<button type="button" class="chip add-chip" data-action="quick-lang" data-value="${esc(data.outLang === 'en' ? r[2] : r[1])}">＋ ${esc(uiLabel(r))}</button>`).join('')}</div>` : ''}
       <button type="button" class="add-entry" data-action="add-lang">＋ ${x.addLang}</button></section>

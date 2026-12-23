@@ -11,5 +11,6 @@ node tests/knm.test.js
 node tests/taal.test.js
 node tests/overlay.test.js
 node tests/vaktaal.test.js
+node tests/zorgtoeslag.test.js
 node tests/rijbewijs.test.js
 if curl -s -o /dev/null http://localhost:8765/; then NODE_PATH=$(npm root -g) node tests/permres.e2e.js; else echo "skip permres.e2e.js (start: python3 -m http.server 8765)"; fi

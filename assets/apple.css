@@ -280,3 +280,25 @@ a,button,summary,[role=tab],[role=button],label,input,select,textarea{touch-acti
 .site-header .nav a{flex:0 0 auto}
 /* phones: keep the header links on one line (they scroll sideways) instead of wrapping into three rows */
 @media(max-width:820px){.site-header .nav{flex-wrap:nowrap!important}}
+
+/* tools: on a phone the tool itself starts on the first screen */
+@media (max-width:600px){
+  .breadcrumbs ol:has(li:nth-child(3)) li[aria-current="page"]{display:none}
+  .reader:has(>.tool-section) .summary{padding:.8rem 1rem!important;margin-block:.6rem!important;font-size:16px;line-height:1.65}
+  .reader:has(>.tool-section) h1{font-size:25px!important;margin-block:0 .5rem!important}
+  .reader>.summary+.tool-section{border-block-start:0!important;margin-block-start:0!important;padding-block-start:.4rem!important}
+  .reader>.summary+.tool-section>h2:first-child{margin-block-start:.3rem!important}
+}
+
+/* Arabic pages: Cairo, self-hosted (OFL, assets/fonts/OFL-Cairo.txt). Dutch and English keep the system font. */
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;src:url(/assets/fonts/cairo-arabic-wght-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;src:url(/assets/fonts/cairo-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root:lang(ar){--ap-font:"Cairo",-apple-system,BlinkMacSystemFont,"SF Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+
+/* tools drawn by script: keep their place while they load, so the page does not jump */
+@media (scripting:enabled){
+  .tool-section>[class$="-app"]:empty,.tool-section>form[hidden]:first-of-type,.tool-section>.sv-pick[hidden]{display:block!important;min-height:100vh;visibility:hidden}
+  .tool-result:empty:has(+form){min-height:310px}
+  #taal:not(:has(>:not(noscript))),#knm:not(:has(>:not(noscript))),#vaktaal:not(:has(>:not(noscript))){min-height:100vh}
+}
+.tool-result .tr-disc{font-size:14px;line-height:1.6;color:var(--ap-text-2);margin-block:.5rem 0}

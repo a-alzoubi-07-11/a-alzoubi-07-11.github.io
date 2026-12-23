@@ -109,10 +109,10 @@ check();
 void rtl;
 
 /* ---- share + "did this help?" box at the end of guides and tools ---- */
-if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=3";tm.defer=true;document.head.append(tm);}
-if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=3";ms.defer=true;document.head.append(ms);}
-if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=3";es.defer=true;document.head.append(es);}
+if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=4";tm.defer=true;document.head.append(tm);}
+if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=4";ms.defer=true;document.head.append(ms);}
+if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=4";es.defer=true;document.head.append(es);}
 
 /* ---- partner offers bar (only when assets/partners.json has an active offer) ---- */
-if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=12";ps.defer=true;document.head.append(ps);}
+if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=13";ps.defer=true;document.head.append(ps);}
 })();

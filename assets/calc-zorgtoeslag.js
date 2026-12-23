@@ -1,4 +1,4 @@
-/* Zorgtoeslag 2026 calculator — estimate only. Vanilla JS, no network calls.
+/* Zorgtoeslag 2026 + 2027 calculator — estimate only. Vanilla JS, no network calls.
  * Pure function: calcZorgtoeslag(input) -> {amountMonth, amountYear, eligible, reasons[], ...}
  * UI binder: reads the form inside #calc-zorgtoeslag and writes into .tool-result.
  */
@@ -31,8 +31,20 @@
     // https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit
     partnerUninsuredFactor: 0.5
     // Maximum for checking (PDF, stap 3): € 1.550 single / € 2.963 with partner per year.
-    // Monthly advance: yearly / 12, rounded DOWN to whole euros — matches the official table on
+    // Monthly advance: yearly rounded to whole euros, / 12, rounded DOWN — matches the official table on
     // https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoeveel-zorgtoeslag
+  };
+
+  /* 2027: the calculation PDF is not published yet, so we read the official monthly table (steps of € 500, "toetsingsinkomen tot"):
+   * https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoeveel-zorgtoeslag (read 23 December 2026).
+   * Limits: .../maximaal-inkomen-voor-zorgtoeslag and .../maximaal-vermogen-zorgtoeslag */
+  var P27 = {
+    year: 2027,
+    incomeLimitSingle: 43017, incomeLimitPartner: 54290,
+    assetLimitSingle: 119122, assetLimitPartner: 158748,
+    tableStart: 30500, tableStep: 500,
+    single: [140, 139, 134, 128, 122, 116, 111, 105, 99, 93, 88, 82, 76, 70, 65, 59, 53, 48, 42, 36, 30, 25, 19, 13, 7, 2],
+    partner: [270, 269, 263, 257, 251, 246, 240, 234, 228, 223, 217, 211, 206, 200, 194, 188, 183, 177, 171, 165, 160, 154, 148, 142, 137, 131, 125, 120, 114, 108, 102, 97, 91, 85, 79, 74, 68, 62, 56, 51, 45, 39, 34, 28, 22, 16, 11, 5]
   };
 
   function num(v) {
@@ -57,8 +69,9 @@
     if (input.legalStay === false) reasons.push('residence');
     if (!isFinite(income) || income < 0) { reasons.push('income_missing'); income = NaN; }
 
-    var incomeLimit = partner ? P.incomeLimitPartner : P.incomeLimitSingle;
-    var assetLimit = partner ? P.assetLimitPartner : P.assetLimitSingle;
+    var y27 = +input.year === 2027, L = y27 ? P27 : P;
+    var incomeLimit = partner ? L.incomeLimitPartner : L.incomeLimitSingle;
+    var assetLimit = partner ? L.assetLimitPartner : L.assetLimitSingle;
     if (assets > assetLimit) reasons.push('assets');
     if (isFinite(income) && income > incomeLimit) reasons.push('income');
 
@@ -67,6 +80,10 @@
     var normpremie = cents((partner ? P.pctDrempelPartner : P.pctDrempelSingle) * P.drempelinkomen +
       P.pctAfbouw * Math.max(0, inc - P.drempelinkomen));
     var year = Math.max(0, cents(premie - normpremie));
+    if (y27) {
+      var row = partner ? P27.partner : P27.single;
+      year = 12 * (row[Math.max(0, Math.ceil((inc - P27.tableStart) / P27.tableStep))] || 0);
+    }
     if (partner && !partnerInsured) year = cents(year * P.partnerUninsuredFactor);
     if (year <= 0 && reasons.indexOf('income') < 0 && reasons.indexOf('income_missing') < 0) reasons.push('normpremie');
 
@@ -74,8 +91,9 @@
     if (!eligible) year = 0;
     return {
       eligible: eligible,
+      year: L.year,
       amountYear: year,
-      amountMonth: eligible ? Math.floor(year / 12) : 0,
+      amountMonth: eligible ? Math.floor(Math.round(year) / 12) : 0,
       amountMonthExact: eligible ? cents(year / 12) : 0,
       standaardpremie: premie,
       normpremie: normpremie,
@@ -93,6 +111,7 @@
       year: 'المبلغ السنوي لعام 2026',
       exact: 'المتوسط الدقيق شهرياً',
       calc: 'طريقة الحساب',
+      table: 'المبلغ الشهري من جدول 2027 الرسمي لدى Dienst Toeslagen (بخطوات 500 يورو).',
       premie: 'القسط المعياري (standaardpremie)',
       norm: 'القسط المفترض أن تدفعه (normpremie)',
       half: 'شريكك بلا تأمين صحي هولندي: تحصل على نصف المبلغ المحسوب.',
@@ -116,6 +135,7 @@
       year: 'Bedrag over heel 2026',
       exact: 'Exact maandgemiddelde',
       calc: 'Berekening',
+      table: 'Maandbedrag uit de officiële tabel 2027 van Dienst Toeslagen (stappen van € 500).',
       premie: 'Standaardpremie',
       norm: 'Normpremie',
       half: 'Je partner heeft geen Nederlandse zorgverzekering: je krijgt de helft van het berekende bedrag.',
@@ -139,6 +159,7 @@
       year: 'Amount for the whole of 2026',
       exact: 'Exact monthly average',
       calc: 'Calculation',
+      table: 'Monthly amount from the official 2027 table of Dienst Toeslagen (steps of € 500).',
       premie: 'Standard premium',
       norm: 'Norm premium',
       half: 'Your partner has no Dutch health insurance: you get half of the calculated amount.',
@@ -166,14 +187,17 @@
   function ltr(s) { return '<span dir="ltr">' + esc(s) + '</span>'; }
 
   function render(res, t) {
-    var h = '';
+    var h = '', how = '<details><summary>' + esc(({ar:'كيف طلع الرقم؟',nl:'Hoe komt dit bedrag tot stand?',en:'How is this amount calculated?'})[(document.documentElement.lang||'nl').slice(0,2)]) + '</summary>';
+    if (res.year === 2027) t = JSON.parse(JSON.stringify(t).replace(/2026/g, '2027'));
     if (res.reasons.indexOf('income_missing') >= 0) {
       return '<p>' + esc(t.fill) + '</p>';
     }
     if (res.eligible) {
       h += '<p>' + esc(t.month) + '</p><strong dir="ltr">' + esc(eur(res.amountMonth, true)) + '</strong>';
-      h += '<p>' + esc(t.year) + ': ' + ltr(eur(res.amountYear)) + ' · ' + esc(t.exact) + ': ' + ltr(eur(res.amountMonthExact)) + '</p>';
-      h += '<p>' + esc(t.calc) + ': ' + esc(t.premie) + ' ' + ltr(eur(res.standaardpremie)) + ' − ' + esc(t.norm) + ' ' + ltr(eur(res.normpremie)) + '</p>';
+      if (res.year === 2027) h += '<p>' + esc(t.year) + ': ' + ltr(eur(res.amountYear, true)) + '</p>' + how + '<p>' + esc(t.table) + '</p>';
+      else h += '<p>' + esc(t.year) + ': ' + ltr(eur(res.amountYear)) + '</p>' + how + '<p>' + esc(t.exact) + ': ' + ltr(eur(res.amountMonthExact)) + '</p>';
+      if (res.year !== 2027) h += '<p>' + esc(t.calc) + ': ' + esc(t.premie) + ' ' + ltr(eur(res.standaardpremie)) + ' − ' + esc(t.norm) + ' ' + ltr(eur(res.normpremie)) + '</p>';
+      h += '</details>';
       if (res.half) h += '<p>' + esc(t.half) + '</p>';
     } else {
       h += '<p><b>' + esc(t.no) + '</b></p><p>' + esc(t.why) + '</p><ul>';
@@ -184,7 +208,7 @@
       });
       h += '</ul>';
     }
-    h += '<p class="notice">' + esc(t.disc) + '<a href="' + PROEF + '" target="_blank" rel="noopener">' + esc(t.proef) + '</a>.</p>';
+    h += '<p class="tr-disc">' + esc(t.disc) + '<a href="' + PROEF + '" target="_blank" rel="noopener">' + esc(t.proef) + '</a>.</p>';
     return h;
   }
 
@@ -201,11 +225,11 @@
     var pIns = root.querySelector('.zt-partner-only');
     function syncPartner() { if (pIns) pIns.hidden = partnerSel.value !== 'yes'; }
     if (partnerSel) { partnerSel.addEventListener('change', syncPartner); syncPartner(); }
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
+    function run() {
       var partner = partnerSel && partnerSel.value === 'yes';
       var partnerInsured = !(partner && q('partnerInsured') && !q('partnerInsured').checked);
       var res = calcZorgtoeslag({
+        year: yearSel ? yearSel.value : 2026,
         partner: partner,
         partnerInsured: partnerInsured,
         income: q('income').value,
@@ -215,12 +239,23 @@
         legalStay: q('legalStay').checked
       });
       res.half = partner && !partnerInsured;
+      var open = !!out.querySelector('details[open]');
       out.innerHTML = render(res, t);
+      if (open && out.querySelector('details')) out.querySelector('details').open = true;
+    }
+    var yearSel = q('year');
+    if (yearSel) yearSel.addEventListener('change', function () {
+      root.querySelectorAll('.zt-y').forEach(function (e) { e.textContent = yearSel.value; });
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); run();
       if (out.scrollIntoView) out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
+    form.addEventListener('input', run); form.addEventListener('change', run);
+    run();
   }
 
-  if (typeof module !== 'undefined' && module.exports) module.exports = { calcZorgtoeslag: calcZorgtoeslag, P: P };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { calcZorgtoeslag: calcZorgtoeslag, P: P, P27: P27 };
   if (typeof window !== 'undefined') {
     window.calcZorgtoeslag = calcZorgtoeslag;
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind); else bind();

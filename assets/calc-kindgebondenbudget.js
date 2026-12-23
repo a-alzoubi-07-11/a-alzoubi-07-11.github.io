@@ -166,8 +166,7 @@
     function val(name) { var el = form.elements[name]; return el ? el.value : ''; }
     function chk(name) { var el = form.elements[name]; return el ? !!el.checked : false; }
 
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
+    function run() {
       var incomeRaw = val('income');
       if (String(incomeRaw).trim() === '' || num(incomeRaw) < 0) { out.innerHTML = '<p>' + esc(L.err) + '</p>'; return; }
       var res = calcKindgebondenbudget({
@@ -183,10 +182,10 @@
       var h = '';
       if (res.eligible) {
         h += '<p>' + esc(L.month) + '</p><strong dir="ltr">' + esc(fmt0.format(res.amountMonth)) + '</strong>';
-        h += '<p>' + esc(L.year) + ': ' + money(res.amountYear) + '</p>';
+        h += '<p>' + esc(L.year) + ': ' + money(res.amountYear) + '</p><details><summary>' + esc(({ar:'كيف طلع الرقم؟',nl:'Hoe komt dit bedrag tot stand?',en:'How is this amount calculated?'})[(document.documentElement.lang||'nl').slice(0,2)]) + '</summary>';
         h += '<p>' + esc(L.max) + ': ' + money(res.maxYear, true) + '</p>';
         if (res.reduction > 0) h += '<p>' + esc(L.red) + money(res.threshold, true) + '): −' + money(res.reduction) + '</p>';
-        h += '<p>' + esc(L.limit) + ' ' + money(res.incomeLimit, true) + '.</p>';
+        h += '<p>' + esc(L.limit) + ' ' + money(res.incomeLimit, true) + '.</p></details>';
       } else {
         h += '<p><b>' + esc(L.notEl) + '</b></p><ul>';
         res.reasons.forEach(function (r) {
@@ -197,9 +196,17 @@
       }
       res.warnings.forEach(function (w) { h += '<p class="notice">' + esc(L.w[w]) + '</p>'; });
       if (res.eligible && (num(val('kids12to15')) > 0 || num(val('kids16to17')) > 0)) h += '<p>' + esc(L.ages) + '</p>';
-      h += '<p class="notice">' + esc(L.disc) + ' <a href="' + PROEF + '" target="_blank" rel="noopener">' + esc(L.proef) + '</a></p>';
+      h += '<p class="tr-disc">' + esc(L.disc) + ' <a href="' + PROEF + '" target="_blank" rel="noopener">' + esc(L.proef) + '</a></p>';
+      var open = !!out.querySelector('details[open]');
       out.innerHTML = h;
+      if (open && out.querySelector('details')) out.querySelector('details').open = true;
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); run();
+      if (out.scrollIntoView) out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
+    form.addEventListener('input', run); form.addEventListener('change', run);
+    run();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind); else bind();
 })(typeof window !== 'undefined' ? window : globalThis);

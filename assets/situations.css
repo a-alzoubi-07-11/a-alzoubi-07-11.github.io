@@ -47,7 +47,7 @@
 @media (prefers-color-scheme:dark){html:not([data-theme=light]) .sit{background:transparent}}
 .sit .t-blue{--c:#0071e3;--s:#eef5ff}.sit .t-green{--c:#15803d;--s:#eaf7ef}.sit .t-orange{--c:#e05a0c;--s:#fff1e6}.sit .t-red{--c:#c2264b;--s:#fdecf0}
 /* v3: branching paths, next-step card, my plan */
-.sit-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.sit-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:520px){.sit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sit-q{border:0;margin:18px 0 4px;padding:0}
 .sit-q legend{font-size:18px;font-weight:700;margin-bottom:10px;padding:0}

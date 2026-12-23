@@ -12,7 +12,7 @@ SLUG = 'bezwaartermijn'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 EN_PATH = f'en/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/bezwaartermijn.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/bezwaartermijn.css?v=2">'
         '<script src="/assets/bezwaartermijn.js?v=1" defer></script>')
 SOURCES = [
     ('wetten.overheid.nl · Algemene wet bestuursrecht, artikel 6:7 (termijn zes weken)', 'https://wetten.overheid.nl/jci1.3:c:BWBR0005537&hoofdstuk=6&afdeling=6.2&artikel=6:7'),

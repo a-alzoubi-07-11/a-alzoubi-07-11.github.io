@@ -230,7 +230,7 @@ body.overlay-open{overflow:hidden}
 .cv ul{padding:0;list-style:none}
 .cv-photo{display:block;object-fit:cover}
 .cv-pending{color:#8a6d1f;font-style:italic;font-size:.92em}
-.cv-placeholder{color:#a3abb3}
+.cv-placeholder{color:#68707a}
 .cv-ico{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
 .cv-contact li{display:flex;gap:8px;align-items:flex-start;margin-bottom:5px}
 .cv-item{margin-bottom:13px;break-inside:avoid}
@@ -330,3 +330,6 @@ body.overlay-open{overflow:hidden}
 .mot-pre{white-space:pre-wrap;font:14.5px/1.6 system-ui,sans-serif;border:1px solid #d2d2d7;border-radius:12px;padding:14px;margin:0 0 10px;text-align:left;background:#fafafa}
 @media (max-width:760px){.mot-grid{grid-template-columns:1fr}}
 .actions button[data-action=next]{background:#15803d}.actions button[data-action=next]:hover{background:#116530}
+
+/* keep the form's place while the script draws it */
+@media (scripting:enabled){#wizard:empty{min-height:100vh}}

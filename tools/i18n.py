@@ -137,7 +137,7 @@ def rewrite(rel, s):
     # 3) shared assets
     if 'class="lsw"' in s2:
         if 'lang-switch.css' not in s2:
-            s2 = s2.replace('</head>', '<link rel="stylesheet" href="/assets/lang-switch.css?v=3"><script src="/assets/lang-switch.js?v=1" defer></script></head>', 1)
+            s2 = s2.replace('</head>', '<link rel="stylesheet" href="/assets/lang-switch.css?v=4"><script src="/assets/lang-switch.js?v=1" defer></script></head>', 1)
     return s2
 
 

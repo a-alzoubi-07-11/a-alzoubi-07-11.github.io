@@ -1,6 +1,6 @@
 (() => {
   const visitorLoader = document.createElement('script');
-  visitorLoader.src = '/assets/visitor-counter.js?v=1';
+  visitorLoader.src = '/assets/visitor-counter.js?v=2';
   visitorLoader.defer = true;
   document.head.appendChild(visitorLoader);
   if (document.getElementById("gids-chat-root")) return;
@@ -10,7 +10,7 @@
   root.id = "gids-chat-root";
   root.innerHTML = `
     <button id="gids-chat-launcher" type="button" aria-expanded="false" aria-controls="gids-chat-panel">
-      <span aria-hidden="true">✦</span><span class="gids-chat-launch-label"></span>
+      <span aria-hidden="true" style="display:inline-flex"><svg viewBox="0 0 24 24" width="1.15em" height="1.15em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></span><span class="gids-chat-launch-label"></span>
     </button>
     <section id="gids-chat-panel" role="dialog" aria-label="Gids Nederland chat" hidden>
       <header class="gids-chat-head">
@@ -28,7 +28,7 @@
 
   const style = document.createElement("style");
   style.textContent = `
-    #gids-chat-root{--gc:#147d64;--gc-dark:#0c654f;--gc-border:#e5e7eb;--gc-text:#17202a;--gc-muted:#64748b;position:fixed;z-index:2147483000;inset-inline-end:20px;inset-block-end:calc(20px + env(safe-area-inset-bottom));font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--gc-text);direction:inherit}
+    #gids-chat-root{--gc:#147d64;--gc-dark:#0c654f;--gc-border:#e5e7eb;--gc-text:#17202a;--gc-muted:#64748b;position:fixed;z-index:2147483000;inset-inline-end:20px;inset-block-end:calc(20px + env(safe-area-inset-bottom));font-family:var(--ap-font,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);color:var(--gc-text);direction:inherit}
     #gids-chat-root *{box-sizing:border-box}
     #gids-chat-launcher{display:flex;align-items:center;gap:9px;border:0;border-radius:999px;background:var(--gc);color:#fff;padding:13px 19px;font:700 15px inherit;box-shadow:0 8px 28px #0f172a33;cursor:pointer}
     #gids-chat-launcher:hover{background:var(--gc-dark)}

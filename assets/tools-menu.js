@@ -22,20 +22,9 @@
   };
 
   var CSS = '' +
-    '.tm-btn{position:relative;isolation:isolate;font-weight:600!important;opacity:1!important;color:#0a58c2!important;' +
-    'background:linear-gradient(120deg,#eaf3ff,#f3ecff)!important;border-radius:999px!important;padding-inline:.8rem!important;overflow:hidden}' +
-    '.tm-btn::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;z-index:-1;' +
-    'background:conic-gradient(from var(--tm-a,0deg),#0071e3,#7c3aed,#e05a0c,#15803d,#0071e3);' +
-    '-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;' +
-    'animation:tm-spin 4s linear infinite}' +
-    '.tm-btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;inset-inline-start:-50%;z-index:-1;' +
-    'background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);transform:skewX(-20deg);animation:tm-shine 5s ease-in-out 1s infinite}' +
-    '.tm-btn .tm-spark{display:inline-block;margin-inline-start:.3em;font-size:.85em;animation:tm-tw 2.4s ease-in-out infinite}' +
-    '.tm-btn:hover{background:linear-gradient(120deg,#dcebff,#ebe0ff)!important}' +
-    '@property --tm-a{syntax:"<angle>";inherits:false;initial-value:0deg}' +
-    '@keyframes tm-spin{to{--tm-a:360deg}}' +
-    '@keyframes tm-shine{0%,70%{inset-inline-start:-50%}100%{inset-inline-start:130%}}' +
-    '@keyframes tm-tw{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(1.35) rotate(20deg);opacity:.7}}' +
+    '.tm-btn{font-weight:600!important;opacity:1!important;color:#0a58c2!important;background:#eaf3ff!important;border-radius:999px!important;' +
+    'padding-inline:.8rem!important;box-shadow:inset 0 0 0 1.5px #0071e3;transition:background .15s}' +
+    '.tm-btn:hover{background:#d8e9ff!important}.tm-btn .tm-spark{display:inline-flex;margin-inline-start:.4em}.tm-btn svg{width:13px;height:13px;fill:currentColor}' +
     '.tm-ov{position:fixed;inset:0;z-index:2147483600;background:rgba(15,23,42,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);' +
     'display:flex;align-items:flex-start;justify-content:center;padding:clamp(12px,6vh,72px) 16px 16px;opacity:0;transition:opacity .25s ease}' +
     '.tm-ov[hidden]{display:none}.tm-ov.on{opacity:1}' +
@@ -188,7 +177,8 @@
       if (a.classList.contains("tm-btn")) return;
       a.classList.add("tm-btn");
       a.setAttribute("aria-haspopup", "dialog");
-      var sp = el("span", "tm-spark", "✦"); sp.setAttribute("aria-hidden", "true");
+      var sp = el("span", "tm-spark"); sp.setAttribute("aria-hidden", "true");
+      sp.innerHTML = '<svg viewBox="0 0 16 16"><rect x="1" y="1" width="6" height="6" rx="1.6"/><rect x="9" y="1" width="6" height="6" rx="1.6"/><rect x="1" y="9" width="6" height="6" rx="1.6"/><rect x="9" y="9" width="6" height="6" rx="1.6"/></svg>';
       a.append(sp);
       a.addEventListener("pointerenter", function () { load().catch(function () {}); }, { once: true });
       a.addEventListener("click", function (e) {
