@@ -2,11 +2,10 @@ name: Google indexing monitor
 
 on:
   schedule:
-    - cron: '45 4 * * *'
+    # One full run a day: it uses about 400 of Google's 2000 daily inspections.
+    # No run on push (five runs in a day used up the quota), and after midnight in California, when a new quota day starts.
+    - cron: '25 9 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/scripts/google_indexing.py', '.github/workflows/google-indexing.yml', 'tests/test_google_indexing.py']
   pull_request:
     paths: ['.github/scripts/google_indexing.py', '.github/scripts/health_agent.py', '.github/workflows/google-indexing.yml', 'tests/test_google_indexing.py']
 
