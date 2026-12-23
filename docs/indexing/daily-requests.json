@@ -2,7 +2,7 @@
   "days": [
     {
       "date": "2026-12-23",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/calculators/bezwaartermijn.html",
         "https://gidsnederland.nl/calculators/contract-check.html",
@@ -14,7 +14,8 @@
         "https://gidsnederland.nl/careers/doctor.html",
         "https://gidsnederland.nl/careers/driving-instructor.html",
         "https://gidsnederland.nl/careers/nurse.html"
-      ]
+      ],
+      "submitted_at": "2026-12-23T15:08:20+00:00"
     }
   ]
 }
