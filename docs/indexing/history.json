@@ -344,11 +344,11 @@
     "all_indexed": false
   },
   {
-    "checked_at": "2026-12-23T15:02:50+00:00",
-    "total": 387,
+    "checked_at": "2026-12-23T21:52:24+00:00",
+    "total": 396,
     "indexed": 204,
-    "pending": 183,
-    "unknown": 0,
+    "pending": 68,
+    "unknown": 124,
     "all_indexed": false
   }
 ]
