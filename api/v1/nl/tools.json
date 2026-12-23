@@ -1,6 +1,6 @@
 {
  "language": "nl",
- "count": 30,
+ "count": 31,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -205,6 +205,18 @@
     "ar": "https://gidsnederland.nl/calculators/permanent-residence-check.html",
     "nl": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
     "en": "https://gidsnederland.nl/en/calculators/permanent-residence-check.html"
+   }
+  },
+  {
+   "id": "aanvraag-versturen",
+   "title": "Aanvraag naar de IND sturen",
+   "summary": "Kant-en-klaar bericht voor veilig mailen",
+   "url": "https://gidsnederland.nl/nl/calculators/aanvraag-versturen.html",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/aanvraag-versturen.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/aanvraag-versturen.html",
+    "en": "https://gidsnederland.nl/en/calculators/aanvraag-versturen.html"
    }
   },
   {

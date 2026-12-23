@@ -39,7 +39,7 @@ desc='الإقامة الأوروبية الدائمة EU-langdurig ingezetene �
 summary='<ol><li><strong>EU-langdurig ingezetene</strong> إقامة بلا تاريخ انتهاء (النوع V). البطاقة صالحة 5 سنوات وتجديدها 85 يورو، والعمل حر بلا '+nl('TWV')+'.</li>'
 '<li>تحتاج: <strong>5 سنوات متواصلة</strong> بإقامة صالحة، غياب لا يزيد عن <strong>6 أشهر متتالية و10 أشهر مجموعاً</strong>، دخل مستقل ومستدام وكافٍ، الاندماج أو إعفاء، وتسجيل في '+nl('BRP')+'.</li>'
 '<li>الدخل من 1 يوليو حتى 31 ديسمبر 2026: <strong>1.635,90 يورو</strong> '+nl('sv-loon')+' إجمالي بالشهر بدون بدل العطلة، أو <strong>2.337,00 يورو</strong> إذا انحسب دخل الزوج معك.</li>'
-'<li>إقامة لجوء: الاستمارة <strong>6011 بالبريد فقط</strong>. إقامة عادية: الاستمارة <strong>6009</strong> بالبريد، أو أونلاين مع '+nl('DigiD')+'.</li>'
+'<li>إقامة لجوء: الاستمارة <strong>6011</strong> بالبريد أو ديجيتال عبر <a href="/calculators/aanvraag-versturen.html">البريد الآمن</a>. إقامة عادية: الاستمارة <strong>6009</strong> بالبريد، أو أونلاين مع '+nl('DigiD')+'.</li>'
 '<li>الرسوم 2026: <strong>254 يورو</strong> للبالغ و85 للقاصر، ولكل فرد طلبه ورسومه، وما بترجع إذا انرفض الطلب.</li></ol>',
 body=(
 '<p class="notice"><strong>قبل ما تبلّش:</strong> جرّب <a href="/calculators/permanent-residence-check.html">الفحص السريع للإقامة والجنسية</a>. بكبسات قليلة بيقلّك إذا بتقدر تقدّم هلق أو من أي تاريخ، وشو ناقصك.</p>'
@@ -140,7 +140,7 @@ body=(
 +'<div class="st-flow"><div><h3>إقامة عادية (regulier)</h3><p>النوع I بغرض غير مؤقت، أو النوع II، أو إقامة '+nl('Chavez')+' أو '+nl('Blue Card')+'.</p><p><span class="st-form">6009</span></p>'
 '<p>✅ <strong>أونلاين</strong> عبر ind.nl إذا عندك '+nl('DigiD')+' وعشت 5 سنين بهولندا، وبتدفع فوراً بـ'+nl('iDEAL | Wero')+'.<br>✅ أو <strong>بالبريد</strong>: استمارة ورقية من 30 صفحة.</p></div>'
 '<div><h3>إقامة لجوء (asiel)</h3><p>النوع III، ومنها الإقامة المشتقة لأفراد العيلة.</p><p><span class="st-form">6011</span></p>'
-'<p>📮 <strong>بالبريد فقط</strong>: استمارة من 26 صفحة.<br>⏱️ بتقدّم بأبكر شي <strong>3 أشهر قبل</strong> ما تكمّل 5 سنين إقامة متواصلة.</p></div></div>'
+'<p>📮 <strong>بالبريد أو عبر <a href="/calculators/aanvraag-versturen.html">البريد الآمن</a></strong>: استمارة من 26 صفحة.<br>⏱️ بتقدّم بأبكر شي <strong>3 أشهر قبل</strong> ما تكمّل 5 سنين إقامة متواصلة.</p></div></div>'
 +TIP('<p>رقم إصدار الاستمارة مكتوب أسفل كل صفحة (مثلاً '+nl('6009-2026/3')+'). قبل ما تطبع، قارنه مع الموجود على '+nl('ind.nl/formulieren')+' حتى تكون معك آخر نسخة.</p>')
 +'<h3>الاستمارة 6009 قسماً قسماً</h3>'
 +T([['التعليمات والشرح','اقرأها: لمين الاستمارة، النسخ، الـ'+nl('BRP')+'، الرسوم، البصمات','بتقراها'],
@@ -227,7 +227,7 @@ faq=[('هل لازم يكون عقدي دائم؟','لا. العقد المؤق�
 ('عشت 10 سنين بهولندا، هل أنا معفى من شرط الدخل؟','للإقامة الأوروبية لا. إعفاء العشر سنين للإقامة الهولندية الدائمة بس (regulier onbepaalde tijd)، والاستمارة 6009 بتفحصها تلقائياً إذا ما انطبقت الأوروبية.'),
 ('بقدر أقدّم وأنا على المساعدة (bijstand)؟','بتقدر تقدّم، بس الـ bijstand ما بينحسب دخل، فرح ينرفض شرط الدخل إلا إذا دخل شريكك بيكفي. والتجنيس ما فيه شرط دخل.'),
 ('هل شهادة NT2 بتعفيني من الاندماج؟','لـ IND، شهادة NT2 لحالها ما بتكفي بالعادة. بتحتاج دبلوم الاندماج أو قرار إعفاء، أو واحدة من الشهادات المذكورة بملحق الاندماج.'),
-('بقدر أقدّم أونلاين؟','إذا معك إقامة عادية وعندك DigiD وعشت 5 سنين بهولندا، نعم، عبر ind.nl بالاستمارة 6009، وبتدفع فوراً. أصحاب إقامة اللجوء بيقدّموا 6011 بالبريد بس.'),
+('بقدر أقدّم أونلاين؟','إذا معك إقامة عادية وعندك DigiD وعشت 5 سنين بهولندا، نعم، عبر ind.nl بالاستمارة 6009، وبتدفع فوراً. أصحاب إقامة اللجوء بيقدّموا 6011 بالبريد، أو ديجيتال بالبريد الآمن من صفحة IND.'),
 ('متى بقدر أقدّم إذا معي إقامة لجوء؟','بأبكر شي 3 أشهر قبل ما تكمّل 5 سنين إقامة متواصلة وقانونية.'),
 ('هل ببعت الأصول؟','لا. نسخ على A4 بس، ورقم الـ V على كل نسخة. والشهادات المدرسية نسخة مصدّقة من المدرسة.'),
 ('هل بترجعلي الرسوم إذا انرفض الطلب؟','لا، الرسوم ما بترجع.'),
@@ -246,7 +246,7 @@ desc='EU-langdurig ingezetene aanvragen in 6 stappen: voorwaarden, inkomen € 1
 summary='<ol><li><strong>EU-langdurig ingezetene</strong> is een vergunning zonder einddatum (type V). Het document is 5 jaar geldig, vernieuwen kost € 85, en je mag vrij werken zonder TWV.</li>'
 '<li>Je hebt nodig: <strong>5 jaar onafgebroken</strong> geldig verblijf, niet langer dan <strong>6 maanden aaneen en 10 maanden in totaal</strong> weg, zelfstandig, duurzaam en voldoende inkomen, inburgering of vrijstelling, en inschrijving in de BRP.</li>'
 '<li>Inkomen van 1 juli t/m 31 december 2026: <strong>€ 1.635,90</strong> bruto sv-loon per maand zonder vakantiegeld, of <strong>€ 2.337,00</strong> als het inkomen van je partner meetelt.</li>'
-'<li>Asielvergunning: formulier <strong>6011, alleen per post</strong>. Reguliere vergunning: formulier <strong>6009</strong> per post of online met DigiD.</li>'
+'<li>Asielvergunning: formulier <strong>6011</strong>, per post of digitaal via <a href="/nl/calculators/aanvraag-versturen.html">veilig mailen</a>. Reguliere vergunning: formulier <strong>6009</strong> per post of online met DigiD.</li>'
 '<li>Leges 2026: <strong>€ 254</strong> voor een volwassene en € 85 voor een minderjarige; ieder gezinslid betaalt apart en bij afwijzing krijg je niets terug.</li></ol>',
 body=(
 '<p class="notice"><strong>Eerst even checken?</strong> Met de <a href="/nl/calculators/permanent-residence-check.html">snelle check verblijf en naturalisatie</a> zie je in een paar tikken of je nu kunt aanvragen, of vanaf welke datum, en wat er nog ontbreekt.</p>'
@@ -315,7 +315,7 @@ body=(
 +H(4,'form','Formulier: 6009 of 6011?','nl')
 +'<p>Je huidige vergunning bepaalt het formulier en de manier van aanvragen:</p>'
 +'<div class="st-flow"><div><h3>Regulier</h3><p>Type I met een niet-tijdelijk doel, type II, Chavez of Blue Card.</p><p><span class="st-form">6009</span></p><p>✅ <strong>Online</strong> via ind.nl met DigiD als je 5 jaar in Nederland woont; je betaalt direct met iDEAL | Wero.<br>✅ Of <strong>per post</strong>: papieren formulier van 30 pagina’s.</p></div>'
-'<div><h3>Asiel</h3><p>Type III, ook een afgeleide asielvergunning.</p><p><span class="st-form">6011</span></p><p>📮 <strong>Alleen per post</strong>: formulier van 26 pagina’s.<br>⏱️ Op zijn vroegst <strong>3 maanden vóór</strong> je 5 jaar onafgebroken verblijf haalt.</p></div></div>'
+'<div><h3>Asiel</h3><p>Type III, ook een afgeleide asielvergunning.</p><p><span class="st-form">6011</span></p><p>📮 <strong>Per post of via <a href="/nl/calculators/aanvraag-versturen.html">veilig mailen</a></strong>: formulier van 26 pagina’s.<br>⏱️ Op zijn vroegst <strong>3 maanden vóór</strong> je 5 jaar onafgebroken verblijf haalt.</p></div></div>'
 +TIP('<p>Het versienummer staat onderaan elke pagina (bijvoorbeeld 6009-2026/3). Vergelijk het vóór het printen met ind.nl/formulieren.</p>','nl')
 +'<h3>Formulier 6009 per onderdeel</h3>'
 +T([['Toelichting','Voor wie, kopieën, BRP, leges, biometrie','Lezen'],['1 · Gegevens','Naam zoals in het paspoort, in blokletters; adres en burgerlijke staat','Invullen'],['2 · Doel van het verblijf','Kruis <strong>één reden</strong> aan. Meest gebruikt: ‘vijf jaar of langer … met een verblijfsvergunning voor bepaalde tijd’ (310 - 503). Daaronder staan de documenten','Aankruisen'],['3 · Antecedenten','Bijlage Antecedentenverklaring ingevuld en ondertekend meesturen','Bijlage invullen'],['4 · Paspoort (4.1)','Geldig paspoort? Ja of nee met toelichting; nodig als de IND naar verlenging kijkt','Invullen'],['5 · Bijzondere situaties','Brief met bewijs als iets belangrijks nog niet gevraagd is','Indien nodig'],['6 · Ondertekening','Naam, plaats en datum, <strong>aantal bijlagen</strong>, handtekening','Ondertekenen'],['7 · Versturen','Controlelijst en adres van de IND','Lezen']],['Onderdeel','Inhoud','Wat doe je'])
@@ -359,7 +359,7 @@ faq=[('Moet mijn contract vast zijn?','Nee. Een tijdelijk contract is genoeg als
 ('Ik woon 10 jaar in Nederland. Ben ik vrijgesteld van de inkomenseis?','Niet voor EU-langdurig. Die vrijstelling geldt alleen voor regulier onbepaalde tijd; met formulier 6009 kijkt de IND daar automatisch naar als EU-langdurig niet lukt.'),
 ('Kan ik aanvragen met bijstand?','Aanvragen kan, maar bijstand telt niet als inkomen; de inkomenseis lukt dan alleen als het inkomen van je partner genoeg is. Naturalisatie heeft geen inkomenseis.'),
 ('Ben ik met een NT2-diploma vrijgesteld van inburgering?','Voor de IND is een NT2-diploma alleen meestal niet genoeg. Je hebt het inburgeringsdiploma, een vrijstellingsbesluit of een van de diploma’s uit de Bijlage Inburgeringsvereiste nodig.'),
-('Kan ik online aanvragen?','Met een reguliere vergunning, DigiD en 5 jaar wonen in Nederland: ja, via ind.nl met formulier 6009, en je betaalt direct. Met een asielvergunning vraag je 6011 alleen per post aan.'),
+('Kan ik online aanvragen?','Met een reguliere vergunning, DigiD en 5 jaar wonen in Nederland: ja, via ind.nl met formulier 6009, en je betaalt direct. Met een asielvergunning stuur je 6011 per post, of digitaal via veilig mailen op de site van de IND.'),
 ('Wanneer kan ik aanvragen met een asielvergunning?','Op zijn vroegst 3 maanden voordat je 5 jaar onafgebroken en rechtmatig verblijf haalt.'),
 ('Stuur ik originelen mee?','Nee. Alleen kopieën op A4 met je V-nummer erop. Schooldiploma’s als gewaarmerkte kopie van de school.'),
 ('Krijg ik de leges terug bij afwijzing?','Nee.'),

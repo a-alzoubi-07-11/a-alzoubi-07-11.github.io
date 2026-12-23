@@ -12,7 +12,7 @@ SLUG = 'permanent-residence-check'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 k.HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/permres-check.css?v=6">'
-          '<script src="/assets/permres-check.js?v=8" defer></script>')
+          '<script src="/assets/permres-check.js?v=9" defer></script>')
 k.SOURCES = [
     ('IND · Verblijfsvergunning EU-langdurig ingezetene', 'https://ind.nl/nl/verblijfsvergunningen/langdurig-ingezetene-eu/verblijfsvergunning-eu-langdurig-ingezetene'),
     ('IND · Verblijfsvergunning onbepaalde tijd aanvragen (regulier)', 'https://ind.nl/nl/vervangen-verlengen-vernieuwen-en-wijzigen/onbepaalde-tijd/verblijfsvergunning-onbepaalde-tijd-aanvragen'),
@@ -330,14 +330,14 @@ AR_FAQ = [
     ('هل هذا الفاحص تابع لـ IND؟', 'لا. هو أداة مستقلة من دليل هولندا بالعربية تطبّق الشروط التي ينشرها IND على إجاباتك. القرار الرسمي لـ IND وحده.'),
     ('هل النتيجة نسبة قبول رسمية؟', 'لا. هي مؤشر جاهزية يدلك على الشروط المتحققة والناقصة.'),
     ('لماذا قد يكون التجنّس أسهل من الإقامة الأوروبية؟', 'لأن التجنّس لا يشترط دخلاً. من دخله لا يكفي للإقامة الأوروبية قد يستوفي شروط التجنّس بعد 5 سنوات، مع الاندماج بمستوى A2.'),
-    ('أي استمارة أستخدم؟', 'حامل إقامة اللجوء: 6011 ورقياً فقط. حامل الإقامة العادية: 6009 عبر الإنترنت أو ورقياً. التجنّس: عبر موعد في البلدية.'),
+    ('أي استمارة أستخدم؟', 'حامل إقامة اللجوء: 6011 بالبريد أو بالبريد الآمن. حامل الإقامة العادية: 6009 عبر الإنترنت أو ورقياً. التجنّس: عبر موعد في البلدية.'),
     ('هل تُحفظ إجاباتي؟', 'لا. كل شيء يُحسب في متصفحك، ولا نرسل أي معلومة.'),
 ]
 NL_FAQ = [
     ('Is deze check van de IND?', 'Nee. Het is een onafhankelijke hulp van Gids Nederland die de gepubliceerde IND-voorwaarden op je antwoorden toepast. Alleen de IND beslist.'),
     ('Is de score een officiële slagingskans?', 'Nee. Het is een gereedheidsscore die laat zien welke voorwaarden voldaan zijn en welke niet.'),
     ('Waarom kan naturalisatie makkelijker zijn dan EU-langdurig?', 'Omdat naturalisatie geen inkomenseis heeft. Wie niet genoeg inkomen heeft voor EU-langdurig, kan na 5 jaar met inburgering op A2-niveau wel kunnen naturaliseren.'),
-    ('Welk formulier gebruik ik?', 'Asielvergunning: 6011, alleen schriftelijk. Reguliere vergunning: 6009, online of schriftelijk. Naturalisatie: via een afspraak bij de gemeente.'),
+    ('Welk formulier gebruik ik?', 'Asielvergunning: 6011, per post of via veilig mailen. Reguliere vergunning: 6009, online of schriftelijk. Naturalisatie: via een afspraak bij de gemeente.'),
     ('Worden mijn antwoorden opgeslagen?', 'Nee. Alles wordt in je browser berekend; er wordt niets verstuurd.'),
 ]
 

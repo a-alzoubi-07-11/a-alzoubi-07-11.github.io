@@ -150,7 +150,7 @@
       low: 'الراتب أقل من المطلوب، فخُصم من التقييم.'
     },
     form: {
-      f6011: '<b>للإقامة الدائمة: الاستمارة 6011</b> (' + nl('Aanvraag EU verblijfsvergunning langdurig ingezetene, asiel') + '). <b>ورقياً فقط</b> بالبريد إلى ' + nl('IND, Postbus 9, 9560 AA Ter Apel') + '.',
+      f6011: '<b>للإقامة الدائمة: الاستمارة 6011</b> (' + nl('Aanvraag EU verblijfsvergunning langdurig ingezetene, asiel') + '). بالبريد إلى ' + nl('IND, Postbus 9, 9560 AA Ter Apel') + ' أو <b>ديجيتال</b> عبر <a href="/calculators/aanvraag-versturen.html">البريد الآمن</a>.',
       f6009: '<b>للإقامة الدائمة: الاستمارة 6009</b> (' + nl('EU langdurig ingezetene of regulier onbepaalde tijd') + '). <b>عبر الإنترنت بـ DigiD</b> (iDEAL | Wero)، أو ورقياً إلى ' + nl('IND, Postbus 9, 9560 AA Ter Apel') + '.',
       f6009check: 'استمارة واحدة للمسارين: IND يفحص الأوروبية أولاً، ثم العادية الدائمة، ثم تمديد إقامتك الحالية.',
       f503: 'اختر في القسم 2 المسار 503 («لديّ إقامة دائمة وأريد الأوروبية»). إن لم تستوفِ الشروط يُرفض دون فحص آخر.',
@@ -300,7 +300,7 @@
       low: 'The salary is below the standard amount; so it is rated lower.'
     },
     form: {
-      f6011: '<b>Permanent residence: form 6011</b> (EU long-term resident, asylum). <b>On paper only</b> to IND, Postbus 9, 9560 AA Ter Apel.',
+      f6011: '<b>Permanent residence: form 6011</b> (EU long-term resident, asylum). By post to IND, Postbus 9, 9560 AA Ter Apel, or <b>digitally</b> by <a href="/en/calculators/aanvraag-versturen.html">secure email</a>.',
       f6009: '<b>Permanent residence: form 6009</b> (EU long-term resident or regular indefinite residence). <b>Online with DigiD</b> (iDEAL | Wero) or on paper to IND, Postbus 9, 9560 AA Ter Apel.',
       f6009check: 'One form for both routes: first EU long-term, then regular indefinite residence, otherwise extension.',
       f503: 'In part 2 choose route 503 ("I have indefinite residence and want EU long-term"). If you do not qualify, you are rejected without further assessment.',
@@ -442,7 +442,7 @@
       low: 'Het salaris ligt onder het normbedrag; daarom lager beoordeeld.'
     },
     form: {
-      f6011: '<b>Permanent verblijf: formulier 6011</b> (EU langdurig ingezetene, asiel). <b>Alleen schriftelijk</b> naar IND, Postbus 9, 9560 AA Ter Apel.',
+      f6011: '<b>Permanent verblijf: formulier 6011</b> (EU langdurig ingezetene, asiel). Per post naar IND, Postbus 9, 9560 AA Ter Apel, of <b>digitaal</b> via <a href="/nl/calculators/aanvraag-versturen.html">veilig mailen</a>.',
       f6009: '<b>Permanent verblijf: formulier 6009</b> (EU langdurig ingezetene of regulier onbepaalde tijd). <b>Online met DigiD</b> (iDEAL | Wero) of schriftelijk naar IND, Postbus 9, 9560 AA Ter Apel.',
       f6009check: 'Eén formulier voor beide routes: eerst EU-langdurig, dan regulier onbepaalde tijd, anders verlenging.',
       f503: 'Kies in deel 2 route 503 («ik heb onbepaalde tijd en wil EU-langdurig»). Voldoe je niet, dan volgt afwijzing zonder verdere toets.',

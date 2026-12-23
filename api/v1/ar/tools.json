@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "count": 30,
+ "count": 31,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -205,6 +205,18 @@
     "ar": "https://gidsnederland.nl/calculators/permanent-residence-check.html",
     "nl": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
     "en": "https://gidsnederland.nl/en/calculators/permanent-residence-check.html"
+   }
+  },
+  {
+   "id": "aanvraag-versturen",
+   "title": "ابعت طلبك لـ IND",
+   "summary": "رسالة جاهزة لإرسال طلب الإقامة بالبريد الآمن",
+   "url": "https://gidsnederland.nl/calculators/aanvraag-versturen.html",
+   "group": "الإقامة والرسائل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/aanvraag-versturen.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/aanvraag-versturen.html",
+    "en": "https://gidsnederland.nl/en/calculators/aanvraag-versturen.html"
    }
   },
   {

@@ -136,7 +136,7 @@ def asylum(lang):
             step(2, 'أنهِ الاندماج', 'شهادة الاندماج، أو شهادة Z-route، أو إعفاء موثّق عبر الملحق 7116.', ('inburgeringsdiploma', 'Z-route', 'bijlage 7116')),
             step(3, 'دخل مستقل ومستدام', 'عمل بعقد مناسب، أو WW/ZW. الـ bijstand لا يُحسب. يمكن احتساب دخل الشريك.', ('≥ € 1.635,90', 'geen bijstand')),
             step(4, '5 سنوات متواصلة', 'إقامة قانونية متواصلة، ولا غياب أكثر من 6 أشهر متتالية أو 10 أشهر إجمالاً.', ('5 jaar', 'max 6 / 10 mnd weg')),
-            step(5, 'قدّم الطلب ورقياً', 'لحاملي إقامة اللجوء: الطلب كتابي فقط بالنموذج 6011، والرسوم 254 يورو للبالغ.', ('formulier 6011', '€ 254', '< 18: € 85'), True),
+            step(5, 'قدّم الطلب', 'لحاملي إقامة اللجوء: النموذج 6011 بالبريد أو بالبريد الآمن، والرسوم 254 يورو للبالغ.', ('formulier 6011', '€ 254', '< 18: € 85'), True),
         ]
         side = ('<div class="side"><div class="card blue"><b>لديك asiel onbepaalde tijd؟</b>إن حصلت عليها قبل 12 يونيو 2026 فهي باقية لك. جدّد البطاقة فقط كل 5 سنوات.</div>'
                 '<div class="card amber"><b>دخلك لا يكفي بعد؟</b>استمر بتجديد إقامة اللجوء، واعمل على الدخل، وافحص شروط التجنّس.</div></div>')
@@ -148,7 +148,7 @@ def asylum(lang):
             step(2, 'Rond je inburgering af', 'Inburgeringsdiploma, certificaat Z-route of een vrijstelling/ontheffing via bijlage 7116.', ('inburgeringsdiploma', 'Z-route', 'bijlage 7116')),
             step(3, 'Zelfstandig en duurzaam inkomen', 'Werk met een geschikt contract, of WW/ZW. Bijstand telt niet. Inkomen van je partner mag meetellen.', ('≥ € 1.635,90', 'geen bijstand')),
             step(4, '5 jaar onafgebroken', 'Rechtmatig verblijf zonder onderbreking; niet langer dan 6 maanden achter elkaar en 10 maanden in totaal weg.', ('5 jaar', 'max 6 / 10 mnd weg')),
-            step(5, 'Vraag schriftelijk aan', 'Met een asielvergunning kan het alleen schriftelijk, met formulier 6011. Leges € 254 voor volwassenen.', ('formulier 6011', '€ 254', '< 18: € 85'), True),
+            step(5, 'Vraag aan', 'Met een asielvergunning gebruik je formulier 6011, per post of via veilig mailen. Leges € 254 voor volwassenen.', ('formulier 6011', '€ 254', '< 18: € 85'), True),
         ]
         side = ('<div class="side"><div class="card blue"><b>Heb je asiel onbepaalde tijd?</b>Gekregen vóór 12 juni 2026? Die houd je. Alleen het document vernieuw je elke 5 jaar.</div>'
                 '<div class="card amber"><b>Inkomen nog niet genoeg?</b>Blijf je asielvergunning verlengen, werk aan je inkomen en bekijk de voorwaarden voor naturalisatie.</div></div>')
