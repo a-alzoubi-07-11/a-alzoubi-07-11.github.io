@@ -1,11 +1,18 @@
 ---
 name: approved-sources
-description: Rules for which websites the site's agents may read, monitor and analyse repeatedly. Use before fetching any external page for monitoring, news capture, freshness checks or analysis.
+description: Standing permission to read every website listed in docs/approved-sources.json, and the rules for reading them. Use before fetching any external page (research, deepening a guide, monitoring, news capture, freshness checks or analysis).
 ---
 
 # Approved sources
 
-The owner has approved the hosts in `docs/approved-sources.json`. For those hosts an agent may:
+## Standing permission
+
+Every host listed under `categories` in `docs/approved-sources.json` is **approved in advance by the owner, Ahmad**. Any session or scheduled task may read these hosts at any time **without asking again**. Do not stop to ask for permission, and do not report "not allowed to read" for a listed host.
+
+- Any reading tool may be used: curl, WebFetch, Firecrawl or TinyFish (fetch only). If one tool is blocked or fails, try another on the same host before giving up.
+- The permission covers every public page on a listed host, not only the pages a guide already cites.
+
+For those hosts an agent may:
 
 - read a page more than once, and keep checking it over time (monitoring);
 - capture its content and analyse it (news, new decisions, changed rules, dates, figures);
