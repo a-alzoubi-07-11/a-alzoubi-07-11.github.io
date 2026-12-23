@@ -12,6 +12,11 @@
   // ---------- official figures (normbedragen 1 juli – 31 december 2026; leges 2026)
   var N = { single: 1635.90, singleVg: 1766.77, couple: 2337.00, coupleVg: 2523.96, zzp: 1766.77 };
   var LEGES = { adult: 254, minor: 85, tr: 85, trMinor: 46, nat: 1139, natPartner: 1454, natAsiel: 847, natAsielPartner: 1163 };
+  var LY = 2026;
+  if (new Date() >= new Date(2027, 0, 1)) { // IND 16-12-2026 (until 30 June 2027), Stcrt. 2026, 35174 and 31976
+    LY = 2027; N = { single: 1669.50, singleVg: 1803.06, couple: 2385.00, coupleVg: 2575.80, zzp: 1803.06 };
+    LEGES = { adult: 263, minor: 88, tr: 88, trMinor: 48, nat: 1180, natPartner: 1506, natAsiel: 877, natAsielPartner: 1205 };
+  }
   var TEMP = ['studie', 'zoekjaar', 'aupair', 'seizoen', 'stage', 'ict', 'uitwisseling', 'medisch', 'humanitair_t', 'other_t'];
   var MONTHS = AR ? ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
     : lang === 'en' ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -157,8 +162,8 @@
       a7116: '<b>7116 Bijlage inburgeringsvereiste</b>: إثبات الاندماج أو الإعفاء (نسخ مصدّقة، إلا نسخة شهادة الاندماج).',
       a7111: '<b>7111 Bewijsmiddelen inkomen</b>: قائمة إرشادية بأوراق الدخل. <b>لا ترسلها</b>.',
       cover: 'ورقة الغلاف (voorblad) بحجم A4، ونسخ واضحة فقط دون دبابيس، ورقم V على كل نسخة.',
-      leges: function (x) { return 'رسوم الإقامة الدائمة 2026: <b>' + x + ' يورو</b>، ولا تُعاد عند الرفض.'; },
-      natLeges: function (x, y) { return 'رسوم التجنّس 2026: <b>' + x + ' يورو</b> وحدك، أو <b>' + y + ' يورو</b> مع الشريك.'; },
+      leges: function (x) { return 'رسوم الإقامة الدائمة ' + LY + ': <b>' + x + ' يورو</b>، ولا تُعاد عند الرفض.'; },
+      natLeges: function (x, y) { return 'رسوم التجنّس ' + LY + ': <b>' + x + ' يورو</b> وحدك، أو <b>' + y + ' يورو</b> مع الشريك.'; },
       timing: 'قدّم <b>قبل انتهاء إقامتك الحالية</b>، ولا تقدّم قبل اكتمال الخمس سنوات بأكثر من 3 أشهر. القرار عادة خلال 6 أشهر.'
     },
     docs: {
@@ -305,8 +310,8 @@
       a7112: '<b>7112 Statement of income of self-employed entrepreneur</b>: signed by an accountant with a BECON number.',
       a7116: '<b>7116 Appendix integration requirement</b>: proof of integration or exemption (certified copies, except the diploma).',
       a7111: '<b>7111 Evidence of income</b>: list of income evidence. <b>Do not send it in</b>.', cover: 'Cover sheet on A4, clear copies without staples, V-number on every copy.',
-      leges: function (x) { return 'Fee for permanent residence 2026: <b>€' + x + '</b>; no refund if rejected.'; },
-      natLeges: function (x, y) { return 'Fee for naturalisation 2026: <b>€' + x + '</b> alone or <b>€' + y + '</b> with partner.'; },
+      leges: function (x) { return 'Fee for permanent residence ' + LY + ': <b>€' + x + '</b>; no refund if rejected.'; },
+      natLeges: function (x, y) { return 'Fee for naturalisation ' + LY + ': <b>€' + x + '</b> alone or <b>€' + y + '</b> with partner.'; },
       timing: 'Make sure the IND has your application <b>before your permit expires</b>, and not earlier than 3 months before you reach 5 years. Decision usually within 6 months.'
     },
     docs: {
@@ -447,8 +452,8 @@
       a7112: '<b>7112 Verklaring inkomen zelfstandig ondernemer</b>: ondertekend door een accountant met BECON-nummer.',
       a7116: '<b>7116 Bijlage inburgeringsvereiste</b>: bewijs van inburgering of vrijstelling (gewaarmerkte kopieën, behalve het diploma).',
       a7111: '<b>7111 Bewijsmiddelen inkomen</b>: lijst met inkomensbewijzen. <b>Niet meesturen</b>.', cover: 'Voorblad op A4, duidelijke kopieën zonder nietjes, V-nummer op elke kopie.',
-      leges: function (x) { return 'Leges permanent verblijf 2026: <b>€ ' + x + '</b>; geen terugbetaling bij afwijzing.'; },
-      natLeges: function (x, y) { return 'Leges naturalisatie 2026: <b>€ ' + x + '</b> alleen of <b>€ ' + y + '</b> met partner.'; },
+      leges: function (x) { return 'Leges permanent verblijf ' + LY + ': <b>€ ' + x + '</b>; geen terugbetaling bij afwijzing.'; },
+      natLeges: function (x, y) { return 'Leges naturalisatie ' + LY + ': <b>€ ' + x + '</b> alleen of <b>€ ' + y + '</b> met partner.'; },
       timing: 'Zorg dat de IND je aanvraag heeft <b>vóór je vergunning verloopt</b>, en niet eerder dan 3 maanden vóór je 5 jaar haalt. Beslissing meestal binnen 6 maanden.'
     },
     docs: {
