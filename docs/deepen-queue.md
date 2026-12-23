@@ -39,8 +39,8 @@
 - [x] bsn-municipality-registration (2026-12-21)
 - [x] cbr-driving-license-netherlands (2026-12-22)
 - [x] debt-help-schuldhulp (2026-12-21)
-- [ ] digid-registration-guide | FAQ 6 | examples 0 | (no module: edit the HTML of both languages directly)
-- [ ] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
+- [x] digid-registration-guide | FAQ 6 | examples 0 | (no module: edit the HTML of both languages directly)
+- [x] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
 - [ ] energy-contracts-saving-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_energy.py
 - [ ] health-insurance-2027 | FAQ 6 | examples 0 | tools/articles/modules/a_health27.py
 - [ ] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py

@@ -14,3 +14,31 @@ faq=[('How long may probation last?','1 month for temporary > 6 months and < 2 y
 src_labels=['Rijksoverheid · How long does my probation last? (Dutch)','Rijksoverheid · When does my temporary contract become a permanent contract? (Dutch)','Rijksoverheid · What is a notice of non-renewal? (Dutch)','Rijksoverheid · Employer’s notice period (Dutch)','Rijksoverheid · How high is the transition payment? (Dutch)','Rijksoverheid · How much pay do I get if I am sick? (Dutch)','Rijksoverheid · How long do I get pay if I am sick? (Dutch)','Rijksoverheid · How high is my holiday allowance? (Dutch)','Rijksoverheid · More security for people with a flex contract (7-7-2026) (Dutch)'],
 src_note='All rules and amounts checked on the Rijksoverheid on 4 October 2026. Your collective agreement may differ. This is general information, not legal advice; in a dispute contact the Juridisch Loket.',
 )
+
+#deepen-2026-12-23 (mirrors the AR/NL block; Rijksoverheid re-read 23-12-2026)
+from a_student_finance import T
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(EN, 'body', '<li>maximum 2026: <strong>€102,000 gross</strong>, or one year’s salary if that is higher.</li>',
+ '<li>maximum 2026: <strong>€102,000 gross</strong>; in 2027: <strong>€106,000 gross</strong>. If your annual salary is higher, at most one gross annual salary.</li>')
+_rep(EN, 'body', '<li><strong>Temp workers</strong> get at least equivalent working conditions; the most insecure phases are shortened from one and a half years to 1 year.</li>',
+ '<li><strong>Temp workers</strong> get at least equivalent working conditions to people employed directly. <strong>This part starts earlier: on 31 December 2026.</strong> Shortening the most insecure phases from one and a half years to 1 year comes with the rest of the act.</li>')
+_rep(EN, 'body', '<p>Until that date the current rules in this guide apply.</p>',
+ '<p>Except for the part for temp workers (31 December 2026), the current rules in this guide apply until 1 January 2028.</p>')
+EN['body'] += ('<h2 id="examples">Worked examples</h2><p><strong>Illustrative, not real people.</strong> Amounts are gross and worked out with the official rules above; your collective agreement may give more.</p>'
++T([['Temporary contract of 7 months with 2 months’ probation','For this contract probation is at most 1 month.'],
+    ['1-year contract, €2,700 a month, employer says nothing and does not renew','Payment for the missed notice: <strong>€2,700</strong>, plus a transition payment for 1 year: €2,700 ÷ 3 = <strong>€900</strong>.'],
+    ['Salary €2,400 and you fall ill','70% = €1,680. In the 1st year of sickness at least the minimum wage for your hours; in the 2nd year the employer does not have to top up.'],
+    ['Ill for 10 weeks, back at work, ill again 3 weeks later','Both periods count as 1 period of sickness and no new waiting days apply.'],
+    ['Annual salary €30,000','Holiday pay at least 8% = <strong>€2,400</strong>, usually in May or June.'],
+    ['Dismissed after 5 days on probation, €800 pay','Official example: transition payment <strong>€22.22</strong>.']],
+   ['Situation','Outcome']))
+EN['faq'] += [('Must my employer tell me that my contract is ending?','Yes, with a temporary contract of 6 months or longer: in writing and at least 1 month before the end. Nothing said: 1 month’s salary. Too late: a proportional payment.'),
+('What is the maximum transition payment in 2027?','€106,000 gross (2026: €102,000), or one gross annual salary if your annual salary is higher.'),
+('Do I get a transition payment if I am dismissed on probation?','Yes. Since 2020 you are entitled from day 1, also on probation. Official example: 5 days with €800 pay gives €22.22.'),
+('May my employer apply waiting days when I am sick?','Your employer need not pay the 1st day or the first 2 days if your contract or collective agreement says so. If you fall ill again within 4 weeks, you are paid from day 1.'),
+('How much holiday pay do I get?','At least 8% of your gross annual salary, at least once a year, usually in May or June. If you earn more than 3 times the minimum wage, less can be agreed in writing.'),
+('What notice period applies to my employer?','With a permanent contract: 1 month under 5 years, 2 months for 5 to 10 years, 3 months for 10 to 15 years and 4 months for 15 years or more. If a longer period is agreed, the employer’s must be twice as long as yours.'),
+('When do the new rules for temp workers start?','Equivalent working conditions for temp workers apply from 31 December 2026. The rest of the Flex Workers Security Act starts on 1 January 2028.'),
+('Does work through an agency count for the chain rule?','It can: for the same work with successive employers (for example first through an agency and then directly with the company) the contracts count together. Ask the Juridisch Loket about your situation.')]
+EN['src_note'] = EN['src_note'].replace('4 October 2026', '23 December 2026')

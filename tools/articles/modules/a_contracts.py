@@ -96,3 +96,55 @@ faq=[('Hoe lang mag een proeftijd duren?','1 maand bij tijdelijk > 6 maanden en 
 ('Wat is mijn opzegtermijn als ik zelf stop?','In principe 1 maand, tenzij schriftelijk anders afgesproken.'),
 ('Verandert de wet voor flexwerkers?','Ja, per 1 januari 2028. Tot dan gelden de huidige regels.')],
 src_note='Alle regels en bedragen gecontroleerd op Rijksoverheid op 4 oktober 2026. Je cao kan afwijken. Dit is algemene informatie, geen juridisch advies; neem bij een conflict contact op met het Juridisch Loket.')
+
+#deepen-2026-12-23 (Rijksoverheid pages re-read 23-12-2026; Staatsblad 2026, 206 for the 31-12-2026 date)
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(AR, 'body', '<li>الحد الأقصى في 2026: <strong>102,000 يورو إجمالي</strong>، أو راتب سنة كاملة إن كان أعلى.</li>',
+ '<li>الحد الأقصى في 2026: <strong>102,000 يورو إجمالي</strong>، وفي 2027: <strong>106,000 يورو إجمالي</strong>. وإن كان راتبك السنوي أعلى من ذلك، فالحد الأقصى راتب سنة إجمالي واحد.</li>')
+_rep(NL, 'body', '<li>maximum 2026: <strong>€ 102.000 bruto</strong>, of één jaarsalaris als dat hoger is.</li>',
+ '<li>maximum 2026: <strong>€ 102.000 bruto</strong>; in 2027: <strong>€ 106.000 bruto</strong>. Is je jaarsalaris hoger, dan maximaal één bruto jaarsalaris.</li>')
+_rep(AR, 'body', '<li><strong>عمال الوكالات</strong> يحصلون على شروط عمل مساوية على الأقل لشروط الموظفين الدائمين، وتُقصَّر المراحل الأقل أماناً من سنة ونصف إلى سنة.</li>',
+ '<li><strong>عمال الوكالات</strong> يحصلون على شروط عمل مساوية على الأقل لشروط الموظفين الذين يعملون مباشرة عند الشركة. <strong>هذا الجزء يبدأ أبكر: في 31 ديسمبر 2026.</strong> أما تقصير المراحل الأقل أماناً من سنة ونصف إلى سنة فهو مع بقية القانون.</li>')
+_rep(NL, 'body', '<li><strong>Uitzendkrachten</strong> krijgen minimaal gelijkwaardige arbeidsvoorwaarden; de meest onzekere fases worden verkort van anderhalf jaar naar 1 jaar.</li>',
+ '<li><strong>Uitzendkrachten</strong> krijgen minimaal gelijkwaardige arbeidsvoorwaarden als mensen die regulier in dienst zijn. <strong>Dit deel gaat eerder in: op 31 december 2026.</strong> Het verkorten van de meest onzekere fases van anderhalf jaar naar 1 jaar hoort bij de rest van de wet.</li>')
+_rep(AR, 'body', '<p>حتى ذلك التاريخ تبقى القواعد الحالية في هذا الدليل سارية. سنحدّث الدليل عند صدور التفاصيل التطبيقية.</p>',
+ '<p>باستثناء جزء عمال الوكالات (31 ديسمبر 2026)، تبقى القواعد الحالية في هذا الدليل سارية حتى 1 يناير 2028.</p>')
+_rep(NL, 'body', '<p>Tot die datum gelden de huidige regels uit deze gids.</p>',
+ '<p>Behalve het deel voor uitzendkrachten (31 december 2026) gelden tot 1 januari 2028 de huidige regels uit deze gids.</p>')
+_rep(AR, 'body', '<li>إن كُتب في العقد منذ البداية أنه لن يكون هناك عقد تالٍ، فهذا يتعامل مع المسألة بشكل مختلف؛ اقرأ البند.</li>',
+ '<li>إن كتب صاحب العمل منذ بداية العقد، وكتابياً، أنه لن يكون هناك عقد تالٍ، فقد أدّى واجب الإبلاغ. وإن لم يبلغك إطلاقاً فتستحق راتب شهر كامل. ولا تنطبق هذه المهلة إن كان في العقد بند وكالة التوظيف (uitzendbeding).</li>')
+AR['body'] += ('<h2 id="examples">أمثلة محسوبة</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> الأرقام إجمالية (bruto) ومحسوبة بالقواعد الرسمية المذكورة أعلاه، والـCAO قد يعطيك أكثر.</p>'
++T([['عقد مؤقت 7 أشهر وفيه فترة تجربة شهران','الحد الأقصى لهذا العقد شهر واحد فقط.'],
+    ['عقد مؤقت سنة براتب 2,700 يورو، ولم يخبرك صاحب العمل بشيء، ثم لم يجدده','راتب شهر بسبب عدم الإبلاغ: <strong>2,700 يورو</strong>، وتعويض الفصل عن سنة: 2,700 ÷ 3 = <strong>900 يورو</strong>.'],
+    ['راتب 2,400 يورو ومرضت','70% = 1,680 يورو. في السنة الأولى لا يقل عن الحد الأدنى للأجر لساعاتك، وفي السنة الثانية لا يلزم هذا التكميل.'],
+    ['مرضت 10 أسابيع، رجعت للعمل، ثم مرضت بعد 3 أسابيع','الفترتان تُحسبان فترة مرض واحدة، ولا تُطبق أيام الانتظار في المرة الثانية.'],
+    ['راتب سنوي 30,000 يورو','بدل العطلة 8% على الأقل = <strong>2,400 يورو</strong>، ويُدفع غالباً في مايو أو يونيو.'],
+    ['فُصلت في فترة التجربة بعد 5 أيام، وأجرها 800 يورو','المثال الرسمي: تعويض الفصل <strong>22.22 يورو</strong>.']],
+   ['الحالة','النتيجة']))
+NL['body'] += ('<h2 id="examples">Rekenvoorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Bedragen zijn bruto en berekend met de officiële regels hierboven; je cao kan meer geven.</p>'
++T([['Tijdelijk contract van 7 maanden met 2 maanden proeftijd','Voor dit contract is de proeftijd maximaal 1 maand.'],
+    ['Contract van 1 jaar, € 2.700 per maand, werkgever meldt niets en verlengt niet','Vergoeding voor de gemiste aanzegging: <strong>€ 2.700</strong>, plus transitievergoeding over 1 jaar: € 2.700 ÷ 3 = <strong>€ 900</strong>.'],
+    ['Salaris € 2.400 en je wordt ziek','70% = € 1.680. In het 1e ziektejaar minimaal het minimumloon voor je uren; in het 2e jaar hoeft de werkgever niet aan te vullen.'],
+    ['10 weken ziek, aan het werk, na 3 weken opnieuw ziek','Beide periodes tellen als 1 ziekteperiode en er gelden geen nieuwe wachtdagen.'],
+    ['Jaarsalaris € 30.000','Vakantiegeld minimaal 8% = <strong>€ 2.400</strong>, meestal in mei of juni.'],
+    ['Na 5 dagen ontslagen in de proeftijd, € 800 loon','Officieel voorbeeld: transitievergoeding <strong>€ 22,22</strong>.']],
+   ['Situatie','Uitkomst']))
+AR['faq'] += [('هل يجب أن يخبرني صاحب العمل أن عقدي سينتهي؟','نعم في العقد المؤقت لـ6 أشهر أو أكثر: كتابياً وقبل شهر على الأقل من النهاية. إن لم يخبرك تستحق راتب شهر، وإن تأخر فتعويضاً بقدر التأخير.'),
+('كم الحد الأقصى لتعويض الفصل في 2027؟','106,000 يورو إجمالي (102,000 في 2026)، أو راتب سنة إجمالي إن كان راتبك السنوي أعلى من ذلك.'),
+('هل أستحق تعويض الفصل إن فُصلت في فترة التجربة؟','نعم. منذ 2020 تستحقه من اليوم الأول، حتى في فترة التجربة. المثال الرسمي: 5 أيام عمل بأجر 800 يورو تعطي 22.22 يورو.'),
+('هل يجوز لصاحب العمل ألا يدفع أول يوم مرض؟','يجوز له عدم دفع اليوم الأول أو أول يومين (wachtdagen) إن كان ذلك في عقدك أو الـCAO. لكن إن مرضت من جديد خلال 4 أسابيع فتُدفع من اليوم الأول.'),
+('كم بدل العطلة (vakantiegeld)؟','8% على الأقل من راتبك السنوي الإجمالي، ويُدفع مرة في السنة على الأقل، غالباً في مايو أو يونيو. إن كان راتبك أكثر من 3 أضعاف الحد الأدنى فيجوز الاتفاق كتابياً على أقل.'),
+('ما مهلة الإنذار التي يلتزم بها صاحب العمل؟','في العقد الدائم: شهر لأقل من 5 سنوات خدمة، شهران من 5 إلى 10، 3 أشهر من 10 إلى 15، و4 أشهر لـ15 سنة أو أكثر. إن اتُّفق على مهلة أطول فيجب أن تكون مهلته ضعف مهلتك.'),
+('متى تبدأ القواعد الجديدة لعمال الوكالات؟','شروط العمل المساوية لعمال الوكالات تبدأ في 31 ديسمبر 2026. بقية قانون العقود المرنة تبدأ في 1 يناير 2028.'),
+('هل يُحسب عملي عبر وكالة ضمن سلسلة العقود؟','قد يُحسب: إن عملت نفس العمل عند أصحاب عمل متتالين (مثلاً عبر الوكالة ثم مباشرة عند الشركة) فتُحسب العقود معاً. اسأل Juridisch Loket عن حالتك.')]
+NL['faq'] += [('Moet mijn werkgever laten weten dat mijn contract stopt?','Ja, bij een tijdelijk contract van 6 maanden of langer: schriftelijk en uiterlijk 1 maand voor het einde. Niets gemeld: 1 maandsalaris. Te laat: een evenredige vergoeding.'),
+('Wat is de maximale transitievergoeding in 2027?','€ 106.000 bruto (2026: € 102.000), of één bruto jaarsalaris als je jaarsalaris hoger is.'),
+('Krijg ik een transitievergoeding bij ontslag in de proeftijd?','Ja. Sinds 2020 heb je vanaf dag 1 recht, ook in de proeftijd. Officieel voorbeeld: 5 dagen met € 800 loon geeft € 22,22.'),
+('Mag mijn werkgever wachtdagen toepassen bij ziekte?','Over de 1e dag of de eerste 2 dagen mag hij geen loon betalen als dat in je contract of cao staat. Word je binnen 4 weken opnieuw ziek, dan krijg je vanaf dag 1 betaald.'),
+('Hoeveel vakantiegeld krijg ik?','Minimaal 8% van je brutojaarsalaris, minstens 1 keer per jaar, meestal in mei of juni. Verdien je meer dan 3 keer het minimumloon, dan kan schriftelijk minder worden afgesproken.'),
+('Welke opzegtermijn geldt voor mijn werkgever?','Bij een vast contract: 1 maand bij korter dan 5 jaar, 2 maanden bij 5 tot 10 jaar, 3 maanden bij 10 tot 15 jaar en 4 maanden bij 15 jaar of langer. Bij een langere afspraak moet zijn termijn 2 keer zo lang zijn als die van jou.'),
+('Wanneer gaan de nieuwe regels voor uitzendkrachten in?','Gelijkwaardige arbeidsvoorwaarden voor uitzendkrachten gelden vanaf 31 december 2026. De rest van de Wet meer zekerheid flexwerkers gaat in op 1 januari 2028.'),
+('Telt werk via een uitzendbureau mee voor de ketenregeling?','Dat kan: bij hetzelfde werk bij opvolgende werkgevers (bijvoorbeeld eerst via een uitzendbureau en daarna direct bij het bedrijf) tellen de contracten samen. Vraag het Juridisch Loket naar jouw situatie.')]
+AR['src_note'] = AR['src_note'].replace('4 أكتوبر 2026', '23 ديسمبر 2026')
+NL['src_note'] = NL['src_note'].replace('4 oktober 2026', '23 december 2026')
