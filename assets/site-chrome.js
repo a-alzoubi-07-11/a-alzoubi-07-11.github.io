@@ -84,7 +84,7 @@ if(header){
   const b=document.createElement("button");b.type="button";b.className="sc-search-btn";b.setAttribute("aria-label",L.label);b.title=L.btn;
   b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
   b.addEventListener("click",openSearch);
-  const anchor=header.querySelector(".lang-button, .lang-btn, .tl-right, a[hreflang]");
+  const anchor=header.querySelector(".lang-button, .lang-btn, .tl-right, .lsw, a[hreflang]");
   if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(b,anchor);else header.append(b);
 }
 addEventListener("keydown",e=>{if(e.key==="/"&&!/input|textarea|select/i.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();openSearch()}});
@@ -109,7 +109,7 @@ check();
 void rtl;
 
 /* ---- share + "did this help?" box at the end of guides and tools ---- */
-if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=5";tm.defer=true;document.head.append(tm);}
+if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=6";tm.defer=true;document.head.append(tm);}
 if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=4";ms.defer=true;document.head.append(ms);}
 if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=4";es.defer=true;document.head.append(es);}
 

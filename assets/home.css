@@ -22,7 +22,6 @@
 .hm .skip-link{position:absolute;inset-inline-start:8px;top:-60px;z-index:999;background:#fff;color:var(--ap-text);padding:.5rem .9rem;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
 .hm .skip-link:focus{top:8px}
 @media(max-width:720px){.hm .hm-topnav a:nth-child(n+3){display:none}.hm .hm-topnav a{font-size:13px;padding:.3rem .45rem}.hm .topbar{padding:.35rem 14px}}
-@media(max-width:420px){html[lang="nl"] .hm .hm-topnav a:nth-child(n+2){display:none}}
 
 /* ---------- hero ---------- */
 .hm .hm-hero{background:#fff;padding:64px 0 56px;text-align:center}
@@ -132,7 +131,7 @@ html[lang="nl"] .hm .hm-hero h1{max-width:20ch;letter-spacing:-.02em}
 .hm .hm-search .search-input{padding-inline:46px 16px}
 .hm .hm-search .search-input::-webkit-search-cancel-button{opacity:.5}
 .hm .tl-brand{flex:none}
-@media(max-width:420px){.hm .hm-topnav a:nth-child(n+2){display:none}}
+@media(max-width:600px){.hm .hm-topnav a:nth-child(n+2){display:none}}
 
 /* search results must sit above the updates strip and later sections */
 .hm .hm-hero{position:relative;z-index:30}

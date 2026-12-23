@@ -26,6 +26,8 @@
   ],
   "categories": {
     "government": [
+      {"host": "www.volkshuisvestingnederland.nl", "use": "Ministry of BZK: housing and rent rules"},
+      {"host": "volkshuisvestingnederland.nl", "use": "Ministry of BZK: housing and rent rules"},
       {
         "host": "www.rijksoverheid.nl",
         "use": "Rijksoverheid: news, ministries, Q&A pages"
