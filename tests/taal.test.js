@@ -9,4 +9,5 @@ for(const l of ["a1","a2","b1","b2","b2p","c1"]){const D=B[l];if(!D){bad("missin
  D.sets.forEach(s=>{pair(s.t,l+" set");if(s.from+s.n>D[s.k].length)bad(l+" set "+s.t[1]+": range")});if(D.v.length!==D.sets.filter(s=>s.k==="v").reduce((a,s)=>a+s.n,0)||!D.v.length)bad(l+": every word question needs a set");
  for(const k of ["w","s"])D[k].forEach((q,i)=>{const id=l+"."+k+"."+i,n=q.m.split(/\s+/).length;op++;pair(q.t,id);q.c.forEach(c=>pair(c,id));
   if(k==="w"&&(n<q.n[0]||n>q.n[1]))bad(id+": model has "+n+" words, range "+q.n)});}
+require("../assets/taal/en.js");(function walk(x){if(Array.isArray(x)&&x.length===2&&typeof x[1]==="string"&&/[\u0600-\u06ff]/.test(x[0])){if(!window.GN_TAAL_EN[x[1]])bad("no English in assets/taal/en.js for: "+x[1])}else if(x&&typeof x==="object")Object.values(x).forEach(walk)})(B);
 if(!fail)console.log("ok   "+mc+" explained questions, "+op+" writing and speaking tasks, 6 levels");process.exit(fail?1:0);

@@ -27,7 +27,7 @@ const css=`
 .sc-search-btn:hover{background:rgba(0,0,0,.05);opacity:1}
 .sc-search-btn svg{width:18px;height:18px}
 .sc-ov{position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.28);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;justify-content:center;align-items:flex-start;padding:max(10vh,24px) 16px 16px;opacity:0;transition:opacity .2s}
-.sc-ov.sc-open{opacity:1}
+.sc-ov[hidden]{display:none}.sc-ov.sc-open{opacity:1}
 .sc-panel{width:min(640px,100%);background:#fff;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.25);padding:14px;font-family:var(--ap-font,system-ui)}
 .sc-row{display:flex;align-items:center;gap:8px}
 .sc-row .ss-wrap{flex:1}
@@ -109,10 +109,10 @@ check();
 void rtl;
 
 /* ---- share + "did this help?" box at the end of guides and tools ---- */
-if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=2";tm.defer=true;document.head.append(tm);}
-if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=3";ms.defer=true;document.head.append(ms);}
-if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=3";es.defer=true;document.head.append(es);}
+if(!document.querySelector('script[src*="tools-menu.js"]')){const tm=document.createElement("script");tm.src="/assets/tools-menu.js?v=4";tm.defer=true;document.head.append(tm);}
+if(!document.querySelector('script[src*="motion.js"]')){const ms=document.createElement("script");ms.src="/assets/motion.js?v=4";ms.defer=true;document.head.append(ms);}
+if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=4";es.defer=true;document.head.append(es);}
 
 /* ---- partner offers bar (only when assets/partners.json has an active offer) ---- */
-if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=12";ps.defer=true;document.head.append(ps);}
+if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=13";ps.defer=true;document.head.append(ps);}
 })();

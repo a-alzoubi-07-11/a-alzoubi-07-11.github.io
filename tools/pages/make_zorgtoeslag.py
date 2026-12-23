@@ -1,3 +1,4 @@
+# NOTE: the published page was improved by hand afterwards (live result, 2027 table). Running this again overwrites that.
 """Build the zorgtoeslag 2026 calculator pages (AR + NL), reusing the kindgebonden-budget page builder.
 
 Run: python3 tools/pages/make_zorgtoeslag.py
@@ -11,7 +12,7 @@ SLUG = 'zorgtoeslag'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 k.HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1">'
-          '<script src="/assets/calc-zorgtoeslag.js?v=3" defer></script>')
+          '<script src="/assets/calc-zorgtoeslag.js?v=4" defer></script>')
 T_ = 'https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/'
 k.SOURCES = [
     ('Dienst Toeslagen · Berekening zorgtoeslag 2026 (pdf)', 'https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z61fd.pdf'),

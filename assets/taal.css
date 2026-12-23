@@ -57,3 +57,30 @@ a.ta-btn{display:inline-flex;align-items:center;text-decoration:none;color:#fff}
 .ta-back{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #c7c7cc;background:#fff;color:#1d1d1f;cursor:pointer}
 @media(max-width:760px){.ta-subs{grid-template-columns:repeat(3,1fr)}.ta-less{grid-template-columns:1fr}}
 @media(max-width:480px){.ta-levels{grid-template-columns:1fr 1fr}}
+
+/* placement test: full-screen exam, parts and progress, level report */
+html.ta-lock{overflow:hidden}
+#taal.ta-full{position:fixed;inset:0;z-index:2147483000;margin:0;overflow:auto;background:#fff;padding:max(14px,env(safe-area-inset-top)) 16px 40px}
+#taal.ta-full>*{max-width:760px;margin-inline:auto}
+.ta-hud{margin-bottom:4px}.ta-hud-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.ta-parts{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:0!important;margin:12px auto 8px!important;font-size:12.5px;color:#5e5e63;text-align:center}
+.ta-parts li{display:flex;flex-direction:column;align-items:center;gap:3px;margin:0!important;min-width:0;overflow-wrap:anywhere}
+.ta-parts span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f0f0f3;font-weight:700}
+.ta-parts .now{color:#1d1d1f;font-weight:700}.ta-parts .now span{background:#1d1d1f;color:#fff}.ta-parts .done span{background:#15803d;color:#fff}
+.ta-prog{height:8px;border-radius:99px;background:#f0f0f3;overflow:hidden}.ta-prog i{display:block;height:100%;background:#15803d;transition:width .3s}
+.ta-badge{display:grid;place-items:center;width:120px;height:120px;margin:6px auto;border-radius:50%;background:#5b3a9e;color:#fff;font-size:38px;font-weight:800;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ta-scale{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:0!important;margin:14px 0!important;text-align:center;font-weight:700;font-size:14px}
+.ta-scale li{margin:0!important;padding:8px 0;border-radius:8px;background:#f0f0f3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ta-scale .on{background:#e4dcf4}.ta-scale .me{background:#5b3a9e;color:#fff}
+.ta-meter{display:block;height:6px;border-radius:99px;background:#f0f0f3;margin-top:4px;min-width:60px}.ta-meter i{display:block;height:100%;border-radius:99px;background:#5b3a9e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ta-plan li{margin:6px 0}.ta-plan a{display:inline-block;padding:10px 0}
+@media(max-width:480px){.ta-parts li{font-size:10.5px}.ta-tab th,.ta-tab td{padding:10px 4px;font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){.ta-prog i{transition:none}}
+@media print{#taal.ta-full{position:static;overflow:visible}html.ta-lock{overflow:visible}#taal .ta-hud{display:none}}
+
+/* professional vocabulary (vaktaal) */
+.vt-label{font-weight:700;margin:14px 0 8px}
+.ta-card select,.ta-card input[type=search]{font:inherit;width:100%;max-width:420px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid #c7c7cc;background:#fff;color:#1d1d1f;margin-bottom:8px}
+.ta-btn.vt-go{background:#15803d;border-color:#15803d;color:#fff}.ta-btn.vt-go:hover{background:#116530}
+.vt-opt{text-align:start}.vt-say{border:0;background:none;font-size:20px;cursor:pointer;min-width:44px;min-height:44px}
+.vt-level{text-align:center;font-size:19px}

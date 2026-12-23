@@ -1,3 +1,4 @@
+# NOTE: the published page was improved by hand afterwards (live result, 2027 table). Running this again overwrites that.
 """Build the kindgebonden budget 2026 calculator pages (AR + NL).
 
 Run: python3 tools/pages/make_kindgebondenbudget.py
@@ -13,7 +14,7 @@ SLUG = 'kindgebonden-budget'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1">'
-        '<script src="/assets/calc-kindgebondenbudget.js?v=2" defer></script>')
+        '<script src="/assets/calc-kindgebondenbudget.js?v=3" defer></script>')
 
 PROEF = 'https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/hulpmiddel-proefberekening-toeslagen'
 SOURCES = [

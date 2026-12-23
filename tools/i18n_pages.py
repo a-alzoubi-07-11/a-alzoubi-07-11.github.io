@@ -225,6 +225,8 @@ def apply(rel, src, edits, ld_map):
     src = LD.sub(fix_ld, src)
     for a, b in ARIA.items():
         src = src.replace(f'aria-label="{a}"', f'aria-label="{b}"')
+    # English explanations for the practice bank load before taal.js
+    src = re.sub(r'(?=<script src="/assets/taal\.js\?)', '<script src="/assets/taal/en.js?v=1" defer></script>', src)
     path = rel[3:] if rel.startswith('nl/') else rel
     src = src.replace('<html lang="nl" dir="ltr" data-fixed-language="nl"', '<html lang="en" dir="ltr" data-fixed-language="en"', 1)
     src = re.sub(r'<html lang="nl"', '<html lang="en"', src, 1)

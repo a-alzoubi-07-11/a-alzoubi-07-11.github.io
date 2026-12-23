@@ -21,7 +21,7 @@ async function refresh(){
  finally{busy=false}
 }
 const style=document.createElement("style");
-style.textContent="#gids-visitor-counter{position:fixed;z-index:1000;inset-inline-start:18px;inset-block-end:calc(20px + env(safe-area-inset-bottom));padding:9px 14px;border:1px solid rgba(255,255,255,.9);border-radius:999px;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 22px rgba(15,23,42,.12);color:#3a3a3c;font:600 12px/1.2 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;pointer-events:none}@media(max-width:480px){#gids-visitor-counter{inset-inline-start:10px;inset-block-end:calc(14px + env(safe-area-inset-bottom));font-size:11px;padding:8px 11px}}";
+style.textContent="#gids-visitor-counter{position:fixed;z-index:1000;inset-inline-start:18px;inset-block-end:calc(20px + env(safe-area-inset-bottom));padding:9px 14px;border:1px solid rgba(255,255,255,.9);border-radius:999px;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 22px rgba(15,23,42,.12);color:#3a3a3c;font:600 12px/1.2 var(--ap-font,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif);pointer-events:none}@media(max-width:480px){#gids-visitor-counter{inset-inline-start:10px;inset-block-end:calc(14px + env(safe-area-inset-bottom));font-size:11px;padding:8px 11px}}";
 document.head.appendChild(style);
 window.addEventListener("mbo:consentchange",e=>{if(e.detail?.analytics)refresh();else document.getElementById("gids-visitor-counter")?.remove()});
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",refresh,{once:true});else refresh();

@@ -61,7 +61,7 @@ html[lang="nl"] .hm .hm-hero h1{max-width:20ch;letter-spacing:-.02em}
 .hm .hm-rail[hidden]{display:none}
 .hm .hm-rail li{scroll-snap-align:start;margin:0;padding:0;list-style:none}
 @media(min-width:640px){.hm .hm-rail{grid-auto-columns:minmax(180px,1fr)}}
-@media(min-width:1000px){.hm .hm-rail{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible}.hm #rail-life,.hm .hm-rail-3{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.hm .hm-rail{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible}.hm #rail-life .hm-rail,.hm .hm-rail-3{grid-template-columns:repeat(3,1fr)}}
 .hm .hm-tool{display:flex;flex-direction:column;gap:6px;height:100%;min-height:128px;padding:20px 20px 18px;background:#fff;border:0;border-radius:18px;
   color:var(--ap-text);text-decoration:none;cursor:pointer;font:inherit;text-align:start;width:100%;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
 .hm .hm-tool:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.07)}

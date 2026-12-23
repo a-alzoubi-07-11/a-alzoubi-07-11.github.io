@@ -25,7 +25,7 @@ const css=`.eg{margin:34px 0 10px;padding:18px 20px;border-radius:18px;backgroun
 .eg-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .eg-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:0;font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none!important;background:var(--eg-btn);color:var(--eg-txt)!important;box-shadow:inset 0 0 0 1px var(--eg-line)}
 .eg-btn:hover{box-shadow:inset 0 0 0 1px var(--eg-line-h)}
-.eg-wa{background:#128c4a;color:#fff!important;box-shadow:none}.eg-wa:hover{background:#0f7a40;box-shadow:none}
+.eg-wa{background:#0f7d41;color:#fff!important;box-shadow:none}.eg-wa:hover{background:#0b6a36;box-shadow:none}
 .eg-tg{background:#1f7ab8;color:#fff!important;box-shadow:none}.eg-tg:hover{background:#1a6aa0;box-shadow:none}
 .eg-fb{background:#1b5fc7;color:#fff!important;box-shadow:none}.eg-fb:hover{background:#174fa6;box-shadow:none}
 .eg-btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -61,7 +61,8 @@ function buttons(small){const h=hrefs(),t=s=>small?`<span class="eg-t">${s}</spa
 const top=document.createElement("div");top.className="eg-top";top.setAttribute("role","group");top.setAttribute("aria-label",T.share);
 top.innerHTML=`<span class="eg-lbl">${T.shareShort}</span>${buttons(true)}<span class="eg-st" role="status" aria-live="polite"></span>`;
 const h1=reader.querySelector("h1"),sum=reader.querySelector("h1 + .summary, h1 ~ p.summary");
-if(sum)sum.after(top);else if(h1)(h1.closest('.tk-head')||h1).after(top);
+const tool=document.querySelector('main .tool-section');
+if(tool)tool.after(top);else if(sum)sum.after(top);else if(h1)(h1.closest('.tk-head')||h1).after(top);
 // end box
 const box=document.createElement("section");box.className="eg";box.setAttribute("aria-label",T.share);
 box.innerHTML=`<h2>${T.share}</h2><div class="eg-row eg-share">${buttons(false)}</div>
