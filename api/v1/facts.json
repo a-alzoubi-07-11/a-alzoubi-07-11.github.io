@@ -79,6 +79,15 @@
     "couple": 2385.0,
     "coupleWithHolidayAllowance": 2575.8
    }
+  },
+  "rdw.fine.uninsured": {
+   "year": 2026,
+   "verifiedAt": "2026-12-23",
+   "source": "https://www.rdw.nl/paginas/boetebedragen",
+   "values": {
+    "car": 500,
+    "moped": 480
+   }
   }
  }
 }

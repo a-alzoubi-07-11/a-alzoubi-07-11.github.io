@@ -1,0 +1,23 @@
+// Car insurance tool: cover advice, ranking of quotes, car age and money input.
+const assert = require('assert');
+const { advise, rank, ageOf, norm, money } = require('../assets/autoverzekering.js');
+assert.deepStrictEqual(advise(5, false, true), { c: 'full', alt: 'limited' });
+assert.deepStrictEqual(advise(5, false, false), { c: 'full', alt: '' });
+assert.deepStrictEqual(advise(6, false, true), { c: 'limited', alt: 'wa' });
+assert.deepStrictEqual(advise(9, false, false), { c: 'limited', alt: 'full' });
+assert.deepStrictEqual(advise(10, false, true), { c: 'wa', alt: '' });
+assert.deepStrictEqual(advise(10, false, false), { c: 'wa', alt: 'limited' });
+assert.deepStrictEqual(advise(12, true, true), { c: 'full', alt: '' });
+const r = rank([{ name: 'A', month: 50, once: 0, risk: 150 }, { name: 'B', month: 48, once: 60, risk: 0 }, { name: 'C', month: 0 }]);
+assert.deepStrictEqual(r.map(x => [x.name, x.year, x.claim]), [['A', 600, 750], ['B', 636, 636]]);
+const now = new Date(2026, 11, 23);
+assert.strictEqual(ageOf('20161224', now), 9);
+assert.strictEqual(ageOf('20161223', now), 10);
+assert.strictEqual(ageOf('', now), null);
+assert.strictEqual(norm('gx-232-f'), 'GX232F');
+assert.strictEqual(money('47,50'), 47.5);
+assert.strictEqual(money('€ 1.250'), 1250);
+assert.strictEqual(money('47.50'), 47.5);
+assert.strictEqual(money(''), 0);
+assert.strictEqual(rank([{ name: 'A', month: 50, risk: null }])[0].claim, null);
+console.log('autoverzekering: cover advice, quote ranking, age and money input match');

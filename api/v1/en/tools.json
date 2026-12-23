@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 29,
+ "count": 30,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -325,6 +325,18 @@
     "ar": "https://gidsnederland.nl/calculators/rijbewijs-omwisselen.html",
     "nl": "https://gidsnederland.nl/nl/calculators/rijbewijs-omwisselen.html",
     "en": "https://gidsnederland.nl/en/calculators/rijbewijs-omwisselen.html"
+   }
+  },
+  {
+   "id": "autoverzekering",
+   "title": "Cheapest car insurance",
+   "summary": "Which cover fits and which quote wins",
+   "url": "https://gidsnederland.nl/en/calculators/autoverzekering.html",
+   "group": "Car and transport",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/autoverzekering.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/autoverzekering.html",
+    "en": "https://gidsnederland.nl/en/calculators/autoverzekering.html"
    }
   },
   {

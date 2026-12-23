@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, tool_head, SITE  # noqa: E402
 
 P = 'calculators/programmas-werk.html'
-HEAD = ''.join(f'<link rel="stylesheet" href="/assets/{c}?v={v}">' for c, v in (('tools.css', 1), ('tool-app.css', 1), ('toeslagen-check.css', 1), ('werk-route.css', 2), ('programmas.css', 1))) + '<script src="/assets/programmas.js?v=1" defer></script>'
+HEAD = ''.join(f'<link rel="stylesheet" href="/assets/{c}?v={v}">' for c, v in (('tools.css', 1), ('tool-app.css', 1), ('toeslagen-check.css', 1), ('werk-route.css', 2), ('programmas.css', 2))) + '<script src="/assets/programmas.js?v=1" defer></script>'
 RTH = 'https://talent.refugeetalenthub.com/'
 ACC = RTH + 'activiteiten'
 

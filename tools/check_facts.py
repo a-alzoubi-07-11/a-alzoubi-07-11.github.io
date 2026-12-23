@@ -36,6 +36,11 @@ for p in ("nl/articles/dutch-naturalisation-guide.html",):
     need(p, *(nl(nat[k]) for k in ("single", "withPartner", "asylumOrStatelessWithPartner")))
     forbid(p, "minstens een jaar geldig")
 forbid("assets/permres-check.js", "قد يُطلب منك التخلي عن جنسيتك (حماية ثانوية)", "bij subsidiaire bescherming kan afstand nodig zijn")
+# the fine on the car insurance pages (written per language)
+fine = F["rdw.fine.uninsured"]["values"]["car"]
+need("calculators/autoverzekering.html", f"<b>{fine} يورو</b>")
+need("nl/calculators/autoverzekering.html", f"<b>€ {fine}</b>")
+need("en/calculators/autoverzekering.html", f"<b>€{fine}</b>")
 for p in problems:
     print("facts:", p)
 sys.exit(1 if problems else 0)

@@ -1,0 +1,41 @@
+/* Car insurance: own colour; form and buttons come from toeslagen-check.css */
+#tc-app.av{--c:#8a3b12;--s:#fbeee6;--n:#8a3b12}
+.av-bar{position:sticky;top:104px;z-index:5;display:grid;margin-bottom:18px;padding:10px 16px;border-radius:16px;background:var(--c);line-height:1.45;text-decoration:none;box-shadow:0 8px 22px rgba(138,59,18,.25)}
+#tc-app .av-bar,#tc-app .av-bar *{color:#fff}
+.av-bar strong{font-size:18px}.av-bar small{font-size:14px}
+@media(min-width:900px){.av-bar{display:none}}
+.av .tc-seg.av-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#tc-app.av .av-plate{display:block;box-sizing:border-box;width:100%;min-height:58px;padding:0 16px;border:3px solid #14110a!important;border-radius:10px!important;background:#f7c600!important;color:#14110a!important;font:700 26px/1 system-ui,sans-serif;letter-spacing:.06em;text-align:center;text-transform:uppercase;direction:ltr}
+#tc-app.av .av-plate::placeholder{color:#5f4d00;opacity:1}
+#tc-app.av .av-plate:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.av #av-car{margin:9px 0 0;font-size:16px;line-height:1.6}
+.av-res{min-width:0;scroll-margin-top:190px}
+.av-cover{padding:20px;border-radius:22px;background:var(--s);margin:0 0 14px}
+#tc-app.av .av-cover h3{margin:0 0 6px;font-size:27px;font-weight:700;line-height:1.35;color:var(--n)}
+.av-cover p{margin:0 0 8px;font-size:16.5px;line-height:1.7}
+.av-get{margin:0 0 16px}
+#tc-app.av .av-get .tc-go{text-align:center}
+.av-get p{margin:10px 0 0;font-size:15.5px;line-height:1.7}
+#tc-app.av .av-mine h3,#tc-app.av .av-cmp h3{margin:0 0 8px;font-size:20px;font-weight:700}
+#tc-app.av .av-mine ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+#tc-app.av .av-mine li{margin:0;padding:14px 16px;border-radius:16px;background:var(--ap-fill,#f3f3f5);font-size:16px;line-height:1.7}
+.av-cmp{grid-column:1/-1;min-width:0;padding-top:6px;scroll-margin-top:80px}
+.av-cmp>p{margin:0 0 12px;line-height:1.7}
+.av-rows{display:grid;gap:12px}
+.av-rows fieldset{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:0;padding:0;border:0;min-width:0}
+.av-rows legend{padding:0;margin:0 0 6px;font-weight:700}
+.av-rows label{display:grid;gap:5px;min-width:0;margin:0;font-size:14.5px;line-height:1.4;align-content:end}
+#tc-app.av .av-rows label>input{box-sizing:border-box;width:100%;min-height:54px;padding:0 14px;border:2px solid var(--ap-line,#d8d8dc);border-radius:14px;background:var(--ap-card,#fff);color:inherit;font-size:17px}
+#tc-app.av #av-add{margin:12px 0 0;min-height:46px;padding:0 18px;border:0;border-radius:999px;background:var(--s);color:var(--n);font:inherit;font-weight:700;cursor:pointer}
+.av #av-out{margin-top:16px}
+.av #av-out p{margin:0 0 10px;font-size:17px;line-height:1.7}
+#tc-app.av #av-out ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#tc-app.av #av-out li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin:0;padding:13px 16px;border-radius:16px;background:var(--ap-fill,#f3f3f5);overflow-wrap:anywhere}
+#tc-app.av #av-out li.on{background:var(--s)}
+.av #av-out li strong{font-size:20px}
+.av #av-out li small{grid-column:1/-1;font-size:14.5px}
+.av #av-out em{font-style:normal;font-size:14px;color:var(--n)}
+.av-tab{width:100%;border-collapse:collapse;font-size:16px}
+.av-tab th,.av-tab td{padding:11px 8px;border-bottom:1px solid var(--ap-line,#e3e3e6);text-align:center}
+.av-tab th:first-child{text-align:start;font-weight:600}
+@media(max-width:700px){.av-rows fieldset{grid-template-columns:repeat(3,minmax(0,1fr))}.av-rows label:first-of-type{grid-column:1/-1}}
