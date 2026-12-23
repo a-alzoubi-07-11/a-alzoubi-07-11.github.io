@@ -3,8 +3,8 @@ Bank: assets/taal/*.js (checked by tests/taal.test.js). Run: python3 tools/pages
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, tool_head, SITE  # noqa: E402
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=5"><script src="/assets/taal/a.js?v=1" defer></script>'
-        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal/b2c1.js?v=1" defer></script><script src="/assets/taal/thema.js?v=1" defer></script><script src="/assets/taal.js?v=4" defer></script>')
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=6"><script src="/assets/taal/a.js?v=1" defer></script>'
+        '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal/b2c1.js?v=1" defer></script><script src="/assets/taal/thema.js?v=1" defer></script><script src="/assets/taal.js?v=5" defer></script>')
 DUO = 'https://www.inburgeren.nl/examen-doen/inhoud-taalexamens-a2-b1-b2.jsp'
 OEF = 'https://www.inburgeren.nl/examen-doen/oefenen.jsp'
 COE = 'https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions'
@@ -90,8 +90,8 @@ P = {
  'h1': ('امتحان تحديد مستوى اللغة الهولندية', 'Niveautest Nederlands'),
  'desc': ('امتحان تحديد مستوى مجاني في الهولندية: قواعد وقراءة واستماع وكتابة ومحادثة. الأسئلة تتغير حسب أجوبتك، وفي النهاية ترى مستوى كل مهارة والصف المناسب.',
           'Gratis niveautest Nederlands met grammatica, lezen, luisteren, schrijven en spreken. De vragen passen zich aan. Je ziet per onderdeel je niveau en welke cursus past.'),
- 'sum': ('أجب عن الأسئلة وسترى مستواك في كل مهارة والصف المناسب لك. الوقت المتاح ساعة ويبدأ مع أول جواب. لا تعرف الجواب؟ اضغط «لا أعرف» ولا تخمّن، فالنتيجة تصير أدق.',
-         'Beantwoord de vragen en zie per onderdeel je niveau en welke cursus past. Je hebt een uur, vanaf je eerste antwoord. Weet je iets niet? Kies Weet ik niet en gok niet, dan klopt de uitslag beter.'),
+ 'sum': ('أجب عن الأسئلة وسترى مستواك في كل مهارة والصف المناسب لك. الوقت المتاح ساعة ويبدأ مع أول جواب. لا تعرف الجواب؟ اضغط «لا أعرف» ولا تخمّن، فالنتيجة تصير أدق. تقدر تكمّل بملء الشاشة، وإذا أغلقت الصفحة ترجع من نفس السؤال خلال ساعة. على الكمبيوتر تجيب أيضاً بالأرقام 1 و2 و3.',
+         'Beantwoord de vragen en zie per onderdeel je niveau en welke cursus past. Je hebt een uur, vanaf je eerste antwoord. Weet je iets niet? Kies Weet ik niet en gok niet, dan klopt de uitslag beter. Je kunt de test op volledig scherm doen. Sluit je de pagina, dan ga je binnen een uur verder waar je was. Op de computer kun je ook met 1, 2 en 3 antwoorden.'),
 }
 
 
@@ -99,10 +99,11 @@ def placement(i):
     lang, pre = ('ar', '') if i == 0 else ('nl', '/nl')
     t = lambda ar, nl: (ar, nl)[i]
     lv = ''.join(f'<tr><th scope="row"><bdi dir="ltr">{n}</bdi></th><td>{(a, b)[i]}</td></tr>' for n, a, b in LEVELS)
-    how = [('القواعد أولاً، ثم القراءة والاستماع. تبدأ القواعد من A2.', 'Eerst grammatica, dan lezen en luisteren. Grammatica begint op A2.'),
+    how = [('ستة أجزاء: القواعد، المفردات، القراءة، الاستماع، الكتابة، المحادثة. تبدأ القواعد من A2.', 'Zes onderdelen: grammatica, woorden, lezen, luisteren, schrijven en spreken. Grammatica begint op A2.'),
            ('أجبت عن 70% أو أكثر من أسئلة المستوى؟ تصعد مستوى. أقل من ذلك؟ تنزل مستوى.', 'Heb je op een niveau 70% of meer goed, dan ga je een niveau omhoog. Heb je minder goed, dan ga je omlaag.'),
            ('مستوى المهارة هو أعلى مستوى نجحت فيه.', 'Je niveau per onderdeel is het hoogste niveau dat je hebt gehaald.'),
-           ('المستوى العام هو الأوسط بين القواعد والقراءة والاستماع.', 'Je algemene niveau is het middelste van grammatica, lezen en luisteren.'),
+           ('المستوى العام هو الأوسط بين القواعد والمفردات والقراءة والاستماع (عند التساوي يُؤخذ الأدنى).', 'Je algemene niveau is het middelste van grammatica, woorden, lezen en luisteren (bij twijfel het laagste van de twee).'),
+           ('في النهاية تقرير: مستواك العام، مستوى كل مهارة وعدد أجوبتك الصحيحة، وخطة تدريب، ويمكنك طباعته.', 'Aan het eind krijg je een rapport: je niveau, per onderdeel je niveau en score, en een oefenplan. Je kunt het printen.'),
            ('الكتابة والمحادثة مهمة واحدة لكل منهما، وتقيّمها بنفسك بقائمة نقاط ونموذج.', 'Schrijven en spreken is elk één opdracht. Die beoordeel je zelf met een lijst en een voorbeeld.')]
     main = (f'<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{pre}/"><span>{t("الرئيسية", "Home")}</span></a></li><li><a href="{pre}/tools.html"><span>{t("الأدوات", "Hulpmiddelen")}</span></a></li>'
       f'<li aria-current="page"><span>{P["h1"][i]}</span></li></ol></nav><article class="reader">' + tool_head(t("امتحان المستوى", "Niveautest"), "gi-target", "#5b3a9e", P["h1"][i], P["sum"][i], [("#taal", t("ابدأ الامتحان", "Start de test")), ("#how", t("كيف نحسب", "Zo rekenen we")), ("#levels", t("معنى المستويات", "De niveaus")), (f"{pre}/taal-oefenen.html", t("التدريبات", "Oefeningen"))]) +
