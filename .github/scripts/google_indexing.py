@@ -223,7 +223,7 @@ def prepare_daily(records, entries, lost, today, root=ROOT, output=OUTPUT):
         return daily['days'][-1]
     manual = load_json(output / 'manual-requests.json', {}).get('accepted_requests', [])
     requested = {}
-    for url, date in [(x['url'], x['requested_at']) for x in manual] + [(u, d['date']) for d in daily['days'] if d['status'] == 'submitted' for u in d['urls']]:
+    for url, date in [(x['url'], x.get('requested_at') or x.get('accepted_at') or '') for x in manual] + [(u, d['date']) for d in daily['days'] if d['status'] == 'submitted' for u in d['urls']]:
         requested[url] = max(requested.get(url, ''), date)
     urls = pick_daily(records, requested, today, lost)
     if not urls:

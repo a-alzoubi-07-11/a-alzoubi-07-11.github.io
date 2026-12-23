@@ -1,0 +1,29 @@
+/* Route to work: own colour and result blocks; the form and cards come from toeslagen-check.css */
+#tc-app.wr{--c:#8a3b12;--s:#fbf0e8}
+.wr .tc-seg.wr-two{display:grid;grid-template-columns:1fr 1fr}
+.wr-next{background:var(--c);color:#fff;border-radius:20px;padding:20px}
+#tc-app .wr-next h3{color:#fff!important;font-size:24px;font-weight:700;line-height:1.35;margin:2px 0 8px}
+.wr-bar{position:sticky;top:104px;margin-bottom:18px;z-index:5;display:grid;padding:10px 16px;border-radius:16px;background:var(--c);color:#fff;text-decoration:none;line-height:1.45;box-shadow:0 8px 22px rgba(138,59,18,.25)}
+#tc-app .wr-bar,#tc-app .wr-bar *{color:#fff}
+.wr-bar small{font-size:14px}.wr-bar strong{font-size:17px}
+.wr #wr-next{scroll-margin-top:190px}
+#tc-app .wr-next .wr-src{display:inline-block;color:#fff;font-weight:700;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+.wr-next p{color:#fff;margin:0 0 8px;font-size:16.5px;line-height:1.7}
+.wr-next p:first-child{font-weight:700;font-size:15px;margin:0}
+.wr-next .wr-who{font-size:15px;border-inline-start:3px solid rgba(255,255,255,.55);padding-inline-start:10px;margin-bottom:16px}
+#tc-app .wr-next .tc-go{text-align:center}
+.wr-msg,.wr-keep{border:2px solid var(--s);border-radius:20px;padding:16px;margin-top:14px}
+#tc-app .tc-cards h3{font-weight:700}
+#tc-app .wr-msg h3,#tc-app .wr-keep h3,#tc-app .tc-cards .wr-h{margin:0 0 6px;font-size:19px;line-height:1.4}
+#tc-app .tc-cards .wr-h{margin:22px 0 10px}
+.wr-msg p{margin:0 0 10px;font-size:15px;line-height:1.6}
+.wr-msg pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 system-ui,sans-serif;text-align:left;background:var(--ap-fill,#f3f3f5);color:inherit;border-radius:14px;padding:14px;margin:0;max-height:300px;overflow:auto}
+#tc-app .wr-copy{display:block;text-align:center;width:100%;min-height:52px;margin-top:10px;border:0;border-radius:999px;background:#15803d;color:#fff;font-family:inherit;font-weight:700;font-size:17px;line-height:1.3;cursor:pointer}
+#tc-app .wr-copy:hover{background:#116530}
+.wr-copy:focus-visible,.wr-msg pre:focus-visible,.wr a:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.wr-keep label{display:block;margin-bottom:6px;font-size:15px}
+#wr-keep{margin:10px 0 4px;font-size:16.5px;line-height:1.7}
+#wr-keep strong{color:var(--c);font-size:22px}
+.wr-keep small{display:block;font-size:14px;line-height:1.6;color:var(--ap-text-2,#5e5e63)}
+.wr .tc-card{grid-template-columns:auto minmax(0,1fr)}
+@media(min-width:900px){.wr-bar{display:none}#tc-app.wr{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
