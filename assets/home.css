@@ -48,27 +48,10 @@ html[lang="nl"] .hm .hm-hero h1{max-width:20ch;letter-spacing:-.02em}
 
 /* ---------- sections ---------- */
 .hm .hm-section{padding:56px 0 0}
-.hm .hm-section>.hm-wrap>h2,.hm .hm-tools-head h2,.hm .hm-about h2{font-size:clamp(26px,3.6vw,34px);font-weight:700;margin:0;color:var(--ap-text);line-height:1.25;padding:0}
+.hm .hm-section>.hm-wrap>h2,.hm .hm-about h2{font-size:clamp(26px,3.6vw,34px);font-weight:700;margin:0;color:var(--ap-text);line-height:1.25;padding:0}
 .hm .hm-section-sub{margin:.4rem 0 0;color:var(--ap-text-2);font-size:17px;max-width:60ch}
 
 /* ---------- tools ---------- */
-.hm .hm-tools-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.hm .hm-switch{display:inline-flex;background:var(--ap-fill);border-radius:10px;padding:2px}
-.hm .hm-switch button{font:inherit;font-size:14px;font-weight:500;border:0;background:transparent;color:var(--ap-text);padding:.35rem 1rem;border-radius:8px;cursor:pointer;min-height:34px;transition:background-color .2s,box-shadow .2s}
-.hm .hm-switch button[aria-selected="true"]{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
-.hm .hm-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,44%);gap:12px;margin:22px 0 0;padding:2px 2px 14px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:stretch}
-.hm .hm-rail::-webkit-scrollbar{display:none}
-.hm .hm-rail[hidden]{display:none}
-.hm .hm-rail li{scroll-snap-align:start;margin:0;padding:0;list-style:none}
-@media(min-width:640px){.hm .hm-rail{grid-auto-columns:minmax(180px,1fr)}}
-@media(min-width:1000px){.hm .hm-rail{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible}.hm #rail-life .hm-rail,.hm .hm-rail-3{grid-template-columns:repeat(3,1fr)}}
-.hm .hm-tool{display:flex;flex-direction:column;gap:6px;height:100%;min-height:128px;padding:20px 20px 18px;background:#fff;border:0;border-radius:18px;
-  color:var(--ap-text);text-decoration:none;cursor:pointer;font:inherit;text-align:start;width:100%;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
-.hm .hm-tool:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.07)}
-.hm .hm-tool svg{width:28px;height:28px;color:var(--ap-blue);flex:none;margin-bottom:4px}
-.hm .hm-tool strong{font-size:16px;font-weight:600;line-height:1.35}
-.hm .hm-tool span{font-size:14px;color:var(--ap-text-2);line-height:1.5}
-.hm .hm-tool-ext strong::after{content:" ↗";font-size:12px;color:var(--ap-text-3);font-weight:400}
 
 .hm .hm-stage{margin-top:18px;background:#fff;border:0;border-radius:18px;padding:6px 20px 20px}
 .hm .hm-stage[hidden]{display:none}
@@ -155,18 +138,26 @@ html[lang="nl"] .hm .hm-hero h1{max-width:20ch;letter-spacing:-.02em}
 .hm .hm-hero{position:relative;z-index:30}
 .hm #news-ticker{z-index:auto}
 
-/* adviser block */
-.adv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
-.adv-card{display:flex;flex-direction:column;gap:6px;padding:20px 18px;border-radius:22px;background:var(--ap-card,#fff);border:1px solid rgba(0,0,0,.06);box-shadow:0 2px 10px rgba(0,0,0,.04);text-decoration:none!important;color:var(--ap-text)!important;transition:transform .2s ease,box-shadow .2s ease}
-.adv-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.09)}
-.adv-ic{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#eef4fd;color:var(--ap-blue,#0071e3);margin-bottom:6px}
-.adv-ic svg{width:24px;height:24px}
-.adv-card:nth-child(1) .adv-ic{background:#fff4e0;color:#c26a00}.adv-card:nth-child(2) .adv-ic{background:#e9f7ee;color:#16803c}.adv-card:nth-child(4) .adv-ic{background:#f3ecfd;color:#6b3fc4}
-.adv-card strong{font-size:17px;line-height:1.35}
-.adv-card span{color:var(--ap-text-2);font-size:14.5px;line-height:1.5}
-.adv-card em{font-style:normal;font-weight:700;font-size:13.5px;color:#16803c;margin-top:auto;padding-top:6px}
-@media (max-width:900px){.adv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:420px){.adv-grid{gap:10px}.adv-card{padding:16px 14px}.adv-card strong{font-size:15.5px}}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .adv-card{border-color:rgba(255,255,255,.08)}:root:not([data-theme=light]) .adv-ic{filter:saturate(.8) brightness(.9)}}
+/* the tool to start with, and the one list of tools (written by tools/tool_tiles.py) */
+.hm .hm-ban-s{padding-block:22px 0}
+.hm .hm-ban{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:22px;background:#0b6b4a;color:#fff;text-decoration:none}
+.hm .hm-ban>i{font-size:34px;flex:none}
+.hm .hm-ban span{flex:1;min-width:0}
+.hm .hm-ban strong{display:block;font-size:22px;line-height:1.3}
+.hm .hm-ban small{display:block;font-size:15.5px;line-height:1.5;margin-top:2px}
+.hm .hm-ban b{flex:none;background:#fff;color:#0b6b4a;border-radius:999px;padding:12px 20px;font-size:16px}
+.hm .hm-ban:hover b{background:#e8f5ee}
+.hm #tools h3{font-size:18px;font-weight:700;margin:24px 0 10px;padding:0}
+.hm .hm-ts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hm .hm-ts li{margin:0;padding:0}
+.hm .hm-t{--c:#0071e3;display:flex;align-items:center;gap:12px;height:100%;min-height:60px;box-sizing:border-box;padding:12px 14px;border-radius:16px;background:#fff;color:var(--ap-text);text-decoration:none}
+.hm .hm-t-green{--c:#15803d}.hm .hm-t-orange{--c:#c2500a}.hm .hm-t-red{--c:#c2264b}
+.hm .hm-t i{font-size:22px;color:var(--c);flex:none}
+.hm .hm-t strong{font-size:16px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.hm .hm-t:hover{box-shadow:inset 0 0 0 2px var(--c)}
+@media(max-width:760px){.hm .hm-ts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hm .hm-t{gap:9px;padding:10px 11px}.hm .hm-t strong{font-size:15px}
+.hm .hm-ban{flex-wrap:wrap;gap:12px;padding:16px}.hm .hm-ban b{flex:1 1 100%;text-align:center}}
 /* small phones: the Dutch brand name is longer, so tighten the bar instead of letting it overflow */
 @media(max-width:420px){.hm .topbar{gap:4px;padding-inline:12px}.hm .lang-btn .arr{display:none}.hm .lang-btn,.hm a.lang-btn{padding-inline:10px}}
+.hm .hm-ban-s{background:#fff}.hm #sit{padding-bottom:48px}
+.hm #sit h2,.hm #sit .hm-section-sub{text-align:start;margin-inline:0}

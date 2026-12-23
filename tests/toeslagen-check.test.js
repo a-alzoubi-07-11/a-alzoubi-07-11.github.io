@@ -1,0 +1,20 @@
+/* Rent allowance: the three worked examples of Dienst Toeslagen (Berekening huurtoeslag 2026), then the combined 2027 check. */
+const assert = require('assert');
+globalThis.calcZorgtoeslag = require('../assets/calc-zorgtoeslag.js').calcZorgtoeslag;
+globalThis.calcKindgebondenbudget = require('../assets/calc-kindgebondenbudget.js').calcKindgebondenbudget;
+const { calcHuurtoeslag: h, check } = require('../assets/toeslagen-check.js');
+assert.strictEqual(h({ year: 2026, persons: 1, income: 22000, rent: 600, assets: 0, young: true }).amount, 295);
+assert.strictEqual(h({ year: 2026, persons: 3, partner: true, income: 34000, rent: 1200, assets: 0 }).amount, 492);
+assert.strictEqual(h({ year: 2026, persons: 1, income: 29000, rent: 710, assets: 0 }).amount, 307);
+assert.strictEqual(h({ persons: 1, income: 20000, rent: 700, assets: 39481 }).reason, 'assets');
+assert.strictEqual(h({ persons: 1, income: 20000, rent: 200, assets: 0 }).reason, 'rent');
+const base = { partner: false, kids: [0, 0, 0], income: 25920, home: 'rent', rent: 700, assets: 0, young: false };
+const r = check(base);
+assert.strictEqual(r.total, r.zorg.amount + r.huur.amount);
+assert.strictEqual(r.kind, null);
+assert.strictEqual(check({ ...base, home: 'own' }).huur.amount, 0);
+const fam = check({ ...base, partner: true, kids: [1, 1, 0], income: 30000 });
+assert.strictEqual(fam.kind.amount, Math.floor((2 * 2716 + 743) / 12));
+assert.deepStrictEqual(fam.kinderbijslag.map(x => +x.toFixed(2)), [724.69, 788.64]);
+assert.strictEqual(check({ ...base, income: 90000 }).total, 0);
+console.log('toeslagen-check: 3 official rent examples and the combined check match', JSON.stringify([r.total, fam.total]));

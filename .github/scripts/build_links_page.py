@@ -37,9 +37,6 @@ LINKS = [
     ("contact", "mail", ("/contact.html", "/nl/contact.html", "/en/contact.html"), ("تواصل معنا", "Contact", "Contact us"),
      ("اقتراحات، تصحيحات وتعاون", "Suggesties, correcties en samenwerking", "Suggestions, corrections and partnerships"), False),
 ]
-# Shown first; every other tool follows in the order of tools/tool_tiles.py.
-FIRST = ["/calculators/zorgtoeslag.html", "/taal-oefenen.html", "/knm-oefenen.html", "/cv.html",
-         "/calculators/permanent-residence-check.html", "/beroep/"]
 TXT = {
     "ar": dict(dir="rtl", title="روابط Ahmad Alzoubi | دليل هولندا بالعربية", desc="أدوات مجانية للحياة في هولندا وكل روابط Ahmad Alzoubi في مكان واحد.",
                name="Ahmad Alzoubi — أحمد الزعبي", bio="أدوات وأدلة للحياة في هولندا، مجاناً وبدون حساب.",
@@ -81,9 +78,14 @@ def page(lang):
             f'<span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true">{ICON[ic]}</svg></span>'
             f'<span class="lk-t"><strong>{e(title)}</strong><span><bdi>{e(sub)}</bdi></span></span><span class="lk-go">{GO}</span></a></li>')
     rows = json.loads((ROOT / "assets/tools-menu.json").read_text(encoding="utf-8"))
-    rows.sort(key=lambda r: FIRST.index(r["ar"][0]) if r["ar"][0] in FIRST else len(FIRST))
-    tools = "".join(f'<li><a class="lk-tool lk-{r["c"]}" href="{e(r[lang][0])}"><i class="{r["i"]}" aria-hidden="true"></i>'
-                    f'<strong>{e(r[lang][1])}</strong></a></li>' for r in rows)
+    tools, seen = "", None
+    for r in rows:   # the groups of tools/tool_tiles.py, in its order
+        if r["g"][i] != seen:
+            tools += ("</ul>" if seen else "") + f'<h3 class="lk-gr">{e(r["g"][i])}</h3><ul class="lk-grid">'
+            seen = r["g"][i]
+        tools += (f'<li><a class="lk-tool lk-{r["c"]}" href="{e(r[lang][0])}"><i class="{r["i"]}" aria-hidden="true"></i>'
+                  f'<strong>{e(r[lang][1])}</strong></a></li>')
+    tools += "</ul>"
     lst = lambda sec: f'<h2 class="lk-sec">{t["sec"][sec]}</h2><ul class="lk-list">{"".join(groups[sec])}</ul>'
     icons = icon_css({r["i"] for r in rows})
     other = "".join(f'<a href="{PATH[l]}" hreflang="{l}" lang="{l}">{NAMES[l]}</a>' for l in LANGS if l != lang)
@@ -105,7 +107,7 @@ window.gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_p
 {alts}
 <meta property="og:type" content="profile"><meta property="og:title" content="{e(t['title'])}"><meta property="og:description" content="{e(t['desc'])}"><meta property="og:url" content="{URL[lang]}"><meta property="og:image" content="https://gidsnederland.nl/assets/og-home.png">
 <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
-{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == 'ar' else ''}<link rel="stylesheet" href="/assets/links.css?v=4">
+{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == 'ar' else ''}<link rel="stylesheet" href="/assets/links.css?v=5">
 <style>{icons}</style>
 <script src="/assets/site-config.js?v=2" defer></script>
 <script src="/assets/consent.js?v=8" defer></script>
@@ -121,7 +123,7 @@ window.gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_p
 <p class="lk-bio">{e(t['bio'])}</p>
 </header>
 <nav aria-label="{e(t['title'])}">
-<h2 class="lk-sec">{t['sec']['tools']}</h2><ul class="lk-grid">{tools}</ul>
+<h2 class="lk-sec">{t['sec']['tools']}</h2>{tools}
 <ul class="lk-list lk-after">{''.join(groups['main'])}</ul>
 {lst('site')}
 </nav>

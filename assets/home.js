@@ -1,8 +1,9 @@
-/* Home page behaviour: topic tabs, tools switch, and the stage where the interactive
+/* Home page behaviour: topic tabs, and the stage where the interactive
    study tools (rendered by app.js into #mainContent) open. Works without app.js too. */
 (()=>{"use strict";
 const body=document.body;body.classList.remove("no-js");
-const TOOL_IDS=["pathway","levels","mbo-beroepen","transitions","exams","salaries","compare","calculator","sources","vmbo","havovwo","mbo","hbo","wo","vavo"];
+const TOOL_IDS=["pathway","levels","mbo-beroepen","transitions","exams","salaries","compare","sources","vmbo","havovwo","mbo","hbo","wo","vavo"];
+if(location.hash==="#calculator"){location.replace("/calculators/netto-salaris.html");return}
 const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* Accessible tabs: arrow keys, Home/End; one panel visible. */
@@ -12,7 +13,7 @@ function tabs(list,onChange){
   tabsEls.forEach((t,i)=>{t.addEventListener("click",()=>select(t));t.addEventListener("keydown",e=>{const rtl=getComputedStyle(list).direction==="rtl";let j=null;if(e.key==="ArrowRight")j=rtl?i-1:i+1;if(e.key==="ArrowLeft")j=rtl?i+1:i-1;if(e.key==="Home")j=0;if(e.key==="End")j=tabsEls.length-1;if(j===null)return;e.preventDefault();select(tabsEls[(j+tabsEls.length)%tabsEls.length],true)})});
   const start=tabsEls.find(t=>t.getAttribute("aria-selected")==="true")||tabsEls[0];if(start)select(start);
 }
-document.querySelectorAll(".hm-tabs,.hm-switch").forEach(l=>tabs(l));
+document.querySelectorAll(".hm-tabs").forEach(l=>tabs(l));
 /* Section headings draw their orange mark once, when the section comes into view. */
 if("IntersectionObserver" in window){body.classList.add("js-reveal");const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("hm-in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -15% 0px"});document.querySelectorAll(".hm-section,.hm-about").forEach(s=>io.observe(s))}else body.classList.add("no-io");
 

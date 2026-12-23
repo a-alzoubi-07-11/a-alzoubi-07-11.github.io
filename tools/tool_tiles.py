@@ -1,7 +1,7 @@
-"""Tool tiles shown on /tools.html, /nl/tools.html and the beroep pages.
+"""The one list of tools: home page, tools page, header panel, /links/ and the beroep pages, in AR, NL and EN.
 
-Run:  python3 tools/tool_tiles.py   (rewrites the tile block in both tools pages)
-Edit TILES to add or reorder a tool; colours: blue, green, orange, red.
+Run:  python3 tools/tool_tiles.py   (rewrites the tool list everywhere)
+Add a tool to TILES and EN, and put its Dutch address in one of the GROUPS; colours: blue, green, orange, red.
 """
 import re
 import runpy
@@ -11,14 +11,16 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
+    ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/toeslagen-check.html", "شو بيطلعلك من بدلات؟", "كل البدلات بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
+     "/nl/calculators/toeslagen-check.html", "Welke toeslagen krijg je?", "Alles in één check: bedrag per maand en waar je het aanvraagt", True),
     ("<i class=gi-check aria-hidden=true></i>", "blue", "/niveautest.html", "حدد مستواك بالهولندية", "امتحان لكل المهارات من A1 إلى C1 مع تقرير",
-     "/nl/niveautest.html", "Niveautest Nederlands", "Alle vaardigheden, A1 tot C1, met uitslag per onderdeel", True),
+     "/nl/niveautest.html", "Niveautest Nederlands", "Alle vaardigheden, A1 tot C1, met uitslag per onderdeel", False),
     ("<i class=gi-grad aria-hidden=true></i>", "green", "/vaktaal.html", "هولندي المهن", "مصطلحات IT والطب والهندسة مع امتحان",
-     "/nl/vaktaal.html", "Vaktaal per beroep", "IT, zorg en bouw: vakwoorden met test", True),
+     "/nl/vaktaal.html", "Vaktaal per beroep", "IT, zorg en bouw: vakwoorden met test", False),
     ("<i class=gi-pen aria-hidden=true></i>", "green", "/taal-oefenen.html", "تدريب الهولندية A1–C1", "كل المهارات، مع شرح سبب كل خطأ",
      "/nl/taal-oefenen.html", "Nederlands oefenen A1–C1", "Alle vaardigheden, met uitleg bij elke fout", False),
     ("<i class=gi-grad aria-hidden=true></i>", "blue", "/careers.html", "خريطة طريق لمهنتك", "طبيب، ممرض، معلم، مدرب قيادة: الخطوات والتكلفة وPDF",
-     "/nl/careers.html", "Stappenplan per beroep", "Arts, verpleegkundige, leraar, rijinstructeur: stappen, kosten, pdf", True),
+     "/nl/careers.html", "Stappenplan per beroep", "Arts, verpleegkundige, leraar, rijinstructeur: stappen, kosten, pdf", False),
     ("<i class=gi-pen aria-hidden=true></i>", "orange", "/exam-samples.html", "نماذج امتحانات رسمية", "A2 وNT2 وKNM ومدرب القيادة وامتحانات الرعاية",
      "/nl/exam-samples.html", "Officiële oefenexamens", "A2, Nt2, KNM, rijinstructeur en zorg", False),
     ("<i class=gi-check aria-hidden=true></i>", "orange", "/calculators/rijbewijs-omwisselen.html", "رخصتي: تبديل أم امتحان؟", "آخر يوم تقود فيه برخصتك، والتكلفة والخطوات",
@@ -63,19 +65,12 @@ TILES = [
      "/nl/knm-oefenen.html", "KNM oefenen", "Vragen over de Nederlandse maatschappij", False),
     ("<i class=gi-pen aria-hidden=true></i>", "green", "/templates.html", "نماذج رسائل", "طلب موعد، وثائق، إلغاء اشتراك… بالهولندية",
      "/nl/templates.html", "Voorbeeldbrieven", "Afspraak, documenten, opzeggen en meer", False),
-    ("<i class=gi-euro aria-hidden=true></i>", "green", "#salary", "تقدير الراتب", "من bruto إلى netto",
-     "#salary", "Salarisindicatie", "Van bruto naar netto", False),
-    ("<i class=gi-check aria-hidden=true></i>", "orange", "#checklist", "خطوات البداية", "قائمة أول الإجراءات في هولندا",
-     "#checklist", "Eerste stappen", "Checklist voor nieuwkomers", False),
-    ("<i class=gi-calc aria-hidden=true></i>", "red", "#budget", "ميزانيتي", "نظّم دخلك ومصاريفك الشهرية",
-     "#budget", "Mijn budget", "Inkomsten en uitgaven per maand", False),
-    ("<i class=gi-grad aria-hidden=true></i>", "blue", "#routes", "مسارات التعليم", "قارن بين MBO وHBO وWO",
-     "#routes", "Onderwijsroutes", "MBO, HBO en WO vergelijken", False),
 ]
 
 
 # English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
 EN = {
+    "/nl/calculators/toeslagen-check.html": ("Which allowances can you get?", "All in one check: amount per month and where to apply"),
     "/nl/niveautest.html": ("Dutch placement test", "All skills, A1 to C1, result per skill (in Dutch)"),
     "/nl/vaktaal.html": ("Professional Dutch", "IT, medical and civil engineering terms with a test"),
     "/nl/taal-oefenen.html": ("Dutch practice A1–C1", "All skills, every mistake explained (in Dutch)"),
@@ -102,59 +97,99 @@ EN = {
     "/nl/cv.html": ("Make your CV", "Dutch CV in 6 steps"),
     "/nl/knm-oefenen.html": ("KNM practice", "Questions about Dutch society"),
     "/nl/templates.html": ("Letter templates", "Appointment, documents, cancellations and more"),
-    "#salary": ("Salary estimate", "From gross to net"),
-    "#checklist": ("First steps", "Checklist for newcomers"),
-    "#budget": ("My budget", "Income and expenses per month"),
-    "#routes": ("Education routes", "Compare MBO, HBO and WO"),
 }
+
+
+# (key, icon, (ar, nl, en), Dutch addresses in the order shown). Every tool is in exactly one group.
+_C = "/nl/calculators/"
+GROUPS = [
+    ("money", "gi-euro", ("المال والبدلات", "Geld en toeslagen", "Money and allowances"),
+     [_C + "toeslagen-check.html", _C + "zorgtoeslag.html", _C + "kindgebonden-budget.html", _C + "maandbudget.html"]),
+    ("work", "gi-briefcase", ("الشغل", "Werk", "Work"),
+     [_C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html"]),
+    ("dutch", "gi-grad", ("الهولندي والدراسة", "Nederlands en studie", "Dutch and study"),
+     ["/nl/niveautest.html", "/nl/taal-oefenen.html", "/nl/vaktaal.html", "/nl/knm-oefenen.html", "/nl/exam-samples.html", _C + "studentensoftware.html"]),
+    ("stay", "gi-id", ("الإقامة والرسائل", "Verblijf en brieven", "Residence and letters"),
+     [_C + "permanent-residence-check.html", _C + "bezwaartermijn.html", "/nl/beroep/", "/nl/templates.html", "/nl/organisations.html"]),
+    ("home", "gi-home", ("البيت والعيلة", "Huis en gezin", "Home and family"),
+     [_C + "mijn-gemeente.html", _C + "energiecontract-vergelijken.html", _C + "stroomprijs-vandaag.html", _C + "zorgverzekering-2027.html", _C + "schoolvakanties.html"]),
+    ("car", "gi-car", ("السيارة والمواصلات", "Auto en ov", "Car and transport"),
+     [_C + "rijbewijs-omwisselen.html", _C + "kenteken-check.html", _C + "ov-reiskosten.html"]),
+]
+BY = {t[5]: t for t in TILES}
+assert sorted(h for g in GROUPS for h in g[3]) == sorted(BY) == sorted(EN), "every tool needs one group and one English text"
+LANG = ("ar", "nl", "en")
+
+# Arabic home page only: the study explorer that app.js opens on the same page.
+STUDY = [("compass", "pathway", "مخطط المسار الدراسي"), ("list", "levels", "مستويات التعليم"), ("scale", "compare", "قارن مسارين"), ("refresh", "transitions", "الانتقال بين المستويات"),
+         ("briefcase", "mbo-beroepen", "مهن MBO"), ("pen", "exams", "امتحانات القبول"), ("euro", "salaries", "الرواتب حسب المهنة")]
 
 
 def en_href(nl_href: str) -> str:
     """English page when it exists, else the Dutch one."""
-    if nl_href.startswith("#"):
-        return "/en/tools.html" + nl_href
     en = "/en/" + nl_href[len("/nl/"):]
     p = ROOT / (en.lstrip("/") + ("index.html" if en.endswith("/") else ""))
     return en if p.exists() else nl_href
 
 
-def tile_texts(lang, ah, at, asub, nh, nt, nsub):
+def tile_texts(lang, tile):
+    _, _, ah, at, asub, nh, nt, nsub, _ = tile
     if lang == "ar":
         return ah, at, asub
     if lang == "nl":
         return nh, nt, nsub
-    t, sub = EN[nh]
-    return (nh if nh.startswith("#") else en_href(nh)), t, sub
+    return (en_href(nh), *EN[nh])
 
 
-def tiles_html(lang: str, current: str = "", page_local: bool = True, base: str = "") -> str:
-    """page_local: '#anchor' tiles link to the tools page itself; otherwise they point at base + '#anchor'."""
+def tiles_html(lang: str, current: str = "") -> str:
+    """Tools page: every group. With `current` (the page we are on): only the other tools of its group."""
     new_label = {"ar": "جديد", "nl": "Nieuw", "en": "New"}[lang]
     label = {"ar": "الأدوات", "nl": "Hulpmiddelen", "en": "Tools"}[lang]
     out = []
-    for ico, col, ah, at, asub, nh, nt, nsub, is_new in TILES:
-        href, title, sub = tile_texts(lang, ah, at, asub, nh, nt, nsub)
-        if href.startswith("#") and not page_local:
-            href = base + href
-        cur = ' aria-current="page"' if href == current else ""
-        badge = f'<span class="tt-new">{new_label}</span>' if is_new and href != current else ""
-        wide = " tt-wide" if is_new else ""
-        out.append(f'<a class="tt-card tt-{col}{wide}" href="{href}"{cur}>{badge}<span class="tt-ico" aria-hidden="true">{ico}</span>'
-                   f'<strong>{title}</strong><span class="tt-sub">{sub}</span></a>')
+    for key, gico, names, hrefs in GROUPS:
+        rows = [(BY[h], *tile_texts(lang, BY[h])) for h in hrefs]
+        if current and current not in [r[1] for r in rows]:
+            continue
+        cards = "".join(
+            f'<a class="tt-card tt-{t[1]}" href="{href}">{f"""<span class="tt-new">{new_label}</span>""" if t[8] else ""}<span class="tt-ico" aria-hidden="true">{t[0]}</span>'
+            f'<strong>{title}</strong><span class="tt-sub">{sub}</span></a>' for t, href, title, sub in rows if href != current)
+        head = "" if current else f'<h2 id="g-{key}"><i class="{gico}" aria-hidden="true"></i> {names[LANG.index(lang)]}</h2>'
+        out.append(f'{head}<div class="tt-grid">{cards}</div>')
     return f'<nav class="tool-tiles" aria-label="{label}">{"".join(out)}</nav>'
 
 
-CSS_LINK = '<link rel="stylesheet" href="/assets/tool-tiles.css?v=3">'
+def home_html(lang: str) -> str:
+    """Home page: the same groups, icon and title only."""
+    out = []
+    for key, gico, names, hrefs in GROUPS:
+        items = "".join(f'<li><a class="hm-t hm-t-{BY[h][1]}" href="{tile_texts(lang, BY[h])[0]}">{BY[h][0]}<strong>{tile_texts(lang, BY[h])[1]}</strong></a></li>' for h in hrefs)
+        out.append(f'<h3>{names[LANG.index(lang)]}</h3><ul class="hm-ts" role="list">{items}</ul>')
+    if lang == "ar":
+        items = "".join(f'<li><a class="hm-t hm-t-blue" href="#{p}" data-page="{p}"><i class=gi-{i} aria-hidden=true></i><strong>{t}</strong></a></li>' for i, p, t in STUDY)
+        out.append(f'<h3>نظام التعليم الهولندي</h3><ul class="hm-ts" role="list">{items}</ul>')
+    return "".join(out)
 
 
-def update_tools_page(path: Path, lang: str) -> None:
+def update_home(path: Path, lang: str) -> None:
     s = path.read_text(encoding="utf-8")
-    block = tiles_html(lang)
+    s, n = re.subn(r"<!--tools-->.*?<!--/tools-->", lambda m: "<!--tools-->" + home_html(lang) + "<!--/tools-->", s, flags=re.S)
+    assert n == 1, f"tools markers missing in {path}"
+    path.write_text(s, encoding="utf-8")
+    print("updated", path.relative_to(ROOT))
+
+
+CSS_LINK = '<link rel="stylesheet" href="/assets/tool-tiles.css?v=4">'
+
+
+def update_tools_page(path: Path, lang: str, current: str = "") -> None:
+    s = path.read_text(encoding="utf-8")
+    block = tiles_html(lang, current)
     s, n = re.subn(r'<nav class="(?:tool-nav|tool-tiles)"[^>]*>.*?</nav>', lambda m: block, s, count=1, flags=re.S)
     assert n == 1, f"no tool nav found in {path}"
     if "tool-tiles.css" not in s:
         s = s.replace('<link rel="stylesheet" href="/assets/tools.css?v=1">', '<link rel="stylesheet" href="/assets/tools.css?v=1">' + CSS_LINK, 1)
         assert "tool-tiles.css" in s, f"tools.css link not found in {path}"
+    s = re.sub(r"/assets/tool-tiles\.css\?v=\d+", "/assets/tool-tiles.css?v=4", s)
     path.write_text(s, encoding="utf-8")
     print("updated", path.relative_to(ROOT))
 
@@ -163,12 +198,11 @@ def write_menu_json() -> None:
     """assets/tools-menu.json feeds the header 'Tools' panel (assets/tools-menu.js)."""
     import json
     rows = []
-    for ico, col, ah, at, asub, nh, nt, nsub, is_new in TILES:
-        icon = re.search(r"gi-[a-z]+", ico).group(0)
-        rows.append({"i": icon, "c": col, "new": is_new,
-                     "ar": [("/tools.html" + ah) if ah.startswith("#") else ah, at, asub],
-                     "nl": [("/nl/tools.html" + nh) if nh.startswith("#") else nh, nt, nsub],
-                     "en": [("/en/tools.html" + nh) if nh.startswith("#") else en_href(nh), *EN[nh]]})
+    for key, gico, names, hrefs in GROUPS:
+        for h in hrefs:
+            t = BY[h]
+            rows.append({"i": re.search(r"gi-[a-z]+", t[0]).group(0), "c": t[1], "new": t[8], "g": list(names),
+                         **{lang: list(tile_texts(lang, t)) for lang in LANG}})
     (ROOT / "assets/tools-menu.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("updated assets/tools-menu.json", len(rows))
 
@@ -176,7 +210,8 @@ def write_menu_json() -> None:
 if __name__ == "__main__":
     write_menu_json()
     runpy.run_path(str(ROOT / ".github/scripts/build_links_page.py"))
-    update_tools_page(ROOT / "tools.html", "ar")
-    update_tools_page(ROOT / "nl/tools.html", "nl")
-    if (ROOT / "en/tools.html").exists():
-        update_tools_page(ROOT / "en/tools.html", "en")
+    for lang, folder in (("ar", ROOT), ("nl", ROOT / "nl"), ("en", ROOT / "en")):
+        update_tools_page(folder / "tools.html", lang)
+        update_home(folder / "index.html", lang)
+        if (folder / "beroep/index.html").exists():
+            update_tools_page(folder / "beroep/index.html", lang, ("" if lang == "ar" else "/" + lang) + "/beroep/")
