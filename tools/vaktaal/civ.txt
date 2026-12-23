@@ -1,0 +1,312 @@
+# المشروع والتخطيط|Project en planning|Project and planning
+het project|project|المشروع
+de bouwplaats|construction site|موقع البناء
+de opdrachtgever|client|رب العمل
+de aannemer|contractor|المقاول
+de onderaannemer|subcontractor|المقاول من الباطن
+de architect|architect|المهندس المعماري
+de constructeur|structural engineer|المهندس الإنشائي
+de uitvoerder|site manager|مدير التنفيذ
+de werkvoorbereider|work planner|مخطط الأعمال
+de toezichthouder|supervisor, inspector|المشرف الرقابي
+de vergunning|permit|الترخيص
+de aanbesteding|tender|المناقصة
+de offerte|quotation|عرض السعر
+de begroting|budget, estimate|الميزانية التقديرية
+de planning|schedule|البرنامج الزمني
+de oplevering|handover of the works|تسليم المشروع
+het meerwerk|additional work|أعمال إضافية
+het minderwerk|omitted work|أعمال ملغاة
+het bestek|specifications|دفتر الشروط الفنية
+de tekening|drawing|المخطط
+de plattegrond|floor plan|المسقط الأفقي
+de doorsnede|cross-section|المقطع العرضي
+het aanzicht|elevation|الواجهة (في المخطط)
+de schaal|scale|مقياس الرسم
+de maatvoering|setting out, dimensions|تحديد الأبعاد
+# التربة والأساسات|Grond en fundering|Soil and foundations
+de grond|soil, ground|التربة
+de klei|clay|الطين
+het zand|sand|الرمل
+het veen|peat|الخُث
+het grind|gravel|الحصى
+de draagkracht|bearing capacity|قدرة التحمل
+de zetting|settlement|هبوط التربة
+de verzakking|subsidence|الانخساف
+het grondwater|groundwater|المياه الجوفية
+de bemaling|dewatering|نزح المياه
+het grondonderzoek|soil investigation|فحص التربة
+de sondering|cone penetration test|اختبار الاختراق المخروطي
+de boring|borehole|السبر
+het grondwerk|earthworks|أعمال الحفر والردم
+de ontgraving|excavation|الحفر
+de aanvulling|backfill|الردم
+de verdichting|compaction|الدمك (الرص)
+de fundering|foundation|الأساس
+de paalfundering|pile foundation|أساس على أوتاد
+de heipaal|driven pile|وتد مدقوق
+de funderingsbalk|foundation beam|الميدة (جسر الأساس)
+de strokenfundering|strip foundation|أساس شريطي
+de funderingsplaat|raft foundation|اللبشة (حصيرة الأساس)
+de damwand|sheet pile wall|ستارة صفائحية
+de bouwput|building pit|حفرة البناء
+# المواد|Materialen|Materials
+het beton|concrete|الخرسانة
+het gewapend beton|reinforced concrete|الخرسانة المسلحة
+de wapening|reinforcement|حديد التسليح
+het cement|cement|الإسمنت
+de mortel|mortar|المونة
+het toeslagmateriaal|aggregate|الركام
+het staal|steel|الفولاذ
+het hout|timber|الخشب
+de baksteen|brick|الطوب
+de kalkzandsteen|sand-lime block|الطوب الرملي الجيري
+het glas|glass|الزجاج
+het asfalt|asphalt|الأسفلت
+het isolatiemateriaal|insulation material|مادة العزل
+de dakbedekking|roofing|غطاء السقف
+het kozijn|window or door frame|إطار النافذة أو الباب
+de voeg|joint (between materials)|الفاصل (الحل)
+de kit|sealant|مادة مانعة للتسرب
+het gips|plaster, gypsum|الجص
+de tegel|tile|البلاطة
+het prefab-element|precast element|عنصر مسبق الصنع
+de bekisting|formwork|القوالب (الطوبار)
+de steiger|scaffolding|السقالة
+de uitharding|curing, hardening|تصلّد الخرسانة
+de sterkteklasse|strength class|صنف المقاومة
+de duurzaamheid|durability, sustainability|الديمومة والاستدامة
+# العناصر الإنشائية|Constructie|Structural elements
+de constructie|structure|المنشأ
+de kolom|column|العمود
+de balk|beam|الجائز (الكمرة)
+de vloer|floor slab|الأرضية
+de wand|wall|الجدار
+de dragende muur|load-bearing wall|جدار حامل
+de gevel|façade|واجهة المبنى
+het dak|roof|السقف الخارجي
+de trap|stairs|الدرج
+de latei|lintel|العتبة العلوية
+de ligger|girder|العارضة الرئيسية
+de spant|roof truss|الجمالون
+de ankerbout|anchor bolt|برغي التثبيت
+de lasverbinding|welded joint|وصلة ملحومة
+de boutverbinding|bolted joint|وصلة مبرغية
+de overspanning|span|المجاز
+de uitkraging|cantilever|البروز الكابولي
+de oplegging|bearing, support|المسند
+de stabiliteit|stability|الاستقرار
+de schijfwerking|diaphragm action|عمل الحجاب الإنشائي
+de verdieping|storey|الطابق
+de kelder|basement|القبو
+de spouwmuur|cavity wall|جدار مزدوج بفراغ
+de dilatatievoeg|expansion joint|فاصل التمدد
+de kruipruimte|crawl space|فراغ تحت الأرضية
+# الحسابات والميكانيك|Berekeningen en mechanica|Calculations and mechanics
+de belasting|load|الحمل
+het eigen gewicht|self-weight|الوزن الذاتي
+de veranderlijke belasting|variable load|الحمل المتغير
+de windbelasting|wind load|حمل الرياح
+de sneeuwbelasting|snow load|حمل الثلج
+de kracht|force|القوة
+de spanning|stress|الإجهاد
+de vervorming|deformation|التشوه
+de doorbuiging|deflection|السهم (الانحراف)
+het moment|bending moment|عزم الانحناء
+de dwarskracht|shear force|قوة القص
+de normaalkracht|axial force|القوة المحورية
+de druk|compression, pressure|الضغط
+de trek|tension|الشد
+de torsie|torsion|الالتواء
+de knik|buckling|التحنيب
+de scheur|crack|الشرخ
+de vermoeiing|fatigue|إجهاد التعب للمواد
+de veiligheidsfactor|safety factor|معامل الأمان
+de draagconstructie|load-bearing structure|الهيكل الحامل
+de sterkte|strength|المقاومة
+de stijfheid|stiffness|الصلابة
+het evenwicht|equilibrium|التوازن
+de berekening|calculation|الحساب
+de norm|standard|الكود (المعيار)
+# الطرق والمياه|Wegen en water|Roads and water
+de weg|road|الطريق
+de rijbaan|carriageway|مسار السير
+de rijstrook|lane|الحارة المرورية
+het fietspad|cycle path|مسار الدراجات
+het trottoir|pavement, sidewalk|الرصيف
+de rotonde|roundabout|الدوار
+het kruispunt|junction|التقاطع
+de brug|bridge|الجسر
+het viaduct|viaduct|الجسر العلوي
+de tunnel|tunnel|النفق
+de dijk|dyke|السد الترابي
+de sluis|lock (waterway)|هويس الملاحة
+het gemaal|pumping station|محطة الضخ
+de duiker|culvert|العبّارة
+de sloot|ditch|الخندق المائي
+de riolering|sewerage|شبكة الصرف الصحي
+de afwatering|drainage|تصريف المياه
+de waterkering|flood defence|منشأة صد المياه
+de kade|quay|رصيف الميناء
+de verharding|paving|طبقة الرصف
+de ondergrond|subgrade|طبقة التأسيس
+de markering|road marking|تخطيط الطريق
+de vangrail|crash barrier|حاجز الأمان المعدني
+de omleiding|diversion|تحويلة مرورية
+het waterpeil|water level|منسوب المياه
+# المعدات والمساحة|Materieel en landmeten|Equipment and surveying
+de graafmachine|excavator|الحفارة
+de shovel|loader|اللودر
+de hijskraan|crane|الرافعة
+de betonmixer|concrete mixer|خلاطة الخرسانة
+de betonpomp|concrete pump|مضخة الخرسانة
+de trilplaat|plate compactor|الرجاجة المسطحة
+de wals|road roller|المدحلة
+de heimachine|pile driver|آلة دق الأوتاد
+de vrachtwagen|lorry|الشاحنة
+de kiepwagen|dump truck|القلاب
+de hoogwerker|aerial work platform|منصة العمل المرتفعة
+de boormachine|drill|المثقاب
+de slijptol|angle grinder|صاروخ الجلخ
+de waterpas|spirit level|ميزان الماء
+de rolmaat|tape measure|شريط القياس
+de landmeter|surveyor|المسّاح
+het meetpunt|survey point|نقطة القياس
+de hoogtemeting|levelling|قياس المناسيب
+het peil|datum level|المنسوب المرجعي
+de coördinaten|coordinates|الإحداثيات
+uitzetten|to set out|يوقّع النقاط على الأرض
+storten|to pour (concrete)|يصبّ الخرسانة
+heien|to drive piles|يدقّ الأوتاد
+slopen|to demolish|يهدم
+metselen|to lay bricks|يبني بالطوب
+# السلامة والجودة|Veiligheid en kwaliteit|Safety and quality
+de veiligheid|safety|السلامة
+de helm|hard hat|الخوذة
+de veiligheidsschoenen|safety boots|حذاء السلامة
+het veiligheidsvest|high-visibility vest|سترة السلامة العاكسة
+de gehoorbescherming|hearing protection|واقي السمع
+de veiligheidsbril|safety glasses|نظارة الوقاية
+de valbeveiliging|fall protection|الحماية من السقوط
+het hekwerk|fencing|السياج
+de afzetting|barrier, cordon|تطويق الموقع
+het ongeval|accident|الحادث
+het gevaar|danger|الخطر
+de vluchtweg|escape route|طريق الإخلاء
+de brandblusser|fire extinguisher|طفاية الحريق
+de EHBO-doos|first aid kit|حقيبة الإسعافات
+de keuring|inspection, approval test|فحص الاعتماد
+de kwaliteitscontrole|quality control|ضبط الجودة
+de oplevertermijn|completion deadline|مهلة التسليم
+het gebrek|defect|العيب
+de herstelwerkzaamheden|repair works|أعمال الإصلاح
+de overlast|nuisance|الإزعاج للجوار
+het stof|dust|الغبار
+het lawaai|noise|الضجيج
+de trilling|vibration|الاهتزاز
+de milieuvervuiling|pollution|التلوث
+de afvalscheiding|waste separation|فرز النفايات
+# أفعال العمل في الموقع|Werkwoorden op de bouw|Site verbs
+bouwen|to build|يبني
+ontwerpen|to design|يصمّم
+berekenen|to calculate|يحسب
+tekenen|to draw|يرسم مخططاً
+meten|to measure|يقيس
+graven|to dig|يحفر
+aanvullen|to backfill|يردم
+verdichten|to compact|يدمك
+bekisten|to build formwork|يركّب الطوبار
+wapenen|to reinforce|يسلّح
+lassen|to weld|يلحم
+boren|to drill|يثقب
+zagen|to saw|ينشر
+monteren|to assemble|يركّب
+demonteren|to dismantle|يفكك
+isoleren|to insulate|يعزل
+afwerken|to finish|يقوم بالتشطيب
+schilderen|to paint|يدهن
+stuken|to plaster|يليّس
+tegelen|to tile|يبلّط
+hijsen|to hoist|يرفع بالرافعة
+keuren|to inspect and approve|يفحص ويعتمد
+opleveren|to hand over (the works)|يسلّم المشروع
+onderhouden|to maintain|يصون
+toezicht houden|to supervise|يشرف
+# التمديدات والمباني|Installaties en gebouwen|Building services
+de installatie|building services installation|التمديدات الفنية
+de waterleiding|water pipe|أنبوب المياه
+de afvoer|drain|أنبوب التصريف
+de gasleiding|gas pipe|أنبوب الغاز
+de elektriciteitsleiding|electrical wiring|التمديدات الكهربائية
+de meterkast|meter cupboard|خزانة العدادات
+de verwarming|heating|التدفئة
+de vloerverwarming|underfloor heating|التدفئة الأرضية
+de warmtepomp|heat pump|المضخة الحرارية
+de ventilatie|ventilation|التهوية
+het zonnepaneel|solar panel|اللوح الشمسي
+de lift|lift, elevator|المصعد
+de brandwerendheid|fire resistance|مقاومة الحريق
+de geluidsisolatie|sound insulation|العزل الصوتي
+de warmte-isolatie|thermal insulation|العزل الحراري
+de dampremmende laag|vapour barrier|حاجز البخار
+de waterdichting|waterproofing|العزل المائي
+de dakgoot|gutter|مزراب السقف
+de regenpijp|downpipe|أنبوب مياه الأمطار
+het raam|window|النافذة
+de deur|door|الباب
+de drempel|threshold|عتبة الباب
+het plafond|ceiling|السقف الداخلي
+de dekvloer|screed|طبقة التسوية
+het metselwerk|brickwork|أعمال البناء بالطوب
+# العقود والمال|Contracten en geld|Contracts and money
+het contract|contract|العقد
+de voorwaarden|terms and conditions|الشروط
+de aansprakelijkheid|liability|المسؤولية القانونية
+de verzekering|insurance|التأمين
+de boete|penalty|الغرامة
+de vertraging|delay|التأخير
+de termijn|instalment, period|الدفعة أو المهلة
+de factuur|invoice|الفاتورة
+de eenheidsprijs|unit price|سعر الوحدة
+de hoeveelheid|quantity|الكمية
+de meetstaat|bill of quantities|جدول الكميات
+de kostenraming|cost estimate|تقدير التكلفة
+de prijsstijging|price increase|ارتفاع السعر
+de garantie|warranty|الضمان
+het geschil|dispute|النزاع
+de schadevergoeding|compensation for damage|التعويض عن الضرر
+de bouwvergadering|site meeting|اجتماع الموقع
+het verslag|report, minutes|المحضر
+het dagboek van de uitvoerder|site diary|يومية الموقع
+de wijziging|change|التعديل
+het akkoord|approval, agreement|الموافقة
+de inschrijving (aanbesteding)|bid submission|تقديم العطاء
+de gunning|award of contract|الترسية
+het bestemmingsplan|zoning plan|المخطط التنظيمي
+de omgevingsvergunning|environment and planning permit|رخصة البناء والبيئة
+# الأشكال والقياس|Vormen en maten|Shapes and measurements
+de lengte|length|الطول
+de breedte|width|العرض
+de hoogte|height|الارتفاع
+de diepte|depth|العمق
+de dikte|thickness|السماكة
+de oppervlakte|area|المساحة
+de inhoud|volume|الحجم
+het gewicht|weight|الوزن
+de dichtheid|density|الكثافة
+de hoek|angle, corner|الزاوية
+de helling|slope|الميل
+het afschot|fall (for drainage)|ميل التصريف
+de straal|radius|نصف القطر
+de doorsnede van een buis|diameter of a pipe|قطر الأنبوب
+de omtrek|circumference|المحيط
+de rechthoek|rectangle|المستطيل
+de driehoek|triangle|المثلث
+de cirkel|circle|الدائرة
+loodrecht|perpendicular|عمودي
+evenwijdig|parallel|متوازٍ
+waterpas (horizontaal)|level, horizontal|أفقي تماماً
+te lood|plumb, vertical|شاقولي
+de tolerantie|tolerance|السماحية
+de nauwkeurigheid|accuracy|الدقة
+de afwijking|deviation|الانحراف عن المطلوب

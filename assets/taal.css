@@ -77,3 +77,10 @@ html.ta-lock{overflow:hidden}
 @media(max-width:480px){.ta-parts li{font-size:10.5px}.ta-tab th,.ta-tab td{padding:10px 4px;font-size:14.5px}}
 @media(prefers-reduced-motion:reduce){.ta-prog i{transition:none}}
 @media print{#taal.ta-full{position:static;overflow:visible}html.ta-lock{overflow:visible}#taal .ta-hud{display:none}}
+
+/* professional vocabulary (vaktaal) */
+.vt-label{font-weight:700;margin:14px 0 8px}
+.ta-card select,.ta-card input[type=search]{font:inherit;width:100%;max-width:420px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid #c7c7cc;background:#fff;color:#1d1d1f;margin-bottom:8px}
+.ta-btn.vt-go{background:#15803d;border-color:#15803d;color:#fff}.ta-btn.vt-go:hover{background:#116530}
+.vt-opt{text-align:start}.vt-say{border:0;background:none;font-size:20px;cursor:pointer;min-width:44px;min-height:44px}
+.vt-level{text-align:center;font-size:19px}

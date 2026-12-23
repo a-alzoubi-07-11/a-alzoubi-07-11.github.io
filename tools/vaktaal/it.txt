@@ -1,0 +1,312 @@
+# الأجهزة|Hardware|Hardware
+de computer|computer|حاسوب
+de laptop|laptop|حاسوب محمول
+het beeldscherm|screen, monitor|الشاشة
+het toetsenbord|keyboard|لوحة المفاتيح
+de muis|mouse|الفأرة
+de printer|printer|الطابعة
+de harde schijf|hard disk|القرص الصلب
+het werkgeheugen|RAM, working memory|الذاكرة العشوائية
+de processor|processor|المعالج
+het moederbord|motherboard|اللوحة الأم
+de videokaart|graphics card|بطاقة الرسوميات
+de voeding|power supply|وحدة التغذية الكهربائية
+de oplader|charger|الشاحن
+de accu|battery (rechargeable)|البطارية
+de poort|port|المنفذ
+de kabel|cable|الكابل
+de stekker|plug|القابس
+het stopcontact|socket, outlet|مأخذ الكهرباء
+de webcam|webcam|كاميرا الويب
+de koptelefoon|headphones|سماعة الرأس
+de luidspreker|speaker|مكبر الصوت
+de ventilator|fan|المروحة
+het randapparaat|peripheral device|جهاز طرفي
+de usb-stick|USB stick|ذاكرة يو إس بي
+het dockingstation|docking station|قاعدة التوصيل
+# الشبكات|Netwerken|Networking
+het netwerk|network|الشبكة
+de server|server|الخادم
+de router|router|الموجّه
+de switch|network switch|المبدّل الشبكي
+de firewall|firewall|جدار الحماية
+het wifi-signaal|wifi signal|إشارة الواي فاي
+de verbinding|connection|الاتصال
+het IP-adres|IP address|عنوان IP
+het domein|domain|النطاق
+de bandbreedte|bandwidth|عرض النطاق الترددي
+de vertraging|latency, delay|زمن التأخير
+de storing|outage, fault|عطل
+het toegangspunt|access point|نقطة الوصول
+de gateway|gateway|البوابة
+het subnet|subnet|الشبكة الفرعية
+de glasvezel|optical fibre|الألياف الضوئية
+het protocol|protocol|البروتوكول
+het datapakket|data packet|حزمة البيانات
+de client|client|العميل (البرمجي)
+de host|host|المضيف
+de beheerder|administrator|المشرف (المدير التقني)
+de uitval|downtime, failure|توقف الخدمة
+de netwerkschijf|network drive|القرص الشبكي
+de bekabeling|cabling|التمديدات السلكية
+bereikbaar|reachable|يمكن الوصول إليه
+# البرمجة|Programmeren|Programming
+de code|code|الشيفرة البرمجية
+de programmeertaal|programming language|لغة البرمجة
+de variabele|variable|المتغيّر
+de constante|constant|الثابت
+de functie|function|الدالة
+de parameter|parameter|المعامل
+de lus|loop|الحلقة التكرارية
+de voorwaarde|condition|الشرط
+de lijst|list|القائمة
+de reeks|array, series|المصفوفة
+de tekenreeks|string|السلسلة النصية
+het geheel getal|integer|عدد صحيح
+de klasse|class|الصنف
+het object|object|الكائن
+de overerving|inheritance|الوراثة
+de bibliotheek|library|المكتبة البرمجية
+het raamwerk|framework|إطار العمل
+de broncode|source code|الكود المصدري
+de compiler|compiler|المُترجم البرمجي
+de foutmelding|error message|رسالة الخطأ
+de fout opsporen|to debug|تتبع الخطأ
+uitvoeren|to execute, run|يُنفّذ
+de uitvoer|output|المخرجات
+de invoer|input|المدخلات
+de recursie|recursion|الاستدعاء الذاتي
+# تطوير البرمجيات|Softwareontwikkeling|Software development
+de eis|requirement|المتطلب
+het ontwerp|design|التصميم
+de oplevering|delivery, handover|التسليم
+de uitrol|rollout, deployment|نشر الإصدار
+de versie|version|الإصدار
+het versiebeheer|version control|إدارة الإصدارات
+de vertakking|branch|الفرع
+samenvoegen|to merge|يدمج
+de codecontrole|code review|مراجعة الكود
+de test|test|الاختبار
+de testomgeving|test environment|بيئة الاختبار
+de productieomgeving|production environment|بيئة الإنتاج
+de ontwikkelaar|developer|المطوّر
+de tester|tester|المختبِر
+de opdrachtgever|client, commissioning party|صاحب المشروع
+de eindgebruiker|end user|المستخدم النهائي
+het onderhoud|maintenance|الصيانة
+de terugdraaiactie|rollback|التراجع عن الإصدار
+de planning|schedule, planning|الجدول الزمني
+de achterstand|backlog|الأعمال المتراكمة
+de sprint|sprint|دورة العمل القصيرة
+het overleg|meeting, consultation|اجتماع تشاوري
+de documentatie|documentation|التوثيق
+de koppeling|integration, interface link|الربط بين الأنظمة
+de melding|ticket, report|بلاغ
+# قواعد البيانات|Databases|Databases
+de database|database|قاعدة البيانات
+de tabel|table|الجدول
+de rij|row|الصف
+de kolom|column|العمود
+het veld|field|الحقل
+de sleutel|key|المفتاح
+de primaire sleutel|primary key|المفتاح الأساسي
+de vreemde sleutel|foreign key|المفتاح الأجنبي
+de zoekopdracht|query|الاستعلام
+de index|index|الفهرس
+het record|record|السجل
+de relatie|relation|العلاقة
+de opslag|storage|التخزين
+de gegevens|data|البيانات
+de gegevensstroom|data flow|تدفق البيانات
+opvragen|to retrieve|يسترجع
+invoegen|to insert|يُدرج
+bijwerken|to update|يُحدّث
+verwijderen|to delete|يحذف
+sorteren|to sort|يُرتّب
+filteren|to filter|يُصفّي
+de reservekopie|backup|النسخة الاحتياطية
+herstellen|to restore, repair|يستعيد
+de migratie|migration|ترحيل البيانات
+de integriteit|integrity|سلامة البيانات
+# الأمن السيبراني|Cyberveiligheid|Cyber security
+het wachtwoord|password|كلمة المرور
+de gebruikersnaam|username|اسم المستخدم
+de inlogpoging|login attempt|محاولة الدخول
+de tweestapsverificatie|two-step verification|التحقق بخطوتين
+de versleuteling|encryption|التشفير
+de beveiliging|security|الحماية
+de kwetsbaarheid|vulnerability|الثغرة
+de aanval|attack|الهجوم
+de inbraak|break-in, intrusion|الاختراق
+het datalek|data breach|تسرب البيانات
+de kwaadaardige software|malware|البرمجيات الخبيثة
+de gijzelsoftware|ransomware|برمجيات الفدية
+de phishingmail|phishing e-mail|رسالة تصيد احتيالي
+de virusscanner|antivirus scanner|برنامج مكافحة الفيروسات
+de toegangsrechten|access rights|صلاحيات الوصول
+de machtiging|authorisation|التفويض
+het certificaat|certificate|الشهادة الرقمية
+de privacywet|privacy law|قانون الخصوصية
+het logbestand|log file|ملف السجل
+blokkeren|to block|يحظر
+de dreiging|threat|التهديد
+het risico|risk|الخطر المحتمل
+de hacker|hacker|المخترق
+de noodprocedure|emergency procedure|إجراء الطوارئ
+de bewaartermijn|retention period|مدة الاحتفاظ
+# الأنظمة والدعم|Beheer en support|Systems and support
+het besturingssysteem|operating system|نظام التشغيل
+de toepassing|application|التطبيق
+de installatie|installation|التثبيت
+de instelling|setting|الإعداد
+het bestand|file|الملف
+de map|folder|المجلد
+de snelkoppeling|shortcut|اختصار
+opnieuw opstarten|to restart|يعيد التشغيل
+vastlopen|to freeze, hang|يتجمّد (النظام)
+afsluiten|to shut down|يغلق
+inloggen|to log in|يسجّل الدخول
+uitloggen|to log out|يسجّل الخروج
+downloaden|to download|يُنزّل
+uploaden|to upload|يرفع ملفاً
+de helpdesk|help desk|مكتب المساعدة
+de werkplek|workstation|محطة العمل
+de licentie|licence|الرخصة
+de update|update|التحديث
+het geheugengebruik|memory usage|استهلاك الذاكرة
+de virtuele machine|virtual machine|الآلة الافتراضية
+de clouddienst|cloud service|خدمة سحابية
+de capaciteit|capacity|السعة
+het stappenplan|step-by-step plan|خطة خطوة بخطوة
+op afstand|remotely|عن بُعد
+de handleiding|manual|دليل الاستخدام
+# الويب والبيانات|Web en data|Web and data
+de website|website|الموقع الإلكتروني
+de webpagina|web page|صفحة الويب
+de zoekmachine|search engine|محرك البحث
+de browser|browser|المتصفح
+de koekjes (cookies)|cookies|ملفات تعريف الارتباط
+de gebruikersinterface|user interface|واجهة المستخدم
+de gebruiksvriendelijkheid|user-friendliness|سهولة الاستخدام
+de toegankelijkheid|accessibility|إمكانية الوصول
+de knop|button|الزر
+het invulveld|input field|خانة الإدخال
+het formulier|form|الاستمارة
+de koppeling (link)|hyperlink|الرابط التشعبي
+de afbeelding|image|الصورة
+de laadtijd|loading time|زمن التحميل
+de bezoeker|visitor|الزائر
+de hosting|hosting|استضافة المواقع
+de kunstmatige intelligentie|artificial intelligence|الذكاء الاصطناعي
+het algoritme|algorithm|الخوارزمية
+de analyse|analysis|التحليل
+het dashboard|dashboard|لوحة المؤشرات
+de rapportage|reporting|إعداد التقارير
+automatiseren|to automate|يؤتمت
+de dataset|dataset|مجموعة بيانات
+de voorspelling|prediction|التنبؤ
+het model|model|النموذج
+# أفعال العمل التقني|Werkwoorden in de IT|Work verbs
+installeren|to install|يُثبّت برنامجاً
+configureren|to configure|يضبط الإعدادات
+testen|to test|يختبر
+ontwikkelen|to develop|يطوّر
+ontwerpen|to design|يصمّم
+programmeren|to program|يبرمج
+opleveren|to deliver (a finished product)|يُسلّم المنتج
+uitrollen|to roll out|ينشر الإصدار
+beheren|to manage, administer|يدير
+beveiligen|to secure|يؤمّن
+versleutelen|to encrypt|يشفّر
+ontsleutelen|to decrypt|يفك التشفير
+opslaan|to save, store|يحفظ
+aanmaken|to create (an account or file)|يُنشئ
+aanpassen|to adjust|يعدّل
+koppelen|to link, connect|يربط
+loskoppelen|to disconnect|يفصل
+kopiëren|to copy|ينسخ
+plakken|to paste|يلصق
+doorsturen|to forward|يعيد التوجيه
+oplossen|to solve|يحلّ المشكلة
+escaleren|to escalate|يرفع المشكلة لمستوى أعلى
+controleren|to check|يتحقق
+vervangen|to replace|يستبدل
+inrichten|to set up, arrange|يجهّز البيئة
+# المشاريع وطريقة العمل|Projecten en werkwijze|Projects and ways of working
+het projectplan|project plan|خطة المشروع
+de mijlpaal|milestone|معلم رئيسي
+de deadline|deadline|الموعد النهائي
+de prioriteit|priority|الأولوية
+de taakverdeling|division of tasks|توزيع المهام
+de belanghebbende|stakeholder|صاحب المصلحة
+de schatting|estimate|التقدير
+de voortgang|progress|التقدّم
+het knelpunt|bottleneck|عنق الزجاجة
+de werkwijze|method, way of working|أسلوب العمل
+de dagstart|daily stand-up|اجتماع بداية اليوم
+de evaluatie|evaluation, retrospective|التقييم
+het gebruikersverhaal|user story|قصة المستخدم
+de acceptatietest|acceptance test|اختبار القبول
+het prototype|prototype|النموذج الأولي
+het wensenlijstje|wish list|قائمة الرغبات
+de goedkeuring|approval|الاعتماد
+de overeenkomst|agreement|الاتفاقية
+het serviceniveau|service level|مستوى الخدمة
+de reactietijd|response time|زمن الاستجابة
+de oproepdienst|on-call duty|مناوبة الاستدعاء
+de kennisbank|knowledge base|قاعدة المعرفة
+de leverancier|supplier, vendor|المورّد
+de aanschaf|purchase|الشراء
+de afschrijving (apparatuur)|depreciation|إهلاك المعدات
+# المقابلة والوظيفة|Sollicitatie en functie|Jobs and interviews
+de vacature|vacancy|الشاغر الوظيفي
+de sollicitatie|job application|طلب التوظيف
+het sollicitatiegesprek|job interview|مقابلة العمل
+de werkervaring|work experience|الخبرة العملية
+de vaardigheid|skill|المهارة
+de opleiding|education, training|التأهيل الدراسي
+de stage|internship|التدريب العملي
+het diploma|diploma|الشهادة الدراسية
+de functieomschrijving|job description|الوصف الوظيفي
+de systeembeheerder|system administrator|مدير الأنظمة
+de netwerkbeheerder|network administrator|مدير الشبكة
+de softwareontwikkelaar|software developer|مطوّر البرمجيات
+de gegevensanalist|data analyst|محلل البيانات
+de informatieanalist|information analyst|محلل النظم
+de productverantwoordelijke|product owner|مسؤول المنتج
+de teamleider|team leader|قائد الفريق
+de salarisschaal|salary scale|سلّم الرواتب
+de proeftijd|probation period|فترة التجربة
+het thuiswerken|working from home|العمل من المنزل
+de reiskostenvergoeding|travel allowance|بدل المواصلات
+de bijscholing|further training|التدريب المستمر
+zelfstandig|independently|باستقلالية
+nauwkeurig|accurate|دقيق
+klantgericht|customer-focused|متمحور حول العميل
+stressbestendig|able to handle stress|يتحمل الضغط
+# مشاكل وحلول|Problemen en oplossingen|Problems and fixes
+de vastloper|freeze, hang-up|تجمّد البرنامج
+de crash|crash|انهيار النظام
+de bug|bug|خلل برمجي
+de herstelactie|recovery action|إجراء الاستعادة
+de oorzaak|cause|السبب
+het gevolg|consequence|النتيجة المترتبة
+de tijdelijke oplossing|workaround|حل مؤقت
+de blijvende oplossing|permanent fix|حل دائم
+de foutcode|error code|رمز الخطأ
+het wachtwoordherstel|password reset|استعادة كلمة المرور
+de schijfruimte|disk space|مساحة القرص
+de overbelasting|overload|الحمل الزائد
+de wachtrij|queue|طابور الانتظار
+verouderd|outdated|متقادم
+beschadigd|damaged|تالف
+geblokkeerd|blocked|محظور
+tijdelijk|temporary|مؤقت
+traag|slow|بطيء
+onbereikbaar|unreachable|غير متاح
+compatibel|compatible|متوافق
+de controlelijst|checklist|قائمة التحقق
+de nazorg na livegang|aftercare after go-live|المتابعة بعد الإطلاق
+de livegang|go-live|الإطلاق الفعلي
+de gebruikerstraining|user training|تدريب المستخدمين
+de klacht van een gebruiker|user complaint|شكوى المستخدم
