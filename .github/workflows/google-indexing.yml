@@ -52,7 +52,7 @@ jobs:
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           GSC_PROPERTY: 'https://gidsnederland.nl/'
-          GSC_LIMIT: '400'
+          GSC_LIMIT: '1200'  # Google allows 2000 inspections a day
         run: python .github/scripts/google_indexing.py
       - name: Keep complete indexing reports
         if: always()
@@ -71,8 +71,12 @@ jobs:
           if [ -f sitemap-daily.xml ]; then git add sitemap-daily.xml; fi
           if ! git diff --cached --quiet; then
             git commit -m "Google indexing: update status and submission progress"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            # GitHub sometimes refuses a push for a moment; the report must not be lost for that.
+            for try in 1 2 3 4; do
+              if git pull --rebase origin main && git push origin HEAD:main; then break; fi
+              if [ "$try" = 4 ]; then exit 1; fi
+              sleep $((try * 10))
+            done
           fi
       # GitHub Pages must serve sitemap-daily.xml first; the script waits for that (10 minutes at most).
       - name: Send today's 10 pages to Google
@@ -86,8 +90,11 @@ jobs:
           git add docs/indexing/
           if ! git diff --cached --quiet; then
             git commit -m "Google indexing: daily batch result"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for try in 1 2 3 4; do
+              if git pull --rebase origin main && git push origin HEAD:main; then break; fi
+              if [ "$try" = 4 ]; then exit 1; fi
+              sleep $((try * 10))
+            done
           fi
           exit $code
       - name: Surface API or permission failures
