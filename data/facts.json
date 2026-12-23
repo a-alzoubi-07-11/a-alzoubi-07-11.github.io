@@ -6,30 +6,84 @@
       "year": 2026,
       "verifiedAt": "2026-11-08",
       "source": "https://ind.nl/nl/leges-kosten-van-een-aanvraag",
-      "values": {"single": 1139, "withPartner": 1454, "asylumOrStatelessSingle": 847, "asylumOrStatelessWithPartner": 1163, "minorChild": 168}
+      "values": {
+        "single": 1139,
+        "withPartner": 1454,
+        "asylumOrStatelessSingle": 847,
+        "asylumOrStatelessWithPartner": 1163,
+        "minorChild": 168
+      }
     },
     "ind.leges.permanent": {
       "year": 2026,
       "verifiedAt": "2026-11-08",
       "source": "https://ind.nl/nl/leges-kosten-van-een-aanvraag",
-      "values": {"regularOrEuAdult": 254, "regularOrEuMinor": 85, "asylumDocumentRenewal": 85, "asylumDocumentRenewalMinor": 46}
+      "values": {
+        "regularOrEuAdult": 254,
+        "regularOrEuMinor": 85,
+        "asylumDocumentRenewal": 85,
+        "asylumDocumentRenewalMinor": 46
+      }
     },
     "ind.naturalisation.renunciationExceptions": {
       "verifiedAt": "2026-11-08",
       "source": "https://ind.nl/nl/afstand-nationaliteit",
-      "values": ["married or registered partner of a Dutch national on the date the Koninklijk Besluit is signed",
-                 "verblijfsvergunning asiel (refugee or subsidiary protection)",
-                 "EU long-term resident permit with the international-protection annotation",
-                 "RANOV permit granted in 2007 or 2008",
-                 "born in the Kingdom and living there now",
-                 "nationality of a state the Netherlands does not recognise (e.g. Palestinian Territories, Taiwan)",
-                 "country does not allow renunciation (law or practice)",
-                 "exemption on request for serious consequences, with documents"]
+      "values": [
+        "married or registered partner of a Dutch national on the date the Koninklijk Besluit is signed",
+        "verblijfsvergunning asiel (refugee or subsidiary protection)",
+        "EU long-term resident permit with the international-protection annotation",
+        "RANOV permit granted in 2007 or 2008",
+        "born in the Kingdom and living there now",
+        "nationality of a state the Netherlands does not recognise (e.g. Palestinian Territories, Taiwan)",
+        "country does not allow renunciation (law or practice)",
+        "exemption on request for serious consequences, with documents"
+      ]
     },
     "ind.naturalisation.permitValidity": {
       "verifiedAt": "2026-11-08",
       "source": "https://ind.nl/nl/nederlanderschap/nederlander-worden-door-naturalisatie",
-      "values": {"rule": "permit valid at application, during the procedure and on the ceremony day; always renewed on time", "minimumRemainingValidity": null}
+      "values": {
+        "rule": "permit valid at application, during the procedure and on the ceremony day; always renewed on time",
+        "minimumRemainingValidity": null
+      }
+    },
+    "ind.leges.naturalisation.2027": {
+      "year": 2027,
+      "validFrom": "2027-01-01",
+      "verifiedAt": "2026-12-23",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-2026-31976.html",
+      "values": {
+        "single": 1180,
+        "withPartner": 1506,
+        "asylumOrStatelessSingle": 877,
+        "asylumOrStatelessWithPartner": 1205,
+        "minorChild": 174
+      }
+    },
+    "ind.leges.permanent.2027": {
+      "year": 2027,
+      "validFrom": "2027-01-01",
+      "verifiedAt": "2026-12-23",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-2026-35174.html",
+      "values": {
+        "regularOrEuAdult": 263,
+        "regularOrEuMinor": 88,
+        "asylumDocumentRenewal": 88,
+        "asylumDocumentRenewalMinor": 48
+      }
+    },
+    "ind.income.2027": {
+      "year": 2027,
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-06-30",
+      "verifiedAt": "2026-12-23",
+      "source": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "values": {
+        "single": 1669.5,
+        "singleWithHolidayAllowance": 1803.06,
+        "couple": 2385.0,
+        "coupleWithHolidayAllowance": 2575.8
+      }
     }
   }
 }

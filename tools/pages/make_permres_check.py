@@ -12,7 +12,7 @@ SLUG = 'permanent-residence-check'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 k.HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/permres-check.css?v=6">'
-          '<script src="/assets/permres-check.js?v=7" defer></script>')
+          '<script src="/assets/permres-check.js?v=8" defer></script>')
 k.SOURCES = [
     ('IND · Verblijfsvergunning EU-langdurig ingezetene', 'https://ind.nl/nl/verblijfsvergunningen/langdurig-ingezetene-eu/verblijfsvergunning-eu-langdurig-ingezetene'),
     ('IND · Verblijfsvergunning onbepaalde tijd aanvragen (regulier)', 'https://ind.nl/nl/vervangen-verlengen-vernieuwen-en-wijzigen/onbepaalde-tijd/verblijfsvergunning-onbepaalde-tijd-aanvragen'),
@@ -286,9 +286,11 @@ AR_BODY = f'''
 <tr><td>من يقدّم</td><td>اللجوء (6011)، والعادية غير المؤقتة (6009)</td><td>العادية غير المؤقتة فقط (6009)</td><td>كل إقامة دائمة أو غير مؤقتة، عبر البلدية</td></tr>
 <tr><td>المدة</td><td>5 سنوات متواصلة؛ الدراسة بالنصف</td><td>5 سنوات؛ الدراسة كاملة؛ لا تُحسب السنوات قبل سن 8</td><td>5 سنوات؛ 3 مع شريك هولندي؛ سنتان إن عشت 10 سنوات إجمالاً</td></tr>
 <tr><td>الدخل</td><td>{e(1635.90)} للشخص الوحيد، {e(2337)} مع الشريك</td><td>نفسه، مع إعفاءات (10 سنوات، الولادة في هولندا…)</td><td><b>لا يوجد شرط دخل</b></td></tr>
+<tr><td>الدخل من 1 يناير 2027</td><td><span dir="ltr">€ 1.669,50</span> للشخص الوحيد، <span dir="ltr">€ 2.385,00</span> مع الشريك</td><td>نفسه، مع الإعفاءات نفسها</td><td><b>لا يوجد شرط دخل</b></td></tr>
 <tr><td>الاندماج</td><td>شهادة أو إعفاء</td><td>A2 على الأقل أو إعفاء</td><td>A2 على الأقل أو إعفاء</td></tr>
 <tr><td>الجنسية الأصلية</td><td>تبقى</td><td>تبقى</td><td>تتخلى عنها، إلا في استثناءات (لاجئ، زواج من هولندي، الولادة في هولندا…)</td></tr>
 <tr><td>الرسوم 2026</td><td>{e(254)}</td><td>{e(254)}</td><td>{e(1139)} (لحامل إقامة لجوء {e(847)})</td></tr>
+<tr><td>الرسوم من 1 يناير 2027</td><td><span dir="ltr">€ 263,00</span></td><td><span dir="ltr">€ 263,00</span></td><td><span dir="ltr">€ 1.180,00</span> (لحامل إقامة لجوء <span dir="ltr">€ 877,00</span>)</td></tr>
 </tbody></table>
 <p><b>كيف نحسب مؤشر الجاهزية؟</b> لكل شرط وزن. الشرط المتحقق يأخذ وزنه كاملاً، والذي يحتاج انتباهاً جزءاً منه. وإن فشل شرط واحد لا يتجاوز المؤشر 40%، لأن IND يرفض الطلب إذا غاب شرط واحد. المؤشر ليس نسبة قبول رسمية، بل يدلك على ما ينقصك.</p>
 <p><b>عن خطة الـ 10 سنوات للتجنّس:</b> نوقش اقتراح لرفع مدة التجنّس إلى 10 سنوات، لكنه لم يصبح قانوناً حتى أكتوبر 2026. القاعدة السارية 5 سنوات. إن تغيّرت سنحدّث الفاحص.</p>
@@ -307,9 +309,11 @@ NL_BODY = f'''
 <tr><td>Wie vraagt aan</td><td>Asiel (6011), regulier niet-tijdelijk (6009)</td><td>Alleen regulier niet-tijdelijk (6009)</td><td>Elke permanente of niet-tijdelijke vergunning, via de gemeente</td></tr>
 <tr><td>Duur</td><td>5 jaar onafgebroken; studie telt half</td><td>5 jaar; studie telt volledig; jaren vóór je 8e niet</td><td>5 jaar; 3 met Nederlandse partner; 2 als je in totaal 10 jaar hier woonde</td></tr>
 <tr><td>Inkomen</td><td>{e(1635.90)} alleen, {e(2337)} met partner</td><td>Zelfde, met vrijstellingen (10 jaar, geboren in NL…)</td><td><b>Geen inkomenseis</b></td></tr>
+<tr><td>Inkomen vanaf 1 januari 2027</td><td><span dir="ltr">€ 1.669,50</span> alleen, <span dir="ltr">€ 2.385,00</span> met partner</td><td>Zelfde, met dezelfde vrijstellingen</td><td><b>Geen inkomenseis</b></td></tr>
 <tr><td>Inburgering</td><td>Diploma of vrijstelling</td><td>Minimaal A2 of vrijstelling</td><td>Minimaal A2 of vrijstelling</td></tr>
 <tr><td>Oude nationaliteit</td><td>Blijft</td><td>Blijft</td><td>Afstand doen, behalve uitzonderingen (vluchteling, getrouwd met Nederlander, geboren in NL…)</td></tr>
 <tr><td>Leges 2026</td><td>{e(254)}</td><td>{e(254)}</td><td>{e(1139)} (asielvergunninghouder {e(847)})</td></tr>
+<tr><td>Leges vanaf 1 januari 2027</td><td><span dir="ltr">€ 263,00</span></td><td><span dir="ltr">€ 263,00</span></td><td><span dir="ltr">€ 1.180,00</span> (asielvergunninghouder <span dir="ltr">€ 877,00</span>)</td></tr>
 </tbody></table>
 <p><b>Hoe berekenen we de score?</b> Elke voorwaarde heeft een gewicht. Voldaan geeft het volle gewicht, «let op» een deel. Is één voorwaarde niet voldaan, dan blijft de score onder 40%, want de IND wijst af als één voorwaarde ontbreekt. De score is geen officiële slagingskans, maar laat zien wat je nog mist.</p>
 <p><b>Het plan voor 10 jaar naturalisatietermijn:</b> er is een voorstel besproken om de termijn naar 10 jaar te verhogen, maar dat is in oktober 2026 nog geen wet. De regel is 5 jaar. Verandert dat, dan passen we de check aan.</p>

@@ -26,8 +26,14 @@
   ],
   "categories": {
     "government": [
-      {"host": "www.volkshuisvestingnederland.nl", "use": "Ministry of BZK: housing and rent rules"},
-      {"host": "volkshuisvestingnederland.nl", "use": "Ministry of BZK: housing and rent rules"},
+      {
+        "host": "www.volkshuisvestingnederland.nl",
+        "use": "Ministry of BZK: housing and rent rules"
+      },
+      {
+        "host": "volkshuisvestingnederland.nl",
+        "use": "Ministry of BZK: housing and rent rules"
+      },
       {
         "host": "www.rijksoverheid.nl",
         "use": "Rijksoverheid: news, ministries, Q&A pages"
@@ -227,6 +233,56 @@
       {
         "host": "huggingface.co",
         "use": "Hugging Face (models)"
+      }
+    ],
+    "work_programmes": [
+      {
+        "host": "energyskills.nl",
+        "use": "Energy Skills: pre-course and paid job in energy and technique"
+      },
+      {
+        "host": "www.energyskills.nl",
+        "use": "Energy Skills"
+      },
+      {
+        "host": "refugeehelp.nl",
+        "use": "RefugeeHelp: practical information per situation (loads with JavaScript)"
+      },
+      {
+        "host": "www.refugeehelp.nl",
+        "use": "RefugeeHelp"
+      },
+      {
+        "host": "refugeetalenthub.com",
+        "use": "Refugee Talent Hub: activities, traineeships and vacancies"
+      },
+      {
+        "host": "talent.refugeetalenthub.com",
+        "use": "Refugee Talent Hub: activities and deadlines"
+      },
+      {
+        "host": "hackyourfuture.net",
+        "use": "HackYourFuture: tech programme"
+      },
+      {
+        "host": "www.hackyourfuture.net",
+        "use": "HackYourFuture"
+      },
+      {
+        "host": "tent.org",
+        "use": "Tent: companies that hire refugees (blocks automated reading; do not bypass)"
+      },
+      {
+        "host": "www.tent.org",
+        "use": "Tent"
+      },
+      {
+        "host": "it-omscholing.nl",
+        "use": "Make IT Work: retraining for IT"
+      },
+      {
+        "host": "www.it-omscholing.nl",
+        "use": "Make IT Work"
       }
     ],
     "site_own": [
