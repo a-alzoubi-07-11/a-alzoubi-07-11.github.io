@@ -4,6 +4,7 @@
 |-|-|-|
 | `chat-worker.js` | `gidsnederland` | Workers AI binding |
 | `visitor-counter-worker.js` | `gidsnederland-counter` | KV namespace bound as `COUNTERS` |
+| `jobs-contact-worker.js` | `gidsnederland-jobs` | KV namespace `gidsnederland-jobs` bound as `CONTACTS`, rate limit `LIMIT` (10 per minute per IP), request logs off |
 
 Counter Worker deployed on 24 December 2026 from `visitor-counter-worker.js`, with a KV namespace
 `gidsnederland-counter` bound as `COUNTERS` and request logs switched off (the privacy page says the

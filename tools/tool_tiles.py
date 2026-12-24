@@ -29,6 +29,8 @@ TILES = [
      "/nl/organisations.html", "Organisaties die helpen", "UAF, VluchtelingenWerk en meer: studie, werk, asiel", False),
     ("<i class=gi-briefcase aria-hidden=true></i>", "orange", "/calculators/werk-route.html", "طريقك للشغل", "خطوتك الجاية والبرامج والدعم، ورسالة جاهزة بالهولندي",
      "/nl/calculators/werk-route.html", "Route naar werk", "Je volgende stap, programma's en een kant-en-klaar bericht", True),
+    ("<i class=gi-briefcase aria-hidden=true></i>", "green", "/vacature-plaatsen.html", "انشر فرصة عمل", "لأصحاب العمل: مجاناً وبدون حساب، للشركات المسجّلة بـ KVK",
+     "/nl/vacature-plaatsen.html", "Vacature plaatsen", "Voor werkgevers met een KVK-nummer: gratis, zonder account", True),
     ("<i class=gi-target aria-hidden=true></i>", "blue", "/calculators/programmas-werk.html", "برامج بتوصلك للشغل", "شو بيناسبك وآخر موعد للتسجيل",
      "/nl/calculators/programmas-werk.html", "Werkprogramma's", "Welke passen bij jou en tot wanneer aanmelden", True),
     ("<i class=gi-search aria-hidden=true></i>", "orange", "/calculators/stage-vinden.html", "لاقي ستاج أو Leerbedrijf", "شركات ومشافي معترف فيها قريبة منك ورسالة جاهزة",
@@ -85,6 +87,7 @@ TILES = [
 # English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
 EN = {
     "/nl/calculators/werk-route.html": ("Route to work", "Your next step, programmes and a ready Dutch message"),
+    "/nl/vacature-plaatsen.html": ("Place a vacancy", "For employers with a KVK number: free, no account"),
     "/nl/calculators/programmas-werk.html": ("Work programmes", "Which ones fit you and until when to sign up"),
     "/nl/calculators/toeslagen-check.html": ("Which allowances can you get?", "All in one check: amount per month and where to apply"),
     "/nl/niveautest.html": ("Dutch placement test", "All skills, A1 to C1, result per skill (in Dutch)"),
@@ -127,7 +130,7 @@ GROUPS = [
     ("money", "gi-euro", ("المال والبدلات", "Geld en toeslagen", "Money and allowances"),
      [_C + "toeslagen-check.html", _C + "zorgtoeslag.html", _C + "kindgebonden-budget.html", _C + "maandbudget.html"]),
     ("work", "gi-briefcase", ("الشغل", "Werk", "Work"),
-     [_C + "werk-route.html", _C + "stage-vinden.html", "/nl/mbo-beroepen.html", _C + "programmas-werk.html", _C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html"]),
+     [_C + "werk-route.html", _C + "stage-vinden.html", "/nl/mbo-beroepen.html", _C + "programmas-werk.html", _C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html", "/nl/vacature-plaatsen.html"]),
     ("dutch", "gi-grad", ("الهولندي والدراسة", "Nederlands en studie", "Dutch and study"),
      ["/nl/niveautest.html", "/nl/taal-oefenen.html", "/nl/vaktaal.html", "/nl/knm-oefenen.html", "/nl/exam-samples.html", _C + "studentensoftware.html"]),
     ("stay", "gi-id", ("الإقامة والرسائل", "Verblijf en brieven", "Residence and letters"),

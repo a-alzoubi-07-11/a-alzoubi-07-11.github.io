@@ -39,6 +39,8 @@ assert len(first['items']) == 1 and [c['id'] for c in first['categories']] == ['
 assert J.sync(cfg, first, NOW + dt.timedelta(hours=47), down)['items'] == first['items'], 'keep while the source is briefly down'
 assert J.sync(cfg, first, NOW + dt.timedelta(hours=49), down)['items'] == [], 'old vacancies must disappear'
 assert J.sync({**cfg, 'sources': [{**rss, 'active': False}]}, first, NOW, down)['items'] == [], 'switching a source off removes its vacancies'
+row = {'id': 'kok-den-haag-ab12', 'title': 'Kok', 'employer': 'A BV', 'place': 'Den Haag', 'date': '2027-01-04', 'until': NOW.date().isoformat(), 'kvk': '12345678'}
+assert J.own([row, {**row, 'id': 'oud', 'until': '2020-01-01'}], CATS, NOW.date()) == [{'title': 'Kok', 'employer': 'A BV', 'place': 'Den Haag', 'date': '2027-01-04', 'url': 'https://gidsnederland.nl/vacatures/kok-den-haag-ab12.html', 'cat': 'food', 'src': 'own'}]
 for s in CFG['sources']:
     assert not s.get('active') or s['type'] == 'jooble' or s.get('approved'), f"{s['id']} is active without approval"
 print('jobs sync: rss, json, xml, cleaning, approval and outage rules match')

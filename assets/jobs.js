@@ -35,7 +35,7 @@
     var p = el('p', 'jb-src', t('المصدر: ', 'Bron: ', 'Source: '));
     Object.keys(data.sources).forEach(function (k, i) {
       if (i) p.appendChild(document.createTextNode('، '.replace('،', L === 'ar' ? '،' : ',')));
-      var a = el('a', '', data.sources[k].name); a.href = data.sources[k].site; a.target = '_blank'; a.rel = 'noopener'; p.appendChild(a);
+      var a = el('a', '', data.sources[k].name); a.href = k === 'own' ? (L === 'ar' ? '' : '/' + L) + '/vacature-plaatsen.html' : data.sources[k].site; a.target = '_blank'; a.rel = 'noopener'; p.appendChild(a);
     });
     p.appendChild(document.createTextNode(' · ' + t('آخر تحديث ', 'Bijgewerkt op ', 'Updated ') + new Date(data.updated).toLocaleDateString(L === 'ar' ? 'ar-u-nu-latn' : L === 'nl' ? 'nl-NL' : 'en-GB', { day: 'numeric', month: 'long' })));
     return p;
@@ -44,7 +44,7 @@
     var hits = data.items.filter(function (j) { return (!cat || j.cat === cat) && (!q || (j.title + ' ' + (j.place || '') + ' ' + (j.employer || '')).toLowerCase().indexOf(q) >= 0); });
     count.textContent = hits.length ? t('عدد الشواغر: ', 'Aantal vacatures: ', 'Vacancies: ') + hits.length : t('ما لقينا شاغر بهالبحث. جرّب كلمة هولندية تانية أو اختار «الكل».', 'Geen vacature gevonden. Probeer een ander woord of kies “Alles”.', 'No vacancy found. Try another Dutch word or choose “All”.');
     list.replaceChildren.apply(list, hits.slice(0, shown).map(function (j) {
-      var li = el('li'), a = el('a'); a.href = j.url; a.target = '_blank'; a.rel = 'noopener nofollow';
+      var li = el('li'), a = el('a'); if (j.src === 'own') a.href = (L === 'ar' ? '' : '/' + L) + new URL(j.url).pathname; else { a.href = j.url; a.target = '_blank'; a.rel = 'noopener nofollow'; }
       var s = el('strong', '', j.title); s.lang = 'nl'; s.dir = 'auto'; a.appendChild(s);
       var line = [j.employer, j.place].filter(Boolean).join(' · '); if (line) { var x = el('span', '', line); x.dir = 'auto'; a.appendChild(x); }
       li.appendChild(a); return li;

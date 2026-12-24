@@ -1,0 +1,25 @@
+/* Vacancy form for employers and the vacancy page. Buttons come from koppelen.css */
+.vf{display:grid;gap:18px}
+.vf fieldset{margin:0;min-width:0;padding:18px;border:1px solid var(--ap-line,#d8d8dc);border-radius:18px;display:grid;gap:14px}
+.vf legend{padding:0 8px;font-weight:700;font-size:19px}
+.vf label:not(.vf-ok){display:grid;gap:6px;font-weight:700;font-size:16px;margin:0;align-content:start}
+.vf small{font-weight:400;font-size:14.5px;line-height:1.6;color:var(--ap-muted,#5e5e63)}
+.vf :is(input:not([type=checkbox]),select,textarea){box-sizing:border-box;width:100%;min-height:50px;padding:10px 12px;font:inherit;font-weight:400;font-size:16px;border:2px solid var(--ap-line,#d8d8dc);border-radius:12px;background:var(--ap-card,#fff);color:inherit}
+.vf textarea{min-height:150px;line-height:1.6}
+.vf [aria-invalid=true]{border-color:#b42318}
+.vf .vf-err{color:#b42318;font-weight:600;font-size:15px}
+.vf .vf-ok{margin:0;display:flex;gap:12px;align-items:flex-start;font-weight:400;line-height:1.6;cursor:pointer}
+.vf .vf-ok input{flex:none;width:24px;height:24px;min-height:0;margin:2px 0 0}
+.vf fieldset>p{margin:0}
+.reader .vf .vf-ok span{margin:0;line-height:1.7}
+.reader bdi[dir=ltr]{white-space:nowrap}
+.vf-2{display:grid;gap:14px}
+#vf-out{scroll-margin-top:90px}
+#vf-out:focus{outline:0}
+.reader .kp-btn.vf-second{background:var(--ap-fill,#f3f3f5);color:inherit!important}
+.vc-facts{display:grid;gap:8px;margin:0 0 18px}
+.vc-facts div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;padding:12px 14px;border-radius:14px;background:var(--ap-fill,#f3f3f5)}
+.vc-facts dt{font-weight:600}.vc-facts dd{margin:0;overflow-wrap:anywhere}
+.vc-links{display:grid;gap:10px;justify-items:start;margin-bottom:14px}.vc-links p{margin:0}
+.vf :is(input,select,textarea):focus-visible{outline:3px solid #7a3e00;outline-offset:2px}
+@media(min-width:700px){.vf-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
