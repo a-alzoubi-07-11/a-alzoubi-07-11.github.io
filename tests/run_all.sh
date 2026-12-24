@@ -16,6 +16,7 @@ node tests/kindgebonden.test.js
 node tests/toeslagen-check.test.js
 node tests/werk-route.test.js
 node tests/programmas.test.js
+node tests/mbo.test.js
 node tests/autoverzekering.test.js
 node tests/aanvraag-versturen.test.js
 node tests/brief-ontvangen.test.js

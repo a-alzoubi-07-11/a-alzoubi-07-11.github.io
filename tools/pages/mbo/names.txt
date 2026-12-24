@@ -1,0 +1,424 @@
+27047|قائد فريق أو قسم أو مشروع|Team, department or project leader|lead
+27048|قائد فريق فنيين|Leader of technicians|lead
+25997|صاحب مهنة ومشروع|Skilled trade entrepreneur|own
+25031|مشرف موقع تنظيف|Cleaning site supervisor|clean
+27020|مرمّم خرسانة متمرّس|All-round concrete repairer|concrete
+25081|حدّاد تسليح متمرّس بالموقع|All-round rebar worker on site|concrete
+25085|نجّار خرسانة متمرّس|All-round formwork carpenter|concrete
+27071|عامل أسطح متمرّس (بيتومين وبلاستيك)|All-round roofer, bitumen and plastic|roof
+27102|مركّب باركيه متمرّس|All-round parquet floor fitter|floor
+27101|مركّب أرضيات وستائر متمرّس|All-round carpet and curtain fitter|floor
+25956|مركّب مطابخ متمرّس|All-round kitchen fitter|kitchen
+25586|مشغّل ماكينات خشب متمرّس|All-round wood machine operator|woodmach
+25925|مشغّل ماكينات أثاث متمرّس|All-round furniture machine operator|woodmach
+25001|عامل نفايات متمرّس|All-round waste management worker|waste
+25002|عامل صيانة الشوارع والأماكن العامة|Public space maintenance worker|waste
+25785|بنّاء طوب متمرّس|All-round bricklayer|brick
+25926|نجّار أثاث وتجهيز سفن متمرّس|All-round furniture maker and ship joiner|furniture
+25855|منجّد أثاث متمرّس|All-round furniture upholsterer|uphol
+25585|عامل تجميع خشب متمرّس|All-round timber assembly worker|woodmach
+27091|نحّات حجر طبيعي متمرّس|All-round natural stone worker|stone
+27022|عامل هدم متمرّس|All-round demolition worker|demo
+27098|عامل قصارة وتلييس متمرّس|All-round plasterer|plaster
+25826|مبلّط متمرّس|All-round tiler|tile
+25828|نجّار بناء متمرّس|All-round carpenter|carp
+25791|عامل صيانة وتصليحات متمرّس|All-round maintenance and handyman worker|handy
+25750|عامل طرق وبنية تحتية متمرّس|All-round civil works builder|road
+25751|عامل إنشاءات مائية متمرّس|All-round hydraulic works builder|water
+25752|عامل إسفلت|Asphalt finisher|road
+25753|مشغّل فرّادة الإسفلت|Asphalt paver operator|road
+25041|مدير مركز فرز النفايات|Recycling centre manager|waste
+27019|مرمّم خرسانة|Concrete repairer|concrete
+25084|حدّاد تسليح|Rebar fixer|concrete
+25125|نجّار خرسانة|Formwork carpenter|concrete
+27051|عامل أسطح (بيتومين وبلاستيك)|Roofer, bitumen and plastic|roof
+27067|عامل أسطح القصب|Thatcher|roof
+27005|دهّان زخرفة وترميم|Decorative and restoration painter|paint
+25570|قصّار زخرفي|Decorative plasterer|plaster
+25943|عامل صبّ أرضيات|Floor screed layer|floor
+27013|فنّي أول شبكات بيانات|Senior data network fitter|grid
+27010|فنّي أول شبكات الغاز والماء والتدفئة|Senior gas, water or heat network fitter|gasnet
+27014|فنّي أول خطوط الجهد العالي|Senior high-voltage line fitter|grid
+27011|فنّي أول شبكات الجهد المنخفض|Senior low-voltage network fitter|grid
+27012|فنّي أول شبكات الجهد المتوسط|Senior medium-voltage network fitter|grid
+25945|معلّم زجاج|Journeyman glazier|glass
+25588|معلّم دهان|Journeyman painter|paint
+25944|مركّب زجاج|Glazier|glass
+25010|عامل دهان صناعي|Industrial coating worker|coat
+27100|مركّب باركيه|Parquet floor fitter|floor
+27099|مركّب أرضيات وستائر|Carpet and curtain fitter|floor
+25955|مركّب مطابخ|Kitchen fitter|kitchen
+25584|مشغّل ماكينات خشب|Wood machine operator|woodmach
+25923|مشغّل ماكينات بمعامل الخشب|Machine operator in the wood industry|woodmach
+25948|سائق حفّارة وآليات ترابية|Excavator operator|crane
+25950|سائق رافعة|Crane operator|crane
+25949|سائق آليات طرق|Road-building machine operator|crane
+25033|قائد فريق تنظيف|Working supervisor, general cleaning|clean
+25786|بنّاء طوب|Bricklayer|brick
+25924|نجّار أثاث وتجهيز سفن|Furniture maker and ship joiner|furniture
+25854|منجّد أثاث|Furniture upholsterer|uphol
+25870|فنّي إدارة بناء|Construction middle manager|buildoff
+25871|فنّي إدارة طرق وإنشاءات مائية|Civil engineering middle manager|buildoff
+25872|مسّاح أراضٍ|Land surveyor|survey
+25918|فنّي مبانٍ ذكية|Smart building specialist|smart
+25873|فنّي مرور وتخطيط مدن|Traffic and urban planning specialist|urban
+25583|عامل تجميع خشب|Timber assembly worker|woodmach
+27009|فنّي شبكات بيانات|Data network fitter|grid
+27006|فنّي شبكات الغاز والماء والتدفئة|Gas, water or heat network fitter|gasnet
+27007|فنّي شبكات الجهد المنخفض|Low-voltage network fitter|grid
+27008|فنّي شبكات الجهد المتوسط|Medium-voltage network fitter|grid
+27090|نحّات حجر طبيعي يدوي|Natural stone craftsman|stone
+27089|عامل حجر طبيعي على الماكينات|Natural stone machine worker|stone
+25928|نجّار أثاث صاحب مشروع|Furniture maker with own business|furniture
+25754|مساعد مبلّط شوارع|Paving labourer|road
+25027|مركّب أسقف وجدران|Ceiling and wall fitter|drywall
+25589|دهّان|Painter|paint
+25034|عامل تنظيف|Cleaner in various settings|clean
+25792|عامل صيانة مبانٍ|Building service worker|handy
+27021|عامل هدم|Demolition worker|demo
+25506|اختصاصي ترميم أبنية طوب|Brickwork restoration specialist|brick
+25505|اختصاصي ترميم أعمال الخشب|Carpentry restoration specialist|carp
+25755|مبلّط شوارع|Paver|road
+27097|عامل قصارة وتلييس|Plasterer|plaster
+25954|فنّي خشب وترميم|Wood and restoration technician|carp
+25827|مبلّط|Tiler|tile
+25829|نجّار بناء|Carpenter|carp
+25947|مدير تنفيذ ورشة|Site manager|buildoff
+27095|مدير تنفيذ بناء وبنية تحتية|Site manager, building and infrastructure|buildoff
+27096|مدير تنفيذ لدى مقاول متخصص|Site manager, specialist contractor|buildoff
+25011|فنّي دهان صناعي|Industrial coating specialist|coat
+25756|عامل طرق وبنية تحتية|Civil works builder|road
+25946|مستشار عقارات|Property adviser|estate
+25130|عامل تكحيل طوب|Pointer (brick joints)|brick
+25043|رئيس فريق صيانة الأماكن العامة|Foreman, public space maintenance|waste
+25757|عامل إنشاءات مائية|Hydraulic works builder|water
+27094|محضّر أعمال لدى مقاول متخصص|Work planner, specialist contractor|buildoff
+25587|محضّر أعمال خشب|Work planner, timber|buildoff
+25927|محضّر أعمال أثاث وتجهيز سفن|Work planner, furniture and ship interiors|buildoff
+25723|موظف خدمات مكتبية متمرّس|All-round business services assistant|office
+27028|موظف محل مجوهرات متمرّس|All-round jewellery shop worker|jewel
+25962|فنّي ساعات متمرّس|All-round watch technician|watch
+25724|موظف خدمات مكتبية|Business services assistant|office
+25684|مساعد خياط أزياء|Assistant fashion tailor|sew
+25856|صائغ مبتدئ|Basic goldsmith|jewel
+25689|عامل أزياء مبتدئ|Basic fashion worker|sew
+25725|اختصاصي محاسبة وإدارة أعمال|Business administration and control specialist|finance
+25874|موظف مبيعات وخدمة زبائن|Sales and customer service employee|sales
+25875|مستشار توظيف|Recruitment consultant|recruit
+25548|حرفي مبدع|Creative craftsperson|craft
+25876|اختصاصي تجارة إلكترونية|E-commerce specialist|ecom
+25687|مصمم أزياء|Fashion designer|sew
+25688|منسّق منتجات أزياء|Fashion product coordinator|fashionbiz
+25685|بائع أزياء|Fashion retailer|fashionbiz
+25686|خياط أزياء|Fashion tailor|sew
+25857|صائغ ذهب|Goldsmith|jewel
+25771|مستشار تصميم داخلي|Interior design adviser|interior
+25877|مدير حسابات مبتدئ|Junior account manager|sales
+25878|مدير تجارة جملة مبتدئ|Junior wholesale manager|trade
+25879|مدير تجارة دولية مبتدئ|Junior international trade manager|trade
+27029|صاحب محل مجوهرات|Jeweller with own shop|jewel
+25726|اختصاصي قانون وتأمين وموارد بشرية|Legal, insurance and HR services specialist|legal
+25968|صانع أحذية على المقاس|Bespoke shoemaker|shoe
+25727|اختصاصي تسويق وتواصل|Marketing and communication specialist|market
+25749|منظّم فعاليات|Event organiser|event
+25728|اختصاصي إدارة مكاتب وسكرتاريا|Office and management support specialist|office
+25967|مصلّح أحذية صاحب محل|Shoe repairer with own shop|shoe
+27121|صاحب مشروع تجارة أو خدمات|Entrepreneur in trade or services|own
+25663|فنّي بيانو|Piano technician|piano
+25807|مدير متجر|Retail manager|shop
+25808|موظف متجر|Retail assistant|shop
+25809|اختصاصي مبيعات بالمتجر|Retail specialist|shop
+25966|مصلّح أحذية|Shoe repairer|shoe
+25965|اختصاصي ترميم ساعات|Watch restoration specialist|watch
+25963|مصمم ساعات|Watch technical designer|watch
+25964|اختصاصي ساعات فاخرة|Luxury watch specialist|watch
+25858|صائغ فضة|Silversmith|jewel
+25740|مساعد بناء وسكن وصيانة|Assistant, building, housing and maintenance|entree
+25741|مساعد خدمات (مطاعم، رعاية، تنظيف)|Assistant, services|entree
+25742|مساعد مطاعم وأغذية|Assistant, hospitality or food industry|entree
+25743|مساعد مستودعات ولوجستيك|Assistant, logistics|entree
+25744|مساعد معادن وكهرباء وتمديدات|Assistant, metal, electrical and installation|entree
+25745|مساعد ورشة سيارات|Assistant, vehicle trade|entree
+25746|مساعد نبات وحيوان وبيئة خضراء|Assistant, plants, animals or green spaces|entree
+25747|مساعد تشغيل صناعي|Assistant, process industry|entree
+25748|مساعد بيع بالمتجر|Assistant, sales and retail|entree
+25567|عامل أغذية طازجة متمرّس|All-round fresh food industry worker|food
+25730|مدير رعاية حيوانات|Animal care manager|animal
+25916|مدير إسطبل ورياضة خيل|Equestrian business manager|horse
+25704|مدير أو صاحب محل زهور|Floristry manager or owner|flower
+27086|مدير أو منفّذ أعمال الطبيعة والماء|Manager or supervisor, nature, water and recreation|nature
+25914|فنّي حيوانات مخبرية|Biotechnician|labanimal
+27146|مختص عناية بالأشجار|Arborist|tree
+25996|منسّق استدامة|Sustainability coordinator|sustain
+25731|مساعد طبيب بيطري|Veterinary assistant (paraveterinary)|vet
+25913|بيطار (حدوات الخيل)|Farrier|horse
+25917|مدرّب فروسية|Riding instructor|horse
+25982|عامل تجارة زراعية ولوجستيك|Agricultural trade and logistics worker|agrotrade
+25707|عامل زهور وتنسيق|Floristry worker|flower
+25732|عامل رعاية حيوانات|Animal care worker|animal
+25992|عامل أعمال ترابية وخضراء|Green spaces and earthworks worker|garden
+27081|عامل حدائق|Gardener and landscaping worker|garden
+27082|عامل طبيعة وماء|Nature, water and recreation worker|nature
+25981|عامل زراعة|Crop worker|crop
+25983|عامل مواشي|Livestock worker|cattle
+25568|عامل أغذية طازجة|Fresh food industry worker|food
+25977|عامل معمل أغذية|Food technology worker|food
+25582|مفتش بيئة|Environmental inspector|enviro
+25581|باحث بيئة ومحيط|Environmental researcher|enviro
+27085|مشرف مساحات خضراء|Green spaces supervisor|garden
+25566|مدير إنتاج أغذية طازجة|Fresh food production manager|food
+25733|عامل رعاية حيوانات المختبر|Laboratory animal carer|labanimal
+25985|عامل ماهر بالتجارة الزراعية|Skilled agricultural trade and logistics worker|agrotrade
+25987|مزارع بيولوجي ديناميكي ماهر|Skilled biodynamic farm worker|crop
+25706|منسّق زهور ماهر|Skilled florist|flower
+25993|عامل ماهر بالأعمال الترابية والخضراء|Skilled green spaces and earthworks worker|garden
+27083|بستاني ماهر|Skilled gardener and landscaper|garden
+27084|عامل ماهر بالطبيعة والماء|Skilled nature, water and recreation worker|nature
+25915|عامل إسطبل خيل ماهر|Skilled equestrian worker|horse
+25984|عامل زراعة ماهر|Skilled crop worker|crop
+25986|عامل مواشي ماهر|Skilled livestock worker|cattle
+25978|عامل معمل أغذية ماهر|Skilled food technology worker|food
+25989|خبير تجارة زراعية ولوجستيك|Agricultural trade and logistics expert|agrotrade
+25991|خبير زراعة بيولوجية ديناميكية|Biodynamic farming expert|crop
+25705|خبير زهور وتنسيق|Floristry expert|flower
+25957|خبير بيانات جغرافية وتصميم|Geo, data and design expert|survey
+25994|خبير أعمال ترابية وخضراء|Green spaces and earthworks expert|garden
+25988|خبير زراعة وتقنيات خضراء|Crop and green technology expert|crop
+25990|خبير مواشي|Livestock expert|cattle
+25980|خبير جودة وتطوير أغذية|Food quality and product development expert|food
+25979|خبير تقنيات أغذية|Food technology expert|food
+25995|مستشار تغذية ونمط حياة|Nutrition and lifestyle adviser|lifestyle
+25734|عامل رعاية حيوانات مستقل|Independent animal care worker|animal
+27139|موظف خدمات مرافق متمرّس|All-round facility services worker|facility
+27063|موظف مطعم سريع متمرّس|All-round food service worker|fastfood
+25614|خبّاز خبير|Boulanger (master bread baker)|baker
+27140|مدير خدمات مرافق|Facility manager|facility
+27064|طاهٍ متخصص|Specialised cook|cook
+27060|طاهٍ|Cook|cook
+27138|مدير مخبز|Bakery manager|baker
+27056|مدير ضيافة|Hospitality team leader|hosp
+27065|رئيس مطبخ|Kitchen manager|cook
+27057|مدير ترفيه|Leisure team leader|leisure
+27058|مدير سياحة|Tourism team leader|tourism
+27066|مدير مطعم سريع|Food service manager|fastfood
+27061|موظف مطعم سريع|Food service worker|fastfood
+27052|موظف ضيافة (خدمة صالة وفندق)|Hospitality worker|hosp
+25701|عامل لحوم وأسماك وأغذية طازجة|Fresh food shop worker|fresh
+27059|صاحب مطعم أو فندق|Hospitality entrepreneur|hosp
+25700|صاحب محل أغذية طازجة|Fresh food shop owner|fresh
+25797|حلواني محترف|Pastry chef|baker
+25702|طاهي محل أغذية جاهزة|Delicatessen caterer|fresh
+27136|خبّاز|Baker|baker
+25703|عامل ماهر بمحل أغذية طازجة|Skilled fresh food shop worker|fresh
+27053|موظف ضيافة مستقل|Independent hospitality worker|hosp
+27054|موظف ترفيه مستقل|Independent leisure worker|leisure
+27055|موظف سياحة مستقل|Independent tourism worker|tourism
+27137|خبّاز مستقل|Independent baker|baker
+27062|طاهٍ مستقل|Independent cook|cook
+25778|اختصاصي شحن جوي|Air cargo specialist|cargo
+27043|سائق شاحنة متمرّس|All-round lorry driver|truck
+25597|عامل بناء سفن متمرّس|All-round maritime technology worker|shipbuild
+25793|اختصاصي عمليات طيران|Aviation operations specialist|aviation
+25973|بحّار مشرف (بوتمان)|Boatman|inland
+25672|سائق باص مواصلات عامة|Public transport driver|bus
+27042|سائق شاحنة|Lorry driver|truck
+25902|منسّق عمليات ميناء|Port operations coordinator|port
+25904|منسّق لوجستيك ميناء دولي|International port logistics coordinator|port
+25598|مهندس تقنيات بحرية (MBO)|Maritime technology engineer|shipbuild
+25901|عامل ميناء متقدّم|Advanced port operations worker|port
+25972|قبطان ملاحة نهرية|Inland shipping captain|inland
+25774|عامل مستودع ولوجستيك|Logistics worker|ware
+25776|مشرف لوجستيك|Logistics supervisor|ware
+25775|قائد فريق لوجستيك|Logistics team leader|ware
+27040|موظف خدمات طيران ومطار|Aviation service worker|aviation
+27044|سائق قطار|Train driver|train
+25680|ضابط بحري ملاحة، سفن تجارية كبيرة|Maritime officer, all ships, nautical, merchant navy|sea
+25682|ضابط بحري ملاحة، سفن صيد كبيرة|Maritime officer, all ships, nautical, fishing|sea
+25681|ضابط بحري ملاحة، سفن إنشاءات مائية|Maritime officer, all ships, nautical, dredging|sea
+25683|ضابط بحري تقني، كل السفن|Maritime officer, all ships, technical|sea
+25677|ضابط بحري ملاحة، سفن تجارية صغيرة|Maritime officer, small ships, nautical, merchant navy|sea
+25678|ضابط بحري ملاحة، سفن صيد صغيرة|Maritime officer, small ships, nautical, fishing|sea
+25679|ضابط بحري تقني، سفن صغيرة|Maritime officer, small ships, technical|sea
+25970|بحّار ملاحة نهرية|Inland shipping deckhand|inland
+25900|عامل عمليات ميناء|Port operations worker|port
+25903|عامل لوجستيك ميناء دولي|International port logistics worker|port
+25596|عامل بناء سفن|Maritime technology worker|shipbuild
+25971|ربّان ملاحة نهرية|Inland shipping skipper|inland
+25676|ربّان قارب سياحي|Tour boat skipper, limited waters|inland
+27045|ربّان وميكانيكي بمياه محدودة|Skipper-engineer, limited waters|sea
+25905|اختصاصي لوجستيك ميناء دولي|International port logistics specialist|port
+25777|اختصاصي نقل ولوجستيك|Transport and logistics specialist|plan
+27046|مساعد ربّان وميكانيكي سفن صيد|Mate and engineer, sea fishing SW6|sea
+25674|سائق تكسي|Taxi driver|taxi
+25675|سائق باص رحلات|Coach driver|bus
+25673|سائق باص رحلات ومرشد|Coach driver and tour leader|bus
+25717|اختصاصي صوت وصورة|AV specialist|av
+27104|ممثل|Actor|perform
+27035|صانع ديكور متمرّس|All-round set builder|decor
+25692|فنّان مكياج وشعر|All-round make-up and hair artist|makeup
+25716|عامل إنتاج صوت وصورة متمرّس|All-round AV production worker|av
+27109|صانع محتوى متمرّس|All-round media maker|media
+25798|فنّي مسرح وفعاليات متمرّس|All-round stage and event technician|stage
+27003|صانع لوحات إعلانية متمرّس|All-round sign maker|sign
+25207|عامل مطبعة مبتدئ|Basic print media worker|print
+27107|راقص|Dancer|perform
+27034|صانع ديكور|Set builder|decor
+25208|عامل طباعة|Printer|print
+25718|مصوّر|Photographer|photo
+27015|فنّي دعم حاسوب|ICT support technician|ict
+27016|مهندس أنظمة وشبكات|ICT system engineer|ict
+27079|مصمم عوالم افتراضية|Immersive designer|immersive
+27080|فنّي عوالم افتراضية|Immersive technician|immersive
+25999|موظف حاسوب|ICT worker|ict
+25719|مساعد مصوّر|Photography worker|photo
+25799|مساعد تقنيات مسرح وفعاليات|Stage and event technology worker|stage
+25810|عامل عرض منتجات|Product presentation worker|visual
+27002|عامل لوحات إعلانية|Sign worker|sign
+27108|صانع محتوى|Media maker|media
+25881|مدير إعلام|Media manager|mediabiz
+25882|محرّر وصانع محتوى إعلامي|Media editor|mediabiz
+27110|مصمم غرافيك وإعلام|Media designer|media
+27105|ممثل مسرح غنائي|Musical theatre actor|perform
+27106|موسيقي|Musician|perform
+25209|عامل تشطيب مطبوعات|Print finisher|print
+25800|فنّي مسرح وفعاليات|Stage and event technician|stage
+25811|مصمم مساحات وعرض|Spatial designer|visual
+27004|اختصاصي لوحات إعلانية|Sign specialist|sign
+25998|مطوّر برمجيات|Software developer|dev
+27036|اختصاصي بناء ديكور|Set building specialist|decor
+27037|باني أجنحة معارض|Exhibition stand builder|decor
+25712|مستشار مبيعات وخدمة سيارات|Vehicle trade adviser|carsell
+27113|ميكانيكي سيارات وآليات متمرّس|All-round vehicle and mobile machinery technician|car
+25883|مصلّح هياكل سيارات|Car body repairer|carbody
+25714|دهّان سيارات|Car sprayer|carbody
+27112|ميكانيكي سيارات وآليات مبتدئ|Basic vehicle and mobile machinery technician|car
+27041|اختصاصي تشغيل درون|Drone operations specialist|drone
+25884|مصلّح هياكل سيارات أول|Senior car body repairer|carbody
+25715|دهّان سيارات أول|Senior car sprayer|carbody
+27039|فنّي دراجات أول|Senior bicycle technician|bike
+25830|فنّي محركات احتراق أول|Senior combustion engine technician|engine
+27038|فنّي دراجات|Bicycle technician|bike
+25713|مدير ورشة أو معرض سيارات|Vehicle trade manager|carsell
+25885|اختصاصي تقني لإصلاح الهياكل|Technical specialist, car body repair|carbody
+25831|اختصاصي تقني لمحركات الاحتراق|Technical specialist, combustion engines|engine
+27111|اختصاصي تقني للسيارات والآليات|Technical specialist, vehicles and mobile machinery|car
+25832|فنّي محركات احتراق|Combustion engine technician|engine
+27074|مركّب مكيفات ومضخات حرارية|Air-con and heat pump fitter|cool
+25951|فنّي مختبر|All-round laboratory technician|lab
+25895|عامل تصنيع معادن متمرّس|All-round production technology worker|metal
+27072|مركّب أسطح وواجهات معدنية متمرّس|All-round metal roof and facade fitter|metalroof
+25345|فنّي تشغيل متمرّس|All-round operational technician|process
+25939|مجمّع طائرات متمرّس|All-round aircraft assembler|plane
+27073|عامل زنك متمرّس|All-round zinc worker|metalroof
+25953|محلّل بيولوجي طبي|Biomedical analyst|lab
+25952|محلّل كيميائي فيزيائي|Chemical-physical analyst|lab
+25920|فنّي مبيعات هندسية|Commercial engineering technician|engin
+25940|اختصاصي إصلاح هياكل طائرات|Aircraft structure repair specialist|plane
+27024|فنّي بيانات البنية التحتية|Infrastructure data technician|grid
+25347|فنّي أول تغطية أسطح|Senior roofing fitter|metalroof
+25735|كهربائي صناعي أول|Senior industrial electrician|elec
+25736|كهربائي مبانٍ أول|Senior electrician, homes and buildings|elec
+27077|فنّي أول تبريد وتكييف|Senior refrigeration and climate fitter|cool
+25938|ميكانيكي طائرات أول|Senior aircraft mechanic|plane
+25892|فنّي أول ميكاترونيكس|Senior mechatronics fitter|mecha
+25304|فنّي أول صيانة كهرباء وأجهزة قياس|Senior service fitter, electrical and instrumentation|elec
+25306|فنّي أول صيانة ميكانيك|Senior service fitter, mechanical|mecha
+25821|فنّي أول صيانة تدفئة وسباكة|Senior service fitter, heating and plumbing|plumb
+25834|سبّاك أول مبانٍ كبيرة|Senior fitter, large buildings|plumb
+25835|سبّاك أول منازل|Senior fitter, homes|plumb
+27025|فنّي كهرباء البنية التحتية|Infrastructure electrical technician|grid
+27026|فنّي غاز البنية التحتية|Infrastructure gas technician|gasnet
+25759|مشغّل ميكانيكي A|Mechanical operator A|process
+25760|مشغّل ميكانيكي B|Mechanical operator B|process
+25334|عامل تشغيل تقني|Operational technology worker|process
+25894|عامل تصنيع معادن|Production technology worker|metal
+25737|كهربائي|Electrician|elec
+27075|فنّي تبريد وتكييف|Refrigeration and climate fitter|cool
+25937|ميكانيكي طائرات|Aircraft mechanic|plane
+25891|فنّي ميكاترونيكس|Mechatronics fitter|mecha
+27068|مركّب أسطح وواجهات معدنية|Metal roof and facade fitter|metalroof
+25308|فنّي صيانة أجهزة وأنظمة|Service fitter, installations and systems|elec
+25350|سبّاك وفنّي تدفئة|Plumbing and heating fitter|plumb
+25346|فنّي تشغيل|Operational technician|process
+25802|مشغّل مصنع C|Operator C|process
+25761|مشغّل عمليات A|Process operator A|process
+25762|مشغّل عمليات B|Process operator B|process
+25896|فنّي إنتاج معادن|Production technician|metal
+25897|صانع أدوات بحث علمي|Research instrument maker|metal
+27076|فنّي خدمة تبريد وتكييف|Service fitter, refrigeration and climate|cool
+27023|مصمم أنظمة تبريد وتكييف|Refrigeration and climate system designer|cool
+25942|فنّي إلكترونيات طائرات|Aircraft avionics technician|plane
+25738|فنّي أنظمة كهرباء صناعية|Industrial electrical systems technician|elec
+25739|فنّي كهرباء مبانٍ|Building electrical systems technician|elec
+25919|فنّي هندسة وتصميم|Engineering technician|engin
+27078|فنّي تبريد صناعي|Industrial refrigeration technician|cool
+25941|فنّي ميكانيك طائرات|Aircraft mechanical technician|plane
+25893|فنّي ميكاترونيكس متقدّم|Mechatronics technician|mecha
+25309|فنّي متقدّم لصيانة الكهرباء والقياس|Service technician, electrical and instrumentation|elec
+25310|فنّي متقدّم لصيانة الميكانيك|Service technician, mechanical|mecha
+25825|فنّي متقدّم لصيانة التدفئة والسباكة|Service technician, heating and plumbing|plumb
+25312|رسّام ومصمم إنشاءات معدنية|Mechanical draughtsman-designer|draw
+25313|رسّام ومصمم كهرباء|Electrical draughtsman-designer|draw
+25314|رسّام ومصمم تمديدات|Building services draughtsman-designer|draw
+25315|رسّام ميكانيك|Mechanical draughtsman|draw
+25316|رسّام تمديدات|Building services draughtsman|draw
+27027|فنّي مياه البنية التحتية|Infrastructure water technician|gasnet
+27093|محضّر أعمال تصنيع|Work planner, manufacturing|engin
+27092|محضّر أعمال تمديدات|Work planner, installations|engin
+27069|عامل زنك|Zinc worker|metalroof
+27124|جندي مبتدئ، قوات برية|Trainee soldier, land forces|army
+27125|جندي مبتدئ، بحرية|Trainee serviceman, navy|army
+27126|صف ضابط مبتدئ، قوات برية|Trainee non-commissioned officer, land forces|army
+27127|صف ضابط مبتدئ، بحرية|Trainee non-commissioned officer, navy|army
+27131|حلّاق رجالي متمرّس|All-round barber|hair
+27130|مصفّف شعر متمرّس|All-round hairdresser|hair
+27032|موظف بصريات متمرّس|All-round optical assistant|optic
+25907|اختصاصي تجميل متمرّس|All-round beauty specialist|beauty
+27141|مساعد صيدلي|Pharmacy assistant|pharma
+25969|اختصاصي سمعيات|Hearing care professional|hear
+27129|حلّاق رجالي|Barber|hair
+25780|مرافق رعاية اجتماعية|Social care support worker|social
+27122|حارس أمن (مستوى 2)|Security guard 2|guard
+27123|حارس أمن (مستوى 3)|Security guard 3|guard
+25911|مدرّب حركة علاجي|Movement therapist (agogic)|sport
+25909|مدرّب رياضة بالحي|Neighbourhood sports coach|sport
+27142|مساعد طبيب|Doctor's assistant|doctor
+25697|مربّي أطفال متخصص|Specialised childcare worker|child
+25803|ضابط رقابة، صلاحيات عامة (مجال VI)|Enforcement officer, general (domain VI)|boa
+25804|ضابط رقابة بيئة ورفاه (مجال II)|Enforcement officer, environment and welfare (domain II)|boa
+25805|ضابط رقابة مواصلات عامة (مجال IV)|Enforcement officer, public transport (domain IV)|boa
+25806|ضابط رقابة أماكن عامة (مجال I)|Enforcement officer, public space (domain I)|boa
+25960|مساعد رعاية ورفاه|Care and welfare helper|help
+27049|اختصاصي أمن معلومات|Information security officer|cyber
+25575|مدرّب عملي بمدارس MBO|MBO instructor|teach
+27128|مصفّف شعر|Hairdresser|hair
+25910|مدرّب نمط حياة|Lifestyle coach|lifestyle
+27145|ممرّض MBO|MBO nurse|nurse
+25959|موظف خدمات مرافق|Facility services worker|facility
+25961|موظف رياضة وترفيه|Sports and recreation worker|sport
+27030|موظف تعقيم أدوات طبية|Sterile medical devices worker|steril
+27135|اختصاصي عناية بالقدم الطبية|Medical pedicurist|foot
+25698|مساعد معلّم|Teaching assistant|teach
+27033|اختصاصي بصريات|Optician|optic
+25859|عامل أحذية طبية|Orthopaedic shoe worker|ortho
+25860|اختصاصي أحذية طبية|Orthopaedic shoe specialist|ortho
+25862|اختصاصي أطراف وأجهزة تقويمية|Orthopaedic technology specialist|ortho
+25696|مربّي أطفال بالحضانة|Childcare worker|child
+27134|اختصاصي عناية بالقدم|Pedicurist|foot
+25779|مرافق شخصي برعاية اجتماعية|Personal social care supervisor|social
+27018|مرافق شخصي بمزرعة رعاية|Personal work supervisor, care farm|farmcare
+25801|مشرف تدريب عملي|Workplace trainer|teach
+27133|مدير صالون حلاقة رجالي|Barber salon manager|hair
+27132|مدير صالون شعر|Hair salon manager|hair
+25906|اختصاصي تجميل|Beauty specialist|beauty
+25958|عامل اجتماعي|Social worker|social
+25908|مدرّب رياضة وحركة|Sports and exercise leader|sport
+27143|مساعد طبيب أسنان|Dental assistant|dental
+25664|فنّي أسنان، تيجان وجسور|Dental technician, crowns and bridges|denttech
+25665|فنّي أسنان، أطقم|Dental technician, dentures|denttech
+25666|عامل مختبر أسنان|Dental laboratory worker, basic techniques|denttech
+27103|مساعد تقني بعيادة العيون|Technical ophthalmic assistant|optic
+25912|مدرّب رياضي محترف|Trainer-coach or instructor|sport
+27031|بائع بصريات|Optical sales assistant|optic
+27144|مقدّم رعاية IG|Certified carer (individual care)|carer
+27017|مرافق عمل بمزرعة رعاية|Work supervisor, care farm|farmcare

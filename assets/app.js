@@ -3805,10 +3805,10 @@ const RENDERERS = {
     intro.innerHTML = ar
       ? `<p>يضم التعليم المهني (${nl("MBO")}) ستة عشر قطاعاً رئيسياً (${nl("domeinen")}) تغطي أكثر من 480 مهنة. في كل مهنة: المتطلبات، المواد الدراسية، مدة الدراسة، والشهادات المطلوبة. توجد أربعة مستويات (${nl("niveau 1–4")}): 1 إعدادي (${nl("entreeopleiding")}) · 2 عامل منفّذ · 3 عامل مستقل · 4 عامل متخصص/مشرف يمنح الدخول إلى ${nl("HBO")}.</p>
 <p>مسارا التعلم: <b>${nl("BOL")}</b> (دراسة بدوام كامل + تدريب) و <b>${nl("BBL")}</b> (عمل 4 أيام + مدرسة يوماً واحداً). المتطلبات الأساسية العامة: شهادة ${nl("VMBO")} المناسبة + نسخة عن الهوية + شهادة حسن سلوك (${nl("VOG")}) للبعض + عقد تدريب (${nl("stageovereenkomst")}).</p>
-<p class="mbo-hint">اختر قطاعاً للانتقال إليه مباشرة.</p>`
+<p><a class="btn btn-primary" href="/mbo-beroepen.html">كل المهن الـ424 بالراتب وفرصة الستاج</a></p><p class="mbo-hint">اختر قطاعاً للانتقال إليه مباشرة.</p>`
       : `<p>Het MBO kent 16 domeinen met in totaal 480+ beroepen. Per beroep vind je: instroomeisen, vakken, studieduur en certificaten. Vier niveaus: 1 entree · 2 basisberoeps · 3 zelfstandig · 4 specialist/middenkader (geeft doorstroomrecht naar HBO).</p>
 <p>Leerwegen: <b>BOL</b> (fulltime school + stage) en <b>BBL</b> (4 dagen werk + 1 dag school). Algemene eisen: passend VMBO-diploma + ID + soms VOG + stageovereenkomst.</p>
-<p class="mbo-hint">Kies een sector om direct te springen.</p>`;
+<p><a class="btn btn-primary" href="/nl/mbo-beroepen.html">Alle 424 opleidingen met loon en stagekans</a></p><p class="mbo-hint">Kies een sector om direct te springen.</p>`;
     frag.append(intro);
 
     // Sector chips navigation
