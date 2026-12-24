@@ -19,7 +19,7 @@
     },
     {
       "date": "2026-12-24",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/calculators/aanvraag-versturen.html",
         "https://gidsnederland.nl/calculators/autoverzekering.html",
@@ -31,7 +31,8 @@
         "https://gidsnederland.nl/exam-samples.html",
         "https://gidsnederland.nl/koppelen.html",
         "https://gidsnederland.nl/mbo-beroepen.html"
-      ]
+      ],
+      "submitted_at": "2026-12-24T10:11:39+00:00"
     }
   ]
 }
