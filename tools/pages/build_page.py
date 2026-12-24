@@ -65,6 +65,9 @@ def page(lang, path, twin, title, desc, main, head_extra='', jsonld=None, og_typ
     s = re.sub(r'(<a class="lang-button" href=")[^"]*(")', lambda m_: m_.group(1) + _url(twin) + m_.group(2), s, 1)
     i, j = s.index('<main'), s.index('</main>') + len('</main>')
     s = s[:i] + main + s[j:]
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+    from own_head import own_head
+    s = own_head(s, path)
     out = os.path.join(REPO, path)
     os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
     open(out, 'w', encoding='utf-8').write(s)

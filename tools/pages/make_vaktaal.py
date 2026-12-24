@@ -40,7 +40,7 @@ X = {
             'De woorden en vertalingen zijn door deze site gemaakt om te oefenen. Volg op je werk de termen van je werkgever. Gecontroleerd door uitgever Ahmad Alzoubi.',
             'The terms and translations were written by this site for practice. At work, follow your employer’s terminology. Reviewed by publisher Ahmad Alzoubi.'),
 }
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2">'
         '<link rel="stylesheet" href="/assets/taal.css?v=7"><script src="/assets/vaktaal.js?v=1" defer></script>')
 for i, (lang, pre) in enumerate((('ar', ''), ('nl', '/nl'), ('en', '/en'))):
     t = lambda *a: a[i]
