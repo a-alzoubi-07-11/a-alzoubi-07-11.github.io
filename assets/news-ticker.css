@@ -8,7 +8,7 @@
 .us-h{margin:0;font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--ap-text-2,#5e5e63)}
 .us-ctl{display:flex;align-items:center;gap:4px}
 .us-count{font-size:12px;color:var(--ap-text-3,#6b6b70);font-variant-numeric:tabular-nums;min-width:34px;text-align:center;direction:ltr}
-.us-ic{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:0;background:rgba(0,0,0,.05);color:var(--ap-text,#1d1d1f);cursor:pointer;padding:0;transition:background .15s}
+.us-ic{display:grid;place-items:center;flex:none;width:32px;height:32px;min-height:0;border-radius:50%;border:0;background:rgba(0,0,0,.05);color:var(--ap-text,#1d1d1f);cursor:pointer;padding:0;transition:background .15s}
 .us-ic:hover{background:rgba(0,0,0,.09)}
 .us-ic svg,.us-btn svg,.us-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .us-pause[aria-pressed=true] svg{fill:currentColor;stroke-width:1.5}
