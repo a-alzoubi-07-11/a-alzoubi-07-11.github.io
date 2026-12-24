@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
-    ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/toeslagen-check.html", "شو بيطلعلك من بدلات؟", "كل البدلات بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
+    ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/toeslagen-check.html", "شو بيطلعلك من مرتجعات ضريبية؟", "كل المرتجعات الضريبية بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
      "/nl/calculators/toeslagen-check.html", "Welke toeslagen krijg je?", "Alles in één check: bedrag per maand en waar je het aanvraagt", True),
     ("<i class=gi-check aria-hidden=true></i>", "blue", "/niveautest.html", "حدد مستواك بالهولندية", "امتحان لكل المهارات من A1 إلى C1 مع تقرير",
      "/nl/niveautest.html", "Niveautest Nederlands", "Alle vaardigheden, A1 tot C1, met uitslag per onderdeel", False),
@@ -127,7 +127,7 @@ EN = {
 # (key, icon, (ar, nl, en), Dutch addresses in the order shown). Every tool is in exactly one group.
 _C = "/nl/calculators/"
 GROUPS = [
-    ("money", "gi-euro", ("المال والبدلات", "Geld en toeslagen", "Money and allowances"),
+    ("money", "gi-euro", ("المال والمرتجعات الضريبية", "Geld en toeslagen", "Money and allowances"),
      [_C + "toeslagen-check.html", _C + "zorgtoeslag.html", _C + "kindgebonden-budget.html", _C + "maandbudget.html"]),
     ("work", "gi-briefcase", ("الشغل", "Werk", "Work"),
      [_C + "werk-route.html", _C + "stage-vinden.html", "/nl/mbo-beroepen.html", _C + "programmas-werk.html", _C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html", "/nl/vacature-plaatsen.html"]),

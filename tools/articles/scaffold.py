@@ -6,11 +6,11 @@ REPO = str(__import__('pathlib').Path(__file__).resolve().parents[2])
 BASE = 'https://gidsnederland.nl'
 from dates import DATE_ISO, DATE_AR, DATE_NL
 CAT_NAME = {'money': ('المال والضرائب', 'Geld en belastingen'), 'housing': ('السكن والحياة اليومية', 'Wonen en dagelijks leven'),
-            'benefits': ('الإعانات والبدلات', 'Toeslagen en uitkeringen'), 'work': ('العمل والراتب', 'Werk en salaris'),
+            'benefits': ('الإعانات والمرتجعات الضريبية', 'Toeslagen en uitkeringen'), 'work': ('العمل والراتب', 'Werk en salaris'),
             'education': ('الدراسة والتعليم', 'Studie en onderwijs'), 'residence': ('الإقامة ولمّ الشمل', 'Verblijf en gezinshereniging')}
 NEW = {
  'prinsjesdag-2026-changes': dict(tpl='annual-tax-return-2026', cat='money', listing='support',
-   ar=('Prinsjesdag 2026: ما الذي يتغير لك في 2027؟', 'الضرائب، الخصومات، البدلات، التأمين الصحي والطاقة في خطط ميزانية 2027، مع حالة كل إجراء: مقرر أم مقترح.'),
+   ar=('Prinsjesdag 2026: ما الذي يتغير لك في 2027؟', 'الضرائب، الخصومات، المرتجعات الضريبية، التأمين الصحي والطاقة في خطط ميزانية 2027، مع حالة كل إجراء: مقرر أم مقترح.'),
    nl=('Prinsjesdag 2026: wat verandert er voor jou in 2027?', 'Belasting, heffingskortingen, toeslagen, zorg en energie in de plannen voor 2027, met de status van elke maatregel.'),
    related=['toeslagen-income-update', 'health-insurance-2027', 'energy-contracts-saving-2026', 'annual-tax-return-2026']),
  'health-insurance-2027': dict(tpl='health-insurance-newcomers', cat='housing', listing='life',
@@ -107,7 +107,7 @@ NEW.update({
    nl=('Huurrechten 2026', 'Sociale huurverhoging 4,1% of € 25/€ 50/€ 100 naar huur en inkomen, 6,1% midden, 4,4% vrij, bezwaartermijnen, borg max. 2 maanden, reparaties en Huurcommissie, met voorbeelden.'),
    related=['social-housing-sociale-huurwoning', 'housing-rent-allowance-2026', 'debt-help-schuldhulp', 'municipal-taxes-exemption-kwijtschelding']),
  'year-end-checklist-2026': dict(tpl='prinsjesdag-2026-changes', cat='money', listing='life',
-   ar=('قائمة نهاية السنة 2026', 'التأمين الصحي قبل 31 ديسمبر، دخل 2027 في البدلات، الدفعة المؤقتة للضرائب، وصندوق الطاقة من يناير — بالتواريخ.'),
+   ar=('قائمة نهاية السنة 2026', 'التأمين الصحي قبل 31 ديسمبر، دخل 2027 في المرتجعات الضريبية، الدفعة المؤقتة للضرائب، وصندوق الطاقة من يناير — بالتواريخ.'),
    nl=('Checklist jaareinde 2026', 'Zorgverzekering vóór 31 december, inkomen 2027 bij Toeslagen, voorlopige aanslag en Noodfonds Energie vanaf januari — op datum.'),
    related=['health-insurance-2027', 'prinsjesdag-2026-changes', 'energy-emergency-fund-2027', 'toeslagen-income-update']),
 })

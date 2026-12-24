@@ -10,7 +10,7 @@ HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="styleshe
         '<script src="/api/widget.js" defer></script><script src="/assets/koppelen.js?v=1" defer></script>')
 TOPICS = [('', 'كل المواضيع', 'Alle onderwerpen', 'All topics'), ('work', 'العمل والراتب', 'Werk en salaris', 'Work and salary'), ('education', 'الدراسة والتعليم', 'Studie en onderwijs', 'Study and education'),
           ('housing', 'السكن والحياة اليومية', 'Wonen en dagelijks leven', 'Housing and daily life'), ('residence', 'الإقامة ولمّ الشمل', 'Verblijf en gezinshereniging', 'Residence and family reunification'),
-          ('benefits', 'الإعانات والبدلات', 'Toeslagen en uitkeringen', 'Allowances and benefits'), ('money', 'المال والضرائب', 'Geld en belastingen', 'Money and taxes')]
+          ('benefits', 'الإعانات والمرتجعات الضريبية', 'Toeslagen en uitkeringen', 'Allowances and benefits'), ('money', 'المال والضرائب', 'Geld en belastingen', 'Money and taxes')]
 FEED = '''[
   {
     "title": "Medewerker schoonmaak",

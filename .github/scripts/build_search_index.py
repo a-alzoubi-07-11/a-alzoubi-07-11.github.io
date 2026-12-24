@@ -42,7 +42,7 @@ TOPIC = {
  'prinsjesdag-2026-changes':'money ميزانية الحكومة التغييرات القادمة قرارات الميزانية الضرائب الجديدة miljoenennota begroting 2027 wat verandert',
 }
 TOPIC_LABEL = {
- 'ar': {'housing':'السكن والحياة اليومية','residence':'الإقامة ولمّ الشمل','work':'العمل والراتب','education':'الدراسة والتعليم','benefits':'الإعانات والبدلات','money':'المال والضرائب'},
+ 'ar': {'housing':'السكن والحياة اليومية','residence':'الإقامة ولمّ الشمل','work':'العمل والراتب','education':'الدراسة والتعليم','benefits':'الإعانات والمرتجعات الضريبية','money':'المال والضرائب'},
  'en': {'housing':'Housing and daily life','residence':'Residence and family reunification','work':'Work and salary','education':'Study and education','benefits':'Allowances and benefits','money':'Money and taxes'},
  'nl': {'housing':'Wonen en dagelijks leven','residence':'Verblijf en gezinshereniging','work':'Werk en salaris','education':'Studie en onderwijs','benefits':'Toeslagen en uitkeringen','money':'Geld en belastingen'},
 }
@@ -73,7 +73,7 @@ TOPIC_ALIASES = {
  'residence':'اقامة إقامة هجرة IND verblijf لجوء',
  'work':'شغل عمل وظيفة راتب معاش werk baan salaris',
  'education':'دراسة مدرسة جامعة معهد تعليم studie school opleiding',
- 'benefits':'بدل بدلات مساعدة مساعدات دعم فلوس الحكومة toeslag toeslagen uitkering',
+ 'benefits':'مرتجعات ضريبية بدل بدلات مساعدة مساعدات دعم فلوس الحكومة toeslag toeslagen uitkering',
  'money':'ضريبة ضرائب فلوس مال belasting geld',
 }
 
@@ -137,7 +137,7 @@ ALIASES = {
  'kinderbijslag-guide':'مخصصات الأطفال مخصصات الاولاد فلوس الاولاد فلوس الأطفال راتب الاطفال بدل الأطفال كيندربايسلاخ كيندر بايسلاخ كندر بيسلاخ SVB child benefit kinder bijslag',
  'kindgebonden-budget-guide':'كيندخبوندن بودجيت كيندخيبوندن ميزانية الطفل بدل الطفل الاضافي kindgebonden kind gebonden budget',
  'childcare-allowance-kinderopvangtoeslag':'الحضانة روضة حضانة الأطفال بدل الحضانة كيندروبفانغ kinderopvang opvang creche daycare BSO بدل الحضانة الساعات حضانة بعد المدرسة kinderopvangtoeslag uurprijs gastouder',
- 'toeslagpartner-guide':'شريك البدلات شريك toeslag partner الزوج الزوجة المساكنة samenwonen شريك الحياة الزوج والزوجة بالبدلات مساكن صديقة صديق نسكن مع بعض عقد شراكة partnerschap fiscale partner gehuwd samenwonend medehuurder kind 18 ouder inwonend',
+ 'toeslagpartner-guide':'شريك المرتجعات الضريبية شريك البدلات شريك toeslag partner الزوج الزوجة المساكنة samenwonen شريك الحياة الزوج والزوجة بالبدلات مساكن صديقة صديق نسكن مع بعض عقد شراكة partnerschap fiscale partner gehuwd samenwonend medehuurder kind 18 ouder inwonend',
  'toeslagen-income-update':'تغيير الدخل تعديل الدخل ميين توسلاخن mijn toeslagen زاد راتبي ترجيع بدلات terugbetalen',
  'family-reunification-mvv-ind':'لم الشمل لمشمل لم شمل جمع الشمل لم شمل الزوجة لم شمل الزوج زوجتي خطيبتي MVV gezinshereniging partner IND دخل لم الشمل امتحان السفارة inburgering buitenland',
  'asylum-family-reunification':'لم شمل اللجوء نارايس nareis لاجئ لجوء asiel لم الشمل للاجئين لمشمل لاجئ لم شمل الأولاد لم شمل الزوجة لاجئ ثلاثة أشهر مهلة 3 أشهر وثائق DNA فحص الحمض nareisaanvraag verblijfsvergunning asiel gezinsleden',
@@ -179,7 +179,7 @@ TOOLS = {
   ('/calculators/werk-route.html','طريقك للشغل','خطوتك الجاية للشغل والبرامج والدعم حسب وضعك، مع رسالة جاهزة بالهولندي','شغل عمل وظيفة بدي شغل كيف لاقي شغل كيف الاقي شغل ابحث عن عمل دعم اللاجئين للعمل برامج العمل startbaan ستارت بان proefplaatsing werkcentrum TWV تصريح عمل لاجئ لجوء شغل اللاجئين'),
   ('/vacature-plaatsen.html','انشر فرصة عمل','لأصحاب العمل المسجّلين بـ KVK: إعلان وظيفة مجاني وبدون حساب','انشر وظيفة اعلان عمل صاحب عمل بدي موظف بدي عامل بدي شغيلة نشر فرصة عمل توظيف شاغر vacature plaatsen personeel gezocht'),
   ('/calculators/programmas-werk.html','برامج بتوصلك للشغل','برامج للاجئين بتنتهي بشغل، مع الشروط وآخر موعد للتسجيل','برامج عمل برنامج شغل دورة تدريب مجاني دورات للاجئين hackyourfuture برمجة energy skills كهربا accenture refugee talent hub make it work تدريب مدفوع stage traineeship'),
-  ('/calculators/toeslagen-check.html','شو بيطلعلك من بدلات؟','كل البدلات بمكان واحد: التأمين الصحي والسكن والأطفال، والمبلغ بالشهر','بدلات البدلات كل البدلات توسلاخ تسلاخ toeslag toeslagen huurtoeslag بدل السكن حساب بدل السكن حاسبة البدلات zorgtoeslag كم بيطلعلي مساعدة مالية'),
+  ('/calculators/toeslagen-check.html','شو بيطلعلك من مرتجعات ضريبية؟','كل المرتجعات الضريبية بمكان واحد: التأمين الصحي والسكن والأطفال، والمبلغ بالشهر','مرتجعات ضريبية المرتجعات الضريبية بدلات البدلات كل البدلات توسلاخ تسلاخ toeslag toeslagen huurtoeslag بدل السكن حساب بدل السكن حاسبة البدلات zorgtoeslag كم بيطلعلي مساعدة مالية'),
   ('/calculators/zorgtoeslag.html','حاسبة zorgtoeslag 2027','قدّر بدل التأمين الصحي حسب دخلك وأصولك','حاسبة بدل التأمين الصحي zorgtoeslag حساب بدل الصحة toeslag calculator'),
   ('/calculators/permanent-residence-check.html','فاحص الإقامة الدائمة والجنسية','متى تستحق الإقامة الدائمة أو الجنسية؟ تقييم ملفك وخريطة طريق بالتواريخ','فاحص اقامة دائمة جنسية تجنس الجنسية الهولندية naturalisatie اقامة اوروبية تقييم عقد العمل نسبة القبول IND لجوء ريخولير asiel regulier EU-langdurig onbepaalde tijd 6009 6011'),
   ('/calculators/energiecontract-vergelijken.html','أنسب عقد كهربا وغاز','قارن أسعار شركات الكهربا والغاز وشوف الأرخص لاستهلاكك','كهربا كهرباء غاز عقد طاقة شركة كهربا ارخص كهربا مقارنة energie energiecontract vergelijken eneco essent vattenfall budget thuis vandebron greenchoice'),

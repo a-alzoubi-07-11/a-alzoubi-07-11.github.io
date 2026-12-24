@@ -14,7 +14,7 @@ AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/mijn-gemeente.css?v=2">'
         '<link rel="preconnect" href="https://api.pdok.nl" crossorigin>'
-        '<script src="/assets/mijn-gemeente.js?v=4" defer></script>')
+        '<script src="/assets/mijn-gemeente.js?v=5" defer></script>')
 
 SOURCES = [
     ('Organisaties.overheid.nl · Gemeenten (contactgegevens, CC0)', 'https://organisaties.overheid.nl/Gemeenten/'),
@@ -75,7 +75,7 @@ AR_BODY = '''
 <section><h2>إذا انتقلت من مركز اللجوء لبيت</h2>
 <ol>
 <li>سجّل عنوانك الجديد بالبلدية الجديدة خلال 5 أيام من الانتقال.</li>
-<li>غيّر عنوانك عند التأمين الصحي والبنك، وتحقق من البدلات (Toeslagen).</li>
+<li>غيّر عنوانك عند التأمين الصحي والبنك، وتحقق من المرتجعات الضريبية (Toeslagen).</li>
 <li>اسأل البلدية عن الإعفاء من الضرائب والمساعدات لأصحاب الدخل القليل.</li>
 <li>سجّل عند طبيب عائلة قريب من بيتك الجديد.</li>
 </ol>

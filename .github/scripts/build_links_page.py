@@ -26,9 +26,9 @@ GO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 # (section, icon, url (ar, nl, en), title (ar, nl, en), sub (ar, nl, en), main)
 LINKS = [
     ("main", "globe", ("/", "/nl/", "/en/"), ("دليل هولندا بالعربية", "Gids Nederland", "Gids Nederland website"),
-     ("أدلة عن الإقامة والعمل والبدلات بمصادر رسمية", "Gidsen over verblijf, werk en toeslagen", "Guides on residence, work and allowances"), True),
+     ("أدلة عن الإقامة والعمل والمرتجعات الضريبية بمصادر رسمية", "Gidsen over verblijf, werk en toeslagen", "Guides on residence, work and allowances"), True),
     ("site", "book", ("/articles.html", "/nl/articles.html", "/en/articles.html"), ("كل المقالات", "Alle artikelen", "All guides"),
-     ("الإقامة، العمل، الدراسة، البدلات والضرائب", "Verblijf, werk, studie, toeslagen en belasting", "Residence, work, study, allowances and tax"), False),
+     ("الإقامة، العمل، الدراسة، المرتجعات الضريبية والضرائب", "Verblijf, werk, studie, toeslagen en belasting", "Residence, work, study, allowances and tax"), False),
     ("social", "play", "https://www.youtube.com/@a.alzoubi.07.11", "YouTube", ("شروحات بالفيديو خطوة بخطوة", "Stap-voor-stap uitlegvideo's (Arabisch)", "Step-by-step videos (in Arabic)"), False),
     ("social", "music", "https://www.tiktok.com/@a.alzoubi.07.11", "TikTok", "@a.alzoubi.07.11", False),
     ("social", "camera", "https://www.instagram.com/a.alzoubi.07.11/", "Instagram", "@a.alzoubi.07.11", False),

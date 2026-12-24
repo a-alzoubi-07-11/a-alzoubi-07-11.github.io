@@ -27,7 +27,7 @@
         ['health-insurance-newcomers', 'اعمل التأمين الصحي', 'إلزامي، والمهلة عادة 4 أشهر حسب وضعك.'],
         ['zorgtoeslag-guide', 'اطلب بدل التأمين الصحي (zorgtoeslag)', 'احسب أولاً بالحاسبة.', '/calculators/zorgtoeslag.html'],
         ['huisarts-registration', 'سجّل عند طبيب العائلة', 'قبل ما تحتاجه.'],
-        ['ing-bank-app-card-guide', 'افتح حساب بنكي وفعّل التطبيق', 'لاستلام الراتب والبدلات.'],
+        ['ing-bank-app-card-guide', 'افتح حساب بنكي وفعّل التطبيق', 'لاستلام الراتب والمرتجعات الضريبية.'],
         ['housing-rent-allowance-2026', 'إذا بتدفع إيجار: بدل الإيجار (huurtoeslag)', 'تحقق من الشروط.'],
         ['kinderbijslag-guide', 'إذا عندك ولاد: kinderbijslag والمدرسة', 'سجّل الولاد بالمدرسة كمان.', null, 'dutch-school-system-basisschool'],
         ['inburgering-integration-law-2026', 'الاندماج (inburgering)', 'البلدية بتعمللك خطة اندماج.'],

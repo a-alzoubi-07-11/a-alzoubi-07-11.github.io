@@ -6,7 +6,7 @@ from build_page import page, tool_head, SITE  # noqa: E402
 
 P = 'calculators/toeslagen-check.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/toeslagen-check.css?v=1">'
-        '<script src="/assets/calc-zorgtoeslag.js?v=4" defer></script><script src="/assets/calc-kindgebondenbudget.js?v=5" defer></script><script src="/assets/toeslagen-check.js?v=1" defer></script>')
+        '<script src="/assets/calc-zorgtoeslag.js?v=5" defer></script><script src="/assets/calc-kindgebondenbudget.js?v=5" defer></script><script src="/assets/toeslagen-check.js?v=2" defer></script>')
 BD = 'https://www.belastingdienst.nl/wps/wcm/connect/nl/'
 SRC = [('Dienst Toeslagen · Hoeveel zorgtoeslag krijg ik?', BD + 'zorgtoeslag/content/hoeveel-zorgtoeslag'),
        ('Dienst Toeslagen · Hoeveel huurtoeslag krijg ik?', BD + 'huurtoeslag/content/hoeveel-huurtoeslag'),
@@ -20,17 +20,17 @@ SRC = [('Dienst Toeslagen · Hoeveel zorgtoeslag krijg ik?', BD + 'zorgtoeslag/c
 
 T = {
  'ar': dict(home='/', home_t='الرئيسية', tools='/tools.html', tools_t='أدوات عملية للحياة في هولندا', pre='',
-  name='كل البدلات', title='شو بيطلعلك من بدلات في هولندا 2027؟', h1='شو بيطلعلك من بدلات في هولندا؟',
-  desc='جاوب على كم سؤال واعرف فوراً كل البدلات اللي بتطلعلك بسنة 2027: بدل التأمين الصحي وبدل السكن وبدل الأطفال، وكم المبلغ بالشهر ومن وين تقدّم.',
+  name='كل المرتجعات الضريبية', title='شو بيطلعلك من مرتجعات ضريبية في هولندا 2027؟', h1='شو بيطلعلك من مرتجعات ضريبية في هولندا؟',
+  desc='جاوب على كم سؤال واعرف فوراً كل المرتجعات الضريبية اللي بتطلعلك بسنة 2027: بدل التأمين الصحي وبدل السكن وبدل الأطفال، وكم المبلغ بالشهر ومن وين تقدّم.',
   sum='غيّر الأجوبة حسب وضعك، والمبلغ بيتغيّر فوراً. ما في تسجيل، وأرقامك بتضل على جهازك.',
-  form='احسب بدلاتك', nojs='هذه الأداة تحتاج JavaScript.',
+  form='احسب مرتجعاتك الضريبية', nojs='هذه الأداة تحتاج JavaScript.',
   how='لازم تعرف قبل ما تقدّم', rules=['<b>قدّم على دخل السنة كلها.</b> إذا كتبت دخل أقل من الحقيقي، بترجّع الفرق بعدين. تغيّر دخلك؟ <a href="/articles/toeslagen-income-update.html">بلّغهم فوراً</a>.',
    '<b>المدخرات بتنحسب بيوم واحد:</b> 1 يناير. حد بدل السكن <bdi>€39,480</bdi> للشخص و<bdi>€78,960</bdi> مع شريك. حد بدل التأمين وبدل الأطفال أعلى: <bdi>€119,122</bdi> و<bdi>€158,748</bdi>.',
    '<b>شريكك بينحسب حتى لو مو متجوزين</b> بحالات كتيرة. <a href="/articles/toeslagpartner-guide.html">مين بينحسب شريك؟</a>'],
   faq_h='أسئلة شائعة', src_h='المصادر الرسمية',
   faq=[('هل النتيجة قرار رسمي؟', 'لا، هي تقدير. القرار عند Dienst Toeslagen، والمبلغ النهائي بيتحدد بعد ما ينعرف دخلك الحقيقي.'),
-   ('أنا على إعانة bijstand، بيطلعلي بدلات؟', 'غالباً نعم، إذا مستأجر ومدخراتك تحت الحد. اكتب المبلغ السنوي الإجمالي (bruto) للإعانة بالحاسبة، وبتلاقيه بكشف السنة jaaropgave.'),
-   ('إيجاري فوق €959.71، بروح عليّ البدل؟', 'لا. من 2026 ما عاد في حد أقصى للإيجار بيمنعك من الطلب، بس اللي فوق €959.71 ما بينحسب.')],
+   ('أنا على إعانة bijstand، بيطلعلي مرتجعات ضريبية؟', 'غالباً نعم، إذا مستأجر ومدخراتك تحت الحد. اكتب المبلغ السنوي الإجمالي (bruto) للإعانة بالحاسبة، وبتلاقيه بكشف السنة jaaropgave.'),
+   ('إيجاري فوق €959.71، بروح عليّ المرتجع الضريبي؟', 'لا. من 2026 ما عاد في حد أقصى للإيجار بيمنعك من الطلب، بس اللي فوق €959.71 ما بينحسب.')],
   rev='مراجعة الناشر أحمد الزعبي، والأرقام مأخوذة من المصادر الرسمية المذكورة في الصفحة. فُحصت الأرقام في 23 ديسمبر 2026.'),
  'nl': dict(home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland', pre='/nl',
   name='Toeslagencheck', title='Welke toeslagen krijg je in 2027? Check alles tegelijk', h1='Op welke toeslagen heb je recht?',
