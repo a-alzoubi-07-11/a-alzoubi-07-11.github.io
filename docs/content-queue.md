@@ -12,21 +12,41 @@
 - [ ] job-search-uwv-werkfit — البحث عن عمل: UWV، werk.nl، وكالات التشغيل، السيرة الذاتية الهولندية
 - [ ] childcare-gastouder-bso — الحضانة: kinderdagverblijf، gastouder، BSO والتكاليف
 - [ ] pension-abroad-aow-gaps — فجوات AOW لمن جاء متأخراً وكيف تُكمّل (note 2026-10-28: inkoop/10-year rule now covered in aow-aio-pension; only publish if it adds something new, else merge)
-- [ ] consumer-rights-returns — حقوق المستهلك: الإرجاع خلال 14 يوماً والضمان
+- [x] consumer-rights-returns — حقوق المستهلك: الإرجاع خلال 14 يوماً والضمان → consumer-rights-returns-warranty
 - [ ] bank-account-newcomers — فتح حساب بنكي للقادمين الجدد
 - [ ] gemeente-individuele-inkomenstoeslag — الإضافة الفردية للدخل من البلدية
 
 ## Added from competitor scan (5 Oct 2026) — gaps no Arabic site covers well
 - [x] asylum-two-status-system-2026 — نظام الحالتين الجديد للجوء 2026: ماذا يتغير لحاملي الإقامة الحاليين والجدد
-- [ ] official-letters-decoder — كيف تفهم رسائل Belastingdienst وCAK وCJIB والبلدية (مع المصطلحات الهولندية)
+- [x] official-letters-decoder — كيف تفهم رسائل Belastingdienst وCAK وCJIB والبلدية (مع المصطلحات الهولندية) → أداة calculators/brief-ontvangen
 - [x] bezwaar-objection-letter — الاعتراض (bezwaar) على قرار حكومي: المهل والخطوات ونموذج رسالة
 - [x] syrian-documents-legalisation-translation — الوثائق السورية: التصديق والترجمة المحلفة وتسجيلها في البلدية
-- [ ] marriage-divorce-recognition — تسجيل الزواج والطلاق الأجنبي في هولندا وحقوق الأم والأطفال
+- [x] marriage-divorce-recognition — تسجيل الزواج والطلاق الأجنبي في هولندا وحقوق الأم والأطفال → marriage-partnership-cohabitation + divorce-children-alimony-custody
 - [x] pregnancy-newborn-care — الحمل والولادة: kraamzorg وconsultatiebureau والتطعيمات وتسجيل المولود
 - [x] scams-phishing-netherlands — الاحتيال الشائع: رسائل Belastingdienst المزيفة، Marktplaats، الاتصالات الكاذبة
 - [ ] public-transport-ovpay — المواصلات: OV-chipkaart وOVpay والخصومات والغرامات
 - [ ] job-search-cv-dutch — البحث عن عمل والسيرة الذاتية الهولندية ومعادلة المهن المنظمة (طبيب، مهندس، معلم)
 - [x] legal-aid-lawyer-toevoeging — المحامي المجاني (toevoeging) والمساعدة القانونية
-- [ ] secondary-school-advice-doorstroomtoets — المدرسة الثانوية: نصيحة المدرسة والاختبار النهائي ومستويات VMBO/HAVO/VWO
-- [ ] death-funeral-repatriation — الوفاة والدفن الإسلامي ونقل الجثمان والتأمين على الجنازة
+- [x] secondary-school-advice-doorstroomtoets — المدرسة الثانوية: نصيحة المدرسة والاختبار النهائي ومستويات VMBO/HAVO/VWO → secondary-school-advice-2027
+- [x] death-funeral-repatriation — الوفاة والدفن الإسلامي ونقل الجثمان والتأمين على الجنازة → death-funeral-inheritance-anw
 - [x] asylum-residence-hub — مركز أدلة اللجوء والإقامة + مساعدة بشرية مجانية (VluchtelingenWerk, Juridisch Loket, sociaal raadslieden, Nationale ombudsman)
+
+## خطة التوسيع الكبيرة (24 ديسمبر 2026)
+الدفعة 1 (17 دليلاً بثلاث لغات، النصوص في `tools/articles/texts/`): تبديل السكن، شراء البيت، الزواج، الطلاق، الوفاة، معاش الشغل، المستهلك، الثانوي 2027، الجواز، الأمان والتمييز، RDW والسيارة، شغل الشباب والتدريب، الفصل من العمل، الحياة الاجتماعية، الصحة النفسية، المواقع والسوشيال ميديا، انتخابات 17 مارس 2027.
+
+الدفعات التالية (كل دليل بعد قراءة صفحاته الرسمية):
+- [ ] childcare-gastouder-bso — أنواع الحضانة وكيف تختار
+- [ ] insurance-overview — كل التأمينات: الإلزامي والمفيد وما لا تحتاجه
+- [ ] energy-moving-house-meters — الغاز والكهرباء عند الانتقال، العداد الذكي، القطع عند عدم الدفع
+- [ ] home-insulation-subsidies — العزل والمضخة الحرارية والدعم
+- [ ] waste-recycling-municipality — فرز النفايات والأغراض الكبيرة
+- [ ] privacy-rights-avg — بياناتك: من يحق له BSN ونسخة الهوية
+- [ ] informal-care-mantelzorg — رعاية قريب مريض
+- [ ] medicines-pharmacy — الصيدلية والوصفات والسفر مع الدواء
+- [ ] flight-travel-rights — تأخر الطائرة والأمتعة والسفر مع الأولاد
+- [ ] working-hours-breaks-nights — ساعات العمل والراحة والليل
+- [ ] holiday-days-allowance — الإجازات وبدل العطلة
+- [ ] school-attendance-leave — الدوام الإلزامي وإجازة العيد
+- [ ] turning-18-checklist — عمر 18: كل ما يتغيّر
+- [ ] parental-authority-foster — السلطة الأبوية ورعاية الأسر البديلة
+- [ ] benefits-abroad — المساعدات عند السفر أو الانتقال خارج هولندا

@@ -35,3 +35,19 @@ After adding or renaming a guide run `python3 tools/pages/make_og.py`: it render
 ## The published HTML is ahead of the modules
 
 The 2027 updates (PR 119 and 24 December 2026) and the daily link and video jobs edited the HTML directly. Rebuilding an older guide from its module drops those edits: run the build, read `git diff`, and copy the newer lines into the module first.
+
+## Guides as one text file (`texts/<name>.txt`)
+New guides can be one plain-text file with Arabic, Dutch and English together; `text_guide.py` explains the markup and loads it.
+The module files are then two short stubs:
+
+```python
+# modules/a_<name>.py
+from text_guide import load
+SLUG, SRC, AR, NL, _ = load('<name>')
+# en/en_a_<name>.py
+from text_guide import load
+EN = load('<name>')[4]
+```
+
+Then: entry in `scaffold.py`, `python3 scaffold.py <slug>`, `python3 run_batch.py a_<name>`, `python3 en_build.py a_<name>`,
+a card in `en/articles.html` and `en/categories/<cat>.html`, and colloquial words in `ALIASES` (`.github/scripts/build_search_index.py`).

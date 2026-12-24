@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "count": 82,
+ "count": 99,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "السكن والحياة اليومية",
@@ -152,6 +152,34 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "buying-first-home-netherlands",
+   "title": "شراء أول بيت في هولندا 2027: الرهن والتكاليف والضمان خطوة بخطوة",
+   "summary": "شراء بيت في هولندا: كم تقدر تقترض، ضمان NHG، ضريبة النقل والإعفاء تحت 35، التكاليف من جيبك، مهلة 3 أيام، والأخطاء المكلفة، مع أمثلة محسوبة.",
+   "url": "https://gidsnederland.nl/articles/buying-first-home-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/buying-first-home-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/buying-first-home-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/buying-first-home-netherlands.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "car-rdw-apk-buy-register",
+   "title": "RDW والسيارة في هولندا: الشراء والتسجيل والفحص (APK) والبيع خطوة بخطوة",
+   "summary": "كيف تفحص سيارة مستعملة قبل الشراء، تسجّلها باسمك عند RDW، مواعيد APK، التأمين والضريبة والغرامات، إيقاف السيارة مؤقتاً، والبيع أو إدخال سيارتك.",
+   "url": "https://gidsnederland.nl/articles/car-rdw-apk-buy-register.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/car-rdw-apk-buy-register.html",
+    "nl": "https://gidsnederland.nl/nl/articles/car-rdw-apk-buy-register.html",
+    "en": "https://gidsnederland.nl/en/articles/car-rdw-apk-buy-register.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "cbr-driving-license-netherlands",
    "title": "رخصة القيادة في هولندا 2027",
    "summary": "رخصة القيادة في هولندا 2027: النظري لدى CBR بـ52.20 يورو والعملي 148.45، الامتحان بالإنجليزية أو مع مترجم، وقاعدة 185 يوماً للرخصة الأجنبية.",
@@ -218,6 +246,34 @@
     "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "en": "https://gidsnederland.nl/en/articles/childcare-allowance-kinderopvangtoeslag.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "consumer-rights-returns-warranty",
+   "title": "حقوقك كمشترٍ في هولندا: الإرجاع والضمان والاشتراكات والشراء من الإنترنت",
+   "summary": "حقوقك عند الشراء في هولندا: الإرجاع خلال 14 يوماً، الضمان القانوني بعد انتهاء ضمان المحل، إلغاء الاشتراك، المواقع الأجنبية، ورسالة شكوى جاهزة.",
+   "url": "https://gidsnederland.nl/articles/consumer-rights-returns-warranty.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/consumer-rights-returns-warranty.html",
+    "nl": "https://gidsnederland.nl/nl/articles/consumer-rights-returns-warranty.html",
+    "en": "https://gidsnederland.nl/en/articles/consumer-rights-returns-warranty.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "death-funeral-inheritance-anw",
+   "title": "الوفاة في هولندا: الدفن الإسلامي والميراث والديون ومعاش الأرملة Anw",
+   "summary": "ماذا تفعل عند الوفاة في هولندا: أول 24 ساعة، الدفن السريع أو نقل الجثمان، الميراث والديون، وإعانة Anw للأرملة أو الأرمل، مع جداول وأمثلة.",
+   "url": "https://gidsnederland.nl/articles/death-funeral-inheritance-anw.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/death-funeral-inheritance-anw.html",
+    "nl": "https://gidsnederland.nl/nl/articles/death-funeral-inheritance-anw.html",
+    "en": "https://gidsnederland.nl/en/articles/death-funeral-inheritance-anw.html"
    },
    "updated": "2026-12-24"
   },
@@ -292,6 +348,34 @@
    "updated": "2026-11-02"
   },
   {
+   "id": "dismissal-rights-transitievergoeding",
+   "title": "الفصل من العمل في هولندا: حقوقك والتعويض وماذا تفعل في أول يوم",
+   "summary": "فُصلت من عملك؟ لا توقّع فوراً. متى يُسمح بالفصل، حساب transitievergoeding بأمثلة، مدة الإشعار، الفصل الفوري، المرض، الاستقالة، وطلب WW.",
+   "url": "https://gidsnederland.nl/articles/dismissal-rights-transitievergoeding.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dismissal-rights-transitievergoeding.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dismissal-rights-transitievergoeding.html",
+    "en": "https://gidsnederland.nl/en/articles/dismissal-rights-transitievergoeding.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "divorce-children-alimony-custody",
+   "title": "الطلاق في هولندا: الخطوات والأطفال والنفقة والحضانة والإقامة",
+   "summary": "الطلاق في هولندا خطوة بخطوة: المحامي والوقت، خطة الأبوة، نفقة الأطفال والشريك، الحضانة، الاعتراف بالطفل، والإقامة بعد الطلاق.",
+   "url": "https://gidsnederland.nl/articles/divorce-children-alimony-custody.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/divorce-children-alimony-custody.html",
+    "nl": "https://gidsnederland.nl/nl/articles/divorce-children-alimony-custody.html",
+    "en": "https://gidsnederland.nl/en/articles/divorce-children-alimony-custody.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "dutch-government-terms-glossary",
    "title": "قاموس المصطلحات الحكومية الهولندية بالعربي",
    "summary": "141 مصطلحاً من رسائل الحكومة الهولندية (beschikking، bezwaar، aanmaning…) مع النطق والمعنى بالعربية وماذا تفعل عند وصولها.",
@@ -346,6 +430,20 @@
     "en": "https://gidsnederland.nl/en/articles/dutch-school-system-basisschool.html"
    },
    "updated": "2026-12-12"
+  },
+  {
+   "id": "dutch-websites-social-media-guide",
+   "title": "تطبيقات لازم تنزّلها أول ما توصل هولندا: DigiD والحكومة والمواصلات والصحة والطوارئ",
+   "summary": "دليل المواقع الهولندية: الحكومة، السكن، الشغل، البيع والشراء، المواصلات، الصحة، والسوشيال ميديا التي يستعملها الهولنديون، وكيف تعرف الموقع المزيف.",
+   "url": "https://gidsnederland.nl/articles/dutch-websites-social-media-guide.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-websites-social-media-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-websites-social-media-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-websites-social-media-guide.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "employment-contracts-labor-law-2026",
@@ -500,6 +598,20 @@
     "en": "https://gidsnederland.nl/en/articles/health-insurance-newcomers.html"
    },
    "updated": "2026-12-02"
+  },
+  {
+   "id": "home-swap-find-rental-netherlands",
+   "title": "تبديل البيت (woningruil) وإيجاد بيت للإيجار في هولندا: كل الطرق خطوة بخطوة",
+   "summary": "كيف تبدّل بيتك مع مستأجر آخر، وماذا تفعل إذا رفض المالك، وطرق إيجاد بيت: التسجيل، القرعة، الاستعجال، الإيجار المتوسط، والأوراق المطلوبة.",
+   "url": "https://gidsnederland.nl/articles/home-swap-find-rental-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/home-swap-find-rental-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/home-swap-find-rental-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/home-swap-find-rental-netherlands.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "housing-rent-allowance-2026",
@@ -684,6 +796,20 @@
    "updated": "2026-10-28"
   },
   {
+   "id": "marriage-partnership-cohabitation",
+   "title": "الزواج والشراكة والسكن المشترك في هولندا: الفرق والأوراق وتسجيل زواج الخارج",
+   "summary": "الفرق بين الزواج والشراكة المسجلة وعقد السكن المشترك، الأوراق المطلوبة لغير الهولنديين، تسجيل زواج تم في الخارج، ومن يملك ماذا بعد الزواج.",
+   "url": "https://gidsnederland.nl/articles/marriage-partnership-cohabitation.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/marriage-partnership-cohabitation.html",
+    "nl": "https://gidsnederland.nl/nl/articles/marriage-partnership-cohabitation.html",
+    "en": "https://gidsnederland.nl/en/articles/marriage-partnership-cohabitation.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "mbo-conditions",
    "title": "شروط الدراسة في MBO",
    "summary": "شروط القبول في MBO: ما تحتاجه لكل مستوى من 1 إلى 4، الشهادة الأجنبية، وlesgeld بقيمة 1,511 يورو في 2026/27 مع cursusgeld لـBBL.",
@@ -724,6 +850,20 @@
     "en": "https://gidsnederland.nl/en/articles/mbo-hbo-wo-comparison.html"
    },
    "updated": "2026-12-16"
+  },
+  {
+   "id": "mental-health-help-netherlands",
+   "title": "الصحة النفسية في هولندا: من طبيب الأسرة إلى الأخصائي، وماذا يدفع التأمين",
+   "summary": "قلق أو أرق أو ذكريات حرب؟ كيف تطلب مساعدة نفسية في هولندا: طبيب الأسرة، GGZ، التأمين والخصم، الترجمة، قوائم الانتظار، ومساعدة الأولاد عبر البلدية.",
+   "url": "https://gidsnederland.nl/articles/mental-health-help-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mental-health-help-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mental-health-help-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/mental-health-help-netherlands.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "minimum-wage-netherlands",
@@ -780,6 +920,20 @@
     "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
    },
    "updated": "2026-12-21"
+  },
+  {
+   "id": "passport-id-refugee-travel-document",
+   "title": "جواز السفر والهوية ووثيقة سفر اللاجئ في هولندا: الأسعار والمواعيد والضياع",
+   "summary": "جواز سفر اللاجئ وجواز الأجانب والجواز الهولندي: من يطلب ماذا، أسعار 2026 و2027، المدة، الأطفال، الضياع، السفر، ونسخة هوية آمنة.",
+   "url": "https://gidsnederland.nl/articles/passport-id-refugee-travel-document.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/passport-id-refugee-travel-document.html",
+    "nl": "https://gidsnederland.nl/nl/articles/passport-id-refugee-travel-document.html",
+    "en": "https://gidsnederland.nl/en/articles/passport-id-refugee-travel-document.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "permanent-residence-asylum-route",
@@ -866,6 +1020,20 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "safety-police-discrimination-help",
+   "title": "الشرطة والتمييز والعنف المنزلي في هولندا: بمن تتصل وكيف تشتكي",
+   "summary": "متى تتصل بـ112 ومتى بـ0900-8844، الفرق بين البلاغ والشكوى، التمييز، العنف المنزلي، حقوق الضحية والتعويض، ومشاكل الجيران، مع أرقام المساعدة.",
+   "url": "https://gidsnederland.nl/articles/safety-police-discrimination-help.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/safety-police-discrimination-help.html",
+    "nl": "https://gidsnederland.nl/nl/articles/safety-police-discrimination-help.html",
+    "en": "https://gidsnederland.nl/en/articles/safety-police-discrimination-help.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "scams-phishing-netherlands",
    "title": "الاحتيال والتصيّد في هولندا 2026",
    "summary": "الاحتيال والتصيّد (phishing) في هولندا: رسائل Belastingdienst وDigiD المزيفة و«هاي ماما». وقعت في الفخ؟ اتصل ببنكك ثم Fraudehelpdesk على 088 786 73 72.",
@@ -878,6 +1046,20 @@
     "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
    },
    "updated": "2026-11-02"
+  },
+  {
+   "id": "secondary-school-advice-2027",
+   "title": "المدرسة الثانوية في هولندا 2027: نصيحة المدرسة والاختبار وVMBO وHAVO وVWO",
+   "summary": "مواعيد 2027 لنصيحة المدرسة وdoorstroomtoets، الفرق بين vmbo وhavo وvwo، ماذا تفعل إذا كانت النصيحة منخفضة، التسجيل، التكاليف، والقادمون الجدد.",
+   "url": "https://gidsnederland.nl/articles/secondary-school-advice-2027.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/secondary-school-advice-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/secondary-school-advice-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/secondary-school-advice-2027.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "sick-pay-ziektewet-wia",
@@ -934,6 +1116,20 @@
     "en": "https://gidsnederland.nl/en/articles/social-housing-sociale-huurwoning.html"
    },
    "updated": "2026-11-02"
+  },
+  {
+   "id": "social-life-volunteering-netherlands",
+   "title": "تطبيقات لازم تنزّلها أول ما توصل هولندا: DigiD والحكومة والمواصلات والصحة والطوارئ",
+   "summary": "طرق عملية لتكوين صداقات في هولندا: التطوع مع المساعدة، المكتبة، النوادي، الجيران، وعادات المواعيد والأعياد، مع جمل هولندية جاهزة.",
+   "url": "https://gidsnederland.nl/articles/social-life-volunteering-netherlands.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/social-life-volunteering-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/social-life-volunteering-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/social-life-volunteering-netherlands.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "special-assistance-bijzondere-bijstand",
@@ -1104,6 +1300,20 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "voting-netherlands-march-2027",
+   "title": "الانتخابات في هولندا 17 مارس 2027: هل يحق لك التصويت بالإقامة فقط؟",
+   "summary": "في 17 مارس 2027 انتخابات المقاطعات ومجالس المياه. من عنده إقامة سارية يستطيع التصويت لمجلس المياه. الشروط والبطاقة وكيف تصوّت خطوة بخطوة.",
+   "url": "https://gidsnederland.nl/articles/voting-netherlands-march-2027.html",
+   "topic": "residence",
+   "topic_label": "الإقامة ولمّ الشمل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/voting-netherlands-march-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/voting-netherlands-march-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/voting-netherlands-march-2027.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "wmo-home-support",
    "title": "دعم البلدية في البيت (Wmo) 2026",
    "summary": "دعم Wmo من البلدية 2026: مساعدة منزلية وكرسي متحرك وتعديل البيت، بحث خلال 6 أسابيع، مساهمة 21.80 يورو شهرياً، واعتراض خلال 6 أسابيع.",
@@ -1118,6 +1328,20 @@
    "updated": "2026-12-18"
   },
   {
+   "id": "work-pension-netherlands",
+   "title": "معاش العمل في هولندا: كيف تعرف كم جمعت وماذا يتغيّر حتى 2028",
+   "summary": "معاش العمل pensioen: كيف ترى رصيدك في دقيقتين، تغيير العمل، البطالة والمرض، معاش الشريك، التقاعد المبكر، القواعد الجديدة، ومن يعمل لحسابه.",
+   "url": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/work-pension-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/work-pension-netherlands.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "year-end-checklist-2026",
    "title": "قائمة نهاية السنة 2026",
    "summary": "قائمة نهاية السنة 2026 في هولندا: غيّر التأمين الصحي قبل 31 ديسمبر، حدّث دخل 2027 في البدلات، وحضّر لصندوق الطاقة (التقديم 4 يناير – 7 مايو 2027).",
@@ -1128,6 +1352,20 @@
     "ar": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
     "nl": "https://gidsnederland.nl/nl/articles/year-end-checklist-2026.html",
     "en": "https://gidsnederland.nl/en/articles/year-end-checklist-2026.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "youth-jobs-internship-stage",
+   "title": "شغل الشباب والتدريب (Stage) في هولندا: الساعات والأجر وكيف تلاقي مكان",
+   "summary": "من أي عمر يشتغل ابنك وكم ساعة وكم الأجر، استرجاع الضريبة، التدريب (stage) في الـMBO، الفرق مع leerbaan، ماذا تفعل عند التمييز، ورسالة طلب جاهزة.",
+   "url": "https://gidsnederland.nl/articles/youth-jobs-internship-stage.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/youth-jobs-internship-stage.html",
+    "nl": "https://gidsnederland.nl/nl/articles/youth-jobs-internship-stage.html",
+    "en": "https://gidsnederland.nl/en/articles/youth-jobs-internship-stage.html"
    },
    "updated": "2026-12-24"
   },

@@ -217,6 +217,77 @@ NEW.update({
    related=['cbr-driving-license-netherlands', 'cbr-exam-booking', 'foreign-driving-license-exchange', 'traffic-fines-cjib']),
 })
 
+NEW.update({
+ 'home-swap-find-rental-netherlands': dict(tpl='housing-rent-allowance-2026', cat='housing', listing='life',
+   ar=('تبديل البيت (woningruil) وإيجاد سكن', 'أفضل الطرق لتبديل بيتك أو إيجاد بيت: خطوات woningruil وشروط شركة السكن، متى يوافق القاضي، البحث الاجتماعي والحر، ورسائل جاهزة.'),
+   nl=('Woningruil en een huurwoning vinden', 'Woning ruilen stap voor stap, voorwaarden van de verhuurder, wanneer de rechter helpt, sociaal en vrij zoeken en voorbeeldberichten.'),
+   related=['social-housing-sociale-huurwoning', 'tenant-rights-netherlands', 'housing-rent-allowance-2026', 'buying-first-home-netherlands']),
+ 'buying-first-home-netherlands': dict(tpl='housing-rent-allowance-2026', cat='housing', listing='life',
+   ar=('شراء أول بيت في هولندا', 'كم تستطيع أن تقترض، المصاريف من جيبك، ضريبة الشراء والإعفاء، العرض والعقد ومهلة التراجع، وخطوات الشراء مع أمثلة.'),
+   nl=('Je eerste huis kopen', 'Hoeveel je kunt lenen, eigen geld, overdrachtsbelasting en vrijstelling, bod, koopcontract en bedenktijd, met voorbeelden.'),
+   related=['home-swap-find-rental-netherlands', 'housing-rent-allowance-2026', 'liability-home-insurance', 'energy-contracts-saving-2026']),
+ 'marriage-partnership-cohabitation': dict(tpl='birth-parental-leave', cat='benefits', listing='family',
+   ar=('الزواج والشراكة المسجّلة والعيش معاً', 'الفرق بين الثلاثة، أوراق الزواج في البلدية، تسجيل زواج من الخارج، المال والديون، والزواج الديني بعد المدني.'),
+   nl=('Trouwen, partnerschap of samenwonen', 'De verschillen, trouwen bij de gemeente, een buitenlands huwelijk inschrijven, geld en schulden, en religieus trouwen na het burgerlijk huwelijk.'),
+   related=['divorce-children-alimony-custody', 'toeslagpartner-guide', 'family-reunification-mvv-ind', 'syrian-documents-legalisation-translation']),
+ 'divorce-children-alimony-custody': dict(tpl='single-parent-support', cat='benefits', listing='family',
+   ar=('الطلاق: الأولاد والنفقة والبيت', 'خطوات الطلاق، خطة الأهل، الحضانة والزيارة، النفقة وزيادتها في 2027، البيت والمساعدات والإقامة، مع أمثلة.'),
+   nl=('Scheiden: kinderen, alimentatie en huis', 'Stappen bij scheiding, ouderschapsplan, gezag en omgang, alimentatie en indexering 2027, woning, toeslagen en verblijf.'),
+   related=['single-parent-support', 'marriage-partnership-cohabitation', 'legal-aid-lawyer-toevoeging', 'toeslagpartner-guide']),
+ 'death-funeral-inheritance-anw': dict(tpl='single-parent-support', cat='benefits', listing='family',
+   ar=('الوفاة والدفن والميراث وANW', 'ماذا تفعل في أول أيام الوفاة، مواعيد الدفن، الدفن الإسلامي، نقل الجثمان، ديون الميراث، وراتب ANW.'),
+   nl=('Overlijden, uitvaart, erfenis en Anw', 'Wat je de eerste dagen regelt, termijnen voor de uitvaart, islamitisch begraven, repatriëring, schulden in een erfenis en Anw.'),
+   related=['aow-aio-pension', 'marriage-partnership-cohabitation', 'social-assistance-bijstand', 'legal-aid-lawyer-toevoeging']),
+ 'work-pension-netherlands': dict(tpl='aow-aio-pension', cat='benefits', listing='support',
+   ar=('معاش الشغل في هولندا', 'كيف يتجمّع معاشك من العمل، أين ترى المبلغ، تبديل الشغل، النظام الجديد حتى 2028، المعاشات الصغيرة، وماذا يحصل عند الوفاة.'),
+   nl=('Pensioen via je werk', 'Hoe je pensioen opbouwt, waar je het bekijkt, van baan wisselen, de nieuwe regels tot 2028, klein pensioen en nabestaanden.'),
+   related=['aow-aio-pension', 'dutch-payslip-explained', 'employment-contracts-labor-law-2026', 'death-funeral-inheritance-anw']),
+ 'consumer-rights-returns-warranty': dict(tpl='traffic-fines-cjib', cat='money', listing='life',
+   ar=('حقوق المستهلك: الإرجاع والضمان', 'حق الإرجاع خلال 14 يوماً، الضمان القانوني، البائع يرفض، الاشتراكات والبيع عند الباب، ورسالة شكوى جاهزة.'),
+   nl=('Consumentenrecht: retour en garantie', '14 dagen bedenktijd, wettelijke garantie, als de winkel weigert, abonnementen, verkoop aan de deur en een voorbeeldbrief.'),
+   related=['scams-phishing-netherlands', 'internet-phone-contract-cancel', 'legal-aid-lawyer-toevoeging', 'debt-help-schuldhulp']),
+ 'secondary-school-advice-2027': dict(tpl='dutch-school-system-basisschool', cat='education', listing='education',
+   ar=('المدرسة الثانوية: النصيحة والاختبار 2027', 'مواعيد schooladvies والاختبار والتسجيل في 2027، مستويات vmbo وhavo وvwo، متى تُرفع النصيحة، والمصاريف.'),
+   nl=('Middelbare school: advies en doorstroomtoets 2027', 'Data voor schooladvies, toets en aanmelding in 2027, vmbo, havo en vwo, bijstellen van het advies en kosten.'),
+   related=['dutch-school-system-basisschool', 'mbo-hbo-wo-comparison', 'mbo-conditions', 'youth-jobs-internship-stage']),
+ 'passport-id-refugee-travel-document': dict(tpl='bsn-municipality-registration', cat='residence', listing='immigration',
+   ar=('الجواز والهوية ووثيقة سفر اللاجئ', 'أي وثيقة لك، الأسعار في 2026 و2027، المدة، الأولاد، الضياع، السفر، ونسخة هوية آمنة.'),
+   nl=('Paspoort, ID en vluchtelingenpaspoort', 'Welk document past bij jou, tarieven 2026 en 2027, geldigheid, kinderen, verlies, reizen en een veilige kopie.'),
+   related=['permanent-residence-asylum-route', 'dutch-naturalisation-guide', 'bsn-municipality-registration', 'voting-netherlands-march-2027']),
+ 'safety-police-discrimination-help': dict(tpl='traffic-fines-cjib', cat='housing', listing='life',
+   ar=('الشرطة والتمييز والعنف المنزلي', 'بمن تتصل: 112 و0900-8844 وVeilig Thuis و0800-0880، كيف تقدّم بلاغاً، حقوق الضحية والتعويض، ومشاكل الجيران.'),
+   nl=('Politie, discriminatie en geweld thuis', 'Wie je belt: 112, 0900-8844, Veilig Thuis en 0800-0880, aangifte doen, rechten van slachtoffers en burenoverlast.'),
+   related=['legal-aid-lawyer-toevoeging', 'scams-phishing-netherlands', 'mental-health-help-netherlands', 'divorce-children-alimony-custody']),
+ 'car-rdw-apk-buy-register': dict(tpl='cbr-driving-license-netherlands', cat='housing', listing='life',
+   ar=('RDW والسيارة: الشراء والتسجيل وAPK', 'فحص سيارة مستعملة، التسجيل بـ13.10 يورو، مواعيد APK، غرامة 500 يورو بلا تأمين، الإيقاف المؤقت، البيع والاستيراد.'),
+   nl=('RDW en je auto: kopen, op naam en APK', 'Tweedehands auto checken, overschrijven voor € 13,10, APK-termijnen, € 500 boete zonder verzekering, schorsen, verkopen en invoeren.'),
+   related=['foreign-driving-license-exchange', 'traffic-fines-cjib', 'cbr-driving-license-netherlands', 'renew-manage-driving-licence']),
+ 'youth-jobs-internship-stage': dict(tpl='mbo-conditions', cat='work', listing='work',
+   ar=('شغل الشباب والتدريب (stage)', 'الساعات والأعمال المسموحة من عمر 13، الأجر الأدنى للشباب، استرجاع الضريبة، وكيف تجد تدريب MBO مع رسالة جاهزة.'),
+   nl=('Bijbaan en stage voor jongeren', 'Uren en werk vanaf 13 jaar, minimumjeugdloon, belasting terugvragen en een mbo-stage vinden, met voorbeeldbericht.'),
+   related=['bol-bbl-comparison', 'minimum-wage-netherlands', 'mbo-conditions', 'annual-tax-return-2026']),
+ 'dismissal-rights-transitievergoeding': dict(tpl='unemployment-benefit-ww', cat='work', listing='work',
+   ar=('الفصل من العمل والتعويض', 'ماذا تفعل في أول يوم، متى يُسمح بالفصل، حساب transitievergoeding بأمثلة، مدة الإشعار، والفصل الفوري.'),
+   nl=('Ontslag en transitievergoeding', 'Wat je vandaag doet, wanneer ontslag mag, de transitievergoeding met voorbeelden, opzegtermijn en ontslag op staande voet.'),
+   related=['unemployment-benefit-ww', 'employment-contracts-labor-law-2026', 'sick-pay-ziektewet-wia', 'legal-aid-lawyer-toevoeging']),
+ 'social-life-volunteering-netherlands': dict(tpl='essential-apps-netherlands', cat='housing', listing='life',
+   ar=('الحياة الاجتماعية والتطوع', 'أين تلتقي بالناس، التطوع مع المساعدات وحتى 2200 يورو في السنة بلا ضريبة، عادات هولندية، وجمل جاهزة.'),
+   nl=('Sociaal leven en vrijwilligerswerk', 'Waar je mensen ontmoet, vrijwilligerswerk naast een uitkering, tot € 2.200 per jaar belastingvrij, gewoontes en handige zinnen.'),
+   related=['mental-health-help-netherlands', 'inburgering-integration-law-2026', 'dutch-websites-social-media-guide', 'social-assistance-bijstand']),
+ 'mental-health-help-netherlands': dict(tpl='health-insurance-2027', cat='housing', listing='life',
+   ar=('الصحة النفسية: كيف تطلب المساعدة', 'من طبيب الأسرة إلى الأخصائي، ماذا يدفع التأمين، المترجم، تسريع قائمة الانتظار، ومساعدة الأولاد عبر البلدية.'),
+   nl=('Psychische hulp vinden', 'Van huisarts tot specialist, wat de verzekering betaalt, tolk, kortere wachttijd en hulp voor kinderen via de gemeente.'),
+   related=['huisarts-registration', 'health-insurance-2027', 'safety-police-discrimination-help', 'social-life-volunteering-netherlands']),
+ 'dutch-websites-social-media-guide': dict(tpl='essential-apps-netherlands', cat='housing', listing='life',
+   ar=('مواقع هولندا المهمة والسوشيال ميديا', 'أي موقع لأي شيء: الحكومة والسكن والشغل والمواصلات والسوشيال ميديا، وكيف تعرف الموقع المزيف.'),
+   nl=('Nederlandse websites en sociale media', 'Welke site waarvoor: overheid, wonen, werk, vervoer en sociale media, en hoe je een nepsite herkent.'),
+   related=['essential-apps-netherlands', 'digid-registration-guide', 'scams-phishing-netherlands', 'dutch-government-terms-glossary']),
+ 'voting-netherlands-march-2027': dict(tpl='bsn-municipality-registration', cat='residence', listing='life',
+   ar=('التصويت في 17 مارس 2027 بالإقامة', 'من عنده إقامة سارية يستطيع التصويت لمجلس المياه. الشروط وبطاقة التصويت والتواريخ وكيف تصوّت.'),
+   nl=('Stemmen op 17 maart 2027', 'Met een geldige verblijfsvergunning stem je voor het waterschap. Voorwaarden, stempas, data en zo stem je.'),
+   related=['dutch-naturalisation-guide', 'bsn-municipality-registration', 'municipal-taxes-exemption-kwijtschelding', 'passport-id-refugee-travel-document']),
+})
+
 def short_titles():
     m = {}
     for lang, pat in (('ar', 'categories/*.html'), ('nl', 'nl/categories/*.html')):
@@ -266,7 +337,9 @@ def category_add(slug, c):
             continue
         title, desc = c[lang]
         card = f'<article class="topic-card"><h2><a href="/{pre}articles/{slug}.html">{html.escape(title)}</a></h2><p>{html.escape(desc)}</p></article>'
-        i = s.rfind('</div></main>'); assert i > 0, p
+        i = s.rfind('</div></main>')
+        if i < 0:  # Dutch pages: cards live in the first topic grid (h3 cards)
+            card = card.replace('h2>', 'h3>'); g = s.find('<div class="topic-grid">'); i = s.find('</div></section>', g); assert 0 < g < i, p
         s = s[:i] + card + s[i:]
         open(p, 'w', encoding='utf-8').write(s)
 

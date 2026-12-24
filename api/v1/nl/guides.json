@@ -1,6 +1,6 @@
 {
  "language": "nl",
- "count": 82,
+ "count": 99,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "Wonen en dagelijks leven",
@@ -152,6 +152,34 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "buying-first-home-netherlands",
+   "title": "Je eerste huis kopen in 2027: hypotheek, kosten en NHG stap voor stap",
+   "summary": "Een huis kopen in Nederland: hoeveel je leent, NHG, overdrachtsbelasting en vrijstelling onder 35, eigen kosten, 3 dagen bedenktijd en rekenvoorbeelden.",
+   "url": "https://gidsnederland.nl/nl/articles/buying-first-home-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/buying-first-home-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/buying-first-home-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/buying-first-home-netherlands.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "car-rdw-apk-buy-register",
+   "title": "RDW en je auto: kopen, op naam zetten, APK, schorsen en verkopen stap voor stap",
+   "summary": "Een tweedehands auto controleren, op naam zetten bij de RDW, APK-termijnen, verzekering, belasting en boetes, schorsen, verkopen en je auto meenemen.",
+   "url": "https://gidsnederland.nl/nl/articles/car-rdw-apk-buy-register.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/car-rdw-apk-buy-register.html",
+    "nl": "https://gidsnederland.nl/nl/articles/car-rdw-apk-buy-register.html",
+    "en": "https://gidsnederland.nl/en/articles/car-rdw-apk-buy-register.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "cbr-driving-license-netherlands",
    "title": "Rijbewijs in Nederland 2027",
    "summary": "Rijbewijs halen in 2027: CBR-theorie € 52,20 en praktijk € 148,45, examen in het Engels of met tolk, en de 185-dagenregel voor je buitenlandse rijbewijs.",
@@ -218,6 +246,34 @@
     "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "en": "https://gidsnederland.nl/en/articles/childcare-allowance-kinderopvangtoeslag.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "consumer-rights-returns-warranty",
+   "title": "Je rechten als koper: retour, garantie, abonnementen en online kopen",
+   "summary": "Je rechten als koper: 14 dagen bedenktijd online, wettelijke garantie na de winkelgarantie, abonnement opzeggen, buitenlandse webshops en een klachtbrief.",
+   "url": "https://gidsnederland.nl/nl/articles/consumer-rights-returns-warranty.html",
+   "topic": "money",
+   "topic_label": "Geld en belastingen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/consumer-rights-returns-warranty.html",
+    "nl": "https://gidsnederland.nl/nl/articles/consumer-rights-returns-warranty.html",
+    "en": "https://gidsnederland.nl/en/articles/consumer-rights-returns-warranty.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "death-funeral-inheritance-anw",
+   "title": "Overlijden in Nederland: uitvaart, erfenis, schulden en de Anw-uitkering",
+   "summary": "Wat te doen bij een overlijden: de eerste 24 uur, snelle (islamitische) begrafenis of repatriëring, erfenis en schulden, en de Anw-uitkering.",
+   "url": "https://gidsnederland.nl/nl/articles/death-funeral-inheritance-anw.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/death-funeral-inheritance-anw.html",
+    "nl": "https://gidsnederland.nl/nl/articles/death-funeral-inheritance-anw.html",
+    "en": "https://gidsnederland.nl/en/articles/death-funeral-inheritance-anw.html"
    },
    "updated": "2026-12-24"
   },
@@ -292,6 +348,34 @@
    "updated": "2026-11-02"
   },
   {
+   "id": "dismissal-rights-transitievergoeding",
+   "title": "Ontslagen in Nederland",
+   "summary": "Ontslagen? Teken niet meteen. Wanneer mag ontslag, transitievergoeding met voorbeelden, opzegtermijn, ontslag op staande voet, ziekte, ontslag nemen en WW.",
+   "url": "https://gidsnederland.nl/nl/articles/dismissal-rights-transitievergoeding.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dismissal-rights-transitievergoeding.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dismissal-rights-transitievergoeding.html",
+    "en": "https://gidsnederland.nl/en/articles/dismissal-rights-transitievergoeding.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "divorce-children-alimony-custody",
+   "title": "Scheiden in Nederland: stappen, kinderen, alimentatie, gezag en verblijf",
+   "summary": "Scheiden stap voor stap: advocaat en termijnen, ouderschapsplan, kinder- en partneralimentatie, gezag, erkenning en je verblijfsvergunning.",
+   "url": "https://gidsnederland.nl/nl/articles/divorce-children-alimony-custody.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/divorce-children-alimony-custody.html",
+    "nl": "https://gidsnederland.nl/nl/articles/divorce-children-alimony-custody.html",
+    "en": "https://gidsnederland.nl/en/articles/divorce-children-alimony-custody.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "dutch-government-terms-glossary",
    "title": "Overheidstaal uitgelegd",
    "summary": "141 begrippen uit overheidsbrieven (beschikking, bezwaar, aanmaning…) in eenvoudig Nederlands, met het Arabische woord en wat u moet doen.",
@@ -346,6 +430,20 @@
     "en": "https://gidsnederland.nl/en/articles/dutch-school-system-basisschool.html"
    },
    "updated": "2026-12-12"
+  },
+  {
+   "id": "dutch-websites-social-media-guide",
+   "title": "Apps die je als nieuwkomer in Nederland meteen downloadt: DigiD, overheid, ov, gezondheid en noodgevallen",
+   "summary": "Overheid, wonen, werk, kopen, vervoer, zorg en sociale media in Nederland: welke website gebruik je waarvoor, en hoe herken je een nepsite of nepbericht?",
+   "url": "https://gidsnederland.nl/nl/articles/dutch-websites-social-media-guide.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/dutch-websites-social-media-guide.html",
+    "nl": "https://gidsnederland.nl/nl/articles/dutch-websites-social-media-guide.html",
+    "en": "https://gidsnederland.nl/en/articles/dutch-websites-social-media-guide.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "employment-contracts-labor-law-2026",
@@ -500,6 +598,20 @@
     "en": "https://gidsnederland.nl/en/articles/health-insurance-newcomers.html"
    },
    "updated": "2026-12-02"
+  },
+  {
+   "id": "home-swap-find-rental-netherlands",
+   "title": "Woningruil en een huurwoning vinden in Nederland: alle routes stap voor stap",
+   "summary": "Zo ruil je van huurwoning, dit doe je als de verhuurder weigert, en zo vind je een huis: inschrijven, loting, urgentie, middenhuur en papieren.",
+   "url": "https://gidsnederland.nl/nl/articles/home-swap-find-rental-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/home-swap-find-rental-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/home-swap-find-rental-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/home-swap-find-rental-netherlands.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "housing-rent-allowance-2026",
@@ -684,6 +796,20 @@
    "updated": "2026-10-28"
   },
   {
+   "id": "marriage-partnership-cohabitation",
+   "title": "Trouwen, geregistreerd partnerschap of samenwonen",
+   "summary": "Het verschil tussen trouwen, partnerschap en samenlevingscontract, papieren voor niet-Nederlanders, een buitenlands huwelijk registreren en wie wat bezit.",
+   "url": "https://gidsnederland.nl/nl/articles/marriage-partnership-cohabitation.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/marriage-partnership-cohabitation.html",
+    "nl": "https://gidsnederland.nl/nl/articles/marriage-partnership-cohabitation.html",
+    "en": "https://gidsnederland.nl/en/articles/marriage-partnership-cohabitation.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "mbo-conditions",
    "title": "Toelatingseisen mbo",
    "summary": "Toelatingseisen mbo: welke vooropleiding je per niveau 1 tot 4 nodig hebt, wat met een buitenlands diploma, en lesgeld van € 1.511 in 2026-2027.",
@@ -724,6 +850,20 @@
     "en": "https://gidsnederland.nl/en/articles/mbo-hbo-wo-comparison.html"
    },
    "updated": "2026-12-16"
+  },
+  {
+   "id": "mental-health-help-netherlands",
+   "title": "Psychische hulp in Nederland",
+   "summary": "Angst, slecht slapen of herinneringen aan oorlog? Zo vraag je hulp: huisarts, GGZ, eigen risico, tolk, wachttijd en hulp voor kinderen via de gemeente.",
+   "url": "https://gidsnederland.nl/nl/articles/mental-health-help-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mental-health-help-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mental-health-help-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/mental-health-help-netherlands.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "minimum-wage-netherlands",
@@ -780,6 +920,20 @@
     "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
    },
    "updated": "2026-12-21"
+  },
+  {
+   "id": "passport-id-refugee-travel-document",
+   "title": "Paspoort, ID-kaart en vluchtelingenpaspoort: kosten, aanvragen, kwijt en reizen",
+   "summary": "Vluchtelingenpaspoort, vreemdelingenpaspoort, paspoort of ID-kaart: wie vraagt wat aan, kosten 2026 en 2027, kinderen, verlies en een veilige kopie.",
+   "url": "https://gidsnederland.nl/nl/articles/passport-id-refugee-travel-document.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/passport-id-refugee-travel-document.html",
+    "nl": "https://gidsnederland.nl/nl/articles/passport-id-refugee-travel-document.html",
+    "en": "https://gidsnederland.nl/en/articles/passport-id-refugee-travel-document.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "permanent-residence-asylum-route",
@@ -866,6 +1020,20 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "safety-police-discrimination-help",
+   "title": "Politie, discriminatie en huiselijk geweld in Nederland",
+   "summary": "Wanneer bel je 112 of 0900-8844? Aangifte of melding, discriminatie, Veilig Thuis, rechten van slachtoffers, schadevergoeding en problemen met buren.",
+   "url": "https://gidsnederland.nl/nl/articles/safety-police-discrimination-help.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/safety-police-discrimination-help.html",
+    "nl": "https://gidsnederland.nl/nl/articles/safety-police-discrimination-help.html",
+    "en": "https://gidsnederland.nl/en/articles/safety-police-discrimination-help.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "scams-phishing-netherlands",
    "title": "Oplichting en phishing in Nederland 2026",
    "summary": "Phishing en oplichting: valse berichten van Belastingdienst en DigiD, ‘hoi mam’- en bankhelpdeskfraude. Erin getuind? Bel je bank en de Fraudehelpdesk.",
@@ -878,6 +1046,20 @@
     "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
    },
    "updated": "2026-11-02"
+  },
+  {
+   "id": "secondary-school-advice-2027",
+   "title": "Naar de middelbare school in 2027",
+   "summary": "Alle data van 2027 voor schooladvies en doorstroomtoets, het verschil tussen vmbo, havo en vwo, een te laag advies, aanmelden, kosten en nieuwkomers.",
+   "url": "https://gidsnederland.nl/nl/articles/secondary-school-advice-2027.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/secondary-school-advice-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/secondary-school-advice-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/secondary-school-advice-2027.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "sick-pay-ziektewet-wia",
@@ -934,6 +1116,20 @@
     "en": "https://gidsnederland.nl/en/articles/social-housing-sociale-huurwoning.html"
    },
    "updated": "2026-11-02"
+  },
+  {
+   "id": "social-life-volunteering-netherlands",
+   "title": "Apps die je als nieuwkomer in Nederland meteen downloadt: DigiD, overheid, ov, gezondheid en noodgevallen",
+   "summary": "Praktische manieren om mensen te ontmoeten: vrijwilligerswerk naast een uitkering, de bibliotheek, clubs, buren en Nederlandse gewoontes, met zinnen.",
+   "url": "https://gidsnederland.nl/nl/articles/social-life-volunteering-netherlands.html",
+   "topic": "housing",
+   "topic_label": "Wonen en dagelijks leven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/social-life-volunteering-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/social-life-volunteering-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/social-life-volunteering-netherlands.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "special-assistance-bijzondere-bijstand",
@@ -1104,6 +1300,20 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "voting-netherlands-march-2027",
+   "title": "Verkiezingen op 17 maart 2027: mag je stemmen met een verblijfsvergunning?",
+   "summary": "Op 17 maart 2027 zijn er verkiezingen voor Provinciale Staten en waterschappen. Met een geldige verblijfsvergunning stem je voor het waterschap.",
+   "url": "https://gidsnederland.nl/nl/articles/voting-netherlands-march-2027.html",
+   "topic": "residence",
+   "topic_label": "Verblijf en gezinshereniging",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/voting-netherlands-march-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/voting-netherlands-march-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/voting-netherlands-march-2027.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "wmo-home-support",
    "title": "Wmo: hulp van de gemeente thuis in 2026 — huishoudelijke hulp, rolstoel, woningaanpassing en begeleiding; melden, onderzoek binnen 6 weken, eigen bijdrage € 21,80 per maand en bezwaar",
    "summary": "Wmo 2026: huishoudelijke hulp, rolstoel en woningaanpassing via de gemeente. Onderzoek binnen 6 weken, eigen bijdrage € 21,80 per maand en bezwaar.",
@@ -1118,6 +1328,20 @@
    "updated": "2026-12-18"
   },
   {
+   "id": "work-pension-netherlands",
+   "title": "Pensioen via je werk: zie wat je hebt opgebouwd en wat er tot 2028 verandert",
+   "summary": "Pensioen via je werk: je opbouw bekijken in 2 minuten, wisselen van baan, werkloos of ziek, partnerpensioen, eerder stoppen en de nieuwe regels.",
+   "url": "https://gidsnederland.nl/nl/articles/work-pension-netherlands.html",
+   "topic": "benefits",
+   "topic_label": "Toeslagen en uitkeringen",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/work-pension-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/work-pension-netherlands.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "year-end-checklist-2026",
    "title": "Checklist jaareinde 2026",
    "summary": "Checklist jaareinde 2026: zorgverzekering wisselen vóór 31 december, inkomen 2027 doorgeven bij Toeslagen en Noodfonds Energie (4 januari t/m 7 mei 2027).",
@@ -1128,6 +1352,20 @@
     "ar": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
     "nl": "https://gidsnederland.nl/nl/articles/year-end-checklist-2026.html",
     "en": "https://gidsnederland.nl/en/articles/year-end-checklist-2026.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "youth-jobs-internship-stage",
+   "title": "Bijbaan en stage voor jongeren: hoeveel uur, welk loon en hoe vind je een plek?",
+   "summary": "Vanaf welke leeftijd mag je werken, hoeveel uur en voor welk loon? Belasting terugvragen, mbo-stage en leerbaan vinden, en wat je doet bij discriminatie.",
+   "url": "https://gidsnederland.nl/nl/articles/youth-jobs-internship-stage.html",
+   "topic": "work",
+   "topic_label": "Werk en salaris",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/youth-jobs-internship-stage.html",
+    "nl": "https://gidsnederland.nl/nl/articles/youth-jobs-internship-stage.html",
+    "en": "https://gidsnederland.nl/en/articles/youth-jobs-internship-stage.html"
    },
    "updated": "2026-12-24"
   },
