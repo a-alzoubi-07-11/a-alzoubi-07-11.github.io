@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 32,
+ "count": 34,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -61,6 +61,30 @@
     "ar": "https://gidsnederland.nl/calculators/werk-route.html",
     "nl": "https://gidsnederland.nl/nl/calculators/werk-route.html",
     "en": "https://gidsnederland.nl/en/calculators/werk-route.html"
+   }
+  },
+  {
+   "id": "stage-vinden",
+   "title": "Find a placement",
+   "summary": "Recognised companies and hospitals nearby, with a message",
+   "url": "https://gidsnederland.nl/en/calculators/stage-vinden.html",
+   "group": "Work",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/stage-vinden.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/stage-vinden.html",
+    "en": "https://gidsnederland.nl/en/calculators/stage-vinden.html"
+   }
+  },
+  {
+   "id": "mbo-beroepen",
+   "title": "All MBO professions",
+   "summary": "424 programmes: level, pay and placement chance",
+   "url": "https://gidsnederland.nl/en/mbo-beroepen.html",
+   "group": "Work",
+   "languages": {
+    "ar": "https://gidsnederland.nl/mbo-beroepen.html",
+    "nl": "https://gidsnederland.nl/nl/mbo-beroepen.html",
+    "en": "https://gidsnederland.nl/en/mbo-beroepen.html"
    }
   },
   {

@@ -47,6 +47,7 @@ TOPIC_LABEL = {
  'nl': {'housing':'Wonen en dagelijks leven','residence':'Verblijf en gezinshereniging','work':'Werk en salaris','education':'Studie en onderwijs','benefits':'Toeslagen en uitkeringen','money':'Geld en belastingen'},
 }
 TOPIC_ALIASES = {
+ 'stage-vinden':'ستاج ستاجة ستاجه تدريب متدرب مكان تدريب لاقي ستاج لير بدرايف ليربدرايف شركات بتقبل متدربين مستشفى تدريب stage stageplaats stageplek leerbedrijf leerbedrijven erkend leerbaan bbl bpv stagemarkt ziekenhuis stagiair internship placement',
  'ind-recognised-sponsor-work-permit-route':'كفيل شركة كفالة سبونسر اقامة عمل دعوة شركة تأشيرة عمل فيزا عمل هولندا IND recognised sponsor erkend referent GVVA kennismigrant blauwe kaart zoekjaar',
  'pre-master-schakeljaar-ects-credits':'بري ماستر بريماستر ماستر ماجستير سنة تحضيرية سنة انتقالية سنة تحويلية نقاط نظام النقاط كريدت pre-master premaster schakeljaar schakelprogramma ects ec studiepunten bsa collegegeld master',
  'study-in-netherlands-universities-costs-international':'دراسة في هولندا جامعات معاهد ماجستير طلاب دوليين تكاليف رسوم دراسة collegegeld universiteit hogeschool studievisum اقامة دراسة',
@@ -186,7 +187,6 @@ TOOLS = {
   ('/#levels','مستويات التعليم','VMBO وHAVO وMBO وHBO والجامعة','مستويات vmbo havo vwo'),
   ('/#compare','مقارنة المسارات','قارن مسارين جنباً إلى جنب','مقارنة'),
   ('/#transitions','الانتقال بين المستويات','كيف تنتقل من مستوى إلى آخر','انتقال'),
-  ('/#mbo-beroepen','مهن MBO','المهن وما تحتاجه لكل منها','مهن مهنة beroep'),
   ('/#exams','امتحانات القبول','الامتحانات المطلوبة وكيف تستعد','امتحان قبول'),
   ('/#salaries','الرواتب حسب المهنة','رواتب تقديرية بعد التخرج','رواتب'),
  ],
@@ -219,6 +219,8 @@ TOOLS = {
 # Public site pages outside articles/ and categories/. Read their current metadata
 # from HTML, just like articles, and keep navigation pages distinct from guides.
 # Each relative path is included in Arabic and Dutch when the file exists.
+# every profession name on mbo-beroepen.html, so a search for "stukadoor" or "حلاق" finds the page
+MBO_WORDS = ' '.join(sorted({w for j in json.loads((ROOT / 'assets/mbo-jobs.json').read_text(encoding='utf-8')) for w in re.findall(r'\w{4,}', (j[1] + ' ' + j[2]).lower())}))
 SITE_PAGES = [
  ('index.html', 'page', 'الرئيسية الصفحة الرئيسية بداية دليل هولندا home homepage startpagina gids nederland'),
  ('articles.html', 'page', 'المقالات كل المقالات جميع الأدلة تصفح artikelen alle artikelen gidsen overzicht'),
@@ -228,6 +230,7 @@ SITE_PAGES = [
  ('taal-oefenen.html', 'page', 'تعلم الهولندية تدريب هولندي اسئلة لغة امتحان ديو DUO A1 A2 B1 B2 C1 قواعد محادثة كتابة قراءة استماع سخرايفن سبريكن لاوسترن ليزن nederlands oefenen grammatica schrijven spreken luisteren lezen inburgering staatsexamen nt2 niveautest'),
  ('organisations.html', 'page', 'منظمات منظمة مساعدة لاجئين UAF VluchtelingenWerk Juridisch Loket organisaties hulp vluchtelingen nieuwkomers'),
  ('careers.html', 'page', 'خريطة طريق خرائط مهنة مهن شغل طبيب ممرض معلم مدرب قيادة معادلة شهادة beroep stappenplan career roadmap'),
+ ('mbo-beroepen.html', 'tool', 'مهن مهنة كل المهن ام بي او شغل دراسة قائمة المهن كيس ام بي او راتب المهنة kiesmbo mbo beroepen beroep opleiding opleidingen entree bol bbl vakken lijst alle beroepen professions vocational trades ' + MBO_WORDS),
  ('careers/doctor.html', 'page', 'طبيب دكتور طب معادلة شهادة الطب بيغ BIG BI-toets assessment اطباء اجانب arts dokter geneeskunde buitenlandse arts doctor'),
  ('careers/nurse.html', 'page', 'ممرض ممرضة تمريض معادلة شهادة التمريض BIG VIG helpende verpleegkundige verzorgende zorg nurse nursing'),
  ('careers/teacher.html', 'page', 'معلم معلمة مدرس مدرسة استاذ تدريس تعليم معادلة شهادة leraar docent zij-instromer PDG lesbevoegdheid pabo teacher'),

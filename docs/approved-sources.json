@@ -308,6 +308,60 @@
         "host": "www.afm.nl",
         "use": "AFM: supervision of financial services"
       }
+    ],
+    "mbo_and_placements": [
+      {
+        "host": "www.kiesmbo.nl",
+        "use": "KiesMBO (OCW, SBB): mbo programmes, pay and chances"
+      },
+      {
+        "host": "stagemarkt.nl",
+        "use": "Stagemarkt (SBB): recognised companies and open placements"
+      },
+      {
+        "host": "www.stagemarkt.nl",
+        "use": "Stagemarkt (SBB)"
+      },
+      {
+        "host": "www.s-bb.nl",
+        "use": "SBB: recognition, placement shortages, job chances"
+      },
+      {
+        "host": "www.ironhack.com",
+        "use": "Ironhack: courses and financing"
+      },
+      {
+        "host": "www.codam.nl",
+        "use": "Codam: admission and funding"
+      },
+      {
+        "host": "www.techmeup.nl",
+        "use": "TechMeUp: interest-free loans"
+      },
+      {
+        "host": "techgrounds.nl",
+        "use": "Techgrounds: IT pathways"
+      },
+      {
+        "host": "www.rocva.nl",
+        "use": "ROC van Amsterdam: mbo with Dutch lessons"
+      },
+      {
+        "host": "www.novacollege.nl",
+        "use": "Nova College: mbo"
+      },
+      {
+        "host": "www.rocmn.nl",
+        "use": "ROC Midden Nederland: mbo"
+      },
+      {
+        "host": "www.mboutrechtopmaat.nl",
+        "use": "MBO Utrecht Op Maat"
+      },
+      {
+        "host": "www.uitvoeringvanbeleidszw.nl",
+        "use": "SZW: subsidy schemes such as SLIM"
+      }
     ]
   }
 }
