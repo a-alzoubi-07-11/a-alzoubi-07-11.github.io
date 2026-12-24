@@ -3,7 +3,7 @@
 File: 'slug:' line, '=== src' (one 'Dutch label | English label | url' per line), then '=== ar', '=== nl', '=== en'.
 Each language: 'title: crumb: seo_title: desc: note:' lines, '--- sum' (list lines), '--- body', '--- faq' ('? question' then the answer).
 Body markup: '## id | Heading', '### Heading', '- item', '1. item', '| cell | cell |' (first row = header), blank line = new block,
-'> ' = muted note, **bold**, [text](a:slug) = guide and [text](t:tool) = tool in the same language, [text](https://...).
+'> ' = muted note, **bold**, *Dutch sentence to say or send*, [text](a:slug) = guide and [text](t:tool) = tool in the same language, [text](https://...).
 """
 import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -16,6 +16,7 @@ NOTE = {
 
 def inline(s, lang):
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'\*([^*\n]+)\*', r'<em lang="nl" dir="ltr">\1</em>', s)
     kinds = {'a': 'articles', 't': 'calculators'}
     s = re.sub(r'\[([^\]]+)\]\(([at]):([a-z0-9-]+)(#[\w-]+)?\)',
                lambda m: f'<a href="{PRE[lang]}{kinds[m[2]]}/{m[3]}.html{m[4] or ""}">{m[1]}</a>', s)
@@ -69,7 +70,7 @@ def load(name):
         d['src_note'] = (note + ' ' if note else '') + NOTE[lang]
         d['summary'] = '<ol>' + ''.join(f'<li>{inline(l[2:], lang)}</li>' for l in summ.strip().split('\n')) + '</ol>'
         d['body'] = render(body, lang)
-        d['faq'] = [(q.strip(), a.strip()) for q, a in re.findall(r'^\? (.*)\n((?:(?!\? ).*\n?)+)', faq, re.M)]
+        d['faq'] = [(q.strip(), inline(a.strip(), lang)) for q, a in re.findall(r'^\? (.*)\n((?:(?!\? ).*\n?)+)', faq, re.M)]
         out[lang] = d
     out['en']['src_labels'] = [s[1] for s in src]
     return slug, [(s[0], s[2]) for s in src], out['ar'], out['nl'], out['en']

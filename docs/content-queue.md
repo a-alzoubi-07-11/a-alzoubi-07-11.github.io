@@ -10,7 +10,7 @@
 - [x] dental-care-children-adults — العلاج السنّي: ما يغطيه التأمين للأطفال والكبار
 - [x] enschede-twente-guide — دليل إنسخيده وTwente: السكن، البلدية، الدعم المحلي، جهات المساعدة
 - [ ] job-search-uwv-werkfit — البحث عن عمل: UWV، werk.nl، وكالات التشغيل، السيرة الذاتية الهولندية
-- [ ] childcare-gastouder-bso — الحضانة: kinderdagverblijf، gastouder، BSO والتكاليف
+- [x] childcare-gastouder-bso — الحضانة: kinderdagverblijf، gastouder، BSO والتكاليف
 - [ ] pension-abroad-aow-gaps — فجوات AOW لمن جاء متأخراً وكيف تُكمّل (note 2026-10-28: inkoop/10-year rule now covered in aow-aio-pension; only publish if it adds something new, else merge)
 - [x] consumer-rights-returns — حقوق المستهلك: الإرجاع خلال 14 يوماً والضمان → consumer-rights-returns-warranty
 - [ ] bank-account-newcomers — فتح حساب بنكي للقادمين الجدد
@@ -35,18 +35,18 @@
 الدفعة 1 (17 دليلاً بثلاث لغات، النصوص في `tools/articles/texts/`): تبديل السكن، شراء البيت، الزواج، الطلاق، الوفاة، معاش الشغل، المستهلك، الثانوي 2027، الجواز، الأمان والتمييز، RDW والسيارة، شغل الشباب والتدريب، الفصل من العمل، الحياة الاجتماعية، الصحة النفسية، المواقع والسوشيال ميديا، انتخابات 17 مارس 2027.
 
 الدفعات التالية (كل دليل بعد قراءة صفحاته الرسمية):
-- [ ] childcare-gastouder-bso — أنواع الحضانة وكيف تختار
-- [ ] insurance-overview — كل التأمينات: الإلزامي والمفيد وما لا تحتاجه
-- [ ] energy-moving-house-meters — الغاز والكهرباء عند الانتقال، العداد الذكي، القطع عند عدم الدفع
-- [ ] home-insulation-subsidies — العزل والمضخة الحرارية والدعم
-- [ ] waste-recycling-municipality — فرز النفايات والأغراض الكبيرة
-- [ ] privacy-rights-avg — بياناتك: من يحق له BSN ونسخة الهوية
-- [ ] informal-care-mantelzorg — رعاية قريب مريض
-- [ ] medicines-pharmacy — الصيدلية والوصفات والسفر مع الدواء
-- [ ] flight-travel-rights — تأخر الطائرة والأمتعة والسفر مع الأولاد
-- [ ] working-hours-breaks-nights — ساعات العمل والراحة والليل
-- [ ] holiday-days-allowance — الإجازات وبدل العطلة
-- [ ] school-attendance-leave — الدوام الإلزامي وإجازة العيد
-- [ ] turning-18-checklist — عمر 18: كل ما يتغيّر
-- [ ] parental-authority-foster — السلطة الأبوية ورعاية الأسر البديلة
-- [ ] benefits-abroad — المساعدات عند السفر أو الانتقال خارج هولندا
+- [x] childcare-gastouder-bso — أنواع الحضانة وكيف تختار
+- [x] insurance-overview — كل التأمينات: الإلزامي والمفيد وما لا تحتاجه
+- [x] energy-moving-house-meters — الغاز والكهرباء عند الانتقال، العداد الذكي، القطع عند عدم الدفع
+- [x] home-insulation-subsidies — العزل والمضخة الحرارية والدعم
+- [x] waste-recycling-municipality — فرز النفايات والأغراض الكبيرة
+- [x] privacy-rights-avg — بياناتك: من يحق له BSN ونسخة الهوية
+- [x] informal-care-mantelzorg — رعاية قريب مريض
+- [x] medicines-pharmacy — الصيدلية والوصفات والسفر مع الدواء
+- [x] flight-travel-rights — تأخر الطائرة والأمتعة والسفر مع الأولاد
+- [x] working-hours-breaks-nights — ساعات العمل والراحة والليل
+- [x] holiday-days-allowance — الإجازات وبدل العطلة
+- [x] school-attendance-leave — الدوام الإلزامي وإجازة العيد
+- [x] turning-18-checklist — عمر 18: كل ما يتغيّر
+- [x] parental-authority-foster — السلطة الأبوية ورعاية الأسر البديلة
+- [x] benefits-abroad — المساعدات عند السفر أو الانتقال خارج هولندا
