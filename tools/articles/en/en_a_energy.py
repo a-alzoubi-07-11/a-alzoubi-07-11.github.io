@@ -14,3 +14,26 @@ faq=[('What is the difference between fixed and variable?','Fixed: price the sam
 src_labels=['ACM ConsuWijzer · Tips for choosing an energy supplier (Dutch)','ACM ConsuWijzer · Cancelling an energy contract: cancellation fee and notice period (Dutch)','ACM ConsuWijzer · Energy contract when moving (Dutch)','ACM ConsuWijzer · Instalment amount (Dutch)','ACM ConsuWijzer · I cannot pay my energy bill (Dutch)','ACM ConsuWijzer · Feeding electricity back (Dutch)','Rijksoverheid · Make-up of the energy bill (Dutch)','Rijksoverheid · Net metering scheme (Dutch)','Rijksoverheid · Energy Emergency Fund opens (29-9-2026) (Dutch)','Rijksoverheid · Support with a high energy bill (Dutch)','Rijksoverheid · Can my energy supplier disconnect me if I do not pay? (Dutch)','Rijksoverheid · Service costs and gas, water and electricity (Dutch)','Milieu Centraal · Saving gas and electricity for tenants (Dutch)'],
 src_note='Rules checked at ACM ConsuWijzer and the Rijksoverheid on 4 October 2026; savings amounts from Milieu Centraal (an independent, government-funded information provider). Amounts for 2027 are proposals until parliament decides.',
 )
+
+#deepen-2026-12-24 (mirrors the AR/NL block; Rijksoverheid re-read 24-12-2026)
+from a_student_finance import T
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(EN, 'body', '€519.58 (proposal)', '€519.58 (Rijksoverheid)')
+EN['body'] += ('<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> The calculations follow the official rules and amounts in this guide.</p>'
++T([['Household under 130% of the social minimum, gross income €20,000, energy costs €2,000','Energy ratio 10%, so 2% above the 8% threshold (€400). The Emergency Fund pays half: about <strong>€200</strong>, within €120 to €1,800.'],
+    ['Average household 2026 according to the Rijksoverheid (900 m³ gas, 1,870 kWh)','Energy tax on gas about €654 and on electricity about €207, minus the €629 reduction: about €232 tax in total; the whole bill about €2,089.'],
+    ['You do not pay your energy bill','Before termination at least 3 reminders with at least 14 days each, so at least 42 days, and an offer of a payment arrangement.'],
+    ['Solar panels in 2027','No more netting. Feed-in compensation at least 50% of the bare supply rate, but feed-in costs are deducted; nothing may be left.'],
+    ['New rental contract in 2027','The landlord may charge at most 8 types of service costs, including gas, water and electricity.']],
+   ['Situation','What it means']))
+EN['faq'] += [('How high is the energy tax reduction in 2027?','According to the Rijksoverheid €519.58 excluding VAT per electricity connection per year (2026: €519.80, €629 including VAT). Your supplier deducts it automatically.'),
+('What must my supplier show about feed-in costs from 2027?','From 1 January 2027 the supplier must explain in a contract offer how feed-in costs are calculated, and the invoice must show the cost per kWh fed back.'),
+('Can feeding back cost money?','Yes. Feed-in compensation and feed-in costs are offset; if the costs are higher, feeding back costs money. This differs per supplier and contract.'),
+('Can my energy be cut off if I have a payment arrangement?','No. The supplier may not end your contract if you keep to a payment arrangement, if disconnection causes a serious health risk, or if you have applied for debt help.'),
+('What does reconnection cost?','First take out a new contract with a supplier, then ask the grid operator what reconnection costs. You can agree a payment arrangement with the grid operator.'),
+('Who can apply to the Emergency Energy Fund?','Households with a gross income up to 130% of the social minimum and an energy ratio of 8% or more, or 130–200% with 10% or more. Also block heating, students, heat networks and propane.'),
+('When will I know how much I get from the Fund?','On average after 4 to 6 weeks. Where possible the amount is spread over 12 months on your energy bill.'),
+('Will the Fund close when the budget runs out?','No, not this time. Everyone who is entitled and applies gets support.'),
+('Can my municipality help with my energy bill?','Yes, for example with an energy coach, help with small saving measures such as draught strips, or information on special assistance. Contact your municipality.')]
+EN['src_note'] = 'Rijksoverheid pages re-checked on 24 December 2026 (including the 2027 energy tax reduction). ACM ConsuWijzer rules on contracts and cancelling checked on 4 October 2026; savings amounts from Milieu Centraal. The 2027 energy tax rates per kWh and m³ have not yet been checked at an official source.'

@@ -41,8 +41,8 @@
 - [x] debt-help-schuldhulp (2026-12-21)
 - [x] digid-registration-guide | FAQ 6 | examples 0 | (no module: edit the HTML of both languages directly)
 - [x] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
-- [ ] energy-contracts-saving-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_energy.py
-- [ ] health-insurance-2027 | FAQ 6 | examples 0 | tools/articles/modules/a_health27.py
+- [x] energy-contracts-saving-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_energy.py | done 2026-12-24
+- [x] health-insurance-2027 | FAQ 6 | examples 0 | tools/articles/modules/a_health27.py | done 2026-12-24
 - [ ] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py
 - [ ] kvk-zzp-business-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_kvk.py
 - [ ] municipal-taxes-exemption-kwijtschelding | FAQ 6 | examples 0 | tools/articles/modules/a_kwijt.py

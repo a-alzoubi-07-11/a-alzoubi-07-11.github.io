@@ -14,3 +14,32 @@ faq=[('How high is the deductible in 2027?','€400 (2026: €385), through inde
 src_labels=['Rijksoverheid · Cabinet commits to health and care (Budget Day 15-9-2026) (Dutch)','Rijksoverheid · Health insurance deductible (Dutch)','Rijksoverheid · Switching health insurer (Dutch)','Rijksoverheid · Discount on group health insurance (Dutch)','Rijksoverheid · Am I obliged to take out health insurance? (Dutch)','Rijksoverheid · What happens if I am not insured? (Dutch)','Rijksoverheid · Health insurance without / after a residence permit (Dutch)','Rijksoverheid · Changes to the basic package (Dutch)','Dienst Toeslagen · How much healthcare allowance can I get? (Dutch)','Rijksoverheid · What does health insurance cost? (average premium 2026) (Dutch)','Tweede Kamer · Bill 36943 (extra deductible increase, not yet debated) (Dutch)','DSW · Health insurance changes 2027 (premium €173.25, deductible €390) (Dutch)','VGZ · Basis Keuze (premium with deductible €400) (Dutch)','VGZ · Your health insurance in 2027 (Dutch)','Menzis · What changes in your health insurance in 2027? (Dutch)','Zilveren Kruis · Your health insurance in 2027 (Dutch)','NOS · Healthcare premiums rise considerably next year (premiums of big insurers, 13-11-2026) (Dutch)'],
 src_note='Amounts checked at the Rijksoverheid, the House of Representatives, insurers’ sites and the NOS on 13 November 2026. The €400 deductible and premiums are known; the maximum healthcare allowance 2027 remains an expectation until the Allowances office publishes the tables.',
 )
+
+#deepen-2026-12-24 (mirrors the AR/NL block; Rijksoverheid and Dienst Toeslagen re-read 24-12-2026)
+from a_student_finance import T
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(EN, 'body', '<td><strong>about €140 a month</strong></td><td>Expectation</td>', '<td><strong>€140 a month</strong></td><td>Published</td>')
+_rep(EN, 'body', '<p>The Allowances office has not yet published the 2027 tables (as of 13 November 2026); the cabinet expects a maximum of about €140 a month for single people.',
+ '<p><strong>2027 (official tables of the Allowances office):</strong> without an allowance partner up to <strong>€140</strong> a month at an assessment income up to €30,500, no healthcare allowance from €43,500. With an allowance partner together up to <strong>€270</strong> a month up to €30,500, no healthcare allowance from €54,500. The amounts are rounded; do a trial calculation for the exact amount.')
+_rep(EN, 'body', 'Changes to the 2027 basic package are not yet on the official page.',
+ '<strong>Changes for 2027, now officially published:</strong> deductible from €385 to €400; 3 medicines for blood cancer (Imbruvica, Calquence and Brukinsa) permanently in the basic package for certain patient groups; allergy medicines only reimbursed if your doctor states that your symptoms last longer than 6 months in a row; the maximum personal contribution for medicines stays €250 a year.')
+_rep(EN, 'summary', 'at most €129 a month for single people in 2026, expected about €140 in 2027 (official tables not yet published).',
+ 'at most €129 a month for single people in 2026 and <strong>€140 in 2027</strong> (official tables of the Allowances office; €270 with an allowance partner).')
+EN['body'] += ('<h2 id="examples">Examples for 2027</h2><p><strong>Illustrative, not real people.</strong> Amounts from the Allowances office tables and the Rijksoverheid pages below this guide.</p>'
++T([['Single person with an assessment income of €33,000 in 2027','Healthcare allowance about <strong>€116</strong> a month according to the official table.'],
+    ['Couple with a joint assessment income of €30,000 in 2027','Together up to <strong>€270</strong> healthcare allowance a month.'],
+    ['Hospital bill from the basic package of €1,200, someone aged 30, in 2027','First <strong>€400</strong> deductible yourself, the insurer pays the rest. The GP does not count towards the deductible.'],
+    ['Residence permit starts on 1 February 2027','Insure within 4 months, so before 1 June 2027; cover starts on 1 February, with premium for that period.'],
+    ['Wants to switch insurer','Cancel by 31 December 2026, take out a new policy by 1 February 2027; it starts retroactively on 1 January.'],
+    ['Child turns 18 in 2027','From 18 their own health insurance, with premium and deductible. Under 18 no premium and no deductible.']],
+   ['Situation','What it means']))
+EN['faq'] += [('What is the average health insurance premium in 2027?','According to the Rijksoverheid €2,038 a year, on average €169.83 a month (2026: €1,884, €157 a month). Each insurer sets its own premium.'),
+('How much healthcare allowance do I get in 2027?','Up to €140 a month without an allowance partner and €270 together with one, at an assessment income up to €30,500. None from €43,500 (alone) or €54,500 (together).'),
+('What changes in the 2027 basic package?','Deductible €400, 3 medicines for blood cancer permanently in the package, allergy medicines only for symptoms lasting longer than 6 months according to your doctor, and the personal contribution for medicines stays at most €250.'),
+('For which care do I pay no deductible?','GP (including the out-of-hours GP post), midwifery and maternity care, certain chain care for type 2 diabetes, COPD and CVR, district nursing and the combined lifestyle intervention.'),
+('Do children pay premium or a deductible?','No, up to 18 no premium and no deductible, and dental care for children is largely covered. From 18 your child needs their own insurance.'),
+('Can I pay the deductible in instalments?','Yes, agree a payment arrangement with your insurer. The healthcare allowance also includes a contribution towards the deductible.'),
+('I am an asylum seeker. Can I take out Dutch health insurance?','Only after a decision on your application. In the asylum centre you are covered collectively through the RMA, with almost all care from the basic package.'),
+('Is paying yearly cheaper?','According to the Rijksoverheid the premium often goes down slightly if you pay per quarter, half-year or year. Ask your insurer about the difference.')]
+EN['src_note'] = 'Rijksoverheid pages and the healthcare allowance tables of the Allowances office re-checked on 24 December 2026. Premiums per insurer from their own sites and the NOS, 13 November 2026.'

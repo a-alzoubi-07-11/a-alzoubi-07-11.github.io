@@ -95,3 +95,55 @@ faq=[('Hoe hoog is het eigen risico in 2027?','€ 400 (2026: € 385), door ind
 ('Wat als ik niet verzekerd ben?','Brief van het CAK met 3 maanden, daarna 2 boetes en verplichte verzekering met 110% premie-inhouding gedurende 12 maanden.'),
 ('Ik heb een verblijfsvergunning gekregen. Wanneer verzekeren?','Binnen 4 maanden na de ingangsdatum; de verzekering gaat met terugwerkende kracht in.')],
 src_note='Bedragen gecontroleerd bij Rijksoverheid, Tweede Kamer, de sites van verzekeraars en de NOS op 13 november 2026. Eigen risico € 400 en premies zijn bekend; de maximale zorgtoeslag 2027 blijft een verwachting tot Dienst Toeslagen de tabellen publiceert.')
+
+#deepen-2026-12-24 (Rijksoverheid and Dienst Toeslagen re-read 24-12-2026)
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(AR, 'body', 'نحو 140 يورو/شهر</strong></td><td>توقع', '140 يورو/شهر</strong></td><td>منشور رسمياً')
+_rep(NL, 'body', 'circa € 140 p/m</strong></td><td>Verwachting', '€ 140 p/m</strong></td><td>Bekendgemaakt')
+_rep(AR, 'body', '<p>لعام 2027 لم تنشر Dienst Toeslagen الجداول الرسمية بعد (حتى 13 نوفمبر 2026)؛ الحكومة تتوقع ارتفاع الحد الأقصى للشخص الوحيد إلى نحو 140 يورو.',
+ '<p><strong>2027 (جداول Dienst Toeslagen الرسمية):</strong> للشخص الوحيد حتى <strong>140 يورو</strong> شهرياً إن كان الدخل حتى 30,500 يورو، ولا بدل من 43,500 يورو. ومع شريك toeslagpartner معاً حتى <strong>270 يورو</strong> شهرياً حتى 30,500 يورو، ولا بدل من 54,500 يورو. المبالغ في الجداول مقرّبة؛ للمبلغ الدقيق اعمل حساباً تجريبياً (proefberekening).')
+_rep(NL, 'body', '<p>Dienst Toeslagen heeft de tabellen voor 2027 nog niet gepubliceerd (stand 13 november 2026); het kabinet verwacht een maximum van circa € 140 per maand voor alleenstaanden.',
+ '<p><strong>2027 (officiële tabellen van Dienst Toeslagen):</strong> zonder toeslagpartner tot <strong>€ 140</strong> per maand bij een toetsingsinkomen tot € 30.500, geen zorgtoeslag vanaf € 43.500. Met toeslagpartner samen tot <strong>€ 270</strong> per maand tot € 30.500, geen zorgtoeslag vanaf € 54.500. De bedragen zijn afgerond; maak voor het precieze bedrag een proefberekening.')
+_rep(AR, 'body', 'تغييرات 2027 في الباقة الأساسية لم تُنشر رسمياً بعد على الصفحة؛ سنضيفها عند نشرها.',
+ '<strong>تغييرات 2027 المنشورة الآن رسمياً:</strong> المخاطرة الذاتية من 385 إلى 400 يورو؛ 3 أدوية لسرطان الدم (Imbruvica وCalquence وBrukinsa) تدخل الباقة نهائياً لفئات معينة من المرضى؛ أدوية الحساسية تُغطّى فقط إن قال طبيبك إن الأعراض مستمرة أكثر من 6 أشهر متتالية؛ والحد الأقصى للمساهمة الذاتية في الأدوية يبقى 250 يورو في السنة.')
+_rep(NL, 'body', 'Wijzigingen in het basispakket 2027 staan nog niet op de officiële pagina.',
+ '<strong>Wijzigingen 2027, nu officieel gepubliceerd:</strong> eigen risico van € 385 naar € 400; 3 medicijnen bij bloedkanker (Imbruvica, Calquence en Brukinsa) definitief in het basispakket voor bepaalde patiëntengroepen; allergiemedicijnen alleen vergoed als je arts aangeeft dat je klachten langer dan 6 maanden achter elkaar duren; maximale eigen bijdrage geneesmiddelen blijft € 250 per jaar.')
+_rep(AR, 'summary', 'حتى 129 يورو شهرياً لشخص وحيد في 2026، ويُتوقع نحو 140 يورو في 2027 (الجداول الرسمية لم تُنشر بعد).',
+ 'حتى 129 يورو شهرياً لشخص وحيد في 2026، و<strong>140 يورو في 2027</strong> (جداول Dienst Toeslagen الرسمية؛ 270 يورو مع شريك).')
+_rep(NL, 'summary', 'maximaal € 129 per maand voor alleenstaanden in 2026, naar verwachting circa € 140 in 2027 (officiële tabellen nog niet gepubliceerd).',
+ 'maximaal € 129 per maand voor alleenstaanden in 2026 en <strong>€ 140 in 2027</strong> (officiële tabellen van Dienst Toeslagen; met toeslagpartner € 270).')
+AR['body'] += ('<h2 id="examples">أمثلة توضيحية لعام 2027</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> الأرقام من جداول Dienst Toeslagen وصفحات Rijksoverheid المذكورة أسفل الدليل.</p>'
++T([['شخص وحيد دخله (toetsingsinkomen) 33,000 يورو في 2027','بدل رعاية نحو <strong>116 يورو</strong> شهرياً حسب الجدول الرسمي.'],
+    ['زوجان دخلهما معاً 30,000 يورو في 2027','بدل رعاية حتى <strong>270 يورو</strong> شهرياً معاً.'],
+    ['فاتورة مستشفى من الباقة الأساسية بـ1,200 يورو لشخص عمره 30 سنة في 2027','يدفع أول <strong>400 يورو</strong> (المخاطرة الذاتية) ويدفع التأمين الباقي. زيارة طبيب العائلة لا تُحسب من المخاطرة.'],
+    ['بدأت الإقامة في 1 فبراير 2027','يسجل في تأمين صحي خلال 4 أشهر، أي قبل 1 يونيو 2027، والتأمين يبدأ من 1 فبراير مع القسط عن هذه الفترة.'],
+    ['يريد تغيير شركة التأمين','يلغي حتى 31 ديسمبر 2026، ويختار بوليصة جديدة حتى 1 فبراير 2027؛ التأمين الجديد يبدأ بأثر رجعي من 1 يناير.'],
+    ['ابن يبلغ 18 سنة في 2027','من عمر 18 يحتاج تأميناً باسمه، ويدفع القسط والمخاطرة الذاتية. قبل 18 لا قسط ولا مخاطرة ذاتية.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="examples">Voorbeelden voor 2027</h2><p><strong>Illustratief, geen echte personen.</strong> Bedragen uit de tabellen van Dienst Toeslagen en de Rijksoverheid-pagina’s onder deze gids.</p>'
++T([['Alleenstaande met een toetsingsinkomen van € 33.000 in 2027','Zorgtoeslag circa <strong>€ 116</strong> per maand volgens de officiële tabel.'],
+    ['Paar met samen € 30.000 toetsingsinkomen in 2027','Samen tot <strong>€ 270</strong> zorgtoeslag per maand.'],
+    ['Ziekenhuisrekening uit het basispakket van € 1.200, iemand van 30, in 2027','Eerst <strong>€ 400</strong> eigen risico zelf, de rest betaalt de verzekeraar. De huisarts valt niet onder het eigen risico.'],
+    ['Verblijfsvergunning gaat in op 1 februari 2027','Binnen 4 maanden verzekeren, dus vóór 1 juni 2027; de verzekering gaat in op 1 februari, met premie over die periode.'],
+    ['Wil van verzekeraar wisselen','Opzeggen tot en met 31 december 2026, nieuwe polis afsluiten tot 1 februari 2027; die gaat met terugwerkende kracht in op 1 januari.'],
+    ['Kind wordt 18 in 2027','Vanaf 18 een eigen zorgverzekering, met premie en eigen risico. Onder de 18 geen premie en geen eigen risico.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('كم متوسط قسط التأمين الصحي في 2027؟','حسب Rijksoverheid: 2,038 يورو في السنة، أي نحو 169.83 يورو شهرياً (في 2026: 1,884 يورو، أي 157 يورو شهرياً). كل شركة تحدد سعرها.'),
+('كم بدل الرعاية الصحية في 2027؟','حتى 140 يورو شهرياً للشخص الوحيد و270 يورو مع شريك، إن كان الدخل حتى 30,500 يورو. لا بدل للوحيد من 43,500 يورو، ولا للشريكين من 54,500 يورو.'),
+('ما الذي تغيّر في الباقة الأساسية 2027؟','المخاطرة الذاتية 400 يورو، و3 أدوية لسرطان الدم صارت نهائية في الباقة، وأدوية الحساسية تُغطّى فقط إذا استمرت الأعراض أكثر من 6 أشهر حسب الطبيب، والمساهمة الذاتية في الأدوية تبقى 250 يورو كحد أقصى.'),
+('ما العلاج الذي لا تُحسب عليه المخاطرة الذاتية؟','طبيب العائلة (ومنه مركز الطوارئ الليلي huisartsenpost)، والقابلة ورعاية ما بعد الولادة، وبعض العلاج المشترك للسكري النوع 2 وCOPD وأمراض القلب والأوعية، والتمريض المنزلي wijkverpleging، وبرنامج نمط الحياة GLI.'),
+('هل يدفع الأطفال قسطاً أو مخاطرة ذاتية؟','لا، حتى 18 سنة لا قسط ولا مخاطرة ذاتية، وعلاج الأسنان للأطفال مغطى في معظمه. من 18 سنة يحتاج الابن تأميناً باسمه.'),
+('هل أستطيع دفع المخاطرة الذاتية على دفعات؟','نعم، اتفق مع شركة التأمين على ترتيب دفع (betalingsregeling). وبدل الرعاية فيه أيضاً مساهمة في المخاطرة الذاتية.'),
+('أنا طالب لجوء، هل أشترك في تأمين هولندي؟','ليس قبل صدور قرار في طلبك. في مركز اللجوء أنت مؤمّن جماعياً عبر RMA، وتحصل على معظم علاج الباقة الأساسية.'),
+('هل الدفع السنوي أرخص من الشهري؟','حسب Rijksoverheid ينزل القسط غالباً قليلاً إذا دفعت كل ربع سنة أو نصف سنة أو سنة. اسأل شركتك عن الفرق.')]
+NL['faq'] += [('Wat is de gemiddelde zorgpremie in 2027?','Volgens de Rijksoverheid € 2.038 per jaar, gemiddeld € 169,83 per maand (2026: € 1.884, € 157 per maand). Elke verzekeraar bepaalt zijn eigen premie.'),
+('Hoeveel zorgtoeslag krijg ik in 2027?','Tot € 140 per maand zonder toeslagpartner en € 270 samen met toeslagpartner, bij een toetsingsinkomen tot € 30.500. Geen zorgtoeslag vanaf € 43.500 (alleen) of € 54.500 (samen).'),
+('Wat verandert er in het basispakket 2027?','Eigen risico € 400, 3 medicijnen bij bloedkanker definitief in het pakket, allergiemedicijnen alleen bij klachten langer dan 6 maanden volgens je arts, en de eigen bijdrage voor geneesmiddelen blijft maximaal € 250.'),
+('Voor welke zorg betaal ik geen eigen risico?','Huisarts (ook de huisartsenpost), verloskundige zorg en kraamzorg, bepaalde ketenzorg bij diabetes type 2, COPD en CVR, wijkverpleging en de gecombineerde leefstijlinterventie.'),
+('Betalen kinderen premie of eigen risico?','Nee, tot 18 jaar geen premie en geen eigen risico, en mondzorg voor kinderen wordt grotendeels vergoed. Vanaf 18 heeft je kind een eigen verzekering nodig.'),
+('Kan ik het eigen risico in termijnen betalen?','Ja, spreek een betalingsregeling af met je verzekeraar. In de zorgtoeslag zit ook een bijdrage voor het eigen risico.'),
+('Ik ben asielzoeker. Kan ik een Nederlandse zorgverzekering afsluiten?','Pas nadat er een beslissing is over je aanvraag. In het azc ben je collectief verzekerd via de RMA, met bijna alle zorg uit het basispakket.'),
+('Is per jaar betalen goedkoper?','Volgens de Rijksoverheid gaat de premie vaak iets omlaag als je per kwartaal, halfjaar of jaar betaalt. Vraag je verzekeraar naar het verschil.')]
+AR['src_note'] = 'راجعنا صفحات Rijksoverheid وجداول بدل الرعاية في Dienst Toeslagen في 24 ديسمبر 2026. أسعار شركات التأمين من مواقعها ومما نقلته NOS في 13 نوفمبر 2026.'
+NL['src_note'] = 'Rijksoverheid-pagina’s en de zorgtoeslagtabellen van Dienst Toeslagen opnieuw gecontroleerd op 24 december 2026. Premies per verzekeraar van hun eigen sites en de NOS, 13 november 2026.'

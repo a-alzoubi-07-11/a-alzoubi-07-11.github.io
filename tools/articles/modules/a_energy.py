@@ -89,3 +89,43 @@ src_note='Regels gecontroleerd bij ACM ConsuWijzer en Rijksoverheid op 4 oktober
 
 AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/internet-phone-contract-cancel.html">إلغاء اشتراك الإنترنت أو الهاتف</a>: الموعد وإرجاع الراوتر.</p>'
 NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/internet-phone-contract-cancel.html">Internet- of telefoonabonnement opzeggen</a>: opzegtermijn en router terugsturen.</p>'
+
+#deepen-2026-12-24 (Rijksoverheid pages re-read 24-12-2026; ACM pages not re-read today)
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(AR, 'body', '519.58 يورو (مقترح)', '519.58 يورو (Rijksoverheid)')
+_rep(NL, 'body', '€ 519,58 (voorstel)', '€ 519,58 (Rijksoverheid)')
+AR['body'] += ('<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> الحسابات تتبع القواعد والأرقام الرسمية المذكورة في هذا الدليل.</p>'
++T([['أسرة دخلها أقل من 130% من الحد الأدنى الاجتماعي، دخلها الإجمالي 20,000 يورو وتكاليف الطاقة 2,000 يورو','نسبة الطاقة 10%، أي 2% فوق حد الـ8% (400 يورو). يدفع Noodfonds النصف: نحو <strong>200 يورو</strong>، داخل الحد بين 120 و1,800 يورو.'],
+    ['أسرة متوسطة في 2026 حسب Rijksoverheid (900 م³ غاز و1,870 kWh)','ضريبة الغاز نحو 654 يورو وضريبة الكهرباء نحو 207 يورو، ناقص التخفيض 629 يورو: المجموع نحو 232 يورو ضريبة، والفاتورة كلها نحو 2,089 يورو.'],
+    ['لم تدفع فاتورة الطاقة','قبل أي إنهاء للعقد: 3 تذكيرات على الأقل، ولكل منها 14 يوماً على الأقل، أي 42 يوماً على الأقل، مع عرض ترتيب دفع.'],
+    ['لديك ألواح شمسية في 2027','لا تصفير (saldering) بعد الآن. تحصل على تعويض لا يقل عن 50% من سعر توريد الكهرباء من دون ضرائب، لكن تُخصم منه تكاليف الإرجاع، وقد لا يبقى شيء.'],
+    ['توقع عقد إيجار جديد في 2027','يجوز للمؤجر أن يحسب عليك 8 أنواع من تكاليف الخدمة كحد أقصى، منها الغاز والماء والكهرباء.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> De berekeningen volgen de officiële regels en bedragen in deze gids.</p>'
++T([['Huishouden onder 130% van het sociaal minimum, bruto-inkomen € 20.000, energiekosten € 2.000','Energiequote 10%, dus 2% boven de grens van 8% (€ 400). Het Noodfonds betaalt de helft: circa <strong>€ 200</strong>, binnen € 120 tot € 1.800.'],
+    ['Gemiddeld huishouden 2026 volgens de Rijksoverheid (900 m³ gas, 1.870 kWh)','Energiebelasting gas circa € 654 en stroom circa € 207, min de vermindering van € 629: samen circa € 232 belasting; hele rekening circa € 2.089.'],
+    ['Je betaalt je energierekening niet','Vóór beëindiging minstens 3 herinneringen met elk minstens 14 dagen, dus minstens 42 dagen, en een aanbod voor een betalingsregeling.'],
+    ['Zonnepanelen in 2027','Niet meer salderen. Terugleververgoeding minimaal 50% van het kale leveringstarief, maar terugleverkosten gaan ervan af; er kan niets overblijven.'],
+    ['Nieuw huurcontract in 2027','De verhuurder mag maximaal 8 soorten servicekosten doorberekenen, waaronder gas, water en elektriciteit.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('كم تخفيض ضريبة الطاقة في 2027؟','حسب Rijksoverheid: 519.58 يورو من دون BTW لكل وصلة كهرباء في السنة (في 2026: 519.80 يورو، أي 629 يورو مع BTW). المورد يخصمه تلقائياً من فاتورتك.'),
+('ماذا يجب أن يوضح المورد عن تكاليف الإرجاع من 2027؟','من 1 يناير 2027 يجب أن يشرح في عرض العقد كيف تُحسب تكاليف الإرجاع، وأن تظهر في الفاتورة تكلفة كل kWh أرجعتها.'),
+('هل يمكن أن يكلفني إرجاع الكهرباء مالاً؟','نعم. تعويض الإرجاع وتكاليفه يُخصمان من بعضهما؛ إن كانت التكاليف أعلى فالإرجاع يكلفك. ذلك يختلف حسب المورد والعقد.'),
+('هل يجوز قطع الطاقة إن كان عندي ترتيب دفع؟','لا. لا يجوز للمورد إنهاء عقدك إذا اتفقت على ترتيب دفع والتزمت به، أو إذا كان القطع خطراً جدياً على صحتك، أو إذا طلبت المساعدة في الديون.'),
+('كم يكلف إعادة الوصل بعد القطع؟','تحتاج أولاً عقداً جديداً عند مورد، ثم تسأل مدير الشبكة (netbeheerder) عن تكلفة إعادة الوصل. يمكنك الاتفاق معه على الدفع بالتقسيط.'),
+('من يستطيع التقديم لـNoodfonds Energie؟','أسر دخلها حتى 130% من الحد الأدنى الاجتماعي ونسبة الطاقة 8% أو أكثر، أو بين 130% و200% ونسبة 10% أو أكثر. ويشمل أيضاً التدفئة المركزية للمبنى (blokverwarming) والطلاب وشبكات الحرارة والبروبان.'),
+('متى أعرف كم سأحصل من Noodfonds؟','في المتوسط بعد 4 إلى 6 أسابيع. يُوزَّع المبلغ غالباً على 12 شهراً عبر فاتورة الطاقة.'),
+('هل يُغلق Noodfonds عندما تنتهي الميزانية؟','لا هذه المرة. كل من يستحق ويقدّم طلباً يحصل على الدعم.'),
+('هل تستطيع البلدية مساعدتي في فاتورة الطاقة؟','نعم: مثلاً مستشار طاقة (energiecoach)، أو مساعدة في إجراءات توفير صغيرة كأشرطة سدّ الشقوق حول النوافذ والأبواب، أو معلومات عن المساعدة الخاصة (bijzondere bijstand). تواصل مع بلديتك.')]
+NL['faq'] += [('Hoe hoog is de vermindering energiebelasting in 2027?','Volgens de Rijksoverheid € 519,58 exclusief btw per elektriciteitsaansluiting per jaar (2026: € 519,80, € 629 inclusief btw). Je leverancier trekt het automatisch af.'),
+('Wat moet mijn leverancier vanaf 2027 laten zien over terugleverkosten?','Vanaf 1 januari 2027 moet de leverancier bij een contractaanbod uitleggen hoe de terugleverkosten worden berekend, en op de factuur staan de kosten per teruggeleverde kWh.'),
+('Kan terugleveren geld kosten?','Ja. Terugleververgoeding en terugleverkosten worden verrekend; zijn de kosten hoger, dan kost terugleveren geld. Dit verschilt per leverancier en contract.'),
+('Mag mijn energie worden afgesloten als ik een betalingsregeling heb?','Nee. De leverancier mag je contract niet opzeggen als je een betalingsregeling nakomt, als afsluiting een ernstig gezondheidsrisico geeft, of als je schuldhulp hebt aangevraagd.'),
+('Wat kost opnieuw aangesloten worden?','Eerst sluit je een nieuw contract af bij een leverancier, daarna vraag je de netbeheerder wat heraansluiten kost. Je kunt met de netbeheerder een betalingsregeling afspreken.'),
+('Wie kan het Noodfonds Energie aanvragen?','Huishoudens met een bruto-inkomen tot 130% van het sociaal minimum en een energiequote van 8% of hoger, of 130–200% met 10% of hoger. Ook blokverwarming, studenten, warmtenetten en propaan.'),
+('Wanneer weet ik hoeveel ik van het Noodfonds krijg?','Gemiddeld na 4 tot 6 weken. Het bedrag wordt waar mogelijk in 12 maanden verrekend met je energierekening.'),
+('Sluit het Noodfonds als het budget op is?','Nee, deze keer niet. Iedereen die er recht op heeft en aanvraagt, krijgt steun.'),
+('Kan mijn gemeente helpen met de energierekening?','Ja, bijvoorbeeld met een energiecoach, hulp bij kleine besparende maatregelen zoals tochtstrips, of informatie over bijzondere bijstand. Neem contact op met je gemeente.')]
+AR['src_note'] = 'راجعنا صفحات Rijksoverheid في 24 ديسمبر 2026 (ومنها تخفيض ضريبة الطاقة 2027). قواعد ACM ConsuWijzer عن العقود والإلغاء من مراجعة 4 أكتوبر 2026، ونصائح التوفير من Milieu Centraal. أسعار ضريبة الطاقة لكل kWh ولكل م³ في 2027 لم نتحقق منها بعد في مصدر رسمي.'
+NL['src_note'] = 'Rijksoverheid-pagina’s opnieuw gecontroleerd op 24 december 2026 (waaronder de vermindering energiebelasting 2027). Regels van ACM ConsuWijzer over contracten en opzeggen gecontroleerd op 4 oktober 2026; besparingsbedragen van Milieu Centraal. De tarieven energiebelasting per kWh en m³ voor 2027 zijn nog niet bij een officiële bron gecontroleerd.'
