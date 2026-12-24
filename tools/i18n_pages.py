@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MEM = ROOT / 'tools/i18n/pages'
 sys.path.insert(0, str(ROOT / 'tools'))
 from i18n_chrome import NODES, ARIA, CATS  # noqa: E402
+from own_head import own_head, strip  # noqa: E402
 
 INLINE = {'a', 'b', 'strong', 'em', 'i', 'span', 'code', 'br', 'small', 'time', 'sup', 'sub', 'mark', 'abbr', 'u', 'wbr', 'kbd', 's'}
 VOID = {'br', 'img', 'input', 'meta', 'link', 'hr', 'wbr', 'source', 'area', 'base', 'col', 'embed', 'param', 'track'}
@@ -168,7 +169,7 @@ def en_of(rel):
 
 
 def process(rel, mem):
-    src = (ROOT / rel).read_text(encoding='utf-8')
+    src = strip((ROOT / rel).read_text(encoding='utf-8'))  # the own header is rebuilt in English
     items = collect(src)
     missing, edits = [], []
     for s, e, inner in items:
@@ -237,7 +238,7 @@ def apply(rel, src, edits, ld_map):
         nl_url, en_url = nl_url[:-len('index.html')], en_url[:-len('index.html')]
     src = src.replace(nl_url, en_url)
     src = src.replace('"@id": "https://gidsnederland.nl/nl/', '"@id": "https://gidsnederland.nl/en/')
-    return src
+    return own_head(src, 'en/' + path)
 
 
 def main():

@@ -131,6 +131,10 @@ def check_few_clicks(files: list[str]) -> None:
     for f in files:
         if re.match(r"(nl/)?calculators/[^/]+\.html$", f) and "/" + f not in listed:
             bad("few-clicks", f, "tool page is not in the header Tools panel; add it to TILES in tools/tool_tiles.py and run it")
+    tools = {h[1:] + ("index.html" if h.endswith("/") else "") for r in rows for k in ("ar", "nl", "en") for h in [r[k][0].split("#")[0]]}
+    for f in sorted(tools & set(files)):
+        if 'class="tk-head"' not in (ROOT / f).read_text(encoding="utf-8"):
+            bad("own-head", f, "tool has no header of its own; use tool_head() or add it to HEADS in tools/own_head.py")
     for f in files:
         if not f.endswith(".html"):
             continue

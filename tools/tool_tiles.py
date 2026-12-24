@@ -223,6 +223,8 @@ def write_menu_json() -> None:
 
 
 if __name__ == "__main__":
+    import own_head
+    own_head.main()
     write_menu_json()
     runpy.run_path(str(ROOT / ".github/scripts/build_links_page.py"))
     for lang, folder in (("ar", ROOT), ("nl", ROOT / "nl"), ("en", ROOT / "en")):

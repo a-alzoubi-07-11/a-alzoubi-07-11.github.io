@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, tool_head, SITE  # noqa: E402
 
 P = 'calculators/rijbewijs-omwisselen.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/bezwaartermijn.css?v=2">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/bezwaartermijn.css?v=2">'
         '<link rel="stylesheet" href="/assets/rijbewijs-omwisselen.css?v=1"><script src="/assets/rijbewijs-omwisselen.js?v=1" defer></script>')
 RDW = 'https://www.rdw.nl/'
 SRC = [('RDW · Rijden met een buitenlands rijbewijs', RDW + 'het-rijbewijs/buitenlands-rijbewijs/rijden-met-een-buitenlands-rijbewijs'),
