@@ -5,7 +5,6 @@
 | `chat-worker.js` | `gidsnederland` | Workers AI binding |
 | `visitor-counter-worker.js` | `gidsnederland-counter` | KV namespace bound as `COUNTERS` |
 
-Check on 24 December 2026: the live counter Worker still ran the old code (it accepted only the
-github.io address) and had no `COUNTERS` binding, so it never counted. To repair it: Workers & Pages →
-`gidsnederland-counter` → Edit code → paste `visitor-counter-worker.js` → Deploy; then Settings →
-Bindings → Add → KV namespace, variable name `COUNTERS`. The page shows nothing while the Worker fails.
+Counter Worker deployed on 24 December 2026 from `visitor-counter-worker.js`, with a KV namespace
+`gidsnederland-counter` bound as `COUNTERS` and request logs switched off (the privacy page says the
+counter stores no visitor data, so keep them off). The page shows nothing while the Worker fails.
