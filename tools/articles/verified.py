@@ -18,7 +18,8 @@ LINE = re.compile(r'<p(?: class="article-dates")?><span>[^<]*</span> <time datet
 def verified_from_note(note):
     """Latest date written in a src_note ('8 نوفمبر 2026' / '8 november 2026'), as ISO, or None."""
     found = []
-    for d, mo, y in re.findall(r'(\d{1,2})\s+([^\s\d،,.]+)\s+(\d{4})', note or ''):
+    note = re.sub(r'(?:tot en met|t/m|up to and including|until|حتى)\s+\d{1,2}\s+\S+\s+\d{4}', '', note or '')   # validity end, not a check date
+    for d, mo, y in re.findall(r'(\d{1,2})\s+([^\s\d،,.]+)\s+(\d{4})', note):
         m = mo.lower()
         idx = AR_M.index(m) + 1 if m in AR_M else NL_M.index(m) + 1 if m in NL_M else EN_M.index(m) + 1 if m in EN_M else 0
         if idx:
