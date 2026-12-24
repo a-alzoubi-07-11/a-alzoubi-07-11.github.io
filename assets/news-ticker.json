@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:43:26+01:00",
-  "validUntil": "2026-12-24T08:43:26+01:00",
+  "updatedAt": "2026-12-24T06:56:00+01:00",
+  "validUntil": "2026-12-24T18:56:00+01:00",
   "items": [
     {
       "source": "SZW",
@@ -31,6 +31,34 @@
       },
       "tier": "official",
       "id": "szw-2026-12-22-74ffef10"
+    },
+    {
+      "source": "TOESLAGEN",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-24",
+      "category": {
+        "ar": "ضرائب ودخل",
+        "nl": "Belasting",
+        "en": "Tax"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: لا arbeidskorting على بعض الإعانات مثل WIA وWajong وZiektewet",
+        "nl": "Vanaf 1 januari 2027 geen arbeidskorting meer over bepaalde uitkeringen",
+        "en": "From 1 January 2027: no more arbeidskorting on certain benefits"
+      },
+      "summary": {
+        "ar": "إذا دُفعت إعانة مثل WIA أو Wajong أو Ziektewet مع أجر آخر، قد يُقتطع ضريبة إضافية تصل إلى نحو 31% من الإعانة الإجمالية. من يتلقى الإعانة مباشرة من UWV لا يتغير عليه شيء.",
+        "nl": "Krijg je een uitkering als WIA, Wajong of Ziektewet samen met ander loon uitbetaald? Dan kan tot ca. 31% van de bruto-uitkering extra worden ingehouden. Betaalt UWV direct, dan verandert er niets.",
+        "en": "If a benefit such as WIA, Wajong or Ziektewet is paid together with other wages, up to about 31% of the gross benefit may be withheld extra. If UWV pays you directly, nothing changes."
+      },
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/geen-arbeidskorting-meer-over-bepaalde-uitkeringen",
+      "sourceName": {
+        "ar": "دائرة البدلات (Toeslagen)",
+        "nl": "Dienst Toeslagen"
+      },
+      "tier": "official",
+      "id": "toeslagen-2026-12-21-34c76793"
     },
     {
       "source": "STAB",
@@ -263,107 +291,78 @@
       },
       "tier": "official",
       "id": "ind-2026-12-16-be642473"
-    },
-    {
-      "source": "BZK",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "طاقة ودخل",
-        "nl": "Energie",
-        "en": "Energy"
-      },
-      "status": "announced",
-      "title": {
-        "ar": "960 مليون يورو لخفض فواتير الطاقة للأسر ذات الدخل المنخفض حتى 2032",
-        "nl": "€ 960 miljoen om de energierekening van huishoudens met lage inkomens te verlagen tot en met 2032",
-        "en": "€960 million to cut energy bills of low-income households until 2032"
-      },
-      "summary": {
-        "ar": "329 مليون يورو لمرشدي الطاقة في البلديات، وقرضان من Nationaal Warmtefonds متاحان الآن، أحدهما بلا فائدة ولا سداد في أول 5 سنوات.",
-        "nl": "€ 329 miljoen voor energiecoaches en -fixers van gemeenten. Twee leningen bij het Nationaal Warmtefonds zijn nu aan te vragen, één zonder rente en aflossing in de eerste 5 jaar.",
-        "en": "€329 million for municipal energy coaches and fixers. Two National Heat Fund loans can be applied for now, one interest-free with no repayment in the first 5 years."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/euro960-miljoen-om-energierekening-huishoudens-en-kleine-ondernemers-te-verlagen",
-      "sourceName": {
-        "ar": "وزارة الداخلية (BZK)",
-        "nl": "Ministerie van BZK",
-        "en": "Ministerie van BZK"
-      },
-      "tier": "official",
-      "id": "bzk-2026-12-16-ce0622a6"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-22",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-18&todate=2026-12-22",
+      "checkedAt": "2026-12-24",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-18&todate=2026-12-24",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
