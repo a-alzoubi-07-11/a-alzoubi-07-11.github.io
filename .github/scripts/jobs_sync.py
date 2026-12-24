@@ -11,7 +11,8 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CONFIG, OUT = ROOT / 'data' / 'job-sources.json', ROOT / 'assets' / 'jobs.json'
+CONFIG, OUT, VACANCIES = ROOT / 'data' / 'job-sources.json', ROOT / 'assets' / 'jobs.json', ROOT / 'data' / 'vacancies.json'
+SITE = 'https://gidsnederland.nl'
 FIELDS = ('title', 'employer', 'place', 'url', 'date')
 MAX_BYTES, PER_SOURCE, KEEP_HOURS = 5_000_000, 150, 48
 
@@ -136,9 +137,22 @@ def sync(cfg, old, now, reader=read):
             'categories': [{k: c[k] for k in ('id', 'ar', 'nl', 'en')} for c in cats if c['id'] in used], 'items': items}
 
 
+def own(rows, cats, today):
+    """Vacancies placed by employers (tools/vacancies.py): they link to our own page."""
+    src = {'id': 'own', 'type': 'json'}
+    live = [{**v, 'url': f"{SITE}/vacatures/{v['id']}.html"} for v in rows if v['until'] >= today.isoformat()]
+    return normalise(live, src, cats, today)
+
+
 def main():
     old = json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {}
-    new = sync(json.loads(CONFIG.read_text(encoding='utf-8')), old, dt.datetime.now(dt.timezone.utc).replace(microsecond=0))
+    cfg, now = json.loads(CONFIG.read_text(encoding='utf-8')), dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    new = sync(cfg, old, now)
+    mine = own(json.loads(VACANCIES.read_text(encoding='utf-8')), cfg['categories'], now.date())
+    if mine:
+        used = {j.get('cat') for j in mine + new['items']}
+        new = {'updated': now.isoformat(), 'sources': {'own': {'name': 'Gids Nederland', 'site': SITE + '/vacature-plaatsen.html', 'ok': now.isoformat()}, **new['sources']},
+               'categories': [{k: c[k] for k in ('id', 'ar', 'nl', 'en')} for c in cfg['categories'] if c['id'] in used], 'items': mine + new['items']}
     OUT.write_text(json.dumps(new, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     print(f"{len(new['items'])} vacancies from {len(new['sources'])} source(s)")
 

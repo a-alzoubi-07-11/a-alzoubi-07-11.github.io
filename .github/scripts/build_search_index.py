@@ -177,6 +177,7 @@ ALIASES = {
 TOOLS = {
  'ar': [
   ('/calculators/werk-route.html','طريقك للشغل','خطوتك الجاية للشغل والبرامج والدعم حسب وضعك، مع رسالة جاهزة بالهولندي','شغل عمل وظيفة بدي شغل كيف لاقي شغل كيف الاقي شغل ابحث عن عمل دعم اللاجئين للعمل برامج العمل startbaan ستارت بان proefplaatsing werkcentrum TWV تصريح عمل لاجئ لجوء شغل اللاجئين'),
+  ('/vacature-plaatsen.html','انشر فرصة عمل','لأصحاب العمل المسجّلين بـ KVK: إعلان وظيفة مجاني وبدون حساب','انشر وظيفة اعلان عمل صاحب عمل بدي موظف بدي عامل بدي شغيلة نشر فرصة عمل توظيف شاغر vacature plaatsen personeel gezocht'),
   ('/calculators/programmas-werk.html','برامج بتوصلك للشغل','برامج للاجئين بتنتهي بشغل، مع الشروط وآخر موعد للتسجيل','برامج عمل برنامج شغل دورة تدريب مجاني دورات للاجئين hackyourfuture برمجة energy skills كهربا accenture refugee talent hub make it work تدريب مدفوع stage traineeship'),
   ('/calculators/toeslagen-check.html','شو بيطلعلك من بدلات؟','كل البدلات بمكان واحد: التأمين الصحي والسكن والأطفال، والمبلغ بالشهر','بدلات البدلات كل البدلات توسلاخ تسلاخ toeslag toeslagen huurtoeslag بدل السكن حساب بدل السكن حاسبة البدلات zorgtoeslag كم بيطلعلي مساعدة مالية'),
   ('/calculators/zorgtoeslag.html','حاسبة zorgtoeslag 2027','قدّر بدل التأمين الصحي حسب دخلك وأصولك','حاسبة بدل التأمين الصحي zorgtoeslag حساب بدل الصحة toeslag calculator'),
@@ -207,6 +208,7 @@ TOOLS = {
  ],
  'nl': [
   ('/nl/calculators/werk-route.html','Route naar werk','Je volgende stap naar werk, programma’s en hulp voor vluchtelingen','werk zoeken werk vinden baan vluchteling statushouder asielzoeker startbaan proefplaatsing werkcentrum TWV tewerkstellingsvergunning find a job refugee work permit'),
+  ('/nl/vacature-plaatsen.html','Vacature plaatsen','Voor werkgevers met een KVK-nummer: gratis een vacature plaatsen, zonder account','vacature plaatsen gratis personeel gezocht werkgever medewerkers zoeken nieuwkomers statushouders aannemen post a job hire refugees'),
   ('/nl/calculators/programmas-werk.html','Werkprogramma’s voor nieuwkomers','Programma’s die eindigen in werk, met voorwaarden en aanmelddata','programma statushouder traject opleiding baangarantie hackyourfuture energy skills accenture refugee talent hub make it work omscholing stage traineeship'),
   ('/nl/calculators/toeslagen-check.html','Welke toeslagen krijg je?','Zorgtoeslag, huurtoeslag en kindgebonden budget in één check','toeslagen berekenen alle toeslagen toeslagencheck huurtoeslag berekenen proefberekening allowances calculator rent allowance'),
   ('/nl/calculators/zorgtoeslag.html','Zorgtoeslag berekenen 2027','Schat uw zorgtoeslag op basis van inkomen en vermogen','zorgtoeslag berekenen rekenhulp calculator'),

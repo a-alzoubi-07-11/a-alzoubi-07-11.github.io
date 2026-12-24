@@ -1,7 +1,7 @@
 name: Jobs sync
 
 # Reads the approved vacancy sources (data/job-sources.json) every 6 hours and writes assets/jobs.json.
-# With no active source it does nothing. Free source key: repository secret JOOBLE_KEY.
+# Also takes down vacancies from employers after 30 days (tools/vacancies.py). With no active source it does nothing. Free source key: repository secret JOOBLE_KEY.
 
 on:
   schedule:
@@ -30,13 +30,15 @@ jobs:
       - name: Read the sources
         env:
           JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
-        run: python .github/scripts/jobs_sync.py
+        run: |
+          python tools/vacancies.py expire
+          python .github/scripts/jobs_sync.py
       - name: Commit
         run: |
-          git diff --quiet -- assets/jobs.json && exit 0
+          git add -A -- assets/jobs.json data/vacancies.json sitemap.xml vacatures nl/vacatures en/vacatures 2>/dev/null || git add assets/jobs.json
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/jobs.json
           git commit -m "Jobs sync: update vacancies"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0

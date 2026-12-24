@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 34,
+ "count": 35,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -145,6 +145,18 @@
     "ar": "https://gidsnederland.nl/careers.html",
     "nl": "https://gidsnederland.nl/nl/careers.html",
     "en": "https://gidsnederland.nl/en/careers.html"
+   }
+  },
+  {
+   "id": "vacature-plaatsen",
+   "title": "Place a vacancy",
+   "summary": "For employers with a KVK number: free, no account",
+   "url": "https://gidsnederland.nl/en/vacature-plaatsen.html",
+   "group": "Work",
+   "languages": {
+    "ar": "https://gidsnederland.nl/vacature-plaatsen.html",
+    "nl": "https://gidsnederland.nl/nl/vacature-plaatsen.html",
+    "en": "https://gidsnederland.nl/en/vacature-plaatsen.html"
    }
   },
   {
