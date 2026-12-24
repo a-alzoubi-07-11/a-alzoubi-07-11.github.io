@@ -89,6 +89,8 @@ def check_html(rel: str) -> None:
             bad("design", rel, "calm design stylesheet apple.css is not loaded")
         if rel.startswith(("articles/", "nl/articles/")) and re.search(r'<meta name="robots" content="[^"]*noindex', text):
             bad("seo", rel, "article is set to noindex (Google will not show it)")
+        if "/assets/consent.js" not in text:
+            bad("privacy", rel, "the privacy choice (consent.js) is not loaded")
         if "site-chrome.js" not in text:
             bad("design", rel, "site-chrome.js (sticky header, search, back-to-top) is not loaded")
     for i, block in enumerate(re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', text, re.S)):
