@@ -1,53 +1,54 @@
-/* Google CMP is the only source of advertising consent. Unknown values stay denied. */
+/* Privacy choice for every visitor, in the page's own language. One optional purpose: Google Analytics.
+   Nothing from Google loads before "accept". Accept and reject look the same; reading the site never depends on it.
+   Google ads are off (site-config.js). Before switching them on in the EEA, Google's certified message (TCF) is required:
+   see docs/CONSENT-MESSAGE.md. */
 (()=>{'use strict';
-const cfg=window.GuideConfig||{},denied={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'};
-let analytics=false,ads=false,gaLoaded=false,tc=null,apiReady=false,revision=0;
-const fc=window.googlefc=window.googlefc||{};fc.callbackQueue=fc.callbackQueue||[];
-const emit=()=>window.dispatchEvent(new CustomEvent('mbo:consentchange',{detail:{analytics,ads}}));
-function apply(values){document.documentElement.dataset.analyticsConsent=values.analytics_storage;document.documentElement.dataset.adsConsent=values.ad_storage;window.gtag?.('consent','update',values);analytics=values.analytics_storage==='granted';ads=values.ad_storage==='granted'&&values.ad_user_data==='granted';emit();}
-function stop(){revision++;if(cfg.measurementId)window['ga-disable-'+cfg.measurementId]=true;apply({...denied});}
-function activateAnalytics(){
- if(analytics&&cfg.measurementId)window['ga-disable-'+cfg.measurementId]=false;
- if(!analytics||gaLoaded||!/^G-[A-Z0-9]{6,20}$/.test(cfg.measurementId||'')||cfg.measurementId.includes('YOUR'))return;
- gaLoaded=true;window.gtag('js',new Date());window.gtag('config',cfg.measurementId,{send_page_view:true});
- const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+cfg.measurementId;document.head.append(script);
+const KEY='gn-consent',VERSION=1,MONTHS6=180*864e5,cfg=window.GuideConfig||{},id=cfg.measurementId||'';
+const lg=(document.documentElement.lang||'ar').slice(0,2),L=lg==='nl'||lg==='en'?lg:'ar';
+const T={
+ ar:{h:'خصوصيتك قرارك',p:'بموافقتك نستخدم كوكيز Google Analytics لنعرف أي الصفحات تفيد الزوار. إذا رفضت، يعمل الموقع بالكامل من دونها.',yes:'أوافق',no:'أرفض',more:'سياسة الخصوصية',set:'إعدادات الكوكيز',on:'اختيارك الحالي: موافق.',off:'اختيارك الحالي: رافض.',url:'/privacy.html'},
+ nl:{h:'Jouw privacy, jouw keuze',p:'Met jouw toestemming gebruiken we cookies van Google Analytics om te zien welke pagina’s bezoekers helpen. Weiger je, dan werkt de site volledig zonder.',yes:'Accepteren',no:'Weigeren',more:'Privacyverklaring',set:'Cookie-instellingen',on:'Je huidige keuze: geaccepteerd.',off:'Je huidige keuze: geweigerd.',url:'/nl/privacy.html'},
+ en:{h:'Your privacy, your choice',p:'With your consent we use Google Analytics cookies to see which pages help visitors. If you decline, the whole site works without them.',yes:'Accept',no:'Decline',more:'Privacy statement',set:'Cookie settings',on:'Your current choice: accepted.',off:'Your current choice: declined.',url:'/en/privacy.html'}
+}[L];
+window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+let choice=null,loaded=false;
+try{const c=JSON.parse(localStorage.getItem(KEY));if(c&&c.v===VERSION&&typeof c.stats==='boolean'&&Date.now()-c.t<MONTHS6&&c.t<=Date.now())choice=c.stats;}catch{}
+function clearCookies(){
+ const host=location.hostname,domains=['',';domain='+host,';domain=.'+host];
+ document.cookie.split(';').map(c=>c.split('=')[0].trim()).filter(n=>/^_ga(_|$)/.test(n)).forEach(n=>domains.forEach(d=>{document.cookie=n+'=;path=/;max-age=0'+d;}));
 }
-function update(){
- if(!cfg.cmpReady||!tc||tc.gdprApplies!==true||!['tcloaded','useractioncomplete'].includes(tc.eventStatus)||typeof fc.getGoogleConsentModeValues!=='function'){apply({...denied});return;}
- let status;try{status=fc.getGoogleConsentModeValues();}catch{stop();return;}
- const vendor=tc.vendor?.consents?.[755]===true,storage=tc.purpose?.consents?.[1]===true;
- const grant=(key,extra=true)=>status?.[key]===1&&extra?'granted':'denied';
- const values={ad_storage:grant('adStoragePurposeConsentStatus',vendor&&storage),ad_user_data:grant('adUserDataPurposeConsentStatus',vendor&&storage),ad_personalization:grant('adPersonalizationPurposeConsentStatus',vendor&&storage&&tc.purpose?.consents?.[3]===true&&tc.purpose?.consents?.[4]===true),analytics_storage:grant('analyticsStoragePurposeConsentStatus',tc.publisher?.consents?.[1]===true&&tc.publisher?.consents?.[8]===true)};
- apply(values);activateAnalytics();
+function apply(){
+ const on=choice===true;document.documentElement.dataset.analyticsConsent=on?'granted':'denied';
+ if(id)window['ga-disable-'+id]=!on;
+ window.gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:on?'granted':'denied'});
+ if(!on)clearCookies();
+ else if(!loaded&&/^G-[A-Z0-9]{6,20}$/.test(id)){
+  loaded=true;window.gtag('js',new Date());
+  window.gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:MONTHS6/1000});
+  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s);
+ }
+ window.dispatchEvent(new CustomEvent('mbo:consentchange',{detail:{analytics:on,ads:false}}));
 }
-function notice(){
- document.getElementById('mbo-consent')?.remove();const lg=(document.documentElement.lang||'ar').slice(0,2),nl=lg==='nl',en=lg==='en',box=document.createElement('section');box.id='mbo-consent';box.className='mbo-consent';box.setAttribute('role','status');
- const title=en?'Cookie settings':nl?'Cookie-instellingen':'إعدادات الكوكيز',info=en?'Google manages the consent choice. Optional processing stays off until you choose, or if the message is not available. Options: Consent, Do not consent, Manage options.':nl?'Google beheert de toestemmingskeuze. Optionele verwerking blijft uit zolang je niet kiest of de melding niet beschikbaar is.':'تدير Google اختيار الموافقة. تبقى المعالجة الاختيارية متوقفة حتى تختار، أو إذا تعذّر تحميل الرسالة. خياراتها: Toestemming geven = قبول، Geen toestemming geven = رفض، Opties beheren = إدارة الخيارات.';
- box.innerHTML='<h2>'+title+'</h2><p>'+info+'</p><div class="actions"><button type="button" data-retry>'+(en?'Open Google message':nl?'Google-melding openen':'فتح رسالة Google')+'</button><a href="'+(en?'/en/privacy.html':nl?'/nl/privacy.html':'/privacy.html')+'">'+(en?'Privacy statement':nl?'Privacyverklaring':'سياسة الخصوصية')+'</a><button type="button" data-dismiss>'+(en?'Close':nl?'Sluiten':'إغلاق')+'</button></div>';
- box.querySelector('[data-retry]').addEventListener('click',open);box.querySelector('[data-dismiss]').addEventListener('click',()=>box.remove());document.body.append(box);
+function close(){document.getElementById('mbo-consent')?.remove();document.documentElement.classList.remove('consent-open');}
+function choose(stats){
+ choice=stats;try{localStorage.setItem(KEY,JSON.stringify({v:VERSION,stats,t:Date.now()}));}catch{}
+ close();apply();
 }
-function unavailable(){
- // Google's message did not load (not published for this site/region, blocked by the browser, or offline). Nothing is granted.
- const box=document.getElementById('mbo-consent');if(!box||apiReady)return;const lg=(document.documentElement.lang||'ar').slice(0,2),nl=lg==='nl',en=lg==='en';
- let p=box.querySelector('[data-cmp-status]');if(!p){p=document.createElement('p');p.setAttribute('data-cmp-status','');box.insertBefore(p,box.querySelector('.actions'));}
- p.textContent=en?'The Google message could not be loaded right now (for example because of an ad blocker, no connection, or because the message is not shown in your region). Nothing has been allowed: advertising and statistics cookies stay off.':nl?'De Google-melding kon nu niet worden geladen (bijvoorbeeld door een adblocker, geen verbinding of omdat de melding in jouw regio niet getoond wordt). Er is niets toegestaan: advertentie- en statistiekcookies blijven uit.':'تعذّر تحميل رسالة Google الآن (مثلاً بسبب مانع إعلانات أو انقطاع الاتصال أو لأن الرسالة لا تظهر في منطقتك). لم تُمنح أي موافقة: كوكيز الإعلانات والإحصاءات تبقى متوقفة.';
+function open(focus){
+ close();const box=document.createElement('section');box.id='mbo-consent';box.className='mbo-consent';box.tabIndex=-1;box.setAttribute('aria-labelledby','mbo-consent-h');
+ const now=choice===null?'':' <b>'+(choice?T.on:T.off)+'</b>';
+ box.innerHTML='<h2 id="mbo-consent-h">'+T.h+'</h2><p>'+T.p+now+' <a href="'+T.url+'#cookie-settings">'+T.more+'</a></p><div class="actions"><button type="button" data-no>'+T.no+'</button><button type="button" data-yes>'+T.yes+'</button></div>';
+ box.querySelector('[data-yes]').addEventListener('click',()=>choose(true));box.querySelector('[data-no]').addEventListener('click',()=>choose(false));
+ document.documentElement.classList.add('consent-open');document.body.prepend(box);if(focus===true)box.focus();
 }
-function open(){
- stop();notice();if(!cfg.cmpReady)return;
- fc.callbackQueue.push({CONSENT_API_READY:()=>{if(typeof fc.showRevocationMessage==='function'){document.getElementById('mbo-consent')?.remove();fc.showRevocationMessage();}else unavailable();}});
- setTimeout(unavailable,3000);
+Object.defineProperty(window,'MboConsent',{value:Object.freeze({allowed:kind=>kind==='analytics'&&choice===true,open:()=>open(true)}),configurable:false});
+function init(){
+ if(!document.querySelector('[data-cookie-settings]')){
+  const foot=document.querySelector('.lk-foot')||document.querySelector('.site-footer-nav')||[...document.querySelectorAll('body footer')].pop();
+  if(foot){const a=document.createElement('a');a.href=T.url+'#cookie-settings';a.dataset.cookieSettings='';a.textContent=T.set;foot.append(' ',a);}
+ }
+ document.querySelectorAll('[data-cookie-settings]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(true);}));
+ apply();if(choice===null)open();
 }
-Object.defineProperty(window,'MboConsent',{value:Object.freeze({allowed:kind=>kind==='analytics'?analytics:kind==='ads'?ads:false,open}),configurable:false});
-// No legacy localStorage consent is reused as a TCF decision.
-fc.callbackQueue.push({CONSENT_API_READY:()=>{
- apiReady=true;document.documentElement.dataset.cmpApi='ready';if(typeof window.__tcfapi!=='function')return;
- window.__tcfapi('addEventListener',2,(data,success)=>{
-  if(!success||!data){tc=null;stop();return;}tc=data;
-  document.documentElement.dataset.cmpEvent=data.eventStatus||'unknown';if(data.eventStatus==='cmpuishown'){document.getElementById('mbo-consent')?.remove();stop();return;}
-  const current=++revision;update();[100,500].forEach(delay=>setTimeout(()=>{if(revision===current)update();},delay));
- });
-}});
-fc.callbackQueue.push({CONSENT_MODE_DATA_READY:update});
-function init(){if(!tc)apply({...denied});document.querySelectorAll('[data-cookie-settings]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open();}));if(!cfg.cmpReady)notice();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
