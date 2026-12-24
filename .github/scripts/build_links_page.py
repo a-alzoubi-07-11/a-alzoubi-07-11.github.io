@@ -109,8 +109,8 @@ window.gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_p
 <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
 {'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == 'ar' else ''}<link rel="stylesheet" href="/assets/links.css?v=5">
 <style>{icons}</style>
-<script src="/assets/site-config.js?v=2" defer></script>
-<script src="/assets/consent.js?v=8" defer></script>
+<script src="/assets/site-config.js?v=3" defer></script>
+<script src="/assets/consent.js?v=9" defer></script>
 <script src="/assets/links-offers.js?v=3" defer></script>
 </head>
 <body>

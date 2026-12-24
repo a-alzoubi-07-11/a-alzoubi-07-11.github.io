@@ -1,0 +1,10 @@
+# Cloudflare Workers
+
+| File | Worker | Needs |
+|-|-|-|
+| `chat-worker.js` | `gidsnederland` | Workers AI binding |
+| `visitor-counter-worker.js` | `gidsnederland-counter` | KV namespace bound as `COUNTERS` |
+
+Counter Worker deployed on 24 December 2026 from `visitor-counter-worker.js`, with a KV namespace
+`gidsnederland-counter` bound as `COUNTERS` and request logs switched off (the privacy page says the
+counter stores no visitor data, so keep them off). The page shows nothing while the Worker fails.
