@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "count": 99,
+ "count": 114,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "السكن والحياة اليومية",
@@ -94,6 +94,20 @@
     "en": "https://gidsnederland.nl/en/articles/asylum-two-status-system-2026.html"
    },
    "updated": "2026-11-02"
+  },
+  {
+   "id": "benefits-abroad",
+   "title": "السفر أو الانتقال خارج هولندا وأنت تأخذ مساعدة: كم أسبوعاً يُسمح لك؟",
+   "summary": "كم تستطيع أن تبقى خارج هولندا مع bijstand أو WW أو WIA أو Wajong أو AIO أو AOW، كيف تبلّغ، وماذا يحدث للمساعدة إذا انتقلت للعيش في بلد آخر.",
+   "url": "https://gidsnederland.nl/articles/benefits-abroad.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/benefits-abroad.html",
+    "nl": "https://gidsnederland.nl/nl/articles/benefits-abroad.html",
+    "en": "https://gidsnederland.nl/en/articles/benefits-abroad.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "bezwaar-objection-letter",
@@ -246,6 +260,20 @@
     "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "en": "https://gidsnederland.nl/en/articles/childcare-allowance-kinderopvangtoeslag.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "childcare-gastouder-bso",
+   "title": "حضانة الأطفال في هولندا: الفرق بين dagopvang وBSO وgastouder والتكلفة في 2027",
+   "summary": "أنواع الحضانة في هولندا وكيف تختار: dagopvang وBSO وgastouder، أسعار الساعة القصوى في 2027 مع أمثلة حساب، الحضانة بلا عمل، والشكوى.",
+   "url": "https://gidsnederland.nl/articles/childcare-gastouder-bso.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/childcare-gastouder-bso.html",
+    "nl": "https://gidsnederland.nl/nl/articles/childcare-gastouder-bso.html",
+    "en": "https://gidsnederland.nl/en/articles/childcare-gastouder-bso.html"
    },
    "updated": "2026-12-24"
   },
@@ -488,6 +516,20 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "energy-moving-house-meters",
+   "title": "الكهرباء والغاز عند الانتقال لبيت جديد",
+   "summary": "كيف تنقل عقد الكهرباء والغاز عند الانتقال، متى تصل الفاتورة النهائية، العداد الذكي أو الرقمي، التدفئة المركزية، ومتى تُقطع الطاقة ومتى يُمنع قطعها.",
+   "url": "https://gidsnederland.nl/articles/energy-moving-house-meters.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/energy-moving-house-meters.html",
+    "nl": "https://gidsnederland.nl/nl/articles/energy-moving-house-meters.html",
+    "en": "https://gidsnederland.nl/en/articles/energy-moving-house-meters.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "enschede-twente-guide",
    "title": "دليل إنسخيده (Enschede) للقادمين الجدد",
    "summary": "دليل إنسخيده للقادمين: التسجيل في Stadskantoor، السكن عبر WoningHuren.nl، حد الدخل المنخفض 120%، الإضافة الفردية والدعم المحلي، ومراكز Wijkwijzer.",
@@ -540,6 +582,20 @@
     "ar": "https://gidsnederland.nl/articles/family-reunification-mvv-ind.html",
     "nl": "https://gidsnederland.nl/nl/articles/family-reunification-mvv-ind.html",
     "en": "https://gidsnederland.nl/en/articles/family-reunification-mvv-ind.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "flight-travel-rights",
+   "title": "تأخرت طائرتك أو أُلغيت؟ تعويض حتى 600 يورو، والأمتعة الضائعة، والسفر مع الأولاد",
+   "summary": "حقوقك عند تأخر الطائرة أو إلغائها من هولندا وأوروبا: التعويض 250 إلى 600 يورو، الأمتعة الضائعة، نموذج موافقة سفر الطفل، والسفر بالدواء والمال.",
+   "url": "https://gidsnederland.nl/articles/flight-travel-rights.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/flight-travel-rights.html",
+    "nl": "https://gidsnederland.nl/nl/articles/flight-travel-rights.html",
+    "en": "https://gidsnederland.nl/en/articles/flight-travel-rights.html"
    },
    "updated": "2026-12-24"
   },
@@ -598,6 +654,34 @@
     "en": "https://gidsnederland.nl/en/articles/health-insurance-newcomers.html"
    },
    "updated": "2026-12-02"
+  },
+  {
+   "id": "holiday-days-allowance",
+   "title": "أيام الإجازة وبدل العطلة (vakantiegeld): كم يحق لك ومتى يضيع حقك؟",
+   "summary": "كم يوم إجازة يحق لك في هولندا، كيف تحسب vakantiegeld 8%، متى تنتهي أيام 2026، هل يرفض صاحب العمل، وماذا يحدث عند المرض أو انتهاء العقد.",
+   "url": "https://gidsnederland.nl/articles/holiday-days-allowance.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/holiday-days-allowance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/holiday-days-allowance.html",
+    "en": "https://gidsnederland.nl/en/articles/holiday-days-allowance.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "home-insulation-subsidies",
+   "title": "عزل البيت والمضخة الحرارية: الدعم الحكومي والقرض بلا فائدة وحقك كمستأجر",
+   "summary": "دعم ISDE لعزل البيت والمضخة الحرارية في هولندا: من يحق له، النسب، قرض Warmtefonds، وضع الألواح الشمسية في 2027، وماذا يفعل المستأجر.",
+   "url": "https://gidsnederland.nl/articles/home-insulation-subsidies.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/home-insulation-subsidies.html",
+    "nl": "https://gidsnederland.nl/nl/articles/home-insulation-subsidies.html",
+    "en": "https://gidsnederland.nl/en/articles/home-insulation-subsidies.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "home-swap-find-rental-netherlands",
@@ -698,6 +782,20 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "informal-care-mantelzorg",
+   "title": "ترعى قريباً مريضاً؟ إجازة الرعاية والدعم لـ mantelzorger في هولندا",
+   "summary": "حقوق من يرعى قريباً مريضاً في هولندا (mantelzorg): إجازة الطوارئ، إجازة الرعاية القصيرة 70% والطويلة، راحة مؤقتة، تقدير البلدية، ومثال حساب.",
+   "url": "https://gidsnederland.nl/articles/informal-care-mantelzorg.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/informal-care-mantelzorg.html",
+    "nl": "https://gidsnederland.nl/nl/articles/informal-care-mantelzorg.html",
+    "en": "https://gidsnederland.nl/en/articles/informal-care-mantelzorg.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "ing-bank-app-card-guide",
    "title": "تطبيق ING في هولندا: التفعيل ونقله لهاتف جديد وحظر البطاقة وحماية حسابك",
    "summary": "دليل عملي بالعربية لتطبيق ING: التفعيل بالهوية، نقل التطبيق إلى هاتف جديد برمز QR، حظر البطاقة، حدود السحب، الإشعارات، وكيف تحمي حسابك من الاحتيال.",
@@ -710,6 +808,20 @@
     "en": "https://gidsnederland.nl/en/articles/ing-bank-app-card-guide.html"
    },
    "updated": "2026-12-14"
+  },
+  {
+   "id": "insurance-overview",
+   "title": "التأمينات في هولندا: ما الإلزامي، وما المفيد، وما لا تحتاجه",
+   "summary": "كل التأمينات في هولندا في صفحة واحدة: الصحي وتأمين السيارة الإلزاميان، المسؤولية والبيت والسفر والمحامي، وماذا يحدث إذا لم تدفع.",
+   "url": "https://gidsnederland.nl/articles/insurance-overview.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/insurance-overview.html",
+    "nl": "https://gidsnederland.nl/nl/articles/insurance-overview.html",
+    "en": "https://gidsnederland.nl/en/articles/insurance-overview.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "internet-phone-contract-cancel",
@@ -852,6 +964,20 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "medicines-pharmacy",
+   "title": "الصيدلية والأدوية في هولندا: الوصفة، كم تدفع، السفر مع الدواء، والشراء أونلاين",
+   "summary": "كيف تعمل الصيدلية في هولندا: كمية الدواء في أول مرة، ماذا يدفع التأمين وماذا تدفع أنت، تغيير الماركة، السفر مع الدواء، والشراء الآمن أونلاين.",
+   "url": "https://gidsnederland.nl/articles/medicines-pharmacy.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/medicines-pharmacy.html",
+    "nl": "https://gidsnederland.nl/nl/articles/medicines-pharmacy.html",
+    "en": "https://gidsnederland.nl/en/articles/medicines-pharmacy.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "mental-health-help-netherlands",
    "title": "الصحة النفسية في هولندا: من طبيب الأسرة إلى الأخصائي، وماذا يدفع التأمين",
    "summary": "قلق أو أرق أو ذكريات حرب؟ كيف تطلب مساعدة نفسية في هولندا: طبيب الأسرة، GGZ، التأمين والخصم، الترجمة، قوائم الانتظار، ومساعدة الأولاد عبر البلدية.",
@@ -920,6 +1046,20 @@
     "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
    },
    "updated": "2026-12-21"
+  },
+  {
+   "id": "parental-authority-foster",
+   "title": "السلطة الأبوية (ouderlijk gezag) ورعاية الأسر البديلة: من يقرر عن الطفل؟",
+   "summary": "من يملك السلطة على الطفل في هولندا، الاعتراف بالطفل، الوصي عند الوفاة، ماذا يعني تدخل Raad voor de Kinderbescherming، وكيف تصير عائلة بديلة.",
+   "url": "https://gidsnederland.nl/articles/parental-authority-foster.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/parental-authority-foster.html",
+    "nl": "https://gidsnederland.nl/nl/articles/parental-authority-foster.html",
+    "en": "https://gidsnederland.nl/en/articles/parental-authority-foster.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "passport-id-refugee-travel-document",
@@ -1006,6 +1146,20 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "privacy-rights-avg",
+   "title": "خصوصيتك في هولندا: من يحق له BSN ونسخة الهوية، وكيف تطلب حذف بياناتك",
+   "summary": "متى تعطي نسخة هويتك ومتى ترفض، من يحق له استعمال BSN، كيف ترى وتحذف بياناتك (AVG)، كيف توقف مشاركة بيانات البلدية، وماذا تفعل عند سرقة الهوية.",
+   "url": "https://gidsnederland.nl/articles/privacy-rights-avg.html",
+   "topic": "money",
+   "topic_label": "المال والضرائب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/privacy-rights-avg.html",
+    "nl": "https://gidsnederland.nl/nl/articles/privacy-rights-avg.html",
+    "en": "https://gidsnederland.nl/en/articles/privacy-rights-avg.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "renew-manage-driving-licence",
    "title": "إدارة رخصة القيادة في هولندا",
    "summary": "تجديد رخصة القيادة أونلاين خلال يومي عمل، ماذا تفعل إن ضاعت أو سُرقت، متى تلزم إفادة الصحة، نقاط السائق المبتدئ، سحب الرخصة، والفئات والمقطورات.",
@@ -1046,6 +1200,20 @@
     "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
    },
    "updated": "2026-11-02"
+  },
+  {
+   "id": "school-attendance-leave",
+   "title": "الدوام المدرسي الإلزامي في هولندا: المرض، إجازة العيد، السفر، والغرامة",
+   "summary": "من أي عمر المدرسة إلزامية في هولندا، كيف تطلب إجازة العيد أو سفراً خارج العطلة، ماذا تفعل عند المرض، ومتى تأتي الغرامة؟ مع رسالة جاهزة.",
+   "url": "https://gidsnederland.nl/articles/school-attendance-leave.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/school-attendance-leave.html",
+    "nl": "https://gidsnederland.nl/nl/articles/school-attendance-leave.html",
+    "en": "https://gidsnederland.nl/en/articles/school-attendance-leave.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "secondary-school-advice-2027",
@@ -1272,6 +1440,20 @@
    "updated": "2026-11-02"
   },
   {
+   "id": "turning-18-checklist",
+   "title": "صار عمرك 18 في هولندا: قائمة بكل ما يجب أن ترتبه أنت وأهلك",
+   "summary": "قائمة عمر 18 في هولندا: التأمين الصحي، zorgtoeslag، DigiD، دعم الدراسة، الضريبة، التبرع بالأعضاء، والمساعدات التي تتوقف عند الأهل، بالترتيب الزمني.",
+   "url": "https://gidsnederland.nl/articles/turning-18-checklist.html",
+   "topic": "benefits",
+   "topic_label": "الإعانات والبدلات",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/turning-18-checklist.html",
+    "nl": "https://gidsnederland.nl/nl/articles/turning-18-checklist.html",
+    "en": "https://gidsnederland.nl/en/articles/turning-18-checklist.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "uaf-study-work-programmes-refugees",
    "title": "برامج UAF للاجئين في هولندا: الدراسة والتدريب والعمل، وطريق الأطباء والمهندسين والباحثين والمهن",
    "summary": "ما الذي يقدمه UAF فعلاً للاجئين: الشروط، دعم الدراسة والمصاريف، UAF Academy المجانية، طريق BIG للأطباء وأهل الزورخ، برنامج الباحثين، وتقييم الشهادات للمهن، مع المصادر.",
@@ -1314,6 +1496,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "waste-recycling-municipality",
+   "title": "فرز النفايات في هولندا: أي حاوية لأي شيء، والأغراض الكبيرة، واسترجاع العربون",
+   "summary": "أين ترمي كل شيء في هولندا: PMD والورق والزجاج وGFT، الأغراض الكبيرة، الأجهزة القديمة مجاناً، البطاريات والأدوية، وعربون القناني.",
+   "url": "https://gidsnederland.nl/articles/waste-recycling-municipality.html",
+   "topic": "housing",
+   "topic_label": "السكن والحياة اليومية",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/waste-recycling-municipality.html",
+    "nl": "https://gidsnederland.nl/nl/articles/waste-recycling-municipality.html",
+    "en": "https://gidsnederland.nl/en/articles/waste-recycling-municipality.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "wmo-home-support",
    "title": "دعم البلدية في البيت (Wmo) 2026",
    "summary": "دعم Wmo من البلدية 2026: مساعدة منزلية وكرسي متحرك وتعديل البيت، بحث خلال 6 أسابيع، مساهمة 21.80 يورو شهرياً، واعتراض خلال 6 أسابيع.",
@@ -1338,6 +1534,20 @@
     "ar": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
     "nl": "https://gidsnederland.nl/nl/articles/work-pension-netherlands.html",
     "en": "https://gidsnederland.nl/en/articles/work-pension-netherlands.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "working-hours-breaks-nights",
+   "title": "ساعات العمل في هولندا: الحد الأقصى، والاستراحة، والليل، ويوم الأحد",
+   "summary": "كم ساعة يحق لصاحب العمل أن يشغّلك في هولندا: 12 ساعة في اليوم كحد أقصى، الاستراحة، الراحة بين الورديتين، العمل الليلي، الأحد، والشكوى.",
+   "url": "https://gidsnederland.nl/articles/working-hours-breaks-nights.html",
+   "topic": "work",
+   "topic_label": "العمل والراتب",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/working-hours-breaks-nights.html",
+    "nl": "https://gidsnederland.nl/nl/articles/working-hours-breaks-nights.html",
+    "en": "https://gidsnederland.nl/en/articles/working-hours-breaks-nights.html"
    },
    "updated": "2026-12-24"
   },

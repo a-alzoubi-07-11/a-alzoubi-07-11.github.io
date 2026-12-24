@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 99,
+ "count": 114,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "Housing and daily life",
@@ -94,6 +94,20 @@
     "en": "https://gidsnederland.nl/en/articles/asylum-two-status-system-2026.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "benefits-abroad",
+   "title": "Travelling or moving abroad on a Dutch benefit: how long may you stay away?",
+   "summary": "How long may you leave the Netherlands on bijstand, WW, WIA, Wajong, AIO or AOW, how do you report it, and what happens to your benefit if you move abroad?",
+   "url": "https://gidsnederland.nl/en/articles/benefits-abroad.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/benefits-abroad.html",
+    "nl": "https://gidsnederland.nl/nl/articles/benefits-abroad.html",
+    "en": "https://gidsnederland.nl/en/articles/benefits-abroad.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "bezwaar-objection-letter",
@@ -246,6 +260,20 @@
     "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "en": "https://gidsnederland.nl/en/articles/childcare-allowance-kinderopvangtoeslag.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "childcare-gastouder-bso",
+   "title": "Childcare in the Netherlands: day care, BSO or childminder, with 2027 costs",
+   "summary": "Which Dutch childcare suits you? Day care, after-school care (BSO) and childminders compared, maximum hourly rates for 2027, worked examples and complaints.",
+   "url": "https://gidsnederland.nl/en/articles/childcare-gastouder-bso.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/childcare-gastouder-bso.html",
+    "nl": "https://gidsnederland.nl/nl/articles/childcare-gastouder-bso.html",
+    "en": "https://gidsnederland.nl/en/articles/childcare-gastouder-bso.html"
    },
    "updated": "2026-12-24"
   },
@@ -488,6 +516,20 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "energy-moving-house-meters",
+   "title": "Gas and electricity when you move",
+   "summary": "How to move your Dutch gas and electricity: meter readings, final bill within 6 weeks, smart or digital meter, district heating, and when a cut-off is not allowed.",
+   "url": "https://gidsnederland.nl/en/articles/energy-moving-house-meters.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/energy-moving-house-meters.html",
+    "nl": "https://gidsnederland.nl/nl/articles/energy-moving-house-meters.html",
+    "en": "https://gidsnederland.nl/en/articles/energy-moving-house-meters.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "enschede-twente-guide",
    "title": "Enschede guide for newcomers",
    "summary": "Enschede guide: registering at the Stadskantoor, housing via WoningHuren.nl, low income up to 120%, individual income supplement, Kindpakket and help at the Wijkwijzer.",
@@ -540,6 +582,20 @@
     "ar": "https://gidsnederland.nl/articles/family-reunification-mvv-ind.html",
     "nl": "https://gidsnederland.nl/nl/articles/family-reunification-mvv-ind.html",
     "en": "https://gidsnederland.nl/en/articles/family-reunification-mvv-ind.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "flight-travel-rights",
+   "title": "Flight delayed or cancelled",
+   "summary": "Your rights when a flight is delayed or cancelled: €250 to €600, meals and hotel, lost luggage, the Dutch consent form for children and carrying cash.",
+   "url": "https://gidsnederland.nl/en/articles/flight-travel-rights.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/flight-travel-rights.html",
+    "nl": "https://gidsnederland.nl/nl/articles/flight-travel-rights.html",
+    "en": "https://gidsnederland.nl/en/articles/flight-travel-rights.html"
    },
    "updated": "2026-12-24"
   },
@@ -598,6 +654,34 @@
     "en": "https://gidsnederland.nl/en/articles/health-insurance-newcomers.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "holiday-days-allowance",
+   "title": "Holiday days and holiday allowance in the Netherlands",
+   "summary": "How many holiday days you get in the Netherlands, how to work out the 8% allowance, when your 2026 days expire, whether the employer may refuse, and sickness or leaving.",
+   "url": "https://gidsnederland.nl/en/articles/holiday-days-allowance.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/holiday-days-allowance.html",
+    "nl": "https://gidsnederland.nl/nl/articles/holiday-days-allowance.html",
+    "en": "https://gidsnederland.nl/en/articles/holiday-days-allowance.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "home-insulation-subsidies",
+   "title": "Insulating your Dutch home and heat pumps",
+   "summary": "The Dutch ISDE subsidy for insulation and heat pumps: who gets it, the percentages, the Warmtefonds loan, solar panels in 2027 and what tenants can do.",
+   "url": "https://gidsnederland.nl/en/articles/home-insulation-subsidies.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/home-insulation-subsidies.html",
+    "nl": "https://gidsnederland.nl/nl/articles/home-insulation-subsidies.html",
+    "en": "https://gidsnederland.nl/en/articles/home-insulation-subsidies.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "home-swap-find-rental-netherlands",
@@ -698,6 +782,20 @@
    "updated": "2026-12-23"
   },
   {
+   "id": "informal-care-mantelzorg",
+   "title": "Caring for a sick relative in the Netherlands",
+   "summary": "Caring for someone who is ill? Dutch emergency leave, short care leave at 70% pay, long care leave, respite care and recognition from the municipality, with an example.",
+   "url": "https://gidsnederland.nl/en/articles/informal-care-mantelzorg.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/informal-care-mantelzorg.html",
+    "nl": "https://gidsnederland.nl/nl/articles/informal-care-mantelzorg.html",
+    "en": "https://gidsnederland.nl/en/articles/informal-care-mantelzorg.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "ing-bank-app-card-guide",
    "title": "The ING app in the Netherlands: activating, moving to a new phone, blocking your card and banking safely",
    "summary": "Guide to the ING app: activating with your ID, moving to a new phone with a QR code, blocking your card, limits, notifications and recognising fraud.",
@@ -710,6 +808,20 @@
     "en": "https://gidsnederland.nl/en/articles/ing-bank-app-card-guide.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "insurance-overview",
+   "title": "Insurance in the Netherlands",
+   "summary": "All Dutch insurance on one page: compulsory health and motor cover, liability, contents, travel and legal expenses insurance, and what happens if you do not pay.",
+   "url": "https://gidsnederland.nl/en/articles/insurance-overview.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/insurance-overview.html",
+    "nl": "https://gidsnederland.nl/nl/articles/insurance-overview.html",
+    "en": "https://gidsnederland.nl/en/articles/insurance-overview.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "internet-phone-contract-cancel",
@@ -852,6 +964,20 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "medicines-pharmacy",
+   "title": "Pharmacies and medicines in the Netherlands",
+   "summary": "How Dutch pharmacies work: how much medicine you get the first time, what insurance pays and what you pay, a different brand, travelling with medicines and safe online buying.",
+   "url": "https://gidsnederland.nl/en/articles/medicines-pharmacy.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/medicines-pharmacy.html",
+    "nl": "https://gidsnederland.nl/nl/articles/medicines-pharmacy.html",
+    "en": "https://gidsnederland.nl/en/articles/medicines-pharmacy.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "mental-health-help-netherlands",
    "title": "Mental health help in the Netherlands",
    "summary": "Anxiety, poor sleep or memories of war? How to get help in the Netherlands: GP, GGZ care, deductible, interpreter, waiting lists and help for children.",
@@ -920,6 +1046,20 @@
     "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "parental-authority-foster",
+   "title": "Parental authority and foster care in the Netherlands",
+   "summary": "Who has parental authority in the Netherlands, what recognition does, how to name a guardian, what happens with child protection, and what foster parents receive.",
+   "url": "https://gidsnederland.nl/en/articles/parental-authority-foster.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/parental-authority-foster.html",
+    "nl": "https://gidsnederland.nl/nl/articles/parental-authority-foster.html",
+    "en": "https://gidsnederland.nl/en/articles/parental-authority-foster.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "passport-id-refugee-travel-document",
@@ -1006,6 +1146,20 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "privacy-rights-avg",
+   "title": "Privacy in the Netherlands",
+   "summary": "When to give a copy of your ID and when to refuse, who may use your BSN, how to ask for access or erasure under the GDPR (AVG), and what to do about identity fraud.",
+   "url": "https://gidsnederland.nl/en/articles/privacy-rights-avg.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/privacy-rights-avg.html",
+    "nl": "https://gidsnederland.nl/nl/articles/privacy-rights-avg.html",
+    "en": "https://gidsnederland.nl/en/articles/privacy-rights-avg.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "renew-manage-driving-licence",
    "title": "Managing your Dutch driving licence",
    "summary": "Renew your Dutch driving licence online in 2 working days, what to do if it is lost or stolen, when you need a Health Declaration, novice points and trailers.",
@@ -1046,6 +1200,20 @@
     "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "school-attendance-leave",
+   "title": "Compulsory school in the Netherlands",
+   "summary": "From what age is school compulsory in the Netherlands, how do you ask for Eid or travel leave, what if your child is ill, and when is there a fine? With a sample letter.",
+   "url": "https://gidsnederland.nl/en/articles/school-attendance-leave.html",
+   "topic": "education",
+   "topic_label": "Study and education",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/school-attendance-leave.html",
+    "nl": "https://gidsnederland.nl/nl/articles/school-attendance-leave.html",
+    "en": "https://gidsnederland.nl/en/articles/school-attendance-leave.html"
+   },
+   "updated": "2026-12-24"
   },
   {
    "id": "secondary-school-advice-2027",
@@ -1272,6 +1440,20 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "turning-18-checklist",
+   "title": "Turning 18 in the Netherlands",
+   "summary": "A checklist for your 18th birthday in the Netherlands: health insurance, health care benefit, DigiD, student finance, tax, donor register and what stops for your parents.",
+   "url": "https://gidsnederland.nl/en/articles/turning-18-checklist.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/turning-18-checklist.html",
+    "nl": "https://gidsnederland.nl/nl/articles/turning-18-checklist.html",
+    "en": "https://gidsnederland.nl/en/articles/turning-18-checklist.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "uaf-study-work-programmes-refugees",
    "title": "UAF programmes for refugees in the Netherlands: study, training and work, also for doctors, engineers, scientists and skilled workers",
    "summary": "What UAF really offers: conditions, study support and costs, free UAF Academy, the BIG route for healthcare professionals, the programme for scientists and diploma evaluation, with sources.",
@@ -1314,6 +1496,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "waste-recycling-municipality",
+   "title": "Waste and recycling in the Netherlands",
+   "summary": "What goes in which Dutch bin? Packaging (PMD), paper, glass and garden waste, bulky items, free return of old appliances, batteries, medicines and bottle deposits.",
+   "url": "https://gidsnederland.nl/en/articles/waste-recycling-municipality.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/waste-recycling-municipality.html",
+    "nl": "https://gidsnederland.nl/nl/articles/waste-recycling-municipality.html",
+    "en": "https://gidsnederland.nl/en/articles/waste-recycling-municipality.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "id": "wmo-home-support",
    "title": "Wmo: help at home from the municipality in 2026 — home help, wheelchair, home adaptation and support; reporting, assessment within 6 weeks, own contribution € 21.80 a month and objection",
    "summary": "Wmo 2026: home help, wheelchair and home adaptation via the municipality. Assessment within 6 weeks, own contribution € 21.80 a month and objection.",
@@ -1338,6 +1534,20 @@
     "ar": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
     "nl": "https://gidsnederland.nl/nl/articles/work-pension-netherlands.html",
     "en": "https://gidsnederland.nl/en/articles/work-pension-netherlands.html"
+   },
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "working-hours-breaks-nights",
+   "title": "Working hours in the Netherlands",
+   "summary": "How many hours may a Dutch employer ask of you? At most 12 hours a shift, breaks, 11 hours’ rest, rules for nights and Sundays, and where to report problems.",
+   "url": "https://gidsnederland.nl/en/articles/working-hours-breaks-nights.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/working-hours-breaks-nights.html",
+    "nl": "https://gidsnederland.nl/nl/articles/working-hours-breaks-nights.html",
+    "en": "https://gidsnederland.nl/en/articles/working-hours-breaks-nights.html"
    },
    "updated": "2026-12-24"
   },
