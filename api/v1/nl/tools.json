@@ -1,6 +1,6 @@
 {
  "language": "nl",
- "count": 31,
+ "count": 32,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -193,6 +193,18 @@
     "ar": "https://gidsnederland.nl/calculators/studentensoftware.html",
     "nl": "https://gidsnederland.nl/nl/calculators/studentensoftware.html",
     "en": "https://gidsnederland.nl/en/calculators/studentensoftware.html"
+   }
+  },
+  {
+   "id": "brief-ontvangen",
+   "title": "Brief ontvangen",
+   "summary": "Betekenis, laatste dag en een antwoordbrief",
+   "url": "https://gidsnederland.nl/nl/calculators/brief-ontvangen.html",
+   "group": "Verblijf en brieven",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/brief-ontvangen.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/brief-ontvangen.html",
+    "en": "https://gidsnederland.nl/en/calculators/brief-ontvangen.html"
    }
   },
   {

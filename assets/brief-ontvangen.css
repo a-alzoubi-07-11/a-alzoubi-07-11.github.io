@@ -1,0 +1,48 @@
+/* «I got a letter»: own colour; form and buttons come from toeslagen-check.css, the text box from aanvraag-versturen.css */
+#tc-app.bo{--c:#7a3b12;--s:#faeee4;scroll-margin-top:76px}
+.bo .bo-in{box-sizing:border-box;width:100%;min-height:54px;padding:12px 14px;border:2px solid var(--ap-line,#d8d8dc);border-radius:14px;background:var(--ap-card,#fff);color:inherit;font:inherit;font-size:17px}
+.bo textarea.bo-in{min-height:88px;line-height:1.6;resize:vertical}
+.bo .bo-in:focus-visible{outline:3px solid var(--c);outline-offset:1px}
+.bo-found{display:grid;gap:8px;margin-top:8px;font-size:16px;line-height:1.6}
+.bo-found:empty{display:none}
+#tc-app.bo .bo-found button,#tc-app.bo .bo-tabs button,#tc-app.bo .bo-ics{min-height:44px;padding:8px 16px;border:2px solid var(--c);border-radius:14px;background:none;color:var(--c);font:inherit;font-size:16px;font-weight:700;line-height:1.4;text-align:start;cursor:pointer}
+#tc-app.bo .bo-found .ok{border-color:#15803d;background:#15803d;color:#fff}
+#tc-app.bo .bo-found .ok:hover{background:#116530}
+.bo button:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.bo .tc-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.bo .tc-seg span{font-size:15px;padding-inline:4px;overflow-wrap:anywhere}
+[lang=nl] .bo .tc-seg:not(.bo-types){grid-template-columns:repeat(2,minmax(0,1fr))}
+.bo .tc-seg.bo-types{grid-template-columns:minmax(0,1fr)}
+.bo .bo-types span{justify-content:start;text-align:start;padding-inline:14px}
+.bo-res{min-width:0;padding:20px;border-radius:22px;background:var(--s);scroll-margin-top:76px}
+#tc-app.bo .bo-h{margin:0;font-size:24px;line-height:1.35}
+.bo-nl{margin:2px 0 14px;font-size:15px;color:var(--ap-text-2,#5e5e63);unicode-bidi:plaintext;text-align:start}
+[dir=rtl] .bo-nl{text-align:right}
+.bo-dl{display:grid;gap:10px;margin:0 0 14px}
+.bo-d{display:grid;gap:2px;justify-items:start;padding:14px 16px;border-radius:16px;background:var(--c);color:#fff}
+.bo-d b{font-size:21px;line-height:1.4;color:#fff}
+.bo-d small{font-size:14.5px;color:#fff}
+.bo-d.soon,.bo-d.late{background:#a31515}
+#tc-app.bo .bo-ics{margin-top:8px;border-color:#fff;color:#fff}
+#tc-app.bo .bo-ics:focus-visible{outline-color:#fff}
+.bo-when{margin:0 0 16px}
+.bo-when label,.bo-two label{display:block;margin:0 0 6px;font-weight:700;font-size:16px}
+.bo-body p{margin:0 0 12px;font-size:17px;line-height:1.75}
+.bo-body ol{margin:0 0 14px;padding-inline-start:24px}
+.bo-body li{margin:0 0 9px;font-size:17px;line-height:1.7}
+.bo-body .bo-src{font-size:14.5px}
+.bo-reply h3{margin:18px 0 10px;font-size:19px}
+.bo-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+#tc-app.bo .bo-tabs [aria-pressed=true]{background:var(--c);color:#fff}
+.bo-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 12px}
+#tc-app.bo .bo-box{margin:0;padding:12px 16px 16px;border-radius:16px;background:var(--ap-card,#fff)}
+#tc-app.bo .bo-copy{min-height:46px;padding:0 24px;border:0;border-radius:999px;background:#15803d;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+#tc-app.bo .bo-copy:hover{background:#116530}
+#tc-app.bo .bo-box pre{margin:12px 0 0;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:16px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;direction:ltr;text-align:left}
+.bo-all details{border-bottom:1px solid var(--ap-line,#e3e3e6)}
+.bo-all summary{padding:14px 0;font-size:18px;font-weight:700;cursor:pointer}
+.bo-l{margin:0 0 22px;scroll-margin-top:76px}
+.bo-l h3{margin:0 0 2px}
+.bo-l .bo-t{margin:0 0 8px;font-size:15px;color:var(--ap-text-2,#5e5e63)}
+@media(min-width:900px){#tc-app.bo{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+@media(max-width:600px){.bo-res{padding:16px}.bo-two{grid-template-columns:minmax(0,1fr)}#tc-app.bo .bo-h{font-size:21px}}
