@@ -2,11 +2,11 @@
    Nothing you enter or upload is sent to us or stored. The only network calls are the pinned
    libraries (pdf.js, tesseract.js) and the Dutch/English/Arabic OCR data, loaded when needed.
    Rules: Rijksoverheid, checked 22-12-2026 (probation: max 1 month or 2 months; minimum wage from 1 July 2026,
-   21+ rate €14.99 gross per hour). This is a signal check, not legal advice and not an IND decision. */
+   21+ rate €14.99 gross per hour; from 1 January 2027 €15.29). This is a signal check, not legal advice and not an IND decision. */
 (function () {
   'use strict';
   var LANG = (function (l) { return l === 'nl' || l === 'en' ? l : 'ar'; })(document.documentElement.lang);
-  var MIN_HOURLY = 14.99; // 21+, from 1 July 2026 (Rijksoverheid)
+  var MIN_HOURLY = new Date() >= new Date(2027, 0, 1) ? 15.29 : 14.99; // 21+, from 1 Jan 2027 / 1 July 2026 (Rijksoverheid)
   var PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
   var PDFJS_WORKER = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
   var TESS = 'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';

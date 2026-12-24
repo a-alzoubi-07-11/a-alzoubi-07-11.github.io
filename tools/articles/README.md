@@ -31,3 +31,7 @@ After adding or renaming a guide run `python3 tools/pages/make_og.py`: it render
 ## Dates and facts
 - The visible «sources last checked» date comes from the date written in `src_note`; change it only after really re-reading the sources. «Page last edited» is the build date.
 - Figures used in several places live in `data/facts.json`; `tools/check_facts.py` (run by site_guard) fails when a guide or tool disagrees.
+
+## The published HTML is ahead of the modules
+
+The 2027 updates (PR 119 and 24 December 2026) and the daily link and video jobs edited the HTML directly. Rebuilding an older guide from its module drops those edits: run the build, read `git diff`, and copy the newer lines into the module first.
