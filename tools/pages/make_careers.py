@@ -16,6 +16,7 @@ T = {
               'Kies je beroep en zie stappen, duur en kosten uit officiële bronnen, met een pdf om te printen en oefenexamens per vak.',
               'Pick your profession and see the steps, duration and costs from official sources, with a printable PDF and practice exams.'),
  'hub_sum': ('اختر المهنة: الخطوات والمدة والتكلفة في صفحة واحدة، ومعها قائمة للطباعة.', 'Kies een beroep: stappen, duur en kosten op één pagina, met een afvinklijst om te printen.', 'Pick a profession: steps, duration and costs on one page, with a checklist to print.'),
+ 'mbo': ('كل مهن MBO الـ424', 'Alle 424 mbo-beroepen', 'All 424 MBO professions'),
  'open': ('افتح الخريطة', 'Bekijk het stappenplan', 'Open the roadmap'),
  'pdf': ('حمّل القائمة PDF', 'Download de afvinklijst (pdf)', 'Download the checklist (PDF)'),
  'steps': ('الخطوات بالترتيب', 'De stappen op volgorde', 'The steps in order'),
@@ -95,7 +96,8 @@ def hub(lang, i):
     cards = ''.join(f'<section class="tool-section" id="{c["id"]}"><h2><i class="{c["icon"]}" aria-hidden="true"></i> {c["name"][i]}</h2><p>{c["answer"][i]}</p>'
                     f'<p><a class="btn btn-primary" href="{PRE[lang]}/careers/{c["id"]}.html">{T["open"][i]}</a> <a class="btn" href="{pdf_path(c, lang)}" download>{T["pdf"][i]}</a></p></section>' for c in CAREERS)
     chips = ' '.join(f'<a class="chip" href="{PRE[lang]}/careers/{c["id"]}.html">{c["name"][i]}</a>' for c in CAREERS)
-    main = (crumbs(i, lang, T['hub'][i]) + f'<article class="reader"><h1><span>{T["hub"][i]}</span></h1><p class="summary">{T["hub_sum"][i]}</p><p>{chips} '
+    main = (crumbs(i, lang, T['hub'][i]) + f'<article class="reader"><h1><span>{T["hub"][i]}</span></h1><p class="summary">{T["hub_sum"][i]}</p>'
+            f'<p><a class="btn btn-primary" href="{PRE[lang]}/mbo-beroepen.html">{T["mbo"][i]}</a></p><p>{chips} '
             f'<a class="chip" href="{PRE[lang]}/exam-samples.html">{T["sam"][i]}</a></p>{cards}{foot(i)}</article>')
     write(lang, i, 'careers.html', T['hub_title'][i], T['hub_desc'][i], main, [(T['home'][i], '/'), (T['hub'][i], '/careers.html')])
 

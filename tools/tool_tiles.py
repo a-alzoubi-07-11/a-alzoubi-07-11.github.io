@@ -31,6 +31,10 @@ TILES = [
      "/nl/calculators/werk-route.html", "Route naar werk", "Je volgende stap, programma's en een kant-en-klaar bericht", True),
     ("<i class=gi-target aria-hidden=true></i>", "blue", "/calculators/programmas-werk.html", "برامج بتوصلك للشغل", "شو بيناسبك وآخر موعد للتسجيل",
      "/nl/calculators/programmas-werk.html", "Werkprogramma's", "Welke passen bij jou en tot wanneer aanmelden", True),
+    ("<i class=gi-search aria-hidden=true></i>", "orange", "/calculators/stage-vinden.html", "لاقي ستاج أو Leerbedrijf", "شركات ومشافي معترف فيها قريبة منك ورسالة جاهزة",
+     "/nl/calculators/stage-vinden.html", "Stage of leerbedrijf vinden", "Erkende bedrijven en ziekenhuizen in de buurt, met bericht", True),
+    ("<i class=gi-list aria-hidden=true></i>", "green", "/mbo-beroepen.html", "كل مهن MBO", "424 مهنة: المستوى والراتب وفرصة الستاج",
+     "/nl/mbo-beroepen.html", "Alle mbo-beroepen", "424 opleidingen: niveau, loon en kans op stage", True),
     ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/netto-salaris.html", "حاسبة الراتب الصافي", "من bruto إلى netto لـ 2026 و2027",
      "/nl/calculators/netto-salaris.html", "Netto salaris berekenen", "Van bruto naar netto, 2026 en 2027", False),
     ("<i class=gi-calendar aria-hidden=true></i>", "red", "/calculators/bezwaartermijn.html", "مهلة الاعتراض", "تاريخ الرسالة ← آخر يوم للاعتراض",
@@ -92,6 +96,8 @@ EN = {
     "/nl/organisations.html": ("Organisations that help", "UAF, VluchtelingenWerk and more: study, work, asylum"),
     "/nl/calculators/netto-salaris.html": ("Net salary calculator", "From gross to net, 2026 and 2027"),
     "/nl/calculators/bezwaartermijn.html": ("Objection deadline", "Letter date → last day to object"),
+    "/nl/calculators/stage-vinden.html": ("Find a placement", "Recognised companies and hospitals nearby, with a message"),
+    "/nl/mbo-beroepen.html": ("All MBO professions", "424 programmes: level, pay and placement chance"),
     "/nl/calculators/energiecontract-vergelijken.html": ("Compare energy contracts", "20 suppliers: cheapest for your usage, and why"),
     "/nl/calculators/zorgverzekering-2027.html": ("Choose health insurance 2027", "10 questions: the cheapest policy that fits you"),
     "/nl/calculators/maandbudget.html": ("Monthly budget planner", "Surplus or shortfall, with saving tips"),
@@ -121,7 +127,7 @@ GROUPS = [
     ("money", "gi-euro", ("المال والبدلات", "Geld en toeslagen", "Money and allowances"),
      [_C + "toeslagen-check.html", _C + "zorgtoeslag.html", _C + "kindgebonden-budget.html", _C + "maandbudget.html"]),
     ("work", "gi-briefcase", ("الشغل", "Werk", "Work"),
-     [_C + "werk-route.html", _C + "programmas-werk.html", _C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html"]),
+     [_C + "werk-route.html", _C + "stage-vinden.html", "/nl/mbo-beroepen.html", _C + "programmas-werk.html", _C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html"]),
     ("dutch", "gi-grad", ("الهولندي والدراسة", "Nederlands en studie", "Dutch and study"),
      ["/nl/niveautest.html", "/nl/taal-oefenen.html", "/nl/vaktaal.html", "/nl/knm-oefenen.html", "/nl/exam-samples.html", _C + "studentensoftware.html"]),
     ("stay", "gi-id", ("الإقامة والرسائل", "Verblijf en brieven", "Residence and letters"),
@@ -137,7 +143,7 @@ LANG = ("ar", "nl", "en")
 
 # Arabic home page only: the study explorer that app.js opens on the same page.
 STUDY = [("compass", "pathway", "مخطط المسار الدراسي"), ("list", "levels", "مستويات التعليم"), ("scale", "compare", "قارن مسارين"), ("refresh", "transitions", "الانتقال بين المستويات"),
-         ("briefcase", "mbo-beroepen", "مهن MBO"), ("pen", "exams", "امتحانات القبول"), ("euro", "salaries", "الرواتب حسب المهنة")]
+         ("pen", "exams", "امتحانات القبول"), ("euro", "salaries", "الرواتب حسب المهنة")]
 
 
 def en_href(nl_href: str) -> str:

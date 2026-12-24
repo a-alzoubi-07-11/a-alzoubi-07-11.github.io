@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "count": 32,
+ "count": 34,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -61,6 +61,30 @@
     "ar": "https://gidsnederland.nl/calculators/werk-route.html",
     "nl": "https://gidsnederland.nl/nl/calculators/werk-route.html",
     "en": "https://gidsnederland.nl/en/calculators/werk-route.html"
+   }
+  },
+  {
+   "id": "stage-vinden",
+   "title": "لاقي ستاج أو Leerbedrijf",
+   "summary": "شركات ومشافي معترف فيها قريبة منك ورسالة جاهزة",
+   "url": "https://gidsnederland.nl/calculators/stage-vinden.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/stage-vinden.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/stage-vinden.html",
+    "en": "https://gidsnederland.nl/en/calculators/stage-vinden.html"
+   }
+  },
+  {
+   "id": "mbo-beroepen",
+   "title": "كل مهن MBO",
+   "summary": "424 مهنة: المستوى والراتب وفرصة الستاج",
+   "url": "https://gidsnederland.nl/mbo-beroepen.html",
+   "group": "الشغل",
+   "languages": {
+    "ar": "https://gidsnederland.nl/mbo-beroepen.html",
+    "nl": "https://gidsnederland.nl/nl/mbo-beroepen.html",
+    "en": "https://gidsnederland.nl/en/mbo-beroepen.html"
    }
   },
   {
