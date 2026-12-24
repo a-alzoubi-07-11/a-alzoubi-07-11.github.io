@@ -63,6 +63,23 @@ TOPIC_ALIASES = {
 
 # Words people actually type (colloquial Arabic, Dutch, transliterations, misspellings).
 ALIASES = {
+ 'home-swap-find-rental-netherlands':'تبديل بيت تبديل بيوت بدي بدل بيتي مبادلة سكن كيف الاقي بيت ايجاد بيت بيت للايجار بيت اكبر woningruil ruilwoning huis ruilen huurwoning zoeken funda pararius kamernet woningnet',
+ 'buying-first-home-netherlands':'شراء بيت اشتري بيت قرض بيت رهن عقاري هيبوتيك hypotheek huis kopen koopwoning overdrachtsbelasting notaris NHG makelaar بيت ملك',
+ 'marriage-partnership-cohabitation':'زواج عرس كتب كتاب عقد قران زواج مدني زواج ديني تسجيل زواج زواج من سوريا trouwen huwelijk geregistreerd partnerschap samenwonen samenlevingscontract',
+ 'divorce-children-alimony-custody':'طلاق انفصال خلع نفقة حضانة الاولاد زيارة الاولاد طلقني بدي طلق scheiden echtscheiding alimentatie kinderalimentatie ouderschapsplan gezag omgang',
+ 'death-funeral-inheritance-anw':'وفاة موت دفن جنازة مقبرة اسلامية نقل جثمان ميراث ورثة راتب ارملة overlijden uitvaart begrafenis erfenis nabestaanden anw testament',
+ 'work-pension-netherlands':'معاش تقاعد بنسيون pensioen معاش الشغل صندوق التقاعد mijnpensioenoverzicht pensioenfonds uitvoerder تقاعد العمل',
+ 'consumer-rights-returns-warranty':'ارجاع غرض ارجاع بضاعة كفالة ضمان استرجاع فلوس طلبية اونلاين جهاز خربان retour retourneren garantie bedenktijd webwinkel klacht consument',
+ 'secondary-school-advice-2027':'مدرسة ثانوية اعدادي نصيحة المدرسة امتحان الصف الثامن سيتو cito doorstroomtoets schooladvies vmbo havo vwo gymnasium groep 8 brugklas middelbare school',
+ 'passport-id-refugee-travel-document':'جواز سفر جواز لاجئ وثيقة سفر باسبور هوية ضاع الجواز سعر الجواز paspoort vluchtelingenpaspoort vreemdelingenpaspoort identiteitskaart ID kaart reisdocument',
+ 'safety-police-discrimination-help':'شرطة بوليس بلاغ شكوى سرقة دراجة مسروقة عنف منزلي ضرب تهديد عنصرية تمييز تحرش جيران ازعاج politie aangifte melding 112 discriminatie veilig thuis huiselijk geweld slachtofferhulp burenoverlast',
+ 'car-rdw-apk-buy-register':'ار دي في ار دي دبليو اردي في اردي في الارديفي RDW سيارة شراء سيارة سيارة مستعملة تسجيل سيارة نقل ملكية نمرة لوحة فحص سيارة فحص تقني ا ب ك APK kenteken overschrijven tenaamstelling vrijwaring schorsen auto kopen verkopen wegenbelasting',
+ 'youth-jobs-internship-stage':'شغل طلاب شغل صغير شغل السبت شغل عمر 15 شغل عمر 16 تدريب ستاج ستاخ مكان تدريب bijbaan vakantiewerk stage stageplek stagemarkt leerbedrijf minimumjeugdloon stagevergoeding',
+ 'dismissal-rights-transitievergoeding':'فصل من الشغل طردوني من الشغل انطردت كحشوني تعويض نهاية الخدمة استقالة انهاء العقد ontslag ontslagen transitievergoeding opzegtermijn staande voet vaststellingsovereenkomst ontslag nemen',
+ 'social-life-volunteering-netherlands':'اصدقاء تعارف حياة اجتماعية وحدة تطوع عمل تطوعي عادات هولندا عيد ميلاد جيران نادي vrijwilligerswerk vrijwilliger vrienden maken taalcafe buurthuis maatje verjaardag',
+ 'mental-health-help-netherlands':'نفسي نفسية طبيب نفسي دكتور نفسي اكتئاب قلق خوف ارق ما بنام صدمة حرب انتحار psycholoog psychiater ggz depressie angst trauma ptss poh praktijkondersteuner 113 wijkteam',
+ 'dutch-websites-social-media-guide':'مواقع هولندا مواقع مهمة مواقع حكومية سوشيال ميديا فيسبوك واتساب تيك توك لينكد ان ماركت بلاتس mijnoverheid berichtenbox marktplaats funda facebook whatsapp linkedin instagram tiktok websites',
+ 'voting-netherlands-march-2027':'انتخابات تصويت صوت انتخب حق التصويت بالاقامة 17 مارس verkiezingen stemmen stempas waterschap provinciale staten gemeenteraad machtigen',
  'changes-1-january-2027':'شو بيتغير 2027 ايش يتغير السنة الجديدة تغييرات يناير 2027 تغييرات كانون الثاني القوانين الجديدة 2027 زيادة الراتب الحد الادنى 2027 زيادة الايجار المخاطرة الذاتية 400 جواز السفر 2027 الالواح الشمسية salderen veranderingen 2027 wat verandert er 1 januari nieuwe regels 2027 what changes 2027 new rules january',
  'dental-care-children-adults':'طبيب اسنان دكتور اسنان سنان تامين الاسنان تأمين اسنان اضافي تقويم اسنان طقم اسنان تلبيس اسنان زراعة اسنان خلع ضرس حشوة اسنان الاطفال كم سعر طبيب الاسنان tandarts tandartsverzekering beugel kunstgebit orthodontist vergoeding tandarts dentist dental insurance braces',
  'essential-apps-netherlands':'تطبيقات مهمة برامج الموبايل تطبيقات هولندا تطبيقات للقادمين الجدد تطبيق المواصلات تطبيق ديجي دي تطبيق الحكومة تطبيق الطقس انذار NL-Alert 9292 mijnoverheid thuisarts handige apps nieuwkomers apps newcomers useful apps',

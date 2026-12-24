@@ -1,8 +1,8 @@
-"""Share images (og:image, 1200x630) for every guide, AR and NL, plus the meta tags that point to them.
+"""Share images (og:image, 1200x630) for every guide in the three languages, plus the meta tags that point to them.
 
 - Image: brand line, topic, the guide's short H1 and subtitle. Rendered with Chromium (Playwright) and the
   Cairo font that already ships in beroep/fonts, so Arabic is shaped correctly.
-- Writes assets/og/<slug>.jpg (Arabic) and assets/og/nl-<slug>.jpg (Dutch); skips images whose text did not change
+- Writes assets/og/<slug>.jpg (Arabic) and assets/og/nl-<slug>.jpg / en-<slug>.jpg; skips images whose text did not change
   (assets/og/manifest.json keeps a hash per image).
 - Adds or updates og:image (+ width/height/alt) and twitter:image in each guide.
 
@@ -33,16 +33,17 @@ p{{margin:18px 0 0;font-size:30px;line-height:1.45;color:#5e5e63;display:-webkit
 
 def guides():
     idx = {e["u"]: e for e in json.loads((REPO / "assets/search-index.json").read_text(encoding="utf-8"))["items"]}
-    for lang, folder in (("ar", REPO / "articles"), ("nl", REPO / "nl" / "articles")):
+    for lang, folder in (("ar", REPO / "articles"), ("nl", REPO / "nl" / "articles"), ("en", REPO / "en" / "articles")):
         for f in sorted(folder.glob("*.html")):
             t = f.read_text(encoding="utf-8")
             h1 = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
             sub = re.search(r'<p class="article-sub"><span>(.*?)</span></p>', t, re.S)
             clean = lambda s: re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", s))).strip()
-            url = ("/nl" if lang == "nl" else "") + f"/articles/{f.stem}.html"
+            pre = "" if lang == "ar" else lang
+            url = (f"/{pre}" if pre else "") + f"/articles/{f.stem}.html"
             yield {"path": f, "lang": lang, "slug": f.stem, "title": clean(h1.group(1)) if h1 else f.stem,
                    "sub": clean(sub.group(1)) if sub else "", "topic": (idx.get(url) or {}).get("c", ""),
-                   "img": f"{'nl-' if lang == 'nl' else ''}{f.stem}.jpg"}
+                   "img": f"{pre + '-' if pre else ''}{f.stem}.jpg"}
 
 
 def meta(page, g):
@@ -86,7 +87,7 @@ def main():
                                  brand="دليل هولندا بالعربية" if ar else "Gids Nederland",
                                  topic=f'<div class="topic">{H.escape(g["topic"])}</div>' if g["topic"] else "",
                                  title=H.escape(g["title"]), sub=f'<p>{H.escape(g["sub"])}</p>' if g["sub"] else "",
-                                 note="مع المصادر الرسمية" if ar else "Met officiële bronnen")
+                                 note={"ar": "مع المصادر الرسمية", "nl": "Met officiële bronnen", "en": "With official sources"}[g["lang"]])
                 f = Path(tmp) / "og.html"
                 f.write_text(doc, encoding="utf-8")
                 pg.goto(f.as_uri())
