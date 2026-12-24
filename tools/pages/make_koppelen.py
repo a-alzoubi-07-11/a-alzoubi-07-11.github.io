@@ -6,7 +6,7 @@ from build_page import page, tool_head  # noqa: E402
 
 SITE = 'https://gidsnederland.nl'
 API = SITE + '/api/v1/'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/koppelen.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/koppelen.css?v=1">'
         '<script src="/api/widget.js" defer></script><script src="/assets/koppelen.js?v=1" defer></script>')
 TOPICS = [('', 'كل المواضيع', 'Alle onderwerpen', 'All topics'), ('work', 'العمل والراتب', 'Werk en salaris', 'Work and salary'), ('education', 'الدراسة والتعليم', 'Studie en onderwijs', 'Study and education'),
           ('housing', 'السكن والحياة اليومية', 'Wonen en dagelijks leven', 'Housing and daily life'), ('residence', 'الإقامة ولمّ الشمل', 'Verblijf en gezinshereniging', 'Residence and family reunification'),

@@ -1,8 +1,14 @@
 /* Header that gives a tool its own identity: name, one line, and a menu of its own page. Built by tool_head() in tools/pages/build_page.py */
 .tk-head{--c:#0b5cad;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 68%,#000));color:#fff;border-radius:22px;padding:clamp(18px,4vw,34px);margin-bottom:14px}
 .tk-name{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;margin:0 0 10px;color:#fff}.tk-name i{font-size:22px}
-.reader .tk-head h1{color:#fff!important;margin:0 0 8px!important;hyphens:manual!important;-webkit-hyphens:manual!important}
+.reader .tk-head h1,.tk-head h1{color:#fff!important;margin:0 0 8px!important;hyphens:manual!important;-webkit-hyphens:manual!important}
 .tk-head .tk-sum{color:#fff;margin:0;max-width:62ch;font-size:17px;line-height:1.7}
+.tk-c{font-size:0}
+.reader p>a.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;margin:4px 0;border-radius:999px;background:#eef3f9;color:#0b4a8f;text-decoration:none;font-weight:600}.reader p>a.chip:hover{background:#0b4a8f;color:#fff}
+.tk-head h1 small{display:block;font-size:.62em;font-weight:600;line-height:1.45;margin-top:6px}
+.tk-head .article-sub,.tk-head .note{color:#fff!important;margin:0 0 6px}.tk-head .tk-sum a{color:#fff;text-decoration:underline}
+/* appeal letter: steps as menu */.tk-head .tk-badge{color:#fff;font-size:15px;font-weight:600;margin:10px 0 0}.tk-nav b{margin-inline-end:7px}.bt #h-data,.bt #h-letter,.bt #h-send{scroll-margin-top:90px}
+.tk-head+.tool-section{border-block-start:0!important;margin-block-start:0!important;padding-block-start:.4rem!important}
 .tk-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .tk-head .tk-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
 .tk-head .tk-nav a:hover{background:#fff;color:#1d1d1f}

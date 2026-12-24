@@ -3,7 +3,7 @@ Bank: assets/taal/*.js (checked by tests/taal.test.js). Run: python3 tools/pages
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, tool_head, SITE  # noqa: E402
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=1"><link rel="stylesheet" href="/assets/taal.css?v=7"><script src="/assets/taal/a.js?v=1" defer></script>'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/taal.css?v=7"><script src="/assets/taal/a.js?v=1" defer></script>'
         '<script src="/assets/taal/b.js?v=1" defer></script><script src="/assets/taal/a2b1.js?v=1" defer></script><script src="/assets/taal/b2c1.js?v=1" defer></script><script src="/assets/taal/thema.js?v=1" defer></script><script src="/assets/taal.js?v=6" defer></script>')
 DUO = 'https://www.inburgeren.nl/examen-doen/inhoud-taalexamens-a2-b1-b2.jsp'
 OEF = 'https://www.inburgeren.nl/examen-doen/oefenen.jsp'

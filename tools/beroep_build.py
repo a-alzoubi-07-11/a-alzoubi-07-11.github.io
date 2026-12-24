@@ -270,7 +270,10 @@ def page(L):
 
 
 if __name__ == "__main__":
+    import sys
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from own_head import own_head
     for L, out in (("ar", ROOT / "beroep/index.html"), ("nl", ROOT / "nl/beroep/index.html")):
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(page(L), encoding="utf-8")
+        out.write_text(own_head(page(L), out.relative_to(ROOT).as_posix()), encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
