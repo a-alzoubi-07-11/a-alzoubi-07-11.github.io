@@ -5,10 +5,10 @@
  "items": [
   {
    "id": "toeslagen-check",
-   "title": "شو بيطلعلك من بدلات؟",
-   "summary": "كل البدلات بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
+   "title": "شو بيطلعلك من مرتجعات ضريبية؟",
+   "summary": "كل المرتجعات الضريبية بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
    "url": "https://gidsnederland.nl/calculators/toeslagen-check.html",
-   "group": "المال والبدلات",
+   "group": "المال والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/calculators/toeslagen-check.html",
     "nl": "https://gidsnederland.nl/nl/calculators/toeslagen-check.html",
@@ -20,7 +20,7 @@
    "title": "حاسبة zorgtoeslag",
    "summary": "كم بدل التأمين الصحي الذي قد تحصل عليه؟",
    "url": "https://gidsnederland.nl/calculators/zorgtoeslag.html",
-   "group": "المال والبدلات",
+   "group": "المال والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/calculators/zorgtoeslag.html",
     "nl": "https://gidsnederland.nl/nl/calculators/zorgtoeslag.html",
@@ -32,7 +32,7 @@
    "title": "حاسبة kindgebonden budget",
    "summary": "تقدير بدل الأطفال الشهري",
    "url": "https://gidsnederland.nl/calculators/kindgebonden-budget.html",
-   "group": "المال والبدلات",
+   "group": "المال والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/calculators/kindgebonden-budget.html",
     "nl": "https://gidsnederland.nl/nl/calculators/kindgebonden-budget.html",
@@ -44,7 +44,7 @@
    "title": "مخطط الميزانية الشهرية",
    "summary": "الفائض أو العجز ونصايح للتوفير",
    "url": "https://gidsnederland.nl/calculators/maandbudget.html",
-   "group": "المال والبدلات",
+   "group": "المال والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/calculators/maandbudget.html",
     "nl": "https://gidsnederland.nl/nl/calculators/maandbudget.html",

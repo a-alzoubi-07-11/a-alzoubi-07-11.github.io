@@ -35,22 +35,22 @@
 
   var IND = 'IND', GEM = t('البلدية (gemeente)', 'Gemeente'), DUO = 'DUO';
   var PATHS = [
-    { id: 'new', ico: 'compass', tone: 'blue', t: t('وصلت جديداً', 'Net aangekomen'), s: t('التسجيل والتأمين والبدلات', 'BSN, DigiD, zorg en geld'),
+    { id: 'new', ico: 'compass', tone: 'blue', t: t('وصلت جديداً', 'Net aangekomen'), s: t('التسجيل والتأمين والمرتجعات الضريبية', 'BSN, DigiD, zorg en geld'),
       tip: t('ابدأ بالتسجيل في البلدية: بدون BSN لا يمكنك فعل أي شيء تقريباً.', 'Begin bij de gemeente: zonder BSN lukt bijna niets.'),
       steps: [
         S(t('سجّل في البلدية واحصل على BSN', 'Inschrijven bij de gemeente en BSN'), t('عنوانك في سجل BRP أساس كل المعاملات.', 'Je adres in de BRP is de basis voor alles.'),
           [t('جواز السفر أو وثيقة السفر', 'Paspoort of reisdocument'), t('بطاقة الإقامة أو قرار IND', 'Verblijfsdocument of IND-besluit'), t('عقد الإيجار أو موافقة صاحب السكن', 'Huurcontract of toestemming hoofdbewoner')], GEM, A('bsn-municipality-registration')),
-        S(t('اطلب DigiD', 'DigiD aanvragen'), t('مفتاحك الرقمي للحكومة والبدلات والصحة.', 'Je digitale sleutel voor overheid, toeslagen en zorg.'),
+        S(t('اطلب DigiD', 'DigiD aanvragen'), t('مفتاحك الرقمي للحكومة والمرتجعات الضريبية والصحة.', 'Je digitale sleutel voor overheid, toeslagen en zorg.'),
           [t('رقم BSN', 'BSN'), t('عنوان مسجّل (يصلك رمز التفعيل بالبريد)', 'Ingeschreven adres (activeringscode per post)')], 'DigiD (Logius)', A('digid-registration-guide')),
         S(t('اشترك في التأمين الصحي', 'Zorgverzekering afsluiten'), t('إلزامي؛ إن تأخرت قد تُفرض غرامة.', 'Verplicht; te laat kan een boete opleveren.'),
           ['BSN', t('رقم حساب بنكي IBAN', 'IBAN-rekeningnummer')], t('شركة التأمين الصحي', 'Zorgverzekeraar'), A('health-insurance-newcomers')),
         S(t('سجّل عند طبيب العائلة', 'Inschrijven bij een huisarts'), t('بوابتك لكل الخدمات الصحية.', 'Je eerste stap voor alle zorg.'),
           [t('بيانات التأمين الصحي', 'Gegevens zorgverzekering'), t('وثيقة هوية', 'Identiteitsbewijs')], t('عيادة طبيب العائلة', 'Huisartsenpraktijk'), A('huisarts-registration')),
-        S(t('افحص البدلات', 'Toeslagen checken'), t('بدل التأمين الصحي وبدل السكن قد يوفران كثيراً.', 'Zorgtoeslag en huurtoeslag kunnen veel schelen.'),
+        S(t('افحص المرتجعات الضريبية', 'Toeslagen checken'), t('بدل التأمين الصحي وبدل السكن قد يوفران كثيراً.', 'Zorgtoeslag en huurtoeslag kunnen veel schelen.'),
           ['DigiD', t('تقدير دخلك السنوي', 'Schatting van je jaarinkomen'), 'IBAN'], 'Dienst Toeslagen', C('toeslagen-check'))
       ],
       maybe: [[t('حساب بنكي وتطبيق البنك', 'Bankrekening en bank-app'), A('ing-bank-app-card-guide')], [t('المواصلات وبطاقة OV', 'Reizen met de ov-chipkaart'), A('ns-train-ov-chipkaart-ovpay')], [t('تطبيقات لازم تنزّلها', 'Handige apps'), A('essential-apps-netherlands')]],
-      tool: [t('شو بيطلعلك من بدلات؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] },
+      tool: [t('شو بيطلعلك من مرتجعات ضريبية؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] },
 
     { id: 'asiel', ico: 'shield', tone: 'green', t: t('عندي إقامة لجوء', 'Ik heb een asielvergunning'), s: t('التجديد، الاندماج، الوثائق', 'Verlengen, inburgering, documenten'),
       tip: t('منذ 12 يونيو 2026 تُمنح الإقامة لمدة 3 سنوات. اطلب التجديد دائماً قبل انتهائها.', 'Sinds 12 juni 2026 is de vergunning 3 jaar. Vraag altijd op tijd verlenging aan.'),
@@ -135,15 +135,15 @@
       maybe: [[t('عمل عبر وكالة توظيف', 'Werken via een uitzendbureau'), A('temporary-agency-work-rights')], [t('عقد صفر ساعات', 'Nulurencontract'), A('zero-hours-contract')], [t('الحد الأدنى للأجور', 'Minimumloon'), A('minimum-wage-netherlands')]],
       tool: [t('أنشئ سيرتك الذاتية', 'Maak je cv'), P('cv.html')] },
 
-    { id: 'kids', ico: 'child', tone: 'green', t: t('عندي طفل', 'Ik heb (of krijg) een kind'), s: t('البدلات، الحضانة، المدرسة', 'Toeslagen, opvang en school'),
-      tip: t('kinderbijslag وkindgebonden budget بدلان مختلفان.', 'Kinderbijslag en kindgebonden budget zijn twee verschillende regelingen.'),
+    { id: 'kids', ico: 'child', tone: 'green', t: t('عندي طفل', 'Ik heb (of krijg) een kind'), s: t('المرتجعات الضريبية، الحضانة، المدرسة', 'Toeslagen, opvang en school'),
+      tip: t('kinderbijslag وkindgebonden budget مبلغان مختلفان.', 'Kinderbijslag en kindgebonden budget zijn twee verschillende regelingen.'),
       steps: [
         S(t('بدل الأطفال kinderbijslag', 'Kinderbijslag'), t('يُدفع كل ثلاثة أشهر من SVB.', 'Per kwartaal van de SVB.'), ['DigiD', t('BSN الطفل', 'BSN van je kind')], 'SVB', A('kinderbijslag-guide')),
         S(t('kindgebonden budget', 'Kindgebonden budget'), t('مبلغ شهري إضافي حسب الدخل.', 'Extra per maand, afhankelijk van je inkomen.'), ['DigiD', t('تقدير الدخل', 'Inkomensschatting')], 'Dienst Toeslagen', A('kindgebonden-budget-guide')),
         S(t('سجّل طفلك في المدرسة الابتدائية', 'Kind inschrijven op de basisschool'), t('من عمر 4 سنوات؛ إلزامية من 5.', 'Vanaf 4 jaar; leerplichtig vanaf 5.'), [t('BSN الطفل', 'BSN van je kind')], t('المدرسة', 'School'), A('dutch-school-system-basisschool'))
       ],
       maybe: [[t('الحمل والولادة', 'Zwanger en bevallen'), A('pregnancy-newborn-care')], [t('بدل الحضانة إن كنت تعمل أو تدرس', 'Kinderopvangtoeslag als je werkt of studeert'), A('childcare-allowance-kinderopvangtoeslag')], [t('والد وحيد', 'Alleenstaande ouder'), A('single-parent-support')]],
-      tool: [t('شو بيطلعلك من بدلات؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] },
+      tool: [t('شو بيطلعلك من مرتجعات ضريبية؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] },
 
     { id: 'study', ico: 'grad', tone: 'orange', t: t('أريد الدراسة', 'Ik wil studeren'), s: t('الشهادة، اللغة، التمويل', 'Diploma, taal en DUO'),
       tip: t('قيّم شهادتك الأجنبية أولاً؛ فهي تحدد مستواك.', 'Laat je buitenlandse diploma eerst waarderen; dat bepaalt je niveau.'),
@@ -164,7 +164,7 @@
         S(t('افحص بدل السكن', 'Huurtoeslag checken'), t('كم يمكن أن تسترد من الإيجار.', 'Hoeveel je terug kunt krijgen.'), ['DigiD', t('عقد الإيجار', 'Huurcontract')], 'Dienst Toeslagen', A('housing-rent-allowance-2026'))
       ],
       maybe: [[t('انتقلت؟ غيّر عنوانك', 'Verhuisd? Adres wijzigen'), A('change-address-netherlands')], [t('عقد الكهرباء والغاز', 'Energiecontract'), A('energy-contracts-saving-2026')]],
-      tool: [t('شو بيطلعلك من بدلات؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] }
+      tool: [t('شو بيطلعلك من مرتجعات ضريبية؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] }
   ];
 
   /* ---------- storage: {v:2, paths:{key:{ticks:[], at:'YYYY-MM-DD'}}, last:key} ---------- */

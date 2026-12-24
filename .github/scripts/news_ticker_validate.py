@@ -35,7 +35,7 @@ SOURCES = {
     "DUO": ("official", {"ar": "DUO", "nl": "DUO"}, {"duo.nl", "www.duo.nl"}),
     "UWV": ("official", {"ar": "UWV", "nl": "UWV"}, {"uwv.nl", "www.uwv.nl"}),
     "SVB": ("official", {"ar": "بنك التأمينات الاجتماعية SVB", "nl": "SVB"}, {"svb.nl", "www.svb.nl"}),
-    "TOESLAGEN": ("official", {"ar": "دائرة البدلات (Toeslagen)", "nl": "Dienst Toeslagen"},
+    "TOESLAGEN": ("official", {"ar": "دائرة المرتجعات الضريبية (Toeslagen)", "nl": "Dienst Toeslagen"},
                   {"belastingdienst.nl", "www.belastingdienst.nl", "toeslagen.nl", "www.toeslagen.nl"}),
     "TK": ("official", {"ar": "البرلمان (Tweede Kamer)", "nl": "Tweede Kamer"}, {"tweedekamer.nl", "www.tweedekamer.nl"}),
     "STAB": ("official", {"ar": "الجريدة الرسمية", "nl": "Officiële bekendmakingen"},

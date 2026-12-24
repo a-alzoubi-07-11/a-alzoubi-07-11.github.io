@@ -7,7 +7,7 @@
   "residence": "الإقامة ولمّ الشمل",
   "work": "العمل والراتب",
   "education": "الدراسة والتعليم",
-  "benefits": "الإعانات والبدلات",
+  "benefits": "الإعانات والمرتجعات الضريبية",
   "money": "المال والضرائب"
  },
  "items": [
@@ -45,7 +45,7 @@
    "summary": "سن AOW هو 67 في 2026 و67 وثلاثة أشهر من 2028. تُبنى AOW بنسبة 2% سنوياً، ويمكن شراء السنوات الناقصة خلال 10 سنوات من الوصول، وتكمل AIO دخلك.",
    "url": "https://gidsnederland.nl/articles/aow-aio-pension.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/aow-aio-pension.html",
     "nl": "https://gidsnederland.nl/nl/articles/aow-aio-pension.html",
@@ -101,7 +101,7 @@
    "summary": "كم تستطيع أن تبقى خارج هولندا مع bijstand أو WW أو WIA أو Wajong أو AIO أو AOW، كيف تبلّغ، وماذا يحدث للمساعدة إذا انتقلت للعيش في بلد آخر.",
    "url": "https://gidsnederland.nl/articles/benefits-abroad.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/benefits-abroad.html",
     "nl": "https://gidsnederland.nl/nl/articles/benefits-abroad.html",
@@ -255,7 +255,7 @@
    "summary": "بدل الحضانة kinderopvangtoeslag 2026: السعر الأقصى 11.23 يورو للساعة للحضانة، وتعويض 96% حتى دخل مشترك نحو 56,412 يورو، مع مثال محسوب وخطوات الطلب.",
    "url": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
     "nl": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
@@ -269,7 +269,7 @@
    "summary": "أنواع الحضانة في هولندا وكيف تختار: dagopvang وBSO وgastouder، أسعار الساعة القصوى في 2027 مع أمثلة حساب، الحضانة بلا عمل، والشكوى.",
    "url": "https://gidsnederland.nl/articles/childcare-gastouder-bso.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/childcare-gastouder-bso.html",
     "nl": "https://gidsnederland.nl/nl/articles/childcare-gastouder-bso.html",
@@ -297,7 +297,7 @@
    "summary": "ماذا تفعل عند الوفاة في هولندا: أول 24 ساعة، الدفن السريع أو نقل الجثمان، الميراث والديون، وإعانة Anw للأرملة أو الأرمل، مع جداول وأمثلة.",
    "url": "https://gidsnederland.nl/articles/death-funeral-inheritance-anw.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/death-funeral-inheritance-anw.html",
     "nl": "https://gidsnederland.nl/nl/articles/death-funeral-inheritance-anw.html",
@@ -395,7 +395,7 @@
    "summary": "الطلاق في هولندا خطوة بخطوة: المحامي والوقت، خطة الأبوة، نفقة الأطفال والشريك، الحضانة، الاعتراف بالطفل، والإقامة بعد الطلاق.",
    "url": "https://gidsnederland.nl/articles/divorce-children-alimony-custody.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/divorce-children-alimony-custody.html",
     "nl": "https://gidsnederland.nl/nl/articles/divorce-children-alimony-custody.html",
@@ -703,7 +703,7 @@
    "summary": "بدل الإيجار huurtoeslag 2026: لا سقف للإيجار كشرط بعد الآن، لكن الحساب على إيجار أقصى 932.93 يورو، وحد الأصول 38,479 يورو للساكن. الشروط والأمثلة.",
    "url": "https://gidsnederland.nl/articles/housing-rent-allowance-2026.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/housing-rent-allowance-2026.html",
     "nl": "https://gidsnederland.nl/nl/articles/housing-rent-allowance-2026.html",
@@ -787,7 +787,7 @@
    "summary": "حقوق من يرعى قريباً مريضاً في هولندا (mantelzorg): إجازة الطوارئ، إجازة الرعاية القصيرة 70% والطويلة، راحة مؤقتة، تقدير البلدية، ومثال حساب.",
    "url": "https://gidsnederland.nl/articles/informal-care-mantelzorg.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/informal-care-mantelzorg.html",
     "nl": "https://gidsnederland.nl/nl/articles/informal-care-mantelzorg.html",
@@ -843,7 +843,7 @@
    "summary": "مخصصات الأطفال kinderbijslag 2026: من 298.40 إلى 426.29 يورو لكل طفل في الربع حسب العمر. مواعيد الدفع، شروط عمر 16 و17، والطلب عبر Mijn SVB.",
    "url": "https://gidsnederland.nl/articles/kinderbijslag-guide.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/kinderbijslag-guide.html",
     "nl": "https://gidsnederland.nl/nl/articles/kinderbijslag-guide.html",
@@ -857,7 +857,7 @@
    "summary": "ميزانية الطفل kindgebonden budget 2026: الشروط، حد الأصول 146,011 يورو (184,633 مع الشريك)، والزيادة عند 12 و16 سنة وللوالد الوحيد.",
    "url": "https://gidsnederland.nl/articles/kindgebonden-budget-guide.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/kindgebonden-budget-guide.html",
     "nl": "https://gidsnederland.nl/nl/articles/kindgebonden-budget-guide.html",
@@ -913,7 +913,7 @@
    "summary": "الفرق بين الزواج والشراكة المسجلة وعقد السكن المشترك، الأوراق المطلوبة لغير الهولنديين، تسجيل زواج تم في الخارج، ومن يملك ماذا بعد الزواج.",
    "url": "https://gidsnederland.nl/articles/marriage-partnership-cohabitation.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/marriage-partnership-cohabitation.html",
     "nl": "https://gidsnederland.nl/nl/articles/marriage-partnership-cohabitation.html",
@@ -1053,7 +1053,7 @@
    "summary": "من يملك السلطة على الطفل في هولندا، الاعتراف بالطفل، الوصي عند الوفاة، ماذا يعني تدخل Raad voor de Kinderbescherming، وكيف تصير عائلة بديلة.",
    "url": "https://gidsnederland.nl/articles/parental-authority-foster.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/parental-authority-foster.html",
     "nl": "https://gidsnederland.nl/nl/articles/parental-authority-foster.html",
@@ -1123,7 +1123,7 @@
    "summary": "الحمل والولادة في هولندا: متى تتصلين بالقابلة (verloskundige)، الفحوصات المجانية، kraamzorg بـ5.70 يورو للساعة، وتسجيل المولود خلال 3 أيام.",
    "url": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
     "nl": "https://gidsnederland.nl/nl/articles/pregnancy-newborn-care.html",
@@ -1134,7 +1134,7 @@
   {
    "id": "prinsjesdag-2026-changes",
    "title": "Prinsjesdag 2026",
-   "summary": "خطط Prinsjesdag (15 سبتمبر 2026) لعام 2027: الضرائب، البدلات، المخاطرة الذاتية 400 يورو، نهاية المقاصة للألواح الشمسية، وما ينتظر موافقة البرلمان.",
+   "summary": "خطط Prinsjesdag (15 سبتمبر 2026) لعام 2027: الضرائب، المرتجعات الضريبية، المخاطرة الذاتية 400 يورو، نهاية المقاصة للألواح الشمسية، وما ينتظر موافقة البرلمان.",
    "url": "https://gidsnederland.nl/articles/prinsjesdag-2026-changes.html",
    "topic": "money",
    "topic_label": "المال والضرائب",
@@ -1249,7 +1249,7 @@
    "summary": "دعم الوالد الوحيد في هولندا 2026: إضافة الوالد الوحيد في ميزانية الأطفال، خصم IACK حتى 3,032 يورو، بدل حضانة حتى 96%، ومساعدة اجتماعية أعلى.",
    "url": "https://gidsnederland.nl/articles/single-parent-support.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/single-parent-support.html",
     "nl": "https://gidsnederland.nl/nl/articles/single-parent-support.html",
@@ -1263,7 +1263,7 @@
    "summary": "المساعدة الاجتماعية bijstand 2027: من 1 يناير 1,448.05 يورو شهرياً للشخص الوحيد و2,068.63 للزوجين، حد المدخرات 8,265 يورو، الالتزامات وشرط اللغة 1F.",
    "url": "https://gidsnederland.nl/articles/social-assistance-bijstand.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/social-assistance-bijstand.html",
     "nl": "https://gidsnederland.nl/nl/articles/social-assistance-bijstand.html",
@@ -1305,7 +1305,7 @@
    "summary": "المساعدة الخاصة (bijzondere bijstand) للتكاليف الضرورية المفاجئة: الشروط، القدرة على الدفع، الطلب قبل الشراء، وبدل الدخل الفردي (إنسخيدة 2026: 120 يورو).",
    "url": "https://gidsnederland.nl/articles/special-assistance-bijzondere-bijstand.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/special-assistance-bijzondere-bijstand.html",
     "nl": "https://gidsnederland.nl/nl/articles/special-assistance-bijzondere-bijstand.html",
@@ -1389,7 +1389,7 @@
    "summary": "كيف تحدّث دخلك في Toeslagen 2026: أبلغ كل تغيير خلال 4 أسابيع، احسب toetsingsinkomen من قسيمة الراتب، وإن طُلب الاسترداد فخطة سداد حتى 24 شهراً.",
    "url": "https://gidsnederland.nl/articles/toeslagen-income-update.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/toeslagen-income-update.html",
     "nl": "https://gidsnederland.nl/nl/articles/toeslagen-income-update.html",
@@ -1399,11 +1399,11 @@
   },
   {
    "id": "toeslagpartner-guide",
-   "title": "شريك البدلات (Toeslagpartner) في هولندا 2026",
-   "summary": "شريك البدلات toeslagpartner: الزوج دائماً شريك، ومتى يصبح المساكن شريكاً (6 حالات)، الزوج في الخارج أو بلا إقامة، الانفصال، ومهلة 4 أسابيع للإبلاغ.",
+   "title": "شريك المرتجعات الضريبية (Toeslagpartner) في هولندا 2026",
+   "summary": "شريك المرتجعات الضريبية toeslagpartner: الزوج دائماً شريك، ومتى يصبح المساكن شريكاً (6 حالات)، الزوج في الخارج أو بلا إقامة، الانفصال، ومهلة 4 أسابيع للإبلاغ.",
    "url": "https://gidsnederland.nl/articles/toeslagpartner-guide.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/toeslagpartner-guide.html",
     "nl": "https://gidsnederland.nl/nl/articles/toeslagpartner-guide.html",
@@ -1445,7 +1445,7 @@
    "summary": "قائمة عمر 18 في هولندا: التأمين الصحي، zorgtoeslag، DigiD، دعم الدراسة، الضريبة، التبرع بالأعضاء، والمساعدات التي تتوقف عند الأهل، بالترتيب الزمني.",
    "url": "https://gidsnederland.nl/articles/turning-18-checklist.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/turning-18-checklist.html",
     "nl": "https://gidsnederland.nl/nl/articles/turning-18-checklist.html",
@@ -1515,7 +1515,7 @@
    "summary": "دعم Wmo من البلدية 2026: مساعدة منزلية وكرسي متحرك وتعديل البيت، بحث خلال 6 أسابيع، مساهمة 21.80 يورو شهرياً، واعتراض خلال 6 أسابيع.",
    "url": "https://gidsnederland.nl/articles/wmo-home-support.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/wmo-home-support.html",
     "nl": "https://gidsnederland.nl/nl/articles/wmo-home-support.html",
@@ -1529,7 +1529,7 @@
    "summary": "معاش العمل pensioen: كيف ترى رصيدك في دقيقتين، تغيير العمل، البطالة والمرض، معاش الشريك، التقاعد المبكر، القواعد الجديدة، ومن يعمل لحسابه.",
    "url": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/work-pension-netherlands.html",
     "nl": "https://gidsnederland.nl/nl/articles/work-pension-netherlands.html",
@@ -1554,7 +1554,7 @@
   {
    "id": "year-end-checklist-2026",
    "title": "قائمة نهاية السنة 2026",
-   "summary": "قائمة نهاية السنة 2026 في هولندا: غيّر التأمين الصحي قبل 31 ديسمبر، حدّث دخل 2027 في البدلات، وحضّر لصندوق الطاقة (التقديم 4 يناير – 7 مايو 2027).",
+   "summary": "قائمة نهاية السنة 2026 في هولندا: غيّر التأمين الصحي قبل 31 ديسمبر، حدّث دخل 2027 في المرتجعات الضريبية، وحضّر لصندوق الطاقة (التقديم 4 يناير – 7 مايو 2027).",
    "url": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
    "topic": "money",
    "topic_label": "المال والضرائب",
@@ -1599,7 +1599,7 @@
    "summary": "بدل الرعاية الصحية (zorgtoeslag) 2026: حد الدخل 40,857 يورو للأعزب و51,142 مع الشريك، حد الأصول، الجدول الرسمي للمبلغ الشهري وأمثلة محسوبة.",
    "url": "https://gidsnederland.nl/articles/zorgtoeslag-guide.html",
    "topic": "benefits",
-   "topic_label": "الإعانات والبدلات",
+   "topic_label": "الإعانات والمرتجعات الضريبية",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/zorgtoeslag-guide.html",
     "nl": "https://gidsnederland.nl/nl/articles/zorgtoeslag-guide.html",

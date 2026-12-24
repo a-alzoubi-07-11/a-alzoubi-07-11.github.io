@@ -6,7 +6,7 @@ from build_page import page, tool_head, SITE  # noqa: E402
 
 P = 'calculators/werk-route.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/toeslagen-check.css?v=1">'
-        '<link rel="stylesheet" href="/assets/werk-route.css?v=2"><script src="/assets/werk-route.js?v=1" defer></script><script src="/assets/jobs.js?v=2" defer></script>')
+        '<link rel="stylesheet" href="/assets/werk-route.css?v=2"><script src="/assets/werk-route.js?v=2" defer></script><script src="/assets/jobs.js?v=2" defer></script>')
 RO = 'https://www.rijksoverheid.nl/'
 SRC = [('Rijksoverheid · Mogen asielzoekers werken?', RO + 'documenten/vraag-en-antwoord/asielbeleid/mogen-asielzoekers-werken'),
        ('UWV · Werkvergunning asielzoeker', 'https://www.uwv.nl/nl/werkvergunning/asielzoeker'),
