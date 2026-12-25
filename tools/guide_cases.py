@@ -5,7 +5,7 @@ Texts: tools/articles/cases/<slug>.txt. One case = four lines, a blank line betw
   ar: السؤال أو الحالة = الجواب
   nl: de situatie = het antwoord
   en: the situation = the answer
-  src: https://official-page...            (must be read before writing the case)
+  src: https://official-page...            (must be read before writing the case; two pages: a space between)
 
 Markup in the answer: **bold**, *Dutch word*, [text](a:slug) guide, [text](t:tool) tool, [text](p:page) other page.
 Run:  python3 tools/guide_cases.py   (safe to run again; run it after run_batch.py or en_build.py, a rebuild drops the block)
@@ -43,9 +43,11 @@ def block(cases, lang):
     li = ""
     for c in cases:
         q, a = c[lang].split(" = ", 1)
-        host = urlsplit(c["src"]).netloc.removeprefix("www.")
-        li += (f"<li><strong>{inline(q, lang)}</strong><p>{inline(a, lang)}</p>"
-               f'<a class="case-src" href="{c["src"]}" target="_blank" rel="noopener">{LINK[lang]}: <bdi>{host}</bdi></a></li>')
+        urls = c["src"].split()
+        links = " ".join(
+            f'<a class="case-src" href="{u}" target="_blank" rel="noopener">{LINK[lang]}{f" {n}" if len(urls) > 1 else ""}: '
+            f'<bdi>{urlsplit(u).netloc.removeprefix("www.")}</bdi></a>' for n, u in enumerate(urls, 1))
+        li += f"<li><strong>{inline(q, lang)}</strong><p>{inline(a, lang)}</p>{links}</li>"
     return f'<section class="guide-cases" id="cases"><h2>{HEAD[lang]}</h2><ul>{li}</ul></section>'
 
 
