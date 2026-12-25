@@ -33,6 +33,22 @@
         "https://gidsnederland.nl/mbo-beroepen.html"
       ],
       "submitted_at": "2026-12-24T10:11:39+00:00"
+    },
+    {
+      "date": "2026-12-25",
+      "status": "waiting_for_deploy",
+      "urls": [
+        "https://gidsnederland.nl/calculators/mijn-agenda.html",
+        "https://gidsnederland.nl/niveautest.html",
+        "https://gidsnederland.nl/organisations.html",
+        "https://gidsnederland.nl/taal-oefenen.html",
+        "https://gidsnederland.nl/vacature-plaatsen.html",
+        "https://gidsnederland.nl/vaktaal.html",
+        "https://gidsnederland.nl/articles/bank-account-cash-rules-2027.html",
+        "https://gidsnederland.nl/articles/bbz-start-business-from-benefits.html",
+        "https://gidsnederland.nl/articles/benefits-abroad.html",
+        "https://gidsnederland.nl/articles/bicycle-ebike-fatbike-rules.html"
+      ]
     }
   ]
 }
