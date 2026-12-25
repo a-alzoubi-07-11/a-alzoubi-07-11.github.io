@@ -1,0 +1,259 @@
+slug: gifts-zakat-anbi-tax-savings-box-3
+read: 25
+=== src
+Belastingdienst · Gift aftrekken | Tax Administration · Deducting a gift (Dutch) | https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/gift-aftrekken
+Belastingdienst · Heffingsvrij vermogen box 3 | Tax Administration · Tax-free assets in box 3 (Dutch) | https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/heffingsvrij-vermogen
+Belastingdienst · Berekening box 3-inkomen 2027 | Tax Administration · Calculating box 3 income 2027 (Dutch) | https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027
+Belastingdienst · Kosten voor een ANBI als gift | Tax Administration · Costs for an ANBI as a gift (Dutch) | https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/kosten-voor-anbi-aftrekken-als-gift
+=== ar
+title: الزكاة والتبرعات والمدخرات: متى تسترد ضريبة، ومتى تدفع عن مالك وبيتك في الخارج؟
+crumb: الزكاة والتبرع والمدخرات
+seo_title: خصم الزكاة والتبرع من الضريبة وbox 3 لعام 2027
+desc: زكاتك أو تبرعك للمسجد يخصم من الضريبة إذا كانت الجهة ANBI ودفعت بالبنك. الحد الأدنى 60 يورو، المدخرات المعفاة 60280 يورو في 2027، والبيت في الخارج.
+--- sum
+- الزكاة أو التبرع يُخصم من الضريبة فقط إذا كانت الجهة **ANBI** ودفعت **بالبنك**. **النقد لا يُخصم**.
+- التبرع العادي: ما فوق **1% من دخلك** (على الأقل 60 يورو).
+- تبرع ثابت 5 سنوات باتفاق مكتوب: يُخصم **من أول يورو**.
+- مدخراتك أقل من **60280 يورو** في 2027 (للزوجين 120560)؟ لا تدفع عنها ضريبة.
+- **بيت أو أرض في سوريا أو غيرها** يُحسب ضمن أملاكك، ويجب أن تذكره.
+--- body
+## check | هل يُخصم تبرعك؟
+| ماذا فعلت؟ | يُخصم؟ |
+| حوّلت بالبنك لمسجد أو جمعية معها ANBI | نعم |
+| وضعت نقداً في صندوق المسجد | لا |
+| أرسلت مالاً لعائلتك في الخارج | لا |
+| تبرعت لشخص مريض أو حملة على الإنترنت | لا، إلا إذا كانت الجهة ANBI |
+| زكاة الفطر نقداً | لا |
+| أعطيت ملابس لمتجر خيري معه ANBI | ممكن مع إثبات القيمة |
+| تطوعت ودفعت المواصلات من جيبك | ممكن: 0.25 يورو للكيلومتر بسيارتك إذا كانت الجهة عادة تعوّض |
+
+**كيف أعرف ANBI؟** ابحث في موقع Belastingdienst عن *ANBI opzoeken* واكتب اسم المسجد أو الجمعية. افعل ذلك قبل أن تدفع.
+
+## calc | كم أسترد؟ مثال بالأرقام
+### مثال توضيحي
+خالد دخله 35000 يورو. دفع زكاة وتبرعات 1100 يورو بالبنك لجمعية ANBI.
+
+| الخطوة | المبلغ |
+| الحد الأدنى: 1% من 35000 | 350 يورو |
+| ما يُخصم: 1100 ناقص 350 | 750 يورو |
+| الحد الأعلى: 10% من الدخل | 3500 يورو، لم يصل إليه |
+
+الـ 750 تنزل من دخله قبل الضريبة. كم يسترد؟ حسب شريحته. إذا كان له شريك ضريبي، يُجمع الدخلان والتبرعات.
+
+**تعطي كل سنة لنفس الجهة؟** وقّع اتفاق **periodieke gift** معها لخمس سنوات على الأقل بمبلغ ثابت. حينها لا يوجد حد أدنى، وخالد كان سيخصم 1100 كاملة.
+
+## how | كيف أسجلها؟
+1. احفظ كشوف البنك وتأكيد الجهة.
+2. في إقرار السنة (من 1 مارس) افتح *Aftrekposten* ثم *Giften*.
+3. اكتب اسم الجهة والمبلغ. البرنامج يحسب الحد وحده.
+4. نسيت سنة سابقة؟ يمكنك تعديلها حتى 5 سنوات. اقرأ [الإقرار السنوي](a:annual-tax-return-2026).
+
+## savings | مدخراتي وbox 3
+الدولة تنظر إلى ما تملكه في **1 يناير**.
+
+| 2027 | وحدك | مع شريك |
+| معفى من الضريبة | 60280 يورو | 120560 يورو |
+| 2026 للمقارنة | 59357 يورو | 118714 يورو |
+
+فوق هذا الحد تحسب الدولة ربحاً مفترضاً، ثم ضريبة على الربح:
+- مال في البنك، هنا أو في الخارج: 1.27% (مؤقت).
+- بيت ثانٍ أو أرض هنا أو في الخارج، ذهب للاستثمار، أسهم، عملات رقمية: 6.38%.
+- ديون: 2.85% (مؤقت).
+
+ربحك الحقيقي كان أقل؟ يمكنك أن تعطيه بعد السنة.
+
+**انتبه:** المدخرات لها حدود أخرى تماماً في [المرتجعات الضريبية](t:toeslagen-check) وفي [bijstand](a:social-assistance-bijstand). قد لا تدفع ضريبة لكن تخسر بدل الإيجار.
+
+## abroad | عندي بيت في بلدي
+- البيت أو الأرض أو حصتك من ميراث: اذكرها في إقرار الضريبة.
+- القيمة: سعر السوق المعقول. احتفظ بصورة من السند أو تقدير.
+- بيت مدمّر أو لا تستطيع أن تصل إليه أو لا تستطيع أن تبيعه؟ قد تكون قيمته قليلة. اشرح ذلك واسأل خبيراً أو *Belastingtelefoon*.
+- على bijstand؟ أخبر البلدية أيضاً. إخفاء ملك في الخارج من أكثر أسباب استرجاع المساعدة.
+
+## give | أعطيت أو أخذت هدية مال
+هدية كبيرة من الأهل أو للأولاد لها **ضريبة هدايا** مع إعفاء سنوي مختلف حسب القرابة. الدولة تنشر الأرقام كل سنة. القرض بين الأقارب: اكتبه على ورقة موقعة.
+--- faq
+? هل زكاة المال كلها تُخصم؟
+فقط الجزء الذي حولته بالبنك إلى جهة ANBI. ما أعطيته لأشخاص مباشرة لا يُخصم.
+? المسجد ليس ANBI، ماذا أفعل؟
+اسأل الإدارة إن كانت تستطيع أن تطلب الصفة. التبرع مسموح طبعاً، لكن بلا خصم.
+? لا أدفع ضريبة دخل، هل أستفيد من الخصم؟
+إذا كنت لا تدفع ضريبة فلا يوجد ما تسترده. قد يستعمله شريكك الضريبي.
+? هل يعرفون أن عندي حساباً في الخارج؟
+كثير من الدول تتبادل بيانات البنوك. اذكره. إذا نسيت سنوات سابقة فصحح بنفسك قبل أن يسألوا.
+? الذهب الذي تلبسه زوجتي؟
+الذهب للاستعمال الشخصي عادة لا يُحسب. سبائك أو ذهب للاستثمار يُحسب.
+? أحتفظ بنقد في البيت، هل أذكره؟
+نعم، ما فوق الإعفاء الصغير يُحسب مع المدخرات. واقرأ [قواعد النقد](a:bank-account-cash-rules-2027).
+? ما الفرق بين الشريك الضريبي والزوج؟
+غالباً الزوج هو الشريك الضريبي. حالات أخرى في [دليل الشريك](a:toeslagpartner-guide).
+? أريد مساعدة مجانية في الإقرار؟
+المكتبات ونقابات العمال وبعض المنظمات تساعد في مارس وأبريل. احجز مبكراً.
+=== nl
+title: Zakat, giften en spaargeld: wanneer krijg je belasting terug en wanneer betaal je over vermogen?
+crumb: Giften, zakat en spaargeld
+seo_title: Zakat en giften aftrekken en box 3 in 2027
+desc: Zakat of een gift aan de moskee is aftrekbaar bij een ANBI en via de bank. Drempel minimaal € 60, vrij vermogen € 60.280 in 2027 en wat je doet met een huis in het buitenland.
+--- sum
+- Zakat of een gift is alleen aftrekbaar als de organisatie een **ANBI** is en je **via de bank** betaalt. **Contant geld telt niet.**
+- Gewone gift: het deel boven **1% van je inkomen** (minimaal € 60).
+- Leg je een vast bedrag voor 5 jaar vast? Dan is alles aftrekbaar, **vanaf de eerste euro**.
+- Heb je in 2027 minder dan **€ 60.280** vermogen (partners € 120.560)? Dan betaal je geen belasting in box 3.
+- Een **huis of grond in het buitenland** telt mee en moet je opgeven.
+--- body
+## check | Is jouw gift aftrekbaar?
+| Wat deed je? | Aftrekbaar? |
+| Via de bank betaald aan een moskee of organisatie met ANBI-status | ja |
+| Contant geld in de collectebus | nee |
+| Geld gestuurd naar familie in het buitenland | nee |
+| Gegeven aan een ziek persoon of online actie | nee, behalve als de ontvanger een ANBI is |
+| Zakat al-fitr contant | nee |
+| Kleding aan een kringloop met ANBI-status | kan, met bewijs van de waarde |
+| Vrijwilligerswerk en zelf reiskosten betaald | kan: € 0,25 per kilometer met je auto als de organisatie die normaal vergoedt |
+
+**Hoe weet ik of het een ANBI is?** Zoek bij de Belastingdienst naar *ANBI opzoeken* en vul de naam in. Doe dat voordat je betaalt.
+
+## calc | Hoeveel krijg ik terug? Een voorbeeld
+### Voorbeeld ter illustratie
+Khaled verdient € 35.000. Hij betaalt € 1.100 zakat en giften via de bank aan een ANBI.
+
+| Stap | Bedrag |
+| Drempel: 1% van € 35.000 | € 350 |
+| Aftrekbaar: € 1.100 min € 350 | € 750 |
+| Maximum: 10% van het inkomen | € 3.500, niet bereikt |
+
+De € 750 gaat van zijn inkomen af voordat de belasting wordt berekend. Wat hij terugkrijgt, hangt af van zijn belastingschijf. Met een fiscale partner tel je inkomens en giften bij elkaar op.
+
+**Geef je elk jaar aan dezelfde organisatie?** Sluit dan een **periodieke gift** af: een vast bedrag voor minstens 5 jaar. Dan is er geen drempel en had Khaled de hele € 1.100 mogen aftrekken.
+
+## how | Zo geef je het op
+1. Bewaar je bankafschriften en de bevestiging van de organisatie.
+2. Kies in je aangifte (vanaf 1 maart) *Aftrekposten* en dan *Giften*.
+3. Vul de naam en het bedrag in. Het programma berekent de drempel.
+4. Een eerder jaar vergeten? Je kunt tot 5 jaar terug aanpassen. Lees [de aangifte](a:annual-tax-return-2026).
+
+## savings | Mijn spaargeld en box 3
+De Belastingdienst kijkt naar je bezit op **1 januari**.
+
+| 2027 | Alleen | Met partner |
+| Vrij van belasting | € 60.280 | € 120.560 |
+| Ter vergelijking 2026 | € 59.357 | € 118.714 |
+
+Daarboven rekent de Belastingdienst met een verwacht rendement en betaal je daar belasting over:
+- Geld op de bank, hier of in het buitenland: 1,27% (voorlopig).
+- Tweede huis of grond hier of in het buitenland, goud als belegging, aandelen, crypto: 6,38%.
+- Schulden: 2,85% (voorlopig).
+
+Was je echte rendement lager? Dan kun je dat na afloop van het jaar doorgeven.
+
+**Let op:** voor [toeslagen](t:toeslagen-check) en [bijstand](a:social-assistance-bijstand) gelden andere vermogensgrenzen. Je betaalt soms geen belasting, maar verliest wel je huurtoeslag.
+
+## abroad | Ik heb een huis in mijn geboorteland
+- Een huis, grond of een deel van een erfenis: geef het op in je aangifte.
+- Waarde: een redelijke marktprijs. Bewaar een kopie van het eigendomsbewijs of een taxatie.
+- Is het huis verwoest, kun je er niet heen of kun je het niet verkopen? Dan is de waarde misschien laag. Leg dat uit en vraag een adviseur of de *BelastingTelefoon*.
+- Heb je bijstand? Meld het ook bij de gemeente. Verzwegen bezit in het buitenland is een bekende reden om bijstand terug te betalen.
+
+## give | Ik gaf of kreeg geld van familie
+Over een grote schenking van ouders of aan kinderen kun je **schenkbelasting** betalen. De vrijstelling verschilt per relatie en verandert elk jaar. Leen je geld van familie, zet dat dan op papier met een handtekening.
+--- faq
+? Is al mijn zakat aftrekbaar?
+Alleen het deel dat je via de bank aan een ANBI betaalde. Wat je direct aan mensen gaf, telt niet.
+? Onze moskee is geen ANBI.
+Vraag het bestuur of ze de status willen aanvragen. Geven mag natuurlijk altijd, maar zonder aftrek.
+? Ik betaal geen inkomstenbelasting. Heb ik er iets aan?
+Als je geen belasting betaalt, kun je niets terugkrijgen. Je fiscale partner kan de aftrek soms gebruiken.
+? Weten ze dat ik een rekening in het buitenland heb?
+Veel landen wisselen bankgegevens uit. Geef de rekening dus op. Vergeten in eerdere jaren? Verbeter het zelf voordat ze ernaar vragen.
+? Telt het goud van mijn vrouw mee?
+Sieraden voor eigen gebruik meestal niet. Goudstaven of goud als belegging wel.
+? Ik bewaar contant geld thuis.
+Boven een kleine vrijstelling telt het mee als spaargeld. Lees ook de [regels voor contant geld](a:bank-account-cash-rules-2027).
+? Is mijn man altijd mijn fiscale partner?
+Meestal wel als jullie getrouwd zijn. Andere situaties staan in de [partnergids](a:toeslagpartner-guide).
+? Wie helpt gratis met de aangifte?
+Bibliotheken, vakbonden en sommige organisaties helpen in maart en april. Maak op tijd een afspraak.
+=== en
+title: Zakat, gifts and savings: when do you get tax back and when do you pay on assets?
+crumb: Gifts, zakat and savings
+seo_title: Deducting zakat and gifts, and box 3 in 2027
+desc: Zakat or a gift to the mosque is deductible if it is an ANBI and you pay by bank. Threshold at least €60, tax-free assets €60,280 in 2027 and what to do with a house abroad.
+--- sum
+- Zakat or a gift is only deductible if the organisation is an **ANBI** (registered charity) and you pay **by bank**. **Cash does not count.**
+- Ordinary gift: the part above **1% of your income** (at least €60).
+- Do you commit to a fixed amount for 5 years? Then all of it is deductible, **from the first euro**.
+- Do you have less than **€60,280** in assets in 2027 (partners €120,560)? Then you pay no tax in box 3.
+- A **house or land abroad** counts and must be declared.
+--- body
+## check | Is your gift deductible?
+| What did you do? | Deductible? |
+| Paid by bank to a mosque or organisation with ANBI status | yes |
+| Cash in the collection box | no |
+| Sent money to family abroad | no |
+| Gave to a sick person or online campaign | no, unless the recipient is an ANBI |
+| Zakat al-fitr in cash | no |
+| Clothes to a charity shop with ANBI status | possible, with proof of the value |
+| Volunteered and paid your own travel | possible: €0.25 per kilometre by car if the organisation normally reimburses it |
+
+**How do I know if it is an ANBI?** Search the Tax Administration's site for *ANBI opzoeken* and enter the name. Do that before you pay.
+
+## calc | How much do I get back? An example
+### Illustrative example
+Khaled earns €35,000. He pays €1,100 in zakat and gifts by bank to an ANBI.
+
+| Step | Amount |
+| Threshold: 1% of €35,000 | €350 |
+| Deductible: €1,100 minus €350 | €750 |
+| Maximum: 10% of income | €3,500, not reached |
+
+The €750 comes off his income before tax is calculated. What he gets back depends on his tax bracket. With a tax partner you add up incomes and gifts.
+
+**Do you give to the same organisation every year?** Then agree a **periodieke gift** (periodic gift): a fixed amount for at least 5 years. Then there is no threshold and Khaled could have deducted the full €1,100.
+
+## how | How to declare it
+1. Keep your bank statements and the organisation's confirmation.
+2. In your tax return (from 1 March) choose *Aftrekposten* and then *Giften*.
+3. Enter the name and amount. The program works out the threshold.
+4. Forgot an earlier year? You can correct up to 5 years back. Read [the tax return](a:annual-tax-return-2026).
+
+## savings | My savings and box 3
+The Tax Administration looks at what you own on **1 January**.
+
+| 2027 | Alone | With partner |
+| Free of tax | €60,280 | €120,560 |
+| For comparison 2026 | €59,357 | €118,714 |
+
+Above that the Tax Administration uses an assumed return and you pay tax on it:
+- Money in the bank, here or abroad: 1.27% (provisional).
+- Second home or land here or abroad, gold as an investment, shares, crypto: 6.38%.
+- Debts: 2.85% (provisional).
+
+Was your real return lower? Then you can report that after the year ends.
+
+**Note:** [benefits](t:toeslagen-check) and [social assistance](a:social-assistance-bijstand) have different asset limits. You may pay no tax but still lose your housing allowance.
+
+## abroad | I have a house in my home country
+- A house, land or a share of an inheritance: declare it in your tax return.
+- Value: a reasonable market price. Keep a copy of the deed or a valuation.
+- Is the house destroyed, can you not go there or not sell it? Then its value may be low. Explain that and ask an adviser or the *BelastingTelefoon*.
+- Do you receive social assistance? Tell the municipality too. Hidden property abroad is a well-known reason for having to repay it.
+
+## give | I gave or received money from family
+A large gift from parents or to children can be subject to **gift tax**. The exemption differs per relationship and changes every year. If you borrow from family, put it on paper with a signature.
+--- faq
+? Is all my zakat deductible?
+Only the part you paid by bank to an ANBI. What you gave directly to people does not count.
+? Our mosque is not an ANBI.
+Ask the board whether they want to apply for the status. Giving is always allowed, of course, but without a deduction.
+? I pay no income tax. Is it of any use to me?
+If you pay no tax, you cannot get anything back. Your tax partner can sometimes use the deduction.
+? Do they know that I have an account abroad?
+Many countries exchange bank data. So declare the account. Forgotten in earlier years? Correct it yourself before they ask.
+? Does my wife's gold count?
+Jewellery for personal use usually does not. Gold bars or gold as an investment do.
+? I keep cash at home.
+Above a small exemption it counts as savings. Also read the [rules on cash](a:bank-account-cash-rules-2027).
+? Is my husband always my tax partner?
+Usually if you are married. Other situations are in the [partner guide](a:toeslagpartner-guide).
+? Who helps with the tax return for free?
+Libraries, trade unions and some organisations help in March and April. Make an appointment in time.
