@@ -1,9 +1,9 @@
 """Load a guide written as one plain text file (texts/<name>.txt) holding Arabic, Dutch and English together.
 
-File: 'slug:' line, '=== src' (one 'Dutch label | English label | url' per line), then '=== ar', '=== nl', '=== en'.
+File: 'slug:' line, optional 'read: <day>' line (day in December 2026 the sources were read, default 24), '=== src' (one 'Dutch label | English label | url' per line), then '=== ar', '=== nl', '=== en'.
 Each language: 'title: crumb: seo_title: desc: note:' lines, '--- sum' (list lines), '--- body', '--- faq' ('? question' then the answer).
 Body markup: '## id | Heading', '### Heading', '- item', '1. item', '| cell | cell |' (first row = header), blank line = new block,
-'> ' = muted note, **bold**, *Dutch sentence to say or send*, [text](a:slug) = guide and [text](t:tool) = tool in the same language, [text](https://...).
+'> ' = muted note, **bold**, *Dutch sentence to say or send*, [text](a:slug) = guide and [text](t:tool) = tool and [text](p:cv) = other site page in the same language, [text](https://...).
 """
 import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,9 +17,9 @@ NOTE = {
 def inline(s, lang):
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'\*([^*\n]+)\*', r'<em lang="nl" dir="ltr">\1</em>', s)
-    kinds = {'a': 'articles', 't': 'calculators'}
-    s = re.sub(r'\[([^\]]+)\]\(([at]):([a-z0-9-]+)(#[\w-]+)?\)',
-               lambda m: f'<a href="{PRE[lang]}{kinds[m[2]]}/{m[3]}.html{m[4] or ""}">{m[1]}</a>', s)
+    kinds = {'a': 'articles/', 't': 'calculators/', 'p': ''}
+    s = re.sub(r'\[([^\]]+)\]\(([atp]):([a-z0-9-]+)(#[\w-]+)?\)',
+               lambda m: f'<a href="{PRE[lang]}{kinds[m[2]]}{m[3]}.html{m[4] or ""}">{m[1]}</a>', s)
     return re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
 
 
@@ -60,6 +60,7 @@ def render(text, lang):
 def load(name):
     raw = open(os.path.join(HERE, 'texts', name + '.txt'), encoding='utf-8').read()
     slug = re.match(r'slug:\s*(\S+)', raw)[1]
+    day = (re.search(r'^read: (\d+)$', raw, re.M) or ['', '24'])[1]
     parts = dict(re.findall(r'^=== (\w+)\n(.*?)(?=^=== |\Z)', raw, re.S | re.M))
     src = [[c.strip() for c in l.split('|')] for l in parts['src'].strip().split('\n')]
     out = {}
@@ -67,7 +68,7 @@ def load(name):
         head, summ, body, faq = re.match(r'(.*?)^--- sum\n(.*?)^--- body\n(.*?)^--- faq\n(.*)', parts[lang], re.S | re.M).groups()
         d = dict(re.findall(r'^(\w+): (.*)$', head, re.M))
         note = d.pop('note', '')
-        d['src_note'] = (note + ' ' if note else '') + NOTE[lang]
+        d['src_note'] = (note + ' ' if note else '') + NOTE[lang].replace('24', day, 1)
         d['summary'] = '<ol>' + ''.join(f'<li>{inline(l[2:], lang)}</li>' for l in summ.strip().split('\n')) + '</ol>'
         d['body'] = render(body, lang)
         d['faq'] = [(q.strip(), inline(a.strip(), lang)) for q, a in re.findall(r'^\? (.*)\n((?:(?!\? ).*\n?)+)', faq, re.M)]
