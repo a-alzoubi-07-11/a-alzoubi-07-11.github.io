@@ -43,7 +43,7 @@ def items(s):
 def screen(s):
     """What to show while it is said: amounts, percentages and terms of days, weeks, months or years."""
     unit = r"(?: ?(?:يورو|%)| ?(?:يوم|أيام|أسبوع|أسابيع|شهر|أشهر|سنة|سنوات|ساعة|ساعات)[اًٍ]*)"
-    return list(dict.fromkeys(m.strip() for m in re.findall(r"(?:€ ?)?\d[\d.,]*" + unit, s)))[:4]
+    return list(dict.fromkeys(m.strip() for m in re.findall(r"(?:(?<![\d.,])(?!20\d\d )\d[\d.,]* ?(?:و|–|-|إلى|أو) ?)?(?:€ ?)?\d[\d.,]*" + unit, s)))[:4]
 
 
 def read(slug):
