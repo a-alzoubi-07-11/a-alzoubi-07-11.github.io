@@ -36,7 +36,7 @@
     },
     {
       "date": "2026-12-25",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/calculators/mijn-agenda.html",
         "https://gidsnederland.nl/niveautest.html",
@@ -48,7 +48,8 @@
         "https://gidsnederland.nl/articles/bbz-start-business-from-benefits.html",
         "https://gidsnederland.nl/articles/benefits-abroad.html",
         "https://gidsnederland.nl/articles/bicycle-ebike-fatbike-rules.html"
-      ]
+      ],
+      "submitted_at": "2026-12-25T16:51:37+00:00"
     }
   ]
 }
