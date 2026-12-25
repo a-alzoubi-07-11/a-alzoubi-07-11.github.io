@@ -114,6 +114,13 @@ a.tel{white-space:nowrap}
 .guide-tools strong{display:block;font-size:16px;line-height:1.45}
 .guide-tools small{display:block;font-size:14px;line-height:1.5;color:var(--ap-text-2)}
 @media print{.guide-tools{display:none}}
+/* special cases ("what if ...?") in guides, tools/guide_cases.py */
+.guide-cases ul{list-style:none;margin:0!important;padding:0!important}
+.guide-cases li{margin:0!important;padding:16px 0;border-top:1px solid var(--ap-sep)}
+.guide-cases li strong:first-child{display:block;font-size:18px;line-height:1.5}
+.guide-cases li p{margin:6px 0 8px!important}
+.guide-cases .case-src{font-size:14px;color:var(--ap-text-2)!important}
+.legal-line{max-width:760px;margin:12px auto!important;padding:0 16px;font-size:13px;line-height:1.7;color:var(--ap-text-2)}
 .toc{border-block-end:1px solid var(--ap-sep-soft)!important}
 .toc a{color:var(--ap-link)!important;text-decoration:none!important}
 .toc a:hover{text-decoration:underline!important}

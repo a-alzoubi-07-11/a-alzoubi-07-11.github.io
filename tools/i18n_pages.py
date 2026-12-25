@@ -149,6 +149,8 @@ def lookup(mem, key):
         return mem[k]
     if k in NODES:
         return NODES[k]
+    if k[:6] == '<span>' and k[6:-7] in NODES:
+        return '<span>' + NODES[k[6:-7]] + '</span>'
     if k in ('English', 'EN') or 'hreflang=' in k:
         return k  # language buttons are rewritten by tools/i18n.py
     m = re.match(r'Alle gidsen: (.+)$', k)
@@ -171,6 +173,7 @@ def en_of(rel):
 def process(rel, mem):
     src = strip((ROOT / rel).read_text(encoding='utf-8'))  # the own header is rebuilt in English
     src = re.sub(r'<nav class="guide-tools".*?</nav>', '', src, flags=re.S)  # added again by tools/guide_tools.py
+    src = re.sub(r'<p class="legal-line">.*?</p>|<section class="guide-cases".*?</section>|<li><a href="#cases">.*?</li>', '', src, flags=re.S)  # tools/legal_line.py, tools/guide_cases.py
     items = collect(src)
     missing, edits = [], []
     for s, e, inner in items:

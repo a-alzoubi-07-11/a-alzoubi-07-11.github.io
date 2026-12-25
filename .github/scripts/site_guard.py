@@ -141,6 +141,8 @@ def check_few_clicks(files: list[str]) -> None:
         if not f.endswith(".html"):
             continue
         text = (ROOT / f).read_text(encoding="utf-8", errors="replace")
+        if not re.match(r"\.|google[0-9a-f]+\.html$|(docs|reports|cloudflare|tests)/", f) and 'class="legal-line"' not in text:
+            bad("legal-line", f, "page does not say who is responsible and that it is no official body or legal advice (CLAUDE.md 3b); run python3 tools/legal_line.py")
         if re.match(r"((nl|en)/)?articles/", f) and 'class="guide-tools"' not in text:
             bad("beats-chatbot", f, "guide has no tool under its summary (CLAUDE.md 1b); add it to USE in tools/guide_tools.py and run it")
         m = re.search(r'<header class="site-header">.*?</header>', text, re.S)
