@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "tools/articles"))
 from text_guide import inline  # noqa: E402
 
 SRC = ROOT / "tools/articles/cases"
-HEAD = {"ar": "حالات خاصة: شو إذا…؟", "nl": "Bijzondere situaties: wat als …?", "en": "Special cases: what if …?"}
+HEAD = {"ar": "حالات خاصة: ماذا لو…؟", "nl": "Bijzondere situaties: wat als …?", "en": "Special cases: what if …?"}
 LINK = {"ar": "المصدر", "nl": "Bron", "en": "Source"}
 OLD = re.compile(r'<section class="guide-cases".*?</section>', re.S)
 OLD_TOC = re.compile(r'<li><a href="#cases">.*?</a></li>')
