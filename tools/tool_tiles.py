@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (icon, colour, ar_href, ar_title, ar_sub, nl_href, nl_title, nl_sub, is_new)
 TILES = [
+    ("<i class=gi-calendar aria-hidden=true></i>", "green", "/calculators/mijn-agenda.html", "مواعيدي 2027", "إيمتى بتنزل الفلوس وآخر المواعيد، بتقويم تليفونك",
+     "/nl/calculators/mijn-agenda.html", "Mijn agenda 2027", "Betaaldagen en deadlines in je telefoon", True),
     ("<i class=gi-euro aria-hidden=true></i>", "green", "/calculators/toeslagen-check.html", "شو بيطلعلك من مرتجعات ضريبية؟", "كل المرتجعات الضريبية بمكان واحد: المبلغ بالشهر ومن وين تقدّم",
      "/nl/calculators/toeslagen-check.html", "Welke toeslagen krijg je?", "Alles in één check: bedrag per maand en waar je het aanvraagt", True),
     ("<i class=gi-check aria-hidden=true></i>", "blue", "/niveautest.html", "حدد مستواك بالهولندية", "امتحان لكل المهارات من A1 إلى C1 مع تقرير",
@@ -86,6 +88,7 @@ TILES = [
 
 # English title / subtitle per tool, keyed by the Dutch href (English pages are used when they exist, else the Dutch page).
 EN = {
+    "/nl/calculators/mijn-agenda.html": ("My Dutch dates 2027", "Payment days and deadlines in your phone"),
     "/nl/calculators/werk-route.html": ("Route to work", "Your next step, programmes and a ready Dutch message"),
     "/nl/vacature-plaatsen.html": ("Place a vacancy", "For employers with a KVK number: free, no account"),
     "/nl/calculators/programmas-werk.html": ("Work programmes", "Which ones fit you and until when to sign up"),
@@ -128,7 +131,7 @@ EN = {
 _C = "/nl/calculators/"
 GROUPS = [
     ("money", "gi-euro", ("المال والمرتجعات الضريبية", "Geld en toeslagen", "Money and allowances"),
-     [_C + "toeslagen-check.html", _C + "zorgtoeslag.html", _C + "kindgebonden-budget.html", _C + "maandbudget.html"]),
+     [_C + "toeslagen-check.html", _C + "mijn-agenda.html", _C + "zorgtoeslag.html", _C + "kindgebonden-budget.html", _C + "maandbudget.html"]),
     ("work", "gi-briefcase", ("الشغل", "Werk", "Work"),
      [_C + "werk-route.html", _C + "stage-vinden.html", "/nl/mbo-beroepen.html", _C + "programmas-werk.html", _C + "netto-salaris.html", _C + "contract-check.html", "/nl/cv.html", "/nl/careers.html", "/nl/vacature-plaatsen.html"]),
     ("dutch", "gi-grad", ("الهولندي والدراسة", "Nederlands en studie", "Dutch and study"),

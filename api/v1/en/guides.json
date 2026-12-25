@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 114,
+ "count": 140,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "Housing and daily life",
@@ -96,6 +96,34 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "bank-account-cash-rules-2027",
+   "title": "ING App in Nederland: activeren, overzetten naar een nieuwe telefoon, pas blokkeren en veilig bankieren",
+   "summary": "Has the bank refused you? Read about the basic payment account, questions on where your money comes from and the new law of 1 January 2027: no fees for withdrawing or depositing notes.",
+   "url": "https://gidsnederland.nl/en/articles/bank-account-cash-rules-2027.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bank-account-cash-rules-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bank-account-cash-rules-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/bank-account-cash-rules-2027.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "bbz-start-business-from-benefits",
+   "title": "Starting a business while on benefits: Bbz and the starter loan in 2027",
+   "summary": "On social assistance or WW and want to start a business? Bbz offers income for up to 36 months and a starter loan up to €49,656 in 2027. Conditions, steps and mistakes to avoid.",
+   "url": "https://gidsnederland.nl/en/articles/bbz-start-business-from-benefits.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bbz-start-business-from-benefits.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bbz-start-business-from-benefits.html",
+    "en": "https://gidsnederland.nl/en/articles/bbz-start-business-from-benefits.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "benefits-abroad",
    "title": "Travelling or moving abroad on a Dutch benefit: how long may you stay away?",
    "summary": "How long may you leave the Netherlands on bijstand, WW, WIA, Wajong, AIO or AOW, how do you report it, and what happens to your benefit if you move abroad?",
@@ -122,6 +150,20 @@
     "en": "https://gidsnederland.nl/en/articles/bezwaar-objection-letter.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "bicycle-ebike-fatbike-rules",
+   "title": "Bicycles, e-bikes and fatbikes in the Netherlands",
+   "summary": "Rules for bicycles, e-bikes and fatbikes: speed, lights, phone and insurance, the plan for helmets under 18 from September 2027, and what to do if your bike is stolen.",
+   "url": "https://gidsnederland.nl/en/articles/bicycle-ebike-fatbike-rules.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/bicycle-ebike-fatbike-rules.html",
+    "nl": "https://gidsnederland.nl/nl/articles/bicycle-ebike-fatbike-rules.html",
+    "en": "https://gidsnederland.nl/en/articles/bicycle-ebike-fatbike-rules.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "birth-parental-leave",
@@ -292,6 +334,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "correct-name-birth-date-brp",
+   "title": "Correcting your name or date of birth in the Netherlands",
+   "summary": "Are you registered on 1 January or is your name misspelled? Start at your municipality (BRP), then the IND. Documents, steps and the difference from changing your name.",
+   "url": "https://gidsnederland.nl/en/articles/correct-name-birth-date-brp.html",
+   "topic": "residence",
+   "topic_label": "Residence and family reunification",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/correct-name-birth-date-brp.html",
+    "nl": "https://gidsnederland.nl/nl/articles/correct-name-birth-date-brp.html",
+    "en": "https://gidsnederland.nl/en/articles/correct-name-birth-date-brp.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "death-funeral-inheritance-anw",
    "title": "Death in the Netherlands",
    "summary": "What to do after a death: the first 24 hours, a quick (Islamic) burial or repatriation, inheritance and debts, and the Anw survivor benefit.",
@@ -376,6 +432,20 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "disability-work-wajong-support",
+   "title": "Working with a disability or chronic illness",
+   "summary": "Do you have a disability or chronic illness? The difference between Wajong, WIA and the municipality, who gets Wajong, what sheltered work is and what help your employer gets.",
+   "url": "https://gidsnederland.nl/en/articles/disability-work-wajong-support.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/disability-work-wajong-support.html",
+    "nl": "https://gidsnederland.nl/nl/articles/disability-work-wajong-support.html",
+    "en": "https://gidsnederland.nl/en/articles/disability-work-wajong-support.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "dismissal-rights-transitievergoeding",
    "title": "Dismissed in the Netherlands",
    "summary": "Dismissed? Do not sign at once. When dismissal is allowed, the transition payment with examples, notice, instant dismissal, illness, resigning and WW.",
@@ -402,6 +472,20 @@
     "en": "https://gidsnederland.nl/en/articles/divorce-children-alimony-custody.html"
    },
    "updated": "2026-12-24"
+  },
+  {
+   "id": "domestic-violence-forced-marriage",
+   "title": "Violence at home or a forced marriage",
+   "summary": "In danger now? 112. Free help day and night: 0800-2000. What happens after you call, where you can go with your children, your residence permit and forced marriage explained.",
+   "url": "https://gidsnederland.nl/en/articles/domestic-violence-forced-marriage.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/domestic-violence-forced-marriage.html",
+    "nl": "https://gidsnederland.nl/nl/articles/domestic-violence-forced-marriage.html",
+    "en": "https://gidsnederland.nl/en/articles/domestic-violence-forced-marriage.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "dutch-government-terms-glossary",
@@ -472,6 +556,20 @@
     "en": "https://gidsnederland.nl/en/articles/dutch-websites-social-media-guide.html"
    },
    "updated": "2026-12-24"
+  },
+  {
+   "id": "elderly-care-wlz-pgb",
+   "title": "Your father or mother needs care all day",
+   "summary": "Who pays for your parents' care? When to apply for the Wlz at the CIZ, at home or in a nursing home, how a pgb pays you as a relative and what the personal contribution is.",
+   "url": "https://gidsnederland.nl/en/articles/elderly-care-wlz-pgb.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/elderly-care-wlz-pgb.html",
+    "nl": "https://gidsnederland.nl/nl/articles/elderly-care-wlz-pgb.html",
+    "en": "https://gidsnederland.nl/en/articles/elderly-care-wlz-pgb.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "employment-contracts-labor-law-2026",
@@ -586,6 +684,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "fireworks-ban-new-year",
+   "title": "Fireworks ban in the Netherlands",
+   "summary": "Consumer fireworks have been banned since August 2026. See what is still allowed (F1 only), fines for adults and teenagers, buying in Belgium or online, and where to report.",
+   "url": "https://gidsnederland.nl/en/articles/fireworks-ban-new-year.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/fireworks-ban-new-year.html",
+    "nl": "https://gidsnederland.nl/nl/articles/fireworks-ban-new-year.html",
+    "en": "https://gidsnederland.nl/en/articles/fireworks-ban-new-year.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "flight-travel-rights",
    "title": "Flight delayed or cancelled",
    "summary": "Your rights when a flight is delayed or cancelled: €250 to €600, meals and hotel, lost luggage, the Dutch consent form for children and carrying cash.",
@@ -612,6 +724,20 @@
     "en": "https://gidsnederland.nl/en/articles/foreign-driving-license-exchange.html"
    },
    "updated": "2026-12-22"
+  },
+  {
+   "id": "gifts-zakat-anbi-tax-savings-box-3",
+   "title": "Zakat, gifts and savings",
+   "summary": "Zakat or a gift to the mosque is deductible if it is an ANBI and you pay by bank. Threshold at least €60, tax-free assets €60,280 in 2027 and what to do with a house abroad.",
+   "url": "https://gidsnederland.nl/en/articles/gifts-zakat-anbi-tax-savings-box-3.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/gifts-zakat-anbi-tax-savings-box-3.html",
+    "nl": "https://gidsnederland.nl/nl/articles/gifts-zakat-anbi-tax-savings-box-3.html",
+    "en": "https://gidsnederland.nl/en/articles/gifts-zakat-anbi-tax-savings-box-3.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "hbo-wo-university-newcomers",
@@ -656,6 +782,20 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "help-children-low-income-kindpakket",
+   "title": "Low income and children",
+   "summary": "Swimming lessons, sports, clothes, a bike or laptop for your child on a low income? How to apply for the kindpakket and Samen voor alle kinderen, also when you work.",
+   "url": "https://gidsnederland.nl/en/articles/help-children-low-income-kindpakket.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/help-children-low-income-kindpakket.html",
+    "nl": "https://gidsnederland.nl/nl/articles/help-children-low-income-kindpakket.html",
+    "en": "https://gidsnederland.nl/en/articles/help-children-low-income-kindpakket.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "holiday-days-allowance",
    "title": "Holiday days and holiday allowance in the Netherlands",
    "summary": "How many holiday days you get in the Netherlands, how to work out the 8% allowance, when your 2026 days expire, whether the employer may refuse, and sickness or leaving.",
@@ -698,6 +838,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "homeless-briefadres-shelter",
+   "title": "No home or sleeping at friends' places? Postal address, shelter and help from the municipality",
+   "summary": "Losing your home or sleeping at friends' places? Apply for a briefadres so that benefits and insurance continue. The municipality must register you if you cannot find an address.",
+   "url": "https://gidsnederland.nl/en/articles/homeless-briefadres-shelter.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/homeless-briefadres-shelter.html",
+    "nl": "https://gidsnederland.nl/nl/articles/homeless-briefadres-shelter.html",
+    "en": "https://gidsnederland.nl/en/articles/homeless-briefadres-shelter.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "housing-rent-allowance-2026",
    "title": "Rent allowance 2026",
    "summary": "Rent allowance 2026: no maximum rent limit any more, but calculated on at most € 932.93 basic rent and an asset limit of € 38,479 per resident.",
@@ -730,8 +884,8 @@
    "title": "Out-of-hours GP post (HAP): how to reach a GP in the evening, at night and at weekends, and when to call 112",
    "summary": "Ill in the evening or at the weekend in the Netherlands? Call the GP post first, not the emergency department. When to call, what happens, costs and 112.",
    "url": "https://gidsnederland.nl/en/articles/huisartsenpost-hap-out-of-hours-care.html",
-   "topic": "housing",
-   "topic_label": "Housing and daily life",
+   "topic": "other",
+   "topic_label": "",
    "languages": {
     "ar": "https://gidsnederland.nl/articles/huisartsenpost-hap-out-of-hours-care.html",
     "nl": "https://gidsnederland.nl/nl/articles/huisartsenpost-hap-out-of-hours-care.html",
@@ -838,6 +992,20 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "job-search-step-by-step-netherlands",
+   "title": "Finding work in the Netherlands, step by step: from CV to contract",
+   "summary": "A 14-day plan to find work in the Netherlands: your CV on werk.nl, a short letter in Dutch, interview questions with answers, your rights and what to check in the contract.",
+   "url": "https://gidsnederland.nl/en/articles/job-search-step-by-step-netherlands.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/job-search-step-by-step-netherlands.html",
+    "nl": "https://gidsnederland.nl/nl/articles/job-search-step-by-step-netherlands.html",
+    "en": "https://gidsnederland.nl/en/articles/job-search-step-by-step-netherlands.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "kinderbijslag-guide",
    "title": "Child benefit 2026: SVB amounts and how to apply",
    "summary": "Child benefit 2026: € 298.40 to € 426.29 per child per quarter, by age. Payment dates, rules at 16 and 17 and applying via Mijn SVB.",
@@ -878,6 +1046,20 @@
     "en": "https://gidsnederland.nl/en/articles/kvk-zzp-business-netherlands.html"
    },
    "updated": "2026-12-24"
+  },
+  {
+   "id": "leerbedrijf-bbl-work-and-learn",
+   "title": "Leerbedrijf and bbl: work for a wage and earn an mbo diploma at the same time",
+   "summary": "What a recognised training company (leerbedrijf) is, how to find a paid apprenticeship, what you pay in 2026 and 2027, and how your own company can become one.",
+   "url": "https://gidsnederland.nl/en/articles/leerbedrijf-bbl-work-and-learn.html",
+   "topic": "education",
+   "topic_label": "Study and education",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/leerbedrijf-bbl-work-and-learn.html",
+    "nl": "https://gidsnederland.nl/nl/articles/leerbedrijf-bbl-work-and-learn.html",
+    "en": "https://gidsnederland.nl/en/articles/leerbedrijf-bbl-work-and-learn.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "legal-aid-lawyer-toevoeging",
@@ -964,6 +1146,20 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "mbo-studentenfonds-studietoeslag",
+   "title": "Extra money for mbo students",
+   "summary": "A laptop or books from the mbo student fund, study allowance of €397.91 net a month or more from 2027, school fees, applying before 1 April and what a BSA means.",
+   "url": "https://gidsnederland.nl/en/articles/mbo-studentenfonds-studietoeslag.html",
+   "topic": "education",
+   "topic_label": "Study and education",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/mbo-studentenfonds-studietoeslag.html",
+    "nl": "https://gidsnederland.nl/nl/articles/mbo-studentenfonds-studietoeslag.html",
+    "en": "https://gidsnederland.nl/en/articles/mbo-studentenfonds-studietoeslag.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "medicines-pharmacy",
    "title": "Pharmacies and medicines in the Netherlands",
    "summary": "How Dutch pharmacies work: how much medicine you get the first time, what insurance pays and what you pay, a different brand, travelling with medicines and safe online buying.",
@@ -990,6 +1186,20 @@
     "en": "https://gidsnederland.nl/en/articles/mental-health-help-netherlands.html"
    },
    "updated": "2026-12-24"
+  },
+  {
+   "id": "military-service-letter-dienstplicht",
+   "title": "A letter from the Dutch army? What the dienstplichtbrief means at 17 or after naturalisation",
+   "summary": "The military service letter comes at 17 or if you become Dutch before 35. It is not a call-up and you do not have to do anything. About the survey, new plans and dual nationality.",
+   "url": "https://gidsnederland.nl/en/articles/military-service-letter-dienstplicht.html",
+   "topic": "residence",
+   "topic_label": "Residence and family reunification",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/military-service-letter-dienstplicht.html",
+    "nl": "https://gidsnederland.nl/nl/articles/military-service-letter-dienstplicht.html",
+    "en": "https://gidsnederland.nl/en/articles/military-service-letter-dienstplicht.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "minimum-wage-netherlands",
@@ -1046,6 +1256,34 @@
     "en": "https://gidsnederland.nl/en/articles/nt2-b1-exam-guide.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "open-restaurant-cafe-permits",
+   "title": "Opening a restaurant, café or food business: the permits in the right order",
+   "summary": "Check before you sign a lease: zoning, alcohol licence, registration with the NVWA, HACCP, terrace, music and Bibob screening. A list in order, with questions for your municipality.",
+   "url": "https://gidsnederland.nl/en/articles/open-restaurant-cafe-permits.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/open-restaurant-cafe-permits.html",
+    "nl": "https://gidsnederland.nl/nl/articles/open-restaurant-cafe-permits.html",
+    "en": "https://gidsnederland.nl/en/articles/open-restaurant-cafe-permits.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "organ-donor-register-choice",
+   "title": "Letter from the Dutch Donor Register",
+   "summary": "After 3 years in the Netherlands you get a letter from the Donor Register. No answer means 'no objection'. Choose yes, no or let your family decide with DigiD in two minutes.",
+   "url": "https://gidsnederland.nl/en/articles/organ-donor-register-choice.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/organ-donor-register-choice.html",
+    "nl": "https://gidsnederland.nl/nl/articles/organ-donor-register-choice.html",
+    "en": "https://gidsnederland.nl/en/articles/organ-donor-register-choice.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "parental-authority-foster",
@@ -1160,6 +1398,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "professional-driver-taxi-truck-bus",
+   "title": "Working as a driver: taxi, truck or bus, step by step",
+   "summary": "What you need to work as a taxi, truck or bus driver: licence, code 95, driver card, VOG and medical check. The right order, who may pay your training and mistakes that cost money.",
+   "url": "https://gidsnederland.nl/en/articles/professional-driver-taxi-truck-bus.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/professional-driver-taxi-truck-bus.html",
+    "nl": "https://gidsnederland.nl/nl/articles/professional-driver-taxi-truck-bus.html",
+    "en": "https://gidsnederland.nl/en/articles/professional-driver-taxi-truck-bus.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "renew-manage-driving-licence",
    "title": "Managing your Dutch driving licence",
    "summary": "Renew your Dutch driving licence online in 2 working days, what to do if it is lost or stolen, when you need a Health Declaration, novice points and trailers.",
@@ -1200,6 +1452,20 @@
     "en": "https://gidsnederland.nl/en/articles/scams-phishing-netherlands.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "schengen-visa-family-visit",
+   "title": "Inviting family to the Netherlands in 2027",
+   "summary": "Want to invite your mother or brother? A sponsor needs at least €2,385 gross a month from 2027, or your guest has €55 a day. Form 1310, travel insurance and objecting explained.",
+   "url": "https://gidsnederland.nl/en/articles/schengen-visa-family-visit.html",
+   "topic": "residence",
+   "topic_label": "Residence and family reunification",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/schengen-visa-family-visit.html",
+    "nl": "https://gidsnederland.nl/nl/articles/schengen-visa-family-visit.html",
+    "en": "https://gidsnederland.nl/en/articles/schengen-visa-family-visit.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "school-attendance-leave",
@@ -1300,6 +1566,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "solar-panels-after-2027",
+   "title": "Solar panels after 1 January 2027: net metering has ended, what do you do now?",
+   "summary": "Net metering (salderen) ends on 1 January 2027. See what you get for electricity you feed in, what feed-in costs are, how to use more of your own power and if a battery makes sense.",
+   "url": "https://gidsnederland.nl/en/articles/solar-panels-after-2027.html",
+   "topic": "money",
+   "topic_label": "Money and taxes",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/solar-panels-after-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/solar-panels-after-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/solar-panels-after-2027.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "special-assistance-bijzondere-bijstand",
    "title": "Special assistance and individual income supplement in 2026",
    "summary": "Special assistance (bijzondere bijstand) for unforeseen costs: conditions, ability to pay, applying in advance and the individual income supplement.",
@@ -1312,6 +1592,20 @@
     "en": "https://gidsnederland.nl/en/articles/special-assistance-bijzondere-bijstand.html"
    },
    "updated": "2026-12-24"
+  },
+  {
+   "id": "special-education-passend-onderwijs",
+   "title": "My child needs extra help at school",
+   "summary": "Autism, ADHD or trouble reading? The school must find a suitable place. How to enrol in writing, how many weeks the school has and what to do if it refuses your child.",
+   "url": "https://gidsnederland.nl/en/articles/special-education-passend-onderwijs.html",
+   "topic": "education",
+   "topic_label": "Study and education",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/special-education-passend-onderwijs.html",
+    "nl": "https://gidsnederland.nl/nl/articles/special-education-passend-onderwijs.html",
+    "en": "https://gidsnederland.nl/en/articles/special-education-passend-onderwijs.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "student-finance",
@@ -1426,6 +1720,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "travel-return-syria-home-country",
+   "title": "Travelling or returning to Syria or your home country with a Dutch residence permit",
+   "summary": "Can you lose your permit if you travel to Syria? What the IND says, who can travel safely, the 2026 Syria policy, help with voluntary return and what to close before you go.",
+   "url": "https://gidsnederland.nl/en/articles/travel-return-syria-home-country.html",
+   "topic": "residence",
+   "topic_label": "Residence and family reunification",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/travel-return-syria-home-country.html",
+    "nl": "https://gidsnederland.nl/nl/articles/travel-return-syria-home-country.html",
+    "en": "https://gidsnederland.nl/en/articles/travel-return-syria-home-country.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "trending-jobs-2026",
    "title": "In-demand professions in the Netherlands 2026–2027",
    "summary": "In-demand professions 2026–2027: 375,000 vacancies and 95 per 100 unemployed, examples from the UWV list in care, technology and construction, routes for newcomers.",
@@ -1480,6 +1788,34 @@
     "en": "https://gidsnederland.nl/en/articles/unemployment-benefit-ww.html"
    },
    "updated": "2026-12-20"
+  },
+  {
+   "id": "vaccinations-children-adults",
+   "title": "Vaccinations for children and adults",
+   "summary": "Vaccinations are free until 18, also if some are missing from your own country. Who gets the flu jab free, where adults go and whether a school may refuse a child without them.",
+   "url": "https://gidsnederland.nl/en/articles/vaccinations-children-adults.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/vaccinations-children-adults.html",
+    "nl": "https://gidsnederland.nl/nl/articles/vaccinations-children-adults.html",
+    "en": "https://gidsnederland.nl/en/articles/vaccinations-children-adults.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "vog-certificate-of-conduct",
+   "title": "VOG certificate of conduct: how to apply and what if you have a criminal record?",
+   "summary": "Does your employer ask for a VOG? Read when you need one, how to apply online or on paper, what to do with a fine or criminal record, and how to respond to a planned refusal.",
+   "url": "https://gidsnederland.nl/en/articles/vog-certificate-of-conduct.html",
+   "topic": "work",
+   "topic_label": "Work and salary",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/vog-certificate-of-conduct.html",
+    "nl": "https://gidsnederland.nl/nl/articles/vog-certificate-of-conduct.html",
+    "en": "https://gidsnederland.nl/en/articles/vog-certificate-of-conduct.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "voting-netherlands-march-2027",
@@ -1552,6 +1888,20 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "woz-value-objection-2027",
+   "title": "WOZ value 2027: check it and object for free within 6 weeks",
+   "summary": "Your WOZ letter arrives in early 2027. Learn what the value means, how to check it for free and how to object within 6 weeks. Also for tenants: the WOZ counts for your rent points.",
+   "url": "https://gidsnederland.nl/en/articles/woz-value-objection-2027.html",
+   "topic": "housing",
+   "topic_label": "Housing and daily life",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/woz-value-objection-2027.html",
+    "nl": "https://gidsnederland.nl/nl/articles/woz-value-objection-2027.html",
+    "en": "https://gidsnederland.nl/en/articles/woz-value-objection-2027.html"
+   },
+   "updated": "2026-12-25"
+  },
+  {
    "id": "year-end-checklist-2026",
    "title": "Year-end checklist 2026",
    "summary": "Year-end checklist 2026: switch health insurance before 31 December, report 2027 income to Allowances and the Energy Emergency Fund (4 January to 7 May 2027).",
@@ -1564,6 +1914,20 @@
     "en": "https://gidsnederland.nl/en/articles/year-end-checklist-2026.html"
    },
    "updated": "2026-12-24"
+  },
+  {
+   "id": "youth-help-jeugdhulp",
+   "title": "Help for parents and children",
+   "summary": "Is your child angry, sad or not sleeping? Who to call first, what the municipality does for free, your rights as a parent and the difference between voluntary help and a judge.",
+   "url": "https://gidsnederland.nl/en/articles/youth-help-jeugdhulp.html",
+   "topic": "benefits",
+   "topic_label": "Allowances and benefits",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/youth-help-jeugdhulp.html",
+    "nl": "https://gidsnederland.nl/nl/articles/youth-help-jeugdhulp.html",
+    "en": "https://gidsnederland.nl/en/articles/youth-help-jeugdhulp.html"
+   },
+   "updated": "2026-12-25"
   },
   {
    "id": "youth-jobs-internship-stage",

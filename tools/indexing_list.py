@@ -9,7 +9,7 @@ import subprocess, sys
 since = sys.argv[1] if len(sys.argv) > 1 else '3 days ago'
 out = subprocess.run(['git', 'log', f'--since={since}', '--diff-filter=A', '--name-only', '--pretty=format:'],
                      capture_output=True, text=True).stdout.split()
-SKIP = ('categories/', 'docs/', 'tools/', 'google', '404.html', 'refresh.html')
+SKIP = ('.', 'categories/', 'docs/', 'tools/', 'google', '404.html', 'refresh.html')
 seen, urls = set(), []
 for f in out:
     if not f.endswith('.html') or f.startswith(SKIP) or f.startswith('nl/categories') or f in seen:

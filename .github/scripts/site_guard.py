@@ -141,6 +141,8 @@ def check_few_clicks(files: list[str]) -> None:
         if not f.endswith(".html"):
             continue
         text = (ROOT / f).read_text(encoding="utf-8", errors="replace")
+        if re.match(r"((nl|en)/)?articles/", f) and 'class="guide-tools"' not in text:
+            bad("beats-chatbot", f, "guide has no tool under its summary (CLAUDE.md 1b); add it to USE in tools/guide_tools.py and run it")
         m = re.search(r'<header class="site-header">.*?</header>', text, re.S)
         if m and not re.search(r'<a href="(/nl|/en)?/tools\.html">', m.group(0)):
             bad("few-clicks", f, "header has no Tools link (the one-click way to every tool)")

@@ -170,6 +170,7 @@ def en_of(rel):
 
 def process(rel, mem):
     src = strip((ROOT / rel).read_text(encoding='utf-8'))  # the own header is rebuilt in English
+    src = re.sub(r'<nav class="guide-tools".*?</nav>', '', src, flags=re.S)  # added again by tools/guide_tools.py
     items = collect(src)
     missing, edits = [], []
     for s, e, inner in items:

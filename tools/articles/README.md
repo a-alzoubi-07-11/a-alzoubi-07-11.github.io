@@ -50,4 +50,5 @@ EN = load('<name>')[4]
 ```
 
 Then: entry in `scaffold.py`, `python3 scaffold.py <slug>`, `python3 run_batch.py a_<name>`, `python3 en_build.py a_<name>`,
+one line in `USE` of `tools/guide_tools.py` (then run it; a rebuild with `run_batch.py` or `en_build.py` drops the block, so run it after every build),
 a card in `en/articles.html` and `en/categories/<cat>.html`, and colloquial words in `ALIASES` (`.github/scripts/build_search_index.py`).
