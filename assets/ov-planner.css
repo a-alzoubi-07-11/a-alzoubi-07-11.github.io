@@ -38,7 +38,6 @@ html[dir=rtl] .ovp-rail{box-shadow:inset -4px 0 0 #ffc917}
 .ovp-subs b{white-space:nowrap}
 .ovp-subs li:last-child{border-bottom:0;color:var(--muted)}
 .ovp-links-h{font-weight:650;margin-bottom:.3rem}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ovp-best{background:#123d26;color:#c9f2d8}:root:not([data-theme=light]) .ovp-chip-rail{background:#3b3310;color:#fff3c4;border-color:#6b5a1a}:root:not([data-theme=light]) .ovp-chip-rail small{color:#e8dca8}}
 :root[data-theme=dark] .ovp-best{background:#123d26;color:#c9f2d8}
 :root[data-theme=dark] .ovp-chip-rail{background:#3b3310;color:#fff3c4;border-color:#6b5a1a}
 :root[data-theme=dark] .ovp-chip-rail small{color:#e8dca8}

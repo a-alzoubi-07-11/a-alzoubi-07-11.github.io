@@ -38,9 +38,9 @@ a.ta-btn{display:inline-flex;align-items:center;text-decoration:none;color:#fff}
 #taal{scroll-margin-top:90px}
 .ta-step{display:flex;align-items:center;gap:10px;font-size:20px!important;margin:22px 0 10px!important;outline:none}
 .ta-step span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#1d1d1f;color:#fff;font-size:15px;flex:none}
-.ta-levels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ta-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .ta-lv{--c:#0b5cad;font:inherit;text-align:start;cursor:pointer;border:2px solid transparent;border-radius:16px;padding:12px 14px;min-height:92px;color:#1d1d1f;background:color-mix(in srgb,var(--c) 11%,#fff);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.ta-lv b{font-size:24px;line-height:1.1;color:var(--c)}.ta-lv span{font-size:14px;line-height:1.4}
+.ta-lv b{font-size:24px;line-height:1.1;color:var(--c)}.ta-lv span{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto;font-size:14px;line-height:1.4}
 .ta-lv:hover{border-color:var(--c)}.ta-lv[aria-pressed=true]{background:var(--c);color:#fff}.ta-lv[aria-pressed=true] b{color:#fff}
 .ta-a1{--c:#1b7a43}.ta-a2{--c:#0b5cad}.ta-b1{--c:#a34a00}.ta-b2{--c:#a81e4b}.ta-b2p{--c:#0b6b75}.ta-c1{--c:#5b3a9e}
 .ta-help{margin:10px 0 0}.ta-help a{display:inline-flex;align-items:center;min-height:44px}
@@ -55,8 +55,8 @@ a.ta-btn{display:inline-flex;align-items:center;text-decoration:none;color:#fff}
 .ta-less i{font-style:normal;font-weight:700;width:30px;height:30px;border-radius:9px;background:#f0f0f3;display:grid;place-items:center;flex:none}
 .ta-lt{flex:1;min-width:0;font-weight:600;line-height:1.45}.ta-ls{font-size:13.5px;color:#5e5e63;white-space:nowrap}.ta-ls em{font-style:normal;font-weight:700;color:#1d6b36}
 .ta-back{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #c7c7cc;background:#fff;color:#1d1d1f;cursor:pointer}
-@media(max-width:760px){.ta-subs{grid-template-columns:repeat(3,1fr)}.ta-less{grid-template-columns:1fr}}
-@media(max-width:480px){.ta-levels{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.ta-subs{grid-template-columns:repeat(3,minmax(0,1fr))}.ta-less{grid-template-columns:1fr}}
+@media(max-width:480px){.ta-levels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* placement test: full-screen exam, parts and progress, level report */
 html.ta-lock{overflow:hidden}
@@ -74,7 +74,7 @@ html.ta-lock{overflow:hidden}
 .ta-scale .on{background:#e4dcf4}.ta-scale .me{background:#5b3a9e;color:#fff}
 .ta-meter{display:block;height:6px;border-radius:99px;background:#f0f0f3;margin-top:4px;min-width:60px}.ta-meter i{display:block;height:100%;border-radius:99px;background:#5b3a9e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ta-plan li{margin:6px 0}.ta-plan a{display:inline-block;padding:10px 0}
-@media(max-width:480px){.ta-parts li{font-size:10.5px}.ta-tab th,.ta-tab td{padding:10px 4px;font-size:14.5px}}
+@media(max-width:480px){.ta-parts li{font-size:11.5px;letter-spacing:-.01em}.ta-parts{gap:2px}.ta-tab th,.ta-tab td{padding:10px 4px;font-size:14.5px}}
 @media(prefers-reduced-motion:reduce){.ta-prog i{transition:none}}
 @media print{#taal.ta-full{position:static;overflow:visible}html.ta-lock{overflow:visible}#taal .ta-hud{display:none}}
 

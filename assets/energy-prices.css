@@ -16,7 +16,6 @@
 .ep-zero{stroke:#888;stroke-width:1}.ep-day{stroke:#bbb;stroke-dasharray:3 3}
 .ep-ax{font-size:22px;fill:#6e6e73;text-anchor:middle}
 .ep-sum{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:.6rem 0}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ep-best-box{background:#123d26;color:#c9f2d8}:root:not([data-theme=light]) .ep-b{fill:#4c6a91}}
 :root[data-theme=dark] .ep-best-box{background:#123d26;color:#c9f2d8}
 :root[data-theme=dark] .ep-b{fill:#4c6a91}
 @media print{#energy-prices .ep-ctl{display:none}}

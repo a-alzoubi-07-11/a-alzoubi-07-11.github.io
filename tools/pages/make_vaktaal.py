@@ -41,7 +41,7 @@ X = {
             'The terms and translations were written by this site for practice. At work, follow your employer’s terminology. Reviewed by publisher Ahmad Alzoubi.'),
 }
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2">'
-        '<link rel="stylesheet" href="/assets/taal.css?v=7"><script src="/assets/vaktaal.js?v=1" defer></script>')
+        '<link rel="stylesheet" href="/assets/taal.css?v=8"><script src="/assets/vaktaal.js?v=1" defer></script>')
 for i, (lang, pre) in enumerate((('ar', ''), ('nl', '/nl'), ('en', '/en'))):
     t = lambda *a: a[i]
     main = (f'<main id="content" class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{pre}/"><span>{t("الرئيسية", "Home", "Home")}</span></a></li>'

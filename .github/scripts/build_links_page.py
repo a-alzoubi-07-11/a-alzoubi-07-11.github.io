@@ -107,7 +107,7 @@ window.gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_p
 {alts}
 <meta property="og:type" content="profile"><meta property="og:title" content="{e(t['title'])}"><meta property="og:description" content="{e(t['desc'])}"><meta property="og:url" content="{URL[lang]}"><meta property="og:image" content="https://gidsnederland.nl/assets/og-home.png">
 <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
-{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == 'ar' else ''}<link rel="stylesheet" href="/assets/links.css?v=5">
+{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == 'ar' else ''}<link rel="stylesheet" href="/assets/links.css?v=6">
 <style>{icons}</style>
 <script src="/assets/site-config.js?v=3" defer></script>
 <script src="/assets/consent.js?v=9" defer></script>

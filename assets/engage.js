@@ -19,7 +19,6 @@ const KEY="gn-helpful:"+location.pathname;
 let answered=null;try{answered=localStorage.getItem(KEY)}catch(_){}
 const css=`.eg{margin:34px 0 10px;padding:18px 20px;border-radius:18px;background:var(--eg-bg);font-family:var(--ap-font,system-ui,sans-serif)}
 :root{--eg-bg:#f5f5f7;--eg-btn:#fff;--eg-txt:#1d1d1f;--eg-line:#d2d2d7;--eg-line-h:#86868b;--eg-muted:#3a3a3c;--eg-sep:#e0e0e5}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--eg-bg:#1c1c1e;--eg-btn:#2c2c2e;--eg-txt:#f5f5f7;--eg-line:#3a3a3c;--eg-line-h:#636366;--eg-muted:#c7c7cc;--eg-sep:#38383a}}
 :root[data-theme=dark]{--eg-bg:#1c1c1e;--eg-btn:#2c2c2e;--eg-txt:#f5f5f7;--eg-line:#3a3a3c;--eg-line-h:#636366;--eg-muted:#c7c7cc;--eg-sep:#38383a}
 .eg h2{margin:0 0 10px;font-size:17px}
 .eg-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -35,7 +34,7 @@ const css=`.eg{margin:34px 0 10px;padding:18px 20px;border-radius:18px;backgroun
 [dir=rtl] .eg-q{margin:0 0 0 12px}
 .eg-status{margin:8px 0 0;font-size:15px;color:var(--eg-muted);min-height:1.4em}
 .eg-status a{color:#0066cc}
-.eg-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 14px;font-family:var(--ap-font,system-ui,sans-serif)}
+.eg-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0 14px;font-family:var(--ap-font,system-ui,sans-serif)}
 .eg-top .eg-lbl{font-size:14px;color:var(--eg-muted);margin-inline-end:2px}
 .eg-top .eg-btn{min-height:36px;padding:0 12px;font-size:14px}
 .eg-top .eg-btn svg{width:16px;height:16px}

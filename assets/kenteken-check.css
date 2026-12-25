@@ -31,7 +31,6 @@
 .kc-hist>li{padding:.45rem 0;border-bottom:1px dashed var(--line)}
 .kc-hist ul{margin:.3rem 0;padding-inline-start:1.2rem;color:var(--muted);font-size:.93rem}
 .kc-recall{border-color:#f0b4ae}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .kc-good{background:#123d26;color:#c9f2d8}:root:not([data-theme=light]) .kc-bad{background:#4a1712;color:#ffd9d4}:root:not([data-theme=light]) .kc-warn{background:#4a3410;color:#ffe7b8}}
 :root[data-theme=dark] .kc-good{background:#123d26;color:#c9f2d8}
 :root[data-theme=dark] .kc-bad{background:#4a1712;color:#ffd9d4}
 :root[data-theme=dark] .kc-warn{background:#4a3410;color:#ffe7b8}

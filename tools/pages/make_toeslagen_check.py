@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, tool_head, SITE  # noqa: E402
 
 P = 'calculators/toeslagen-check.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/toeslagen-check.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/tool-app.css?v=2"><link rel="stylesheet" href="/assets/toeslagen-check.css?v=2">'
         '<script src="/assets/calc-zorgtoeslag.js?v=5" defer></script><script src="/assets/calc-kindgebondenbudget.js?v=5" defer></script><script src="/assets/toeslagen-check.js?v=2" defer></script>')
 BD = 'https://www.belastingdienst.nl/wps/wcm/connect/nl/'
 SRC = [('Dienst Toeslagen · Hoeveel zorgtoeslag krijg ik?', BD + 'zorgtoeslag/content/hoeveel-zorgtoeslag'),

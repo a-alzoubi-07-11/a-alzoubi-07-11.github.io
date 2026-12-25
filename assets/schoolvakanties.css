@@ -22,7 +22,6 @@
 .sv-y.on{background:#1b5fa8;border-color:#1b5fa8;color:#fff;font-weight:700}
 .sv-past{opacity:.55}
 @media (max-width:420px){#schoolvakanties .sv-r{font-size:1rem;min-height:58px}}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sv-now{background:#123d26;border-color:#1f5a38}:root:not([data-theme=light]) .sv-pill{background:#1c2f47;color:#cfe2fb}:root:not([data-theme=light]) .sv-big .sv-c{color:#8cc2ff}:root:not([data-theme=light]) .sv-now .sv-c{color:#9fe0b6}}
 :root[data-theme=dark] .sv-now{background:#123d26;border-color:#1f5a38}
 :root[data-theme=dark] .sv-pill{background:#1c2f47;color:#cfe2fb}
 :root[data-theme=dark] .sv-big .sv-c{color:#8cc2ff}

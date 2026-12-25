@@ -11,7 +11,7 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'studentensoftware'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/studentensoftware.css?v=4">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/studentensoftware.css?v=5">'
         '<script src="/assets/studentensoftware.js?v=6" defer></script>')
 
 SOURCES = [

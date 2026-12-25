@@ -13,7 +13,7 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'ov-reiskosten'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/ov-planner.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/ov-planner.css?v=2">'
         '<link rel="preconnect" href="https://api.pdok.nl" crossorigin>'
         '<script src="/assets/ov-planner.js?v=4" defer></script>')
 
