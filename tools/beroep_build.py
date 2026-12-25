@@ -181,7 +181,7 @@ def page(L):
 <link rel="stylesheet" href="/assets/style.css?v=3">
 <script src="/assets/site-config.js?v=3" defer></script><script src="/assets/consent.js?v=9" defer></script>
 <link rel="stylesheet" href="/assets/guide.css?v=4">
-{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if L == 'ar' else ''}<link rel="stylesheet" href="/assets/apple.css?v=12">
+{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if L == 'ar' else ''}<link rel="stylesheet" href="/assets/apple.css?v=13">
 <link rel="stylesheet" href="/assets/tool-tiles.css?v=4">
 <link rel="stylesheet" href="/beroep/beroep.css?v=4">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>

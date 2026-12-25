@@ -22,6 +22,7 @@ node tests/aanvraag-versturen.test.js
 node tests/brief-ontvangen.test.js
 node tests/rijbewijs.test.js
 node tests/mijn-agenda.test.js
+node tests/guide-phones.test.js
 python3 tests/test_jobs_sync.py | tail -1
 python3 tests/test_vacancies.py | tail -1
 node tests/jobs-contact-worker.test.js

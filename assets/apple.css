@@ -104,10 +104,11 @@ main.wrap>h1+p{font-size:1.1rem;color:var(--ap-text-2);max-width:62ch}
 .summary{padding:1.1rem 1.25rem!important}
 .notice{padding:1rem 1.2rem!important;box-shadow:inset 3px 0 0 var(--ap-sep)}
 [dir="rtl"] .notice{box-shadow:inset -3px 0 0 var(--ap-sep)}
+a.tel{white-space:nowrap}
 /* tools for this subject, under the summary of every guide (tools/guide_tools.py) */
-.guide-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:18px 0 26px!important}
-.guide-tools p{grid-column:1/-1;margin:0!important;font-weight:700;font-size:17px}
-.guide-tools a{display:flex;gap:12px;align-items:start;padding:13px 15px;border:1px solid var(--ap-sep);border-radius:16px;background:var(--ap-surface);color:var(--ap-text)!important;text-decoration:none!important}
+.guide-tools{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px!important}
+.guide-tools p{flex:1 0 100%;margin:0!important;font-weight:700;font-size:17px}
+.guide-tools a{flex:1 1 210px;min-width:0;box-sizing:border-box;display:flex;gap:12px;align-items:start;padding:13px 15px;border:1px solid var(--ap-sep);border-radius:16px;background:var(--ap-surface);color:var(--ap-text)!important;text-decoration:none!important}
 .guide-tools a:hover{border-color:var(--ap-link)}
 .guide-tools i{flex:none;font-size:22px;margin-top:2px;color:var(--ap-link)}
 .guide-tools strong{display:block;font-size:16px;line-height:1.45}

@@ -100,7 +100,7 @@ def build(lang, a, today):
             f'<meta name="twitter:image" content="{SITE}/assets/og-home.png">\n'
             '<meta name="google-site-verification" content="A9hem9lFx7-Zdjg2rwL9IQqAU1kmCPdOonknPoIP_0">\n'
             + ('<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == "ar" else "") +
-            '<link rel="stylesheet" href="/assets/guide.css?v=4"><link rel="stylesheet" href="/assets/apple.css?v=12"><script src="/assets/guide.js?v=5" defer></script>\n'
+            '<link rel="stylesheet" href="/assets/guide.css?v=4"><link rel="stylesheet" href="/assets/apple.css?v=13"><script src="/assets/guide.js?v=6" defer></script>\n'
             f'<link rel="canonical" href="{me}"><link rel="alternate" hreflang="ar" href="{ar_u}"><link rel="alternate" hreflang="nl" href="{nl_u}"><link rel="alternate" hreflang="x-default" href="{ar_u}">\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2"></head>\n')
     header = re.search(r"<body>.*?</header>", tpl, re.S).group(0)
