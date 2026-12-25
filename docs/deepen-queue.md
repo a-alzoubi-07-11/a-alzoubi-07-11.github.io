@@ -5,6 +5,7 @@
 - قسم «أمثلة توضيحية» (أمثلة توضيحية وليست حالات أشخاص حقيقيين / Illustratief, geen echte personen) فيه حساب أو سيناريو خطوة بخطوة.
 - أعد قراءة المصادر الرسمية قبل أي رقم جديد، وحدّث src_note بتاريخ القراءة، وlastmod في sitemap.xml.
 - الطريقة: أضف للنهاية ملف الوحدة كتلة `#deepen-YYYY-MM-DD` تضيف إلى AR/NL body وfaq (انظر a_kinderbijslag.py)، ثم `python3 tools/articles/run_batch.py a_x`. لوحدات content_2026_11_* استعمل publish_new_guides بنفس التاريخ الأصلي.
+- أضف أيضاً «حالات خاصة» (قاعدة 3ب في CLAUDE.md): 3 حالات على الأقل في `tools/articles/cases/<slug>.txt`، كل حالة من صفحة رسمية قرأتها الآن، ثم `python3 tools/guide_cases.py` و`python3 tools/check_numbers.py`.
 - ضع [x] عند الانتهاء مع التاريخ.
 
 ## تم
@@ -83,3 +84,54 @@
 - [ ] pregnancy-newborn-care | FAQ 13 | examples 4 | tools/articles/modules/a_pregnancy.py
 - [ ] adult-learning-finance | FAQ 13 | examples 6 | tools/articles/modules/a_learn.py
 - [ ] diploma-recognition-by-education-level | FAQ 16 | examples 4 | tools/articles/modules/a_diplomalevels.py
+
+## مقالات بلا «حالات خاصة» بعد (تُضاف واحدة أو أكثر كل يوم)
+
+- [ ] asylum-two-status-system-2026
+- [ ] bol-bbl-comparison
+- [ ] cbr-exam-booking
+- [ ] changes-1-january-2027
+- [ ] correct-name-birth-date-brp
+- [ ] diploma-evaluation-sbb
+- [ ] diploma-recognition-by-education-level
+- [ ] dutch-government-terms-glossary
+- [ ] dutch-payslip-explained
+- [ ] dutch-websites-social-media-guide
+- [ ] energy-emergency-fund-2027
+- [ ] enschede-twente-guide
+- [ ] essential-apps-netherlands
+- [ ] eu-permanent-residence-netherlands
+- [ ] gifts-zakat-anbi-tax-savings-box-3
+- [ ] home-swap-find-rental-netherlands
+- [ ] housing-rent-allowance-2026
+- [ ] inburgering-integration-law-2026
+- [ ] ind-income-requirement-bruto-netto
+- [ ] ind-recognised-sponsor-work-permit-route
+- [ ] ing-bank-app-card-guide
+- [ ] insurance-overview
+- [ ] internet-phone-contract-cancel
+- [ ] job-search-step-by-step-netherlands
+- [ ] leerbedrijf-bbl-work-and-learn
+- [ ] liability-home-insurance
+- [ ] mbo-dutch-language-options
+- [ ] mbo-hbo-wo-comparison
+- [ ] mbo-studentenfonds-studietoeslag
+- [ ] ns-train-ov-chipkaart-ovpay
+- [ ] nt2-b1-exam-guide
+- [ ] open-restaurant-cafe-permits
+- [ ] permanent-residence-asylum-route
+- [ ] permanent-residence-regular-route
+- [ ] pre-master-schakeljaar-ects-credits
+- [ ] prinsjesdag-2026-changes
+- [ ] schengen-visa-family-visit
+- [ ] single-parent-support
+- [ ] special-assistance-bijzondere-bijstand
+- [ ] study-in-netherlands-universities-costs-international
+- [ ] syrian-documents-legalisation-translation
+- [ ] temporary-agency-work-rights
+- [ ] toeslagen-income-update
+- [ ] toeslagpartner-guide
+- [ ] trending-jobs-2026
+- [ ] turning-18-checklist
+- [ ] uaf-study-work-programmes-refugees
+- [ ] year-end-checklist-2026

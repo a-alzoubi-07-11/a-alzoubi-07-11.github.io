@@ -25,5 +25,6 @@ node tests/mijn-agenda.test.js
 node tests/guide-phones.test.js
 python3 tests/test_jobs_sync.py | tail -1
 python3 tests/test_vacancies.py | tail -1
+python3 tests/test_video_numbers.py
 node tests/jobs-contact-worker.test.js
 if curl -s -o /dev/null http://localhost:8765/; then NODE_PATH=$(npm root -g) node tests/permres.e2e.js; NODE_PATH=$(npm root -g) node tests/consent.e2e.js; else echo "skip permres.e2e.js (start: python3 -m http.server 8765)"; fi

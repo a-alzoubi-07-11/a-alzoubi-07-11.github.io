@@ -52,3 +52,8 @@ EN = load('<name>')[4]
 Then: entry in `scaffold.py`, `python3 scaffold.py <slug>`, `python3 run_batch.py a_<name>`, `python3 en_build.py a_<name>`,
 one line in `USE` of `tools/guide_tools.py` (then run it; a rebuild with `run_batch.py` or `en_build.py` drops the block, so run it after every build),
 a card in `en/articles.html` and `en/categories/<cat>.html`, and colloquial words in `ALIASES` (`.github/scripts/build_search_index.py`).
+
+## Special cases and the video script (CLAUDE.md 3b)
+- `cases/<slug>.txt`: four lines per case (`ar:`, `nl:`, `en:` as `question = answer`, and `src:` with the official page), a blank line between cases. Read the page first, then write only what it says; all three languages say the same. `python3 tools/guide_cases.py` puts them before the FAQ; run it after every rebuild.
+- `python3 tools/check_numbers.py` calculates every written sum again and compares the figures of the cases per language (site_guard runs it).
+- `python3 tools/video_script.py <slug> [--short]` prints the script from the published Arabic guide: hooks, scenes, what is on screen, cases, sources, disclaimer. It copies, it never adds: something missing in the script is missing in the guide.

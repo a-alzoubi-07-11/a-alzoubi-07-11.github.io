@@ -145,6 +145,8 @@ def check_few_clicks(files: list[str]) -> None:
             bad("legal-line", f, "page does not say who is responsible and that it is no official body or legal advice (CLAUDE.md 3b); run python3 tools/legal_line.py")
         if re.match(r"((nl|en)/)?articles/", f) and 'class="guide-tools"' not in text:
             bad("beats-chatbot", f, "guide has no tool under its summary (CLAUDE.md 1b); add it to USE in tools/guide_tools.py and run it")
+        if re.match(r"((nl|en)/)?articles/", f) and (ROOT / "tools/articles/cases" / (Path(f).stem + ".txt")).exists() and 'class="guide-cases"' not in text:
+            bad("cases", f, "the special cases were dropped by a rebuild (CLAUDE.md 3b); run python3 tools/guide_cases.py")
         m = re.search(r'<header class="site-header">.*?</header>', text, re.S)
         if m and not re.search(r'<a href="(/nl|/en)?/tools\.html">', m.group(0)):
             bad("few-clicks", f, "header has no Tools link (the one-click way to every tool)")
@@ -227,6 +229,13 @@ def check_facts() -> None:
         bad("facts", "data/facts.json", (r.stdout + r.stderr).strip()[-800:] or "facts check failed")
 
 
+def check_numbers() -> None:
+    """Written sums are calculated again; special cases have a source and the same figures in every language (CLAUDE.md 3b)."""
+    r = subprocess.run([sys.executable, "tools/check_numbers.py"], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        bad("numbers", "articles", (r.stdout + r.stderr).strip()[-1500:] or "number check failed")
+
+
 def check_trilingual() -> None:
     r = subprocess.run([sys.executable, "tools/articles/trilingual_check.py"], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
@@ -287,6 +296,7 @@ def main() -> int:
     check_search_index()
     check_ticker()
     check_facts()
+    check_numbers()
     check_api()
     check_trilingual()
     check_ads_robots()
