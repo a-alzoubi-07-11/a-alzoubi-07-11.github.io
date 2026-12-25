@@ -38,6 +38,9 @@ EVENTS = [
     ('2026-12-31', 'all', 'd', 'آخر يوم لتلغي تأمينك الصحي وتبدّل', 'Laatste dag om je zorgverzekering op te zeggen', 'Last day to cancel your health insurance', 'calculators/zorgverzekering-2027'),
     ('2026-12-31', 'toe', 'd', 'آخر يوم لتطلب مرتجعات سنة 2025', 'Laatste dag om toeslag over 2025 aan te vragen', 'Last day to apply for benefits for 2025', 'articles/year-end-checklist-2026'),
     ('2027-01-04', 'all', 's', 'بيفتح طلب دعم الطاقة (Noodfonds Energie)', 'Aanvragen Noodfonds Energie gaat open', 'Applications for the energy fund open', 'articles/energy-emergency-fund-2027'),
+    ('2027-01-05', 'prg', 'd', 'آخر يوم للتسجيل بتدريب Accenture للاجئين بأمستردام (ممكن يسكّر قبل)', 'Laatste dag aanmelden traineeship Accenture voor vluchtelingen in Amsterdam (kan eerder sluiten)', 'Last day to apply for the Accenture traineeship for refugees in Amsterdam (may close earlier)', 'calculators/programmas-werk'),
+    ('2027-01-14', 'prg', 's', 'لقاء تعريفي أونلاين: Make IT Work (إعادة تأهيل لشغل IT)', 'Online informatiebijeenkomst Make IT Work (omscholing naar ICT)', 'Online information session Make IT Work (retraining for IT)', 'calculators/programmas-werk'),
+    ('2027-01-28', 'prg', 's', 'سوق الشركات بـ Make IT Work', 'Bedrijvenmarkt Make IT Work', 'Company fair Make IT Work', 'calculators/programmas-werk'),
     ('2027-01-15', 'stu', 'd', 'آخر يوم للتسجيل على دراسة numerus fixus بـ Studielink', 'Laatste dag aanmelden voor een numerus-fixusopleiding', 'Last day to apply for a numerus fixus programme', 'articles/hbo-wo-university-newcomers'),
     ('2027-01-25', 'g8', 's', 'بيبلّش امتحان groep 8 (doorstroomtoets)، لـ 12 فبراير', 'Doorstroomtoets groep 8 begint, tot en met 12 februari', 'Primary school test (doorstroomtoets) starts, until 12 February', 'articles/secondary-school-advice-2027'),
     ('2027-01-31', 'all', 'd', 'آخر يوم لتعمل تأمين صحي جديد إذا لغيت القديم قبل رأس السنة', 'Laatste dag voor een nieuwe zorgverzekering als je vóór 1 januari hebt opgezegd', 'Last day for new health insurance if you cancelled before 1 January', 'calculators/zorgverzekering-2027'),
@@ -63,7 +66,7 @@ EVENTS = [
     ('2027-12-31', 'all', 'd', 'آخر يوم لتلغي تأمينك الصحي وتبدّل', 'Laatste dag om je zorgverzekering op te zeggen', 'Last day to cancel your health insurance', 'articles/health-insurance-newcomers'),
 ]
 CHIPS = [('toe', 'مرتجعات ضريبية', 'Toeslagen', 'Benefits (toeslagen)'), ('kid', 'أولاد', 'Kinderen', 'Children'), ('g8', 'ولد بـ groep 8', 'Kind in groep 8', 'Child in group 8'),
-         ('work', 'موظف', 'In loondienst', 'Employee'), ('zzp', 'شغل حر', 'Zzp', 'Self-employed'), ('stu', 'بدي أدرس', 'Ik ga studeren', 'Going to study'),
+         ('prg', 'عم دوّر شغل', 'Op zoek naar werk', 'Looking for work'), ('work', 'موظف', 'In loondienst', 'Employee'), ('zzp', 'شغل حر', 'Zzp', 'Self-employed'), ('stu', 'بدي أدرس', 'Ik ga studeren', 'Going to study'),
          ('duo', 'فلوس DUO', 'Studiefinanciering', 'Student finance'), ('rent', 'مستأجر', 'Huurwoning', 'Renting'), ('aow', 'تقاعد AOW', 'AOW', 'State pension')]
 ON = ['toe', 'kid', 'work', 'rent']
 # own date -> reminders: (key, label, [(months, days, ar, nl, en, page)]); the offset counts from the date the visitor fills in
@@ -94,7 +97,7 @@ T = {
                sum='اختار شو بيخصّك، وبتشوف فوراً <b>أقرب موعد</b> وكل مواعيد السنة: إيمتى بتنزل الفلوس وإيمتى آخر يوم. وبضغطة وحدة بتنضاف لتقويم تليفونك.',
                nav=[('#pay', 'إيمتى بتنزل الفلوس؟'), ('#faq', 'أسئلة'), ('#sources', 'المصادر')], form='شو بيخصّك؟', own='مواعيد إلك إنت (اختياري)', own_s='اكتب التاريخ، ومنذكّرك قبل بوقت كافي.',
                priv='اختياراتك بتنحفظ بتليفونك بس. ما منبعت ولا منخزّن شي.',
-               j=dict(next='أقرب موعد', today='اليوم', tomorrow='بكرا', two='بعد يومين', few='بعد # أيام', inn='بعد # يوم', add='ضيفهم لتقويم تليفوني', added='نزل الملف: افتحه وبتنضاف المواعيد ✓', all='كل المواعيد', d='آخر يوم', s='بيبلّش', p='دفعة', o='موعدك', more='شو أعمل؟', none='اختار شي من فوق.'),
+               j=dict(next='أقرب موعد', today='اليوم', tomorrow='بكرا', two='بعد يومين', few='بعد # أيام', inn='بعد # يوم', add='ضيفهم لتقويم تليفوني', added='نزل الملف: افتحه وبتنضاف المواعيد ✓', all='كل المواعيد', d='موعد نهائي', s='بيبلّش', p='دفعة', o='موعدك', more='شو أعمل؟', none='اختار شي من فوق.'),
                pay_h='إيمتى بتنزل الفلوس بـ 2027؟', pay_i='هي التواريخ الرسمية. الساعة بتختلف من بنك لبنك. إذا ما نزلت لنهاية اليوم، استنى لبكرا وبعدين اتصل بالجهة.', th=['الشهر', 'المرتجعات الضريبية', 'DUO', 'AOW'], kid='<b>Kinderbijslag</b> بتنزل 4 مرات بالسنة:',
                month='يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(),
                toe_note='دفعة المرتجعات بتكون عن الشهر اللي بعده: دفعة 20 يناير هي عن فبراير.',
@@ -110,7 +113,7 @@ T = {
                sum='Kies wat voor jou geldt. Je ziet meteen de <b>eerstvolgende datum</b> en alle dagen van het jaar: wanneer er geld komt en wat de laatste dag is. Zet ze met één klik in je telefoon.',
                nav=[('#pay', 'Wanneer komt het geld?'), ('#faq', 'Vragen'), ('#sources', 'Bronnen')], form='Wat geldt voor jou?', own='Je eigen data (niet verplicht)', own_s='Vul de datum in. Je krijgt op tijd een herinnering.',
                priv='Je keuzes blijven op je eigen telefoon. We versturen en bewaren niets.',
-               j=dict(next='Eerstvolgende datum', today='vandaag', tomorrow='morgen', inn='over # dagen', add='Zet ze in mijn agenda', added='Open het bestand en voeg de data toe ✓', all='Alle data', d='Laatste dag', s='Begint', p='Betaling', o='Jouw datum', more='Wat moet ik doen?', none='Kies hierboven iets.'),
+               j=dict(next='Eerstvolgende datum', today='vandaag', tomorrow='morgen', inn='over # dagen', add='Zet ze in mijn agenda', added='Open het bestand en voeg de data toe ✓', all='Alle data', d='Deadline', s='Begint', p='Betaling', o='Jouw datum', more='Wat moet ik doen?', none='Kies hierboven iets.'),
                pay_h='Wanneer komt het geld in 2027?', pay_i='Dit zijn de officiële datums. Het tijdstip verschilt per bank. Staat het er aan het eind van de dag niet, wacht dan tot morgen en bel daarna de instantie.', th=['Maand', 'Toeslagen', 'DUO', 'AOW'], kid='<b>Kinderbijslag</b> komt 4 keer per jaar:',
                month='januari februari maart april mei juni juli augustus september oktober november december'.split(),
                toe_note='Toeslag is voor de maand erna: de betaling van 20 januari is voor februari.',
@@ -126,7 +129,7 @@ T = {
                sum='Choose what applies to you. You see the <b>next date</b> at once, and every day of the year that matters: when money comes in and when a deadline ends. One click puts them in your phone.',
                nav=[('#pay', 'When is money paid?'), ('#faq', 'Questions'), ('#sources', 'Sources')], form='What applies to you?', own='Your own dates (optional)', own_s='Fill in the date and you get a reminder in time.',
                priv='Your choices stay on your own phone. We send and store nothing.',
-               j=dict(next='Next date', today='today', tomorrow='tomorrow', inn='in # days', add='Add them to my calendar', added='Open the file to add the dates ✓', all='All dates', d='Last day', s='Starts', p='Payment', o='Your date', more='What should I do?', none='Choose something above.'),
+               j=dict(next='Next date', today='today', tomorrow='tomorrow', inn='in # days', add='Add them to my calendar', added='Open the file to add the dates ✓', all='All dates', d='Deadline', s='Starts', p='Payment', o='Your date', more='What should I do?', none='Choose something above.'),
                pay_h='When is money paid in 2027?', pay_i='These are the official dates. The time of day differs per bank. If nothing has arrived by the end of the day, wait until tomorrow and then call the organisation.', th=['Month', 'Benefits (toeslagen)', 'DUO', 'AOW'], kid='<b>Child benefit (kinderbijslag)</b> comes 4 times a year:',
                month='January February March April May June July August September October November December'.split(),
                toe_note='Toeslagen are for the month after: the payment of 20 January is for February.',
@@ -183,3 +186,6 @@ def build(lang):
 if __name__ == '__main__':
     for lang in T:
         print(build(lang))
+    home = {lang: [[r[0], r[3]] for r in rows(lang) if r[1] in ('all', 'toe', 'kid')] for lang in T}  # next date on the home page
+    with open(os.path.join(os.path.dirname(__file__), '../../assets/mijn-agenda.json'), 'w', encoding='utf-8') as f:
+        json.dump(home, f, ensure_ascii=False, separators=(',', ':'))

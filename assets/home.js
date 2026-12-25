@@ -22,6 +22,13 @@ if("IntersectionObserver" in window){body.classList.add("js-reveal");const io=ne
 const ssInput=document.getElementById("siteSearchInput");
 if(ssInput&&window.SiteSearch)window.SiteSearch.attach(ssInput);
 
+/* The next official payment day or deadline, on the home page itself. */
+const nd=document.getElementById("next-date"),lg=document.documentElement.lang;
+if(nd)fetch("/assets/mijn-agenda.json").then(r=>r.json()).then(d=>{
+  const now=new Date(),day=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0"),next=d[lg]&&d[lg].find(x=>x[0]>=day);if(!next)return;
+  const[y,m,n]=next[0].split("-").map(Number);nd.querySelector("strong").textContent={ar:"أقرب موعد: ",nl:"Eerstvolgende datum: ",en:"Next date: "}[lg]+new Intl.DateTimeFormat({ar:"ar-EG-u-nu-latn",nl:"nl",en:"en-GB"}[lg],{weekday:"long",day:"numeric",month:"long"}).format(new Date(y,m-1,n)).replace("،","");nd.querySelector("small").textContent=next[1];
+}).catch(()=>{});
+
 /* Tool stage (Arabic page only: app.js renders the study tools into #mainContent). */
 const stage=document.getElementById("hm-stage"),main=document.getElementById("mainContent");
 if(!stage||!main)return;

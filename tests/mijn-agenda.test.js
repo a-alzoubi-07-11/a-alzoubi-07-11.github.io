@@ -18,7 +18,7 @@ assert.deepEqual(p('2027-05-31'), ['2027-02-28', '2027-05-31']); assert.deepEqua
 assert.equal(MA.list({ rows: [], own: D.own }, [], { job: '2027-06-30' }, day)[0].d, '2027-05-30');
 assert.equal(MA.left('2027-03-29', '2027-03-27'), 2);
 // calendar file: every line at most 75 bytes, one event per date with its own id, reminders only for deadlines
-const all = MA.list(D, ['toe', 'kid', 'g8', 'work', 'zzp', 'stu', 'duo', 'rent', 'aow'], { apk: '2027-08-01' }, day), f = MA.ics(all, 'مواعيدي', 'https://gidsnederland.nl');
+const all = MA.list(D, ['toe', 'kid', 'g8', 'prg', 'work', 'zzp', 'stu', 'duo', 'rent', 'aow'], { apk: '2027-08-01' }, day), f = MA.ics(all, 'مواعيدي', 'https://gidsnederland.nl');
 assert.ok(f.split('\r\n').every(x => Buffer.byteLength(x) <= 75)); assert.equal(f.match(/BEGIN:VEVENT/g).length, all.length); assert.equal(new Set(all.map(x => x.id)).size, all.length);
 assert.ok(!MA.ics(all.filter(x => x.k === 'p'), 'x', '').includes('VALARM')); assert.match(f, /TRIGGER:-P6DT15H/);
 console.log('mijn-agenda: ok', all.length, 'dates');
