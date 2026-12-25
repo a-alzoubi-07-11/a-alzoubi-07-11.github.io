@@ -14,3 +14,26 @@ faq=[('What does KVK registration cost?','€ 85.15 for the first registration; 
 src_labels=['KVK · Registration fee (Dutch)','KVK · Help with registering (Dutch)','KVK · What is a valid proof of identity? (Dutch)','Rijksoverheid · Can I work in the Netherlands as a foreign self-employed person? (Dutch)','Rijksoverheid · May asylum seekers work? (Dutch)','KVK · Everything about taxes for starters (Dutch)','Belastingdienst · Conditions of the small businesses scheme (KOR) (Dutch)','Belastingdienst · Self-employed and start-up deduction 2026 (Dutch)','KVK · The hours criterion (1,225 hours) (Dutch)','Belastingdienst · Enforcement of employment relationships (DBA Act) (Dutch)','Rijksoverheid · Cabinet opts for more calm and clarity for self-employed persons (6-3-2026) (Dutch)','Belastingdienst · Zvw contribution percentages (Dutch)','Ondernemersplein · Bijstand for the self-employed (Bbz) (Dutch)','KVK · Plans for your sole proprietorship (Tax Plan 2027) (Dutch)','Rijksoverheid · Fact sheet bundle Tax Plan 2027 (Dutch)'],
 src_note='Rules and amounts checked with the KVK, Belastingdienst, Rijksoverheid and Ondernemersplein on 4 October 2026. Amounts for 2027 are proposals until parliament decides; the KVK registration fee appears without a year on the KVK page.',
 )
+
+#deepen-2026-12-25 (mirrors the AR/NL block; KVK, Belastingdienst and Rijksoverheid re-read 25-12-2026)
+from a_student_finance import T
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(EN, 'body', '<td>4.85% up to € 79,409</td><td>—</td>', '<td>4.85% up to € 79,409</td><td><strong>5.02%</strong> up to € 82,543</td>')
+EN['body'] += ('<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Percentages and limits from the Belastingdienst and KVK.</p>'
++T([['Profit €30,000 in 2027','Zvw contribution: €30,000 × 5.02% = <strong>€1,506</strong> via the Zvw assessment.'],
+    ['Profit €90,000 in 2027','Zvw only up to €82,543: about <strong>€4,143.66</strong>.'],
+    ['Turnover €18,000 this year and €15,000 last year','Both years under €20,000: you can choose the KOR; no VAT charged, but no VAT deducted either.'],
+    ['Profit €800 in 2026, without starter’s deduction','The self-employed deduction is no higher than the profit: deduct €800, carry the other €400 forward over the next 9 years.'],
+    ['900 hours a year on your business','Less than 1,225 hours: no self-employed deduction and no starter’s deduction.'],
+    ['Registering with KVK','€85.15 once, tax-deductible as a business cost.']],
+   ['Situation','What it means']))
+EN['faq'] += [('How much Zvw contribution do I pay on my profit in 2027?','5.02% up to €82,543 (2026: 4.85% up to €79,409). You pay via a Zvw assessment from the Belastingdienst.'),
+('My profit is lower than the self-employed deduction. What now?','The deduction is no higher than your profit (unless you have the starter’s deduction); the unused part can be set off over the next 9 years if your profit is higher then.'),
+('Does the hours criterion apply if I work part-time?','Yes, also 1,225 hours. If your business is older than 5 years, you must also spend more time on it than on other work.'),
+('How do I calculate my turnover for the KOR?','What you charge your clients, excluding VAT. The €20,000 limit applies to the year you register and the year before, for all your sub-numbers together.'),
+('Is the KVK registration fee deductible?','Yes, the €85.15 is tax-deductible. The amount is adjusted to inflation every year.'),
+('I am from the EU. Do I need a permit?','No visa, residence or work permit. If you come to work temporarily in a designated sector, you may have to report your work to the notification desk for foreign workers.'),
+('Which asylum seekers may not work since 12 June 2026?','According to the Rijksoverheid asylum seekers from a safe country, those who lied in their asylum application and those with a transfer decision. This does not apply to status holders.'),
+('What are the plans for entrepreneur deductions in 2027?','According to KVK (updated 18 December 2026): self-employed deduction to €900, starter’s deduction to €10 and abolished in 2028, discontinuation deduction to €908. Check the Belastingdienst page for 2027 before you file.')]
+EN['src_note'] = 'KVK, Belastingdienst (KOR, self-employed deduction, Zvw rates 2027) and Rijksoverheid re-checked on 25 December 2026. The 2027 entrepreneur deductions come from KVK’s overview of the plans; we did not yet find a Belastingdienst page for 2027.'

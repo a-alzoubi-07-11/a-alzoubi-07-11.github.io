@@ -77,3 +77,43 @@ faq=[('Wat kost inschrijven bij KVK?','€ 85,15 voor de eerste inschrijving; he
 ('Verdwijnt de startersaftrek?','Volgens het Belastingplan 2027 (voorstel): € 10 in 2027 en afgeschaft in 2028.'),
 ('Is een AOV verplicht?','Nog niet; er ligt een wetsvoorstel, volgens KVK verwacht in 2030.')],
 src_note='Regels en bedragen gecontroleerd bij KVK, Belastingdienst, Rijksoverheid en Ondernemersplein op 4 oktober 2026. Bedragen 2027 zijn voorstellen tot het parlement beslist; de KVK-inschrijfvergoeding staat zonder jaartal op de KVK-pagina.')
+
+#deepen-2026-12-25 (KVK, Belastingdienst and Rijksoverheid re-read 25-12-2026)
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(AR, 'body', '<td>4.85% حتى ربح 79,409 يورو</td><td>—</td>', '<td>4.85% حتى ربح 79,409 يورو</td><td><strong>5.02%</strong> حتى 82,543 يورو</td>')
+_rep(NL, 'body', '<td>4,85% tot € 79.409</td><td>—</td>', '<td>4,85% tot € 79.409</td><td><strong>5,02%</strong> tot € 82.543</td>')
+AR['body'] += ('<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> النسب والحدود من Belastingdienst وKVK.</p>'
++T([['ربح 30,000 يورو في 2027','مساهمة التأمين الصحي Zvw: 30,000 × 5.02% = <strong>1,506 يورو</strong> عبر فاتورة Zvw.'],
+    ['ربح 90,000 يورو في 2027','الـZvw تُحسب حتى 82,543 يورو فقط: <strong>4,143.66 يورو</strong> تقريباً.'],
+    ['مبيعات 18,000 يورو هذه السنة و15,000 السنة الماضية','تحت حد 20,000 يورو في السنتين: يمكنك اختيار KOR، فلا تحسب BTW على زبائنك ولا تسترد BTW على مشترياتك.'],
+    ['ربح 800 يورو في 2026 بلا startersaftrek','zelfstandigenaftrek لا تتجاوز الربح: تخصم 800 يورو، والـ400 الباقية تنقلها إلى السنوات التسع التالية.'],
+    ['تعمل 900 ساعة في السنة لشركتك','أقل من 1,225 ساعة: لا zelfstandigenaftrek ولا startersaftrek.'],
+    ['التسجيل في KVK','85.15 يورو مرة واحدة، وتُخصم ضريبياً كمصروف للشركة.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Percentages en grenzen van de Belastingdienst en KVK.</p>'
++T([['Winst € 30.000 in 2027','Bijdrage Zvw: € 30.000 × 5,02% = <strong>€ 1.506</strong> via de aanslag Zvw.'],
+    ['Winst € 90.000 in 2027','Zvw alleen tot € 82.543: circa <strong>€ 4.143,66</strong>.'],
+    ['Omzet € 18.000 dit jaar en € 15.000 vorig jaar','Beide jaren onder € 20.000: je kunt kiezen voor de KOR; geen btw rekenen, maar ook geen btw aftrekken.'],
+    ['Winst € 800 in 2026, zonder startersaftrek','Zelfstandigenaftrek is niet meer dan de winst: € 800 aftrekken, de overige € 400 verrekenen in de volgende 9 jaar.'],
+    ['900 uur per jaar aan je bedrijf','Minder dan 1.225 uur: geen zelfstandigenaftrek en geen startersaftrek.'],
+    ['Inschrijven bij KVK','€ 85,15 eenmalig, fiscaal aftrekbaar als bedrijfskosten.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('كم مساهمة التأمين الصحي (Zvw) على ربحي في 2027؟','5.02% من الربح حتى 82,543 يورو (في 2026: 4.85% حتى 79,409 يورو). تدفعها بفاتورة Zvw من Belastingdienst.'),
+('ربحي أقل من zelfstandigenaftrek، ماذا يحدث؟','لا تتجاوز الخصم ربحك (إلا إن كنت تستحق startersaftrek)، والجزء غير المستعمل تنقله إلى السنوات التسع التالية إن زاد ربحك فيها.'),
+('هل شرط 1,225 ساعة يسري على العمل الجزئي أيضاً؟','نعم. وإن كانت شركتك أقدم من 5 سنوات، فيجب أيضاً أن تقضي وقتاً في شركتك أكثر من أي عمل آخر.'),
+('كيف أحسب مبيعاتي (omzet) لحد KOR؟','المبالغ التي تطلبها من زبائنك من دون BTW. الحد 20,000 يورو في سنة التسجيل وفي السنة التي قبلها، ولكل أرقامك الفرعية معاً.'),
+('هل رسوم التسجيل في KVK تُخصم ضريبياً؟','نعم، 85.15 يورو تُخصم كمصروف للشركة. وتتغير الرسوم كل سنة حسب التضخم.'),
+('أنا مواطن من الاتحاد الأوروبي، هل أحتاج تصريحاً؟','لا تحتاج تصريح عمل أو إقامة. لكن إن جئت مؤقتاً للعمل في قطاع محدد، قد يلزمك التسجيل عند «meldloket» للعاملين الأجانب.'),
+('أي طالبي لجوء ممنوعون من العمل منذ 12 يونيو 2026؟','حسب Rijksoverheid: القادمون من «دول آمنة»، ومن قدّم معلومات كاذبة في طلبه، ومن لديه قرار نقل إلى دولة أوروبية أخرى. هذا لا يخص حاملي الإقامة.'),
+('ماذا تخطط الحكومة للخصومات في 2027؟','حسب صفحة KVK (محدثة 18 ديسمبر 2026): zelfstandigenaftrek إلى 900 يورو، وstartersaftrek إلى 10 يورو ثم إلغاؤها في 2028، وstakingsaftrek إلى 908 يورو. تحقق من صفحة Belastingdienst لعام 2027 قبل تقديم الإقرار.')]
+NL['faq'] += [('Hoeveel Zvw-bijdrage betaal ik over mijn winst in 2027?','5,02% tot € 82.543 (2026: 4,85% tot € 79.409). Je betaalt via een aanslag Zvw van de Belastingdienst.'),
+('Mijn winst is lager dan de zelfstandigenaftrek. Wat nu?','De aftrek is niet hoger dan je winst (behalve als je startersaftrek hebt); het niet-gebruikte deel verreken je in de volgende 9 jaar als je winst dan hoger is.'),
+('Geldt het urencriterium ook als ik parttime onderneem?','Ja, ook dan 1.225 uur. Heb je je bedrijf langer dan 5 jaar, dan moet je ook meer tijd aan je bedrijf besteden dan aan ander werk.'),
+('Hoe bereken ik mijn omzet voor de KOR?','Wat je klanten in rekening brengt, zonder btw. De grens van € 20.000 geldt voor het jaar van aanmelding en het jaar ervoor, voor al je subnummers samen.'),
+('Is de KVK-inschrijfvergoeding aftrekbaar?','Ja, de € 85,15 is fiscaal aftrekbaar. Het bedrag wordt jaarlijks aangepast aan de inflatie.'),
+('Ik kom uit de EU. Heb ik een vergunning nodig?','Nee, geen visum, verblijfs- of werkvergunning. Kom je tijdelijk werken in een aangewezen sector, dan moet je je werk mogelijk melden bij het meldloket buitenlandse werknemers.'),
+('Welke asielzoekers mogen sinds 12 juni 2026 niet werken?','Volgens de Rijksoverheid asielzoekers uit een veilig land, wie bij de asielaanvraag heeft gelogen en wie een overdrachtsbesluit heeft. Dit geldt niet voor statushouders.'),
+('Wat zijn de plannen voor de ondernemersaftrek in 2027?','Volgens KVK (bijgewerkt 18 december 2026): zelfstandigenaftrek naar € 900, startersaftrek naar € 10 en afgeschaft in 2028, stakingsaftrek naar € 908. Check de Belastingdienst-pagina voor 2027 voordat je aangifte doet.')]
+AR['src_note'] = 'راجعنا KVK وBelastingdienst (KOR، zelfstandigenaftrek، نسب Zvw لعام 2027) وRijksoverheid في 25 ديسمبر 2026. خصومات رواد الأعمال لعام 2027 مأخوذة من صفحة خطط KVK ولم نجد بعد صفحة Belastingdienst الرسمية لعام 2027.'
+NL['src_note'] = 'KVK, Belastingdienst (KOR, zelfstandigenaftrek, Zvw-percentages 2027) en Rijksoverheid opnieuw gecontroleerd op 25 december 2026. De ondernemersaftrek 2027 komt uit het KVK-overzicht van de plannen; een Belastingdienst-pagina voor 2027 vonden we nog niet.'

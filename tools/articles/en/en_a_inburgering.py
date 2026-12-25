@@ -14,3 +14,30 @@ faq=[('Do I get a fine as an asylum status holder if I am not finished on time?'
 src_labels=['Rijksoverheid · Must I integrate as a newcomer? (Dutch)','Rijksoverheid · New Civic Integration Act (Dutch)','Rijksoverheid · Interim evaluation of the Civic Integration Act (28-1-2026) (Dutch)','Inburgeren.nl · You are going to integrate (Dutch)','Inburgeren.nl · Fine (Dutch)','Inburgeren.nl · Paying for civic integration (exam prices) (Dutch)','Inburgeren.nl · How much money may you borrow? (Dutch)','Inburgeren.nl · Content of the knowledge exams (Dutch)','Inburgeren.nl · Registering for an exam (Dutch)','Inburgeren.nl · Naturalising (Dutch)','IND · Civic integration for a more secure residence permit'],
 src_note='Rules checked with Rijksoverheid, inburgeren.nl (DUO) and IND on 4 October 2026; details on scaling down and extension as Divosa explains them based on the law. Always go by your DUO letters and your PIP.',
 )
+
+#deepen-2026-12-25 (mirrors the AR/NL block; inburgeren.nl, IND and Rijksoverheid re-read 25-12-2026)
+from a_student_finance import T
+EN['body'] += ('<h2 id="term-end">When your term is nearly over</h2><ul>'
+'<li>2 months before the end of your term DUO sends a letter with the details it has. Are course hours missing? Report them straight away.</li>'
+'<li>After the term ends you get the letter «Vooraankondiging termijnoverschrijding» with the possible fine. DUO still has to decide; the amount can change.</li>'
+'<li>Went to a school but DUO does not know? Have your school fill in the «Verklaring Deelname Cursus» form (sent with the letter) and send it to DUO.</li>'
+'<li>Several fines? The longest extra term counts; extra time is not added up.</li>'
+'<li>According to inburgeren.nl the Council of State ruled that DUO may not fine status holders under the Wi2013 and Wi2021 for taking too long, nor reclaim their integration loan. You need not do anything, but continue integrating.</li></ul>'
+'<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Rules and amounts from inburgeren.nl and the IND.</p>'
++T([['Family migrant in the B1 route, 1 exam passed, term over','Possibly a fine of at most <strong>€1,000</strong>, then <strong>1.5 years</strong> extra.'],
+    ['PVT and MAP both late','€340 fine for each, and together <strong>1 year</strong> extra.'],
+    ['Asylum status holder under the Wi2021','The municipality pays the course and 2 attempts per exam; no DUO loan and no fine.'],
+    ['Z-route certificate obtained','According to the IND enough for exemption for permanent residence, but the certificate alone is not enough for naturalisation.'],
+    ['Paying for all exams yourself','€50 per exam, so <strong>€250</strong> for all five.'],
+    ['650 hours of A2 course at a school on zoekinburgerschool.nl and every exam tried 3 times','Can ask DUO for an «advies aantoonbaar geleverde inspanningen» for naturalisation; answer within 8 weeks.']],
+   ['Situation','What it means']))
+EN['faq'] += [('What happens just before my term ends?','2 months before the end a DUO letter with your details; after the end an advance notice of a possible fine. Report missing course hours straight away.'),
+('How much extra time do I get after a fine?','B1 or education route: 2 years with 0 exams, 1.5 years with 1, 1 year with 2, 6 months with 3 or 4. PVT or MAP late: 6 months; both: 1 year.'),
+('I fall under the Wi2013. How high is the fine?','For people who are not asylum status holders at most €1,250, then 2 years extra. According to the Council of State no fine and no loan recovery for status holders.'),
+('Can I borrow from DUO as an asylum status holder?','Not under the Wi2021: the municipality pays your course and 2 exam attempts. Under the Wi2013 at most €10,000.'),
+('How much can I borrow as a family migrant?','It depends on your income of 2 years ago. If your income has dropped, send the «Verzoek ander inkomensjaar» form with evidence; answer within 8 weeks.'),
+('Can I change my exam date?','Yes, in Mijn Inburgering up to 1 week before the exam. Cancel up to 1 week before: money back. Register early; the wait can be more than 6 weeks.'),
+('I do not pass the exam. Can I still naturalise?','Possibly with an «advies aantoonbaar geleverde inspanningen» from DUO: at least 600 hours of course at a school on zoekinburgerschool.nl and every exam tried 3 times, or 600 hours including at least 300 hours of literacy plus a €150 test.'),
+('Is the Z-route certificate enough for permanent residence?','According to the IND it is a ground for exemption for permanent residence. For naturalisation the certificate alone is not enough.'),
+('Is a BIO dispensation enough for naturalisation?','No. A dispensation for special individual circumstances under the Wi2021 is not enough for naturalisation according to inburgeren.nl.')]
+EN['src_note'] = 'Pages of inburgeren.nl (fines, loans, exams, naturalisation), the IND and the Rijksoverheid re-checked on 25 December 2026. Always go by your DUO letters and your PIP.'

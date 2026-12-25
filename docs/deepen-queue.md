@@ -43,8 +43,8 @@
 - [x] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
 - [x] energy-contracts-saving-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_energy.py | done 2026-12-24
 - [x] health-insurance-2027 | FAQ 6 | examples 0 | tools/articles/modules/a_health27.py | done 2026-12-24
-- [ ] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py
-- [ ] kvk-zzp-business-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_kvk.py
+- [x] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py | done 2026-12-25
+- [x] kvk-zzp-business-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_kvk.py | done 2026-12-25
 - [ ] municipal-taxes-exemption-kwijtschelding | FAQ 6 | examples 0 | tools/articles/modules/a_kwijt.py
 - [x] nt2-b1-exam-guide (2026-12-21)
 - [ ] prinsjesdag-2026-changes | FAQ 6 | examples 0 | tools/articles/modules/a_prinsjesdag.py
