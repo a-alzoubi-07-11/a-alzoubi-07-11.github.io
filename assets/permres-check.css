@@ -1,6 +1,5 @@
 /* Permanent residence checker — builds on tools.css and the site tokens (--accent, --line, --soft, --text, --muted). */
 #prc{--ok:#15803d;--ok-bg:#e7f6ee;--warn:#a15c00;--warn-bg:#fff4dc;--bad:#b42318;--bad-bg:#fdecea;--na:#6e6e73;--na-bg:#f2f2f5}
-@media (prefers-color-scheme:dark){#prc{--ok:#5fd39a;--ok-bg:#16281f;--warn:#f0c060;--warn-bg:#2b2414;--bad:#ff8a80;--bad-bg:#2e1a19;--na:#a3adbd;--na-bg:#22262d}}
 #prc fieldset{border:0;padding:0;margin:0;min-width:0}
 #prc legend{font-size:1.25rem;font-weight:700;margin-block:.4rem 1rem;padding:0;outline:none}
 .prc-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.9rem;color:var(--muted)}

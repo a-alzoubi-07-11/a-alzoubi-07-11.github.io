@@ -1,0 +1,32 @@
+/* «My Dutch dates»; form comes from toeslagen-check.css */
+#tc-app.ma{--c:#0f5c4a;--s:#e6f3ef}
+#tc-app .tc-seg.ma-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ma-own{border:2px solid var(--ap-line,#d8d8dc);border-radius:16px;padding:0 16px}
+#tc-app .ma-own summary{padding:14px 0;font-weight:700;font-size:17px;cursor:pointer}
+.ma-own p{margin:0 0 10px}
+.ma-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:16px;align-items:end}
+.ma-grid label{display:block;margin:0 0 6px;font-weight:600;font-size:15px;line-height:1.5}
+#tc-app .ma-in{box-sizing:border-box;width:100%;min-width:0;min-height:50px;padding:8px 12px;border:2px solid var(--ap-line,#d8d8dc);border-radius:14px;background:var(--ap-card,#fff);color:inherit;font:inherit;font-size:16px}
+.ma-in:focus-visible,.ma-own summary:focus-visible,.ma-add:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.ma-res{min-width:0}
+.ma-next{display:grid;gap:4px;padding:18px;border-radius:20px;background:var(--c);color:#fff}
+.ma-next small{font-size:15px;color:#fff}
+.ma-next b{font-size:22px;line-height:1.45;color:#fff}
+#tc-app .ma-next a{color:#fff;font-size:17px;line-height:1.6;text-decoration:underline;padding:4px 0}
+#tc-app .ma-next a:focus-visible{outline-color:#fff}
+#tc-app .ma-add{display:block;width:100%;min-height:54px;margin:12px 0 0;padding:10px 18px;border:0;border-radius:999px;background:#15803d;color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+#tc-app .ma-add:hover{background:#116530}
+.ma-ok{margin:8px 0 0;font-size:15px;text-align:center}
+.ma-ok:empty{display:none}
+#tc-app .ma-h{margin:24px 0 0;font-size:21px}
+.ma-h small{font-weight:400;font-size:16px;color:var(--ap-text-2,#5e5e63)}
+#tc-app .ma-list h3{margin:18px 0 4px;font-size:16px;color:var(--ap-text-2,#5e5e63)}
+#tc-app .ma-list ul{list-style:none;margin:0;padding:0}
+#tc-app .ma-list li{margin:0;padding:12px 0;border-bottom:1px solid var(--ap-line,#e3e3e6)}
+.ma-w{margin:0 0 2px;font-size:15px;color:var(--ap-text-2,#5e5e63)}
+.ma-w span{display:inline-block;margin-inline-end:8px;font-weight:700;color:var(--c)}
+.ma-d .ma-w span{color:#a31515}
+#tc-app .ma-list a{font-size:17px;line-height:1.6;display:inline-block;padding:3px 0}
+.ma-t td{text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:600px){#tc-app .tc-seg.ma-chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.ma-grid{grid-template-columns:minmax(0,1fr)}}

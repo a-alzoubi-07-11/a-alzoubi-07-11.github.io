@@ -1,7 +1,7 @@
 /* Maandbudget planner */
 #maandbudget .mb-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;text-align:center;border:1px solid var(--line);border-radius:18px;padding:.8rem .4rem;background:var(--card,#fff);position:sticky;top:.5rem;z-index:3}
 #maandbudget .mb-sum>div+div{border-inline-start:1px solid var(--line)}
-#maandbudget .mb-sum small{display:block;color:var(--muted);font-size:.82rem;min-height:2.2em}
+#maandbudget .mb-sum small{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto;display:block;color:var(--muted);font-size:.82rem;min-height:2.2em}
 #maandbudget .mb-sum b{font-size:1.35rem}
 #maandbudget .mb-left.pos,#maandbudget .mb-rate{color:#16803c}
 #maandbudget .mb-left.neg{color:#c0262d}
@@ -33,4 +33,3 @@
 .mb-adv li{margin:.5rem 0}
 .mb-eur{white-space:nowrap;unicode-bidi:isolate}
 @media (max-width:420px){#maandbudget .mb-sum b{font-size:1.1rem}.mb-ctl{grid-template-columns:1fr 6.2rem}.mb-hh{grid-template-columns:1fr}}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mb-ctl input[type=range]{accent-color:#f5f5f7}}

@@ -5,6 +5,8 @@
 - قسم «أمثلة توضيحية» (أمثلة توضيحية وليست حالات أشخاص حقيقيين / Illustratief, geen echte personen) فيه حساب أو سيناريو خطوة بخطوة.
 - أعد قراءة المصادر الرسمية قبل أي رقم جديد، وحدّث src_note بتاريخ القراءة، وlastmod في sitemap.xml.
 - الطريقة: أضف للنهاية ملف الوحدة كتلة `#deepen-YYYY-MM-DD` تضيف إلى AR/NL body وfaq (انظر a_kinderbijslag.py)، ثم `python3 tools/articles/run_batch.py a_x`. لوحدات content_2026_11_* استعمل publish_new_guides بنفس التاريخ الأصلي.
+- أضف أيضاً «حالات خاصة» (قاعدة 3ب في CLAUDE.md): 3 حالات على الأقل في `tools/articles/cases/<slug>.txt`، كل حالة من صفحة رسمية قرأتها الآن، ثم `python3 tools/guide_cases.py` و`python3 tools/check_numbers.py`.
+- إذا رفض `run_batch.py` أو `en_build.py` البناء (refused: … would lose sections) فالصفحة أحدث من الوحدة: عدّل ملفات HTML الثلاثة مباشرة ولا تتجاوز الرفض.
 - ضع [x] عند الانتهاء مع التاريخ.
 
 ## تم
@@ -83,3 +85,29 @@
 - [ ] pregnancy-newborn-care | FAQ 13 | examples 4 | tools/articles/modules/a_pregnancy.py
 - [ ] adult-learning-finance | FAQ 13 | examples 6 | tools/articles/modules/a_learn.py
 - [ ] diploma-recognition-by-education-level | FAQ 16 | examples 4 | tools/articles/modules/a_diplomalevels.py
+
+## مقالات بلا «حالات خاصة» بعد (تُضاف واحدة أو أكثر كل يوم)
+
+- [ ] bol-bbl-comparison
+- [ ] changes-1-january-2027
+- [ ] diploma-evaluation-sbb
+- [ ] dutch-government-terms-glossary
+- [ ] dutch-websites-social-media-guide
+- [ ] enschede-twente-guide
+- [ ] essential-apps-netherlands
+- [ ] eu-permanent-residence-netherlands
+- [ ] ind-income-requirement-bruto-netto
+- [ ] insurance-overview
+- [ ] liability-home-insurance
+- [ ] mbo-dutch-language-options
+- [ ] ns-train-ov-chipkaart-ovpay
+- [ ] nt2-b1-exam-guide
+- [ ] permanent-residence-asylum-route
+- [ ] prinsjesdag-2026-changes
+- [ ] single-parent-support
+- [ ] study-in-netherlands-universities-costs-international
+- [ ] toeslagen-income-update
+- [ ] toeslagpartner-guide
+- [ ] trending-jobs-2026
+- [ ] uaf-study-work-programmes-refugees
+- [ ] year-end-checklist-2026

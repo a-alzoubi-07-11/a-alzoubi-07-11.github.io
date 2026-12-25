@@ -12,7 +12,7 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'kenteken-check'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/kenteken-check.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/kenteken-check.css?v=2">'
         '<link rel="preconnect" href="https://opendata.rdw.nl" crossorigin>'
         '<script src="/assets/kenteken-check.js?v=3" defer></script>')
 

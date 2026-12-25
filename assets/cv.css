@@ -21,7 +21,7 @@ footer{max-width:1240px;margin:auto;padding:1rem;font-size:.8rem}
 .step-list{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:1.4rem 0 1rem;max-width:760px}
 button.step{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:var(--muted);font-size:.8rem;font-weight:500;background:transparent;border-radius:12px;padding:.25rem .1rem;min-height:64px;line-height:1.25}
 button.step:hover{background:#eaf1ee!important}
-.step-number{display:flex;align-items:center;justify-content:center;border-radius:50%;width:30px;height:30px;background:#e5e8ec;font-weight:700;flex:none}
+.step-number{display:flex;align-items:center;justify-content:center;border-radius:50%;width:30px;height:30px;background:#e5e8ec;color:#3a3a3c;font-weight:700;flex:none}
 .step.current{color:var(--accent-ink);font-weight:700}.step.current .step-number{background:var(--accent);color:#fff}
 .step.completed{color:var(--accent-ink)}.step.completed .step-number{background:#dcefe7;color:var(--accent-ink)}
 
@@ -207,7 +207,7 @@ body.overlay-open{overflow:hidden}
   .layout{padding-inline:12px}
   .form-card{border-radius:18px;padding:16px}
   .step-list{grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}
-  button.step{font-size:.62rem;min-height:58px;gap:4px}
+  button.step{font-size:.69rem;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere;min-height:58px;gap:4px}
   .step-number{width:26px;height:26px;font-size:.8rem}
   .grid-2,.grid-3,.grid-3.dates{grid-template-columns:1fr}
   .lang-row{grid-template-columns:1fr auto;}

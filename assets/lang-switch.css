@@ -15,7 +15,7 @@
 .topbar,.site-header>.wrap,.site-header .header-row{direction:ltr}
 html[dir=rtl] .topbar .hm-topnav,html[dir=rtl] .site-header .nav,html[dir=rtl] .tl-brand,html[dir=rtl] .site-header .brand{direction:rtl}
 .topbar .lsw,.site-header .lsw{flex:none;order:99;margin-inline-start:6px}
-.topbar .tl-brand,.site-header .brand{flex:none}
+.topbar .tl-brand,.site-header .brand{flex:none;min-height:36px;min-width:36px}
 .topbar .hm-topnav,.site-header .nav{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
 /* pushed to the end by the first link, so an overfull row never cuts the first link off */
 .topbar .hm-topnav>:first-child,.site-header .nav>:first-child{margin-inline-start:auto}

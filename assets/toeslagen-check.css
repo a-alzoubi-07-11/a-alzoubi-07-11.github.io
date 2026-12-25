@@ -10,7 +10,7 @@
 .tc-seg{display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--ap-fill,#eeeef0)}
 .tc-seg label{flex:1;position:relative;margin:0;min-width:0}
 .tc-seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
-.tc-seg span{display:grid;place-items:center;min-height:46px;padding:4px 8px;border-radius:11px;text-align:center;font-size:16px;line-height:1.3}
+.tc-seg span{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto;display:grid;place-items:center;min-height:46px;padding:4px 8px;border-radius:11px;text-align:center;font-size:16px;line-height:1.3}
 .tc-seg input:checked+span{background:var(--c);color:#fff;font-weight:700}
 .tc-seg input:focus-visible+span{outline:3px solid var(--c);outline-offset:2px}
 .tc-step{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--ap-line,#e3e3e6)}

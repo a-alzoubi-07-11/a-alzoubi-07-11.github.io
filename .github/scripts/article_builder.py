@@ -100,7 +100,7 @@ def build(lang, a, today):
             f'<meta name="twitter:image" content="{SITE}/assets/og-home.png">\n'
             '<meta name="google-site-verification" content="A9hem9lFx7-Zdjg2rwL9IQqAU1kmCPdOonknPoIP_0">\n'
             + ('<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == "ar" else "") +
-            '<link rel="stylesheet" href="/assets/guide.css?v=3"><link rel="stylesheet" href="/assets/apple.css?v=10"><script src="/assets/guide.js?v=5" defer></script>\n'
+            '<link rel="stylesheet" href="/assets/guide.css?v=4"><link rel="stylesheet" href="/assets/apple.css?v=13"><script src="/assets/guide.js?v=6" defer></script>\n'
             f'<link rel="canonical" href="{me}"><link rel="alternate" hreflang="ar" href="{ar_u}"><link rel="alternate" hreflang="nl" href="{nl_u}"><link rel="alternate" hreflang="x-default" href="{ar_u}">\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2"></head>\n')
     header = re.search(r"<body>.*?</header>", tpl, re.S).group(0)
@@ -122,7 +122,7 @@ def build(lang, a, today):
             f'{video_block(lang, a["videos"])}<section id="faq"><h2>{t["faq_h"]}</h2>\n{faq}\n</section>\n</div>'
             f'<section id="sources"><h2>{t["src_h"]}</h2><p>{t["src_p"].format(d=dt)}</p><ul>{sources}</ul></section>{t["author"]}{t["closing"]}</article>'
             f'<section class="related-guides"><h2>{t["rel_h"]}</h2><ul>{related}</ul><a href="{cat_href}">{t["cat_all"].format(c=cat_name)}</a></section></main>\n')
-    scripts = '<script src="/assets/chatbot.js?v=7" defer></script><script src="/assets/site-chrome.js?v=14" defer></script>\n<script src="/assets/video-embed.js?v=2" defer></script>\n'
+    scripts = '<script src="/assets/chatbot.js?v=7" defer></script><script src="/assets/site-chrome.js?v=15" defer></script>\n<script src="/assets/video-embed.js?v=2" defer></script>\n'
     html_tag = f'<html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}" data-fixed-language="{lang}" data-ad-reviewed="false">'
     head = re.sub(r"<html[^>]*>", html_tag, head, count=1)
     return head + header + "\n" + main + footer + "\n" + scripts + "</body></html>\n"

@@ -23,9 +23,20 @@ def first_published(path, fallback):
     except Exception:
         return fallback
 
-def build(slug,lang,spec,date_iso,date_text):
+def refuse_loss(old,spec,name):
+    """Pages are often ahead of their module: never rebuild away a section or a question that is already published."""
+    old=old[max(0,old.find('<div class="summary"')):].split('<section id="sources">')[0]
+    ids=[i for i in re.findall(r'<(?:h2|section)\b[^>]*\bid="([^"]+)"',old) if i!='cases' and not i.endswith('faq')]
+    lost=[i for i in ids if f'id="{i}"' not in spec['body']]
+    n,m=old.count('<details'),len(spec.get('faq') or [])+spec['body'].count('<details')
+    if lost or m<n:
+        raise SystemExit(f'refused: {name} would lose sections {lost} and {max(0,n-m)} question(s) that are on the page. '
+                         'Edit the HTML pages directly, or copy those parts into the module first.')
+
+def build(slug,lang,spec,date_iso,date_text,old=None):
     path=f"{REPO}/{'' if lang=='ar' else lang+'/'}articles/{slug}.html"
     t=open(path,encoding='utf-8').read()
+    refuse_loss(t if old is None else old,spec,f'{lang}/{slug}')
     L=LBL[lang]; title=spec['title']; desc=spec['desc']; site='دليل هولندا بالعربية' if lang=='ar' else 'Gids Nederland'
     _t=spec.get('seo_title') or title; full=_t if len(_t)+len(site)>62 else f"{_t} | {site}"  # optional short SEO <title>; drop the site name when it would push past ~65 chars
     t=re.sub(r'<title>.*?</title>',lambda m:f'<title>{esc(full)}</title>',t,1,re.S)

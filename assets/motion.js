@@ -39,7 +39,6 @@
 .mo-ask span{color:var(--muted,#6e6e73);font-size:.95rem}
 .mo-ask button,.mo-ask a.tool-button{border:0;border-radius:999px;background:#1d1d1f;color:#fff!important;padding:.7rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none!important;white-space:nowrap}
 .hm-hero{position:relative;isolation:isolate}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mo-ask{background:#1c1c1e;border-color:rgba(255,255,255,.08)}:root:not([data-theme=light]) .mo-ask button{background:#f5f5f7;color:#1d1d1f!important}}
 @media (prefers-reduced-motion: reduce){.mo{opacity:1!important;transform:none!important;transition:none!important}.zk-q,.prq-q,.zk-h,.prq-h,.zk-opts>*,.prq-opts>*,.zk-res>*,.prq-res>*,.sv-big,.mb-adv li{animation:none!important}.tool-button,.zk-o,.prq-o,.sv-r,.tt-card{transition:none}}
 @media print{.mo{opacity:1!important;transform:none!important}.mo-progress,.mo-ask{display:none}}`;
   const st = document.createElement('style'); st.id = 'gn-motion-css'; st.textContent = css; document.head.appendChild(st);

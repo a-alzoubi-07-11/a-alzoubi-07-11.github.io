@@ -29,5 +29,4 @@
 .ns-dis p{margin:.15rem 0}
 .ns-tag{display:inline-block;border-radius:6px;padding:0 .45rem;font-size:.85rem;font-weight:700;background:#fff4e0;color:#7a4b00}
 .ns-d-disruption .ns-tag{background:#fdecea;color:#8a1c12}.ns-d-calamity .ns-tag{background:#8a1c12;color:#fff}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ns-tag{background:#4a3410;color:#ffe7b8}:root:not([data-theme=light]) .ns-d-disruption .ns-tag{background:#4a1712;color:#ffd9d4}}
 @media(max-width:560px){.ns-fare{margin-inline-start:0;flex-basis:100%}}

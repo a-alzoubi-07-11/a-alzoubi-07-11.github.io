@@ -178,16 +178,16 @@ def page(L):
 <link rel="alternate" hreflang="ar" href="{ar_url}"><link rel="alternate" hreflang="nl" href="{nl_url}"><link rel="alternate" hreflang="x-default" href="{ar_url}">
 <meta property="og:type" content="website"><meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['desc']}"><meta property="og:url" content="{url}">
 <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link rel="stylesheet" href="/assets/style.css?v=3">
 <script src="/assets/site-config.js?v=3" defer></script><script src="/assets/consent.js?v=9" defer></script>
-<link rel="stylesheet" href="/assets/guide.css?v=1">
-{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if L == 'ar' else ''}<link rel="stylesheet" href="/assets/apple.css?v=10">
+<link rel="stylesheet" href="/assets/guide.css?v=4">
+{'<link rel="preload" href="/assets/fonts/cairo-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>' if L == 'ar' else ''}<link rel="stylesheet" href="/assets/apple.css?v=13">
 <link rel="stylesheet" href="/assets/tool-tiles.css?v=4">
 <link rel="stylesheet" href="/beroep/beroep.css?v=4">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script>window.BEROEP_TXT={json.dumps(t['js'], ensure_ascii=False)};</script>
 <script src="/beroep/beroep.js?v=5" defer></script>
-<script src="/assets/site-chrome.js?v=14" defer></script>
+<script src="/assets/site-chrome.js?v=15" defer></script>
 </head><body>
 <header class="site-header"><div class="wrap"><div class="header-row"><a class="brand" href="{t['home']}"><span>{t['brand']}</span></a><a class="lang-button" href="{alt}" hreflang="{t['other_lang']}">{t['other_label']}</a></div><nav class="nav" aria-label="التنقل / Navigatie">{links(t['nav'])}</nav></div></header>
 <main id="content" class="wrap"><nav class="breadcrumbs" aria-label="مسار التنقل / Kruimelpad"><ol>{crumbs}<li aria-current="page"><span>{t['crumb_here']}</span></li></ol></nav>

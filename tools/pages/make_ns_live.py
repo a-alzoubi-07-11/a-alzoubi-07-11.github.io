@@ -14,7 +14,7 @@ SLUG = 'treintijden'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = (f'<script>window.GN_NS_API={NS_API!r};</script>'
-        '<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/ns-live.css?v=1">'
+        '<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/ns-live.css?v=2">'
         '<script src="/assets/ns-live.js?v=1" defer></script>')
 
 SOURCES = [

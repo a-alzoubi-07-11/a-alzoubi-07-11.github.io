@@ -11,7 +11,7 @@ from build_page import page, SITE  # noqa: E402
 SLUG = 'maandbudget'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
-HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/maandbudget.css?v=1">'
+HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/maandbudget.css?v=2">'
         '<script src="/assets/maandbudget.js?v=4" defer></script>')
 
 SOURCES = [

@@ -64,3 +64,11 @@ bar.classList.toggle('show',show);bar.setAttribute('aria-hidden',show?'false':'t
 if(i!==cur){cur=i;var it=items[Math.max(0,i)];nEl.textContent=Math.max(1,i+1)+'/'+items.length;tEl.textContent=it.t;
 items.forEach(function(x,k){var on=k===i;x.li.classList.toggle('on',on);x.a.classList.toggle('gn-on',on)})}}
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);if(header)header.addEventListener('transitionend',upd);upd()})();
+/* One tap to call: every phone number in the text of a guide becomes a tel: link (112 and 113 only when it stands alone in bold). */
+(()=>{'use strict';const art=document.querySelector('main article');if(!art)return;
+const PHONE=/(?<![\d€\/.,+-]|€ )(?:\+31(?: ?\(0\))?(?: ?\d){9}|0[89]00[ -]?\d{2} ?\d{2}(?![ ]?\d)|0[89]00[ -]\d{3} \d{2} \d{2}|0800[ -]\d{2} \d{2} \d{3}|0800[ -]\d{4}|14 0[1-9]\d|0\d{1,3}[ -]\d{3} ?\d{2} ?\d{2}|0\d{2}[ -]\d{3} ?\d{4}|088[ -]\d{7})(?![\d%])/g;
+const link=n=>{const a=document.createElement('a');a.className='tel';a.dir='ltr';a.href='tel:'+n.replace('(0)','').replace(/[^\d+]/g,'');a.textContent=n;return a};
+const walk=document.createTreeWalker(art,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentElement.closest('a,script,style,button,textarea')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}),nodes=[];
+while(walk.nextNode())nodes.push(walk.currentNode);
+for(const t of nodes){const v=t.nodeValue;if(/^\s*11[23]\s*$/.test(v)&&t.parentElement.matches('strong,b')){t.replaceWith(link(v.trim()));continue}
+let last=0;const f=document.createDocumentFragment();for(const m of v.matchAll(PHONE)){f.append(v.slice(last,m.index),link(m[0]));last=m.index+m[0].length}if(last){f.append(v.slice(last));t.replaceWith(f)}}})();

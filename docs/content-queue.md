@@ -9,12 +9,12 @@
 - [x] hbo-wo-university-newcomers — الدراسة في HBO وWO للقادمين الجدد (Studielink, toelating, taaleis, UAF)
 - [x] dental-care-children-adults — العلاج السنّي: ما يغطيه التأمين للأطفال والكبار
 - [x] enschede-twente-guide — دليل إنسخيده وTwente: السكن، البلدية، الدعم المحلي، جهات المساعدة
-- [ ] job-search-uwv-werkfit — البحث عن عمل: UWV، werk.nl، وكالات التشغيل، السيرة الذاتية الهولندية
+- [x] job-search-uwv-werkfit — البحث عن عمل: UWV، werk.nl، وكالات التشغيل، السيرة الذاتية الهولندية
 - [x] childcare-gastouder-bso — الحضانة: kinderdagverblijf، gastouder، BSO والتكاليف
-- [ ] pension-abroad-aow-gaps — فجوات AOW لمن جاء متأخراً وكيف تُكمّل (note 2026-10-28: inkoop/10-year rule now covered in aow-aio-pension; only publish if it adds something new, else merge)
+- [x] pension-abroad-aow-gaps — فجوات AOW لمن جاء متأخراً وكيف تُكمّل (note 2026-10-28: inkoop/10-year rule now covered in aow-aio-pension; only publish if it adds something new, else merge)
 - [x] consumer-rights-returns — حقوق المستهلك: الإرجاع خلال 14 يوماً والضمان → consumer-rights-returns-warranty
-- [ ] bank-account-newcomers — فتح حساب بنكي للقادمين الجدد
-- [ ] gemeente-individuele-inkomenstoeslag — الإضافة الفردية للدخل من البلدية
+- [x] bank-account-newcomers — فتح حساب بنكي للقادمين الجدد
+- [x] gemeente-individuele-inkomenstoeslag — الإضافة الفردية للدخل من البلدية
 
 ## Added from competitor scan (5 Oct 2026) — gaps no Arabic site covers well
 - [x] asylum-two-status-system-2026 — نظام الحالتين الجديد للجوء 2026: ماذا يتغير لحاملي الإقامة الحاليين والجدد
@@ -24,8 +24,8 @@
 - [x] marriage-divorce-recognition — تسجيل الزواج والطلاق الأجنبي في هولندا وحقوق الأم والأطفال → marriage-partnership-cohabitation + divorce-children-alimony-custody
 - [x] pregnancy-newborn-care — الحمل والولادة: kraamzorg وconsultatiebureau والتطعيمات وتسجيل المولود
 - [x] scams-phishing-netherlands — الاحتيال الشائع: رسائل Belastingdienst المزيفة، Marktplaats، الاتصالات الكاذبة
-- [ ] public-transport-ovpay — المواصلات: OV-chipkaart وOVpay والخصومات والغرامات
-- [ ] job-search-cv-dutch — البحث عن عمل والسيرة الذاتية الهولندية ومعادلة المهن المنظمة (طبيب، مهندس، معلم)
+- [x] public-transport-ovpay — المواصلات: OV-chipkaart وOVpay والخصومات والغرامات
+- [x] job-search-cv-dutch — البحث عن عمل والسيرة الذاتية الهولندية ومعادلة المهن المنظمة (طبيب، مهندس، معلم)
 - [x] legal-aid-lawyer-toevoeging — المحامي المجاني (toevoeging) والمساعدة القانونية
 - [x] secondary-school-advice-doorstroomtoets — المدرسة الثانوية: نصيحة المدرسة والاختبار النهائي ومستويات VMBO/HAVO/VWO → secondary-school-advice-2027
 - [x] death-funeral-repatriation — الوفاة والدفن الإسلامي ونقل الجثمان والتأمين على الجنازة → death-funeral-inheritance-anw
@@ -50,3 +50,33 @@
 - [x] turning-18-checklist — عمر 18: كل ما يتغيّر
 - [x] parental-authority-foster — السلطة الأبوية ورعاية الأسر البديلة
 - [x] benefits-abroad — المساعدات عند السفر أو الانتقال خارج هولندا
+
+## دفعة 25 ديسمبر 2026 (26 دليلاً لسنة 2027، بثلاث لغات)
+- [x] leerbedrijf-bbl-work-and-learn
+- [x] fireworks-ban-new-year
+- [x] bicycle-ebike-fatbike-rules
+- [x] solar-panels-after-2027
+- [x] woz-value-objection-2027
+- [x] bank-account-cash-rules-2027
+- [x] vog-certificate-of-conduct
+- [x] mbo-studentenfonds-studietoeslag
+- [x] bbz-start-business-from-benefits
+- [x] open-restaurant-cafe-permits
+- [x] professional-driver-taxi-truck-bus
+- [x] schengen-visa-family-visit
+- [x] travel-return-syria-home-country
+- [x] job-search-step-by-step-netherlands
+- [x] correct-name-birth-date-brp
+- [x] disability-work-wajong-support
+- [x] special-education-passend-onderwijs
+- [x] youth-help-jeugdhulp
+- [x] elderly-care-wlz-pgb
+- [x] help-children-low-income-kindpakket
+- [x] domestic-violence-forced-marriage
+- [x] military-service-letter-dienstplicht
+- [x] homeless-briefadres-shelter
+- [x] organ-donor-register-choice
+- [x] vaccinations-children-adults
+- [x] gifts-zakat-anbi-tax-savings-box-3
+
+قاعدة 1ب في `CLAUDE.md`: كل دليل جديد يُضاف إلى `USE` في `tools/guide_tools.py` حتى تظهر أدوات موضوعه تحت الخلاصة.

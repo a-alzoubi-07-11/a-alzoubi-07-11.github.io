@@ -2,6 +2,8 @@
 Spec-driven parts (title, body, FAQ, sources ...) are filled in afterwards by the page generators."""
 import re
 
+from legal_line import NOTICE
+
 NODES = {
     'Ga naar inhoud': 'Skip to content', 'Home': 'Home', 'Hulpmiddelen': 'Tools', 'Artikelen': 'Guides', 'Over ons': 'About',
     'Maak je cv': 'Make your CV', 'Privacy': 'Privacy', 'Contact': 'Contact', 'Rekentools': 'Tools',
@@ -14,6 +16,7 @@ NODES = {
         'Reviewed by the publisher Ahmad Alzoubi; the figures come from the official sources listed on the page.',
     'Gecontroleerd door de uitgever Ahmad Alzoubi; de cijfers komen uit de vermelde officiële bronnen. Controleer je eigen situatie bij de officiële bron.':
         'Reviewed by the publisher Ahmad Alzoubi; the figures come from the official sources listed on the page. Check your own situation with the official source.',
+    NOTICE['nl']: NOTICE['en'],
     'Deze gids is algemene informatie, geen persoonlijk juridisch of financieel advies. De bevoegde instantie beoordeelt je situatie; controleer daar vóór een aanvraag of beslissing.':
         'This guide is general information, not personal legal or financial advice. The competent authority assesses your situation; check with them before an application or decision.',
     'Meld een fout met artikel, passage en bron; stuur geen gevoelige identiteitsgegevens.':

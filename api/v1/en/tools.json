@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 35,
+ "count": 36,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -13,6 +13,18 @@
     "ar": "https://gidsnederland.nl/calculators/toeslagen-check.html",
     "nl": "https://gidsnederland.nl/nl/calculators/toeslagen-check.html",
     "en": "https://gidsnederland.nl/en/calculators/toeslagen-check.html"
+   }
+  },
+  {
+   "id": "mijn-agenda",
+   "title": "My Dutch dates 2027",
+   "summary": "Payment days and deadlines in your phone",
+   "url": "https://gidsnederland.nl/en/calculators/mijn-agenda.html",
+   "group": "Money and allowances",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/mijn-agenda.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/mijn-agenda.html",
+    "en": "https://gidsnederland.nl/en/calculators/mijn-agenda.html"
    }
   },
   {
