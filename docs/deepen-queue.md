@@ -6,6 +6,7 @@
 - أعد قراءة المصادر الرسمية قبل أي رقم جديد، وحدّث src_note بتاريخ القراءة، وlastmod في sitemap.xml.
 - الطريقة: أضف للنهاية ملف الوحدة كتلة `#deepen-YYYY-MM-DD` تضيف إلى AR/NL body وfaq (انظر a_kinderbijslag.py)، ثم `python3 tools/articles/run_batch.py a_x`. لوحدات content_2026_11_* استعمل publish_new_guides بنفس التاريخ الأصلي.
 - أضف أيضاً «حالات خاصة» (قاعدة 3ب في CLAUDE.md): 3 حالات على الأقل في `tools/articles/cases/<slug>.txt`، كل حالة من صفحة رسمية قرأتها الآن، ثم `python3 tools/guide_cases.py` و`python3 tools/check_numbers.py`.
+- إذا رفض `run_batch.py` أو `en_build.py` البناء (refused: … would lose sections) فالصفحة أحدث من الوحدة: عدّل ملفات HTML الثلاثة مباشرة ولا تتجاوز الرفض.
 - ضع [x] عند الانتهاء مع التاريخ.
 
 ## تم
@@ -44,8 +45,8 @@
 - [x] employment-contracts-labor-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_contracts.py
 - [x] energy-contracts-saving-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_energy.py | done 2026-12-24
 - [x] health-insurance-2027 | FAQ 6 | examples 0 | tools/articles/modules/a_health27.py | done 2026-12-24
-- [ ] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py
-- [ ] kvk-zzp-business-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_kvk.py
+- [x] inburgering-integration-law-2026 | FAQ 6 | examples 0 | tools/articles/modules/a_inburgering.py | done 2026-12-25
+- [x] kvk-zzp-business-netherlands | FAQ 6 | examples 0 | tools/articles/modules/a_kvk.py | done 2026-12-25
 - [ ] municipal-taxes-exemption-kwijtschelding | FAQ 6 | examples 0 | tools/articles/modules/a_kwijt.py
 - [x] nt2-b1-exam-guide (2026-12-21)
 - [ ] prinsjesdag-2026-changes | FAQ 6 | examples 0 | tools/articles/modules/a_prinsjesdag.py

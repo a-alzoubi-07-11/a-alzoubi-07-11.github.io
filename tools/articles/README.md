@@ -34,7 +34,7 @@ After adding or renaming a guide run `python3 tools/pages/make_og.py`: it render
 
 ## The published HTML is ahead of the modules
 
-The 2027 updates (PR 119 and 24 December 2026) and the daily link and video jobs edited the HTML directly. Rebuilding an older guide from its module drops those edits: run the build, read `git diff`, and copy the newer lines into the module first.
+The 2027 updates (PR 119 and 24 December 2026) and the daily link and video jobs edited the HTML directly. Rebuilding an older guide from its module drops those edits: copy the newer lines into the module first, or edit the HTML in the three languages. `run_batch.py` and `en_build.py` refuse a build that would lose a published section or question (`refuse_loss` in `gen.py`); read `git diff` after every build.
 
 ## Guides as one text file (`texts/<name>.txt`)
 New guides can be one plain-text file with Arabic, Dutch and English together; `text_guide.py` explains the markup and loads it.

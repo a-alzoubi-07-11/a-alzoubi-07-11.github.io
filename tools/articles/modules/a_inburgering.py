@@ -80,3 +80,53 @@ src_note='Regels gecontroleerd bij Rijksoverheid, inburgeren.nl (DUO) en IND op 
 
 AR['body']+='<p class="gn-related-tools"><strong>روابط مفيدة:</strong> <a href="/articles/ns-train-ov-chipkaart-ovpay.html">القطار والمواصلات NS وOVpay</a>: كيف تدفع وتسافر رخيص.</p>'
 NL['body']+='<p class="gn-related-tools"><strong>Handig:</strong> <a href="/nl/articles/ns-train-ov-chipkaart-ovpay.html">Trein en ov: NS en OVpay</a>: zo betaal en reis je voordelig.</p>'
+
+#deepen-2026-12-25 (inburgeren.nl boete/lenen/examen/naturaliseren, IND and Rijksoverheid re-read 25-12-2026)
+AR['body'] += ('<h2 id="term-end">إذا اقتربت نهاية مدة الاندماج</h2><ul>'
+'<li>قبل نهاية مدتك بشهرين تصلك رسالة من DUO فيها البيانات المعروفة لديهم. إن كانت ساعات دروسك ناقصة فأرسلها فوراً.</li>'
+'<li>بعد انتهاء المدة تصلك رسالة «Vooraankondiging termijnoverschrijding» فيها مبلغ الغرامة المحتمل. القرار والمبلغ النهائي لم يُحسما بعد.</li>'
+'<li>إن درست في مدرسة ولم تعرف DUO بذلك: خذ استمارة «Verklaring Deelname Cursus» المرفقة بالرسالة إلى مدرستك، ثم أرسلها إلى DUO.</li>'
+'<li>إن كانت عليك عدة غرامات، فالمدة الإضافية الأطول هي التي تُحسب، ولا تُجمع المدد.</li>'
+'<li>حسب inburgeren.nl قررت المحكمة (Raad van State) أن DUO لا يجوز لها تغريم حاملي الإقامة (statushouders) لأنهم تأخروا، ولا استرداد قرض الاندماج منهم، في قانون 2013 وقانون 2021. لا تحتاج أن تفعل شيئاً، لكن تابع اندماجك.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> القواعد والمبالغ من inburgeren.nl وIND.</p>'
++T([['قادم بلمّ شمل زوجي (ليس لاجئاً)، مسار B1، نجح في امتحان واحد وانتهت مدته','قد تصله غرامة حتى <strong>1,000 يورو</strong> كحد أقصى، ثم يحصل على <strong>سنة ونصف</strong> إضافية.'],
+    ['تأخر في PVT وفي MAP معاً','غرامة 340 يورو لكل منهما، ومدة إضافية <strong>سنة واحدة</strong> للاثنين معاً.'],
+    ['لاجئ بقانون 2021','البلدية تدفع الدورة ومحاولتين لكل امتحان، ولا قرض من DUO ولا غرامة.'],
+    ['أنهى المسار Z وحصل على الشهادة','تكفي للإعفاء عند طلب إقامة دائمة حسب IND، لكنها لا تكفي وحدها للتجنس.'],
+    ['يدفع بنفسه رسوم الامتحانات','50 يورو لكل امتحان، أي <strong>250 يورو</strong> للامتحانات الخمسة.'],
+    ['درس 650 ساعة على مستوى A2 في مدرسة مسجلة، وحاول كل امتحان 3 مرات','يمكنه طلب «advies aantoonbaar geleverde inspanningen» من DUO للتجنس. الرد خلال 8 أسابيع.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="term-end">Als je termijn bijna afloopt</h2><ul>'
+'<li>2 maanden voor het einde van je termijn krijg je een brief van DUO met de gegevens die DUO van je heeft. Ontbreken er lesuren? Geef ze direct door.</li>'
+'<li>Na het einde van je termijn volgt de brief «Vooraankondiging termijnoverschrijding» met het mogelijke boetebedrag. DUO moet dan nog beslissen; het bedrag kan veranderen.</li>'
+'<li>Wel naar school geweest maar weet DUO dat niet? Laat je school het formulier «Verklaring Deelname Cursus» (bij de brief) invullen en stuur het naar DUO.</li>'
+'<li>Meerdere boetes? Dan telt de langste extra termijn; extra tijd wordt niet opgeteld.</li>'
+'<li>Volgens inburgeren.nl heeft de Raad van State bepaald dat DUO statushouders onder de Wi2013 en Wi2021 geen boete mag geven omdat ze te lang over inburgeren doen, en geen lening mag terugvragen. Je hoeft niets te doen, maar ga door met inburgeren.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Regels en bedragen van inburgeren.nl en de IND.</p>'
++T([['Gezinsmigrant in de B1-route, 1 examen gehaald, termijn voorbij','Mogelijk een boete van maximaal <strong>€ 1.000</strong>, daarna <strong>1,5 jaar</strong> extra tijd.'],
+    ['PVT en MAP allebei te laat','€ 340 boete voor elk, en samen <strong>1 jaar</strong> extra tijd.'],
+    ['Asielstatushouder onder de Wi2021','De gemeente betaalt de cursus en 2 pogingen per examen; geen DUO-lening en geen boete.'],
+    ['Z-routecertificaat gehaald','Volgens de IND genoeg voor vrijstelling bij permanent verblijf, maar alleen dat certificaat is niet genoeg voor naturalisatie.'],
+    ['Zelfbetaler voor alle examens','€ 50 per examen, dus <strong>€ 250</strong> voor alle vijf.'],
+    ['650 uur cursus op A2 bij een school van zoekinburgerschool.nl en elk examen 3 keer geprobeerd','Kan bij DUO een «advies aantoonbaar geleverde inspanningen» aanvragen voor naturalisatie; reactie binnen 8 weken.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('ماذا يحدث قبل انتهاء مدتي؟','قبل النهاية بشهرين رسالة من DUO ببياناتك، وبعد انتهاء المدة رسالة إنذار بغرامة محتملة. أرسل أي ساعات دروس ناقصة فوراً.'),
+('كم مدة إضافية أحصل عليها بعد الغرامة؟','في مسار B1 أو المسار التعليمي: سنتان إن لم تنجح في أي امتحان، سنة ونصف بامتحان واحد، سنة بامتحانين، 6 أشهر بـ3 أو 4. وفي PVT أو MAP: 6 أشهر، وسنة إن تأخرت في الاثنين.'),
+('أنا ضمن قانون 2013، كم الغرامة؟','للقادمين غير اللاجئين: حتى 1,250 يورو، ثم سنتان إضافيتان. وحسب Raad van State لا غرامة ولا استرداد قرض لحاملي الإقامة كلاجئين.'),
+('هل يستطيع اللاجئ الاقتراض من DUO؟','في قانون 2021 لا؛ البلدية تدفع الدورة ومحاولتين لكل امتحان. في قانون 2013 حتى 10,000 يورو.'),
+('كم يستطيع القادم بلمّ الشمل أن يقترض؟','حسب الدخل؛ DUO تنظر إلى دخلك قبل سنتين. إن نقص دخلك أرسل استمارة «Verzoek ander inkomensjaar» مع الإثباتات، والرد خلال 8 أسابيع.'),
+('هل أستطيع تغيير موعد الامتحان؟','نعم، في Mijn Inburgering حتى أسبوع قبل الامتحان. وإن ألغيته قبل أسبوع تسترد المال. سجّل مبكراً لأن الانتظار قد يتجاوز 6 أسابيع.'),
+('لا أنجح في الامتحان، هل أستطيع التجنس؟','ربما، بطلب «advies aantoonbaar geleverde inspanningen» من DUO: 600 ساعة دورة على الأقل في مدرسة مسجلة و3 محاولات لكل امتحان، أو 600 ساعة منها 300 محو أمية مع اختبار بـ150 يورو.'),
+('هل تكفي شهادة المسار Z للإقامة الدائمة؟','حسب IND هي سبب للإعفاء عند طلب الإقامة الدائمة. لكنها وحدها لا تكفي للتجنس.'),
+('هل يكفي الإعفاء لظروف خاصة (BIO) للتجنس؟','لا. في قانون 2021 الإعفاء BIO لا يكفي للتجنس حسب inburgeren.nl.')]
+NL['faq'] += [('Wat gebeurt er vlak voor het einde van mijn termijn?','2 maanden voor het einde een brief van DUO met je gegevens; na het einde een vooraankondiging van een mogelijke boete. Geef ontbrekende lesuren direct door.'),
+('Hoeveel extra tijd krijg ik na een boete?','B1- of onderwijsroute: 2 jaar bij 0 examens, 1,5 jaar bij 1, 1 jaar bij 2, 6 maanden bij 3 of 4. PVT of MAP te laat: 6 maanden; allebei: 1 jaar.'),
+('Ik val onder de Wi2013. Hoe hoog is de boete?','Voor wie geen asielstatushouder is maximaal € 1.250, daarna 2 jaar extra tijd. Volgens de Raad van State geen boete en geen terugvordering van de lening voor statushouders.'),
+('Kan ik als asielstatushouder lenen bij DUO?','Onder de Wi2021 niet: de gemeente betaalt je cursus en 2 examenpogingen. Onder de Wi2013 maximaal € 10.000.'),
+('Hoeveel kan ik als gezinsmigrant lenen?','Dat hangt af van je inkomen van 2 jaar geleden. Is je inkomen gedaald, stuur dan het formulier «Verzoek ander inkomensjaar» met bewijsstukken; binnen 8 weken bericht.'),
+('Kan ik mijn examendatum verzetten?','Ja, in Mijn Inburgering tot 1 week voor het examen. Afzeggen tot 1 week vooraf: geld terug. Meld je op tijd aan; de wachttijd kan langer zijn dan 6 weken.'),
+('Ik haal het examen niet. Kan ik toch naturaliseren?','Mogelijk met een «advies aantoonbaar geleverde inspanningen» van DUO: minimaal 600 uur cursus bij een school op zoekinburgerschool.nl en elk examen 3 keer geprobeerd, of 600 uur met minimaal 300 uur alfabetisering plus een toets van € 150.'),
+('Is het Z-routecertificaat genoeg voor permanent verblijf?','Volgens de IND is het een grond voor vrijstelling of ontheffing bij permanent verblijf. Voor naturalisatie is alleen het certificaat niet genoeg.'),
+('Is een BIO-ontheffing genoeg voor naturalisatie?','Nee. Een ontheffing wegens bijzondere individuele omstandigheden onder de Wi2021 is volgens inburgeren.nl niet genoeg voor naturalisatie.')]
+AR['src_note'] = 'راجعنا صفحات inburgeren.nl (الغرامة، القرض، الامتحانات، التجنس) وIND وRijksoverheid في 25 ديسمبر 2026. اعتمد دائماً على رسائل DUO وخطتك PIP.'
+NL['src_note'] = 'Pagina’s van inburgeren.nl (boete, lenen, examen, naturaliseren), IND en Rijksoverheid opnieuw gecontroleerd op 25 december 2026. Ga altijd uit van je DUO-brieven en je PIP.'
