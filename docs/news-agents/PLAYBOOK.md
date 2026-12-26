@@ -21,11 +21,12 @@ There are two kinds of sources:
 |---|---|---|---|
 | BZK | official | Ministerie van Binnenlandse Zaken en Koninkrijksrelaties | https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties ("Nieuws" block + "Meer nieuws", which filters rijksoverheid.nl/actueel/nieuws by ministry) |
 | SZW | official | Ministerie van Sociale Zaken en Werkgelegenheid | https://www.rijksoverheid.nl/ministeries/ministerie-van-sociale-zaken-en-werkgelegenheid (same pattern) |
+| OCW | official | Ministerie van Onderwijs, Cultuur en Wetenschap (mbo, study finance) | https://www.rijksoverheid.nl/actueel/nieuws (same pattern); all article URLs with their date are also in https://www.rijksoverheid.nl/sitemap.xml |
 | IND | official | Immigratie- en Naturalisatiedienst | https://ind.nl/nl/nieuws |
 | DUO | official | Dienst Uitvoering Onderwijs | https://duo.nl/particulier/ (items under `/particulier/home/actueel/...`); search `site:duo.nl nieuws`. Often "no-change" |
 | UWV | official | Uitvoeringsinstituut Werknemersverzekeringen | https://www.uwv.nl/nl/actueel |
 | SVB | official | Sociale Verzekeringsbank (kinderbijslag, AOW) | https://www.svb.nl/nl/pers-en-nieuws/nieuws |
-| TOESLAGEN | official | Dienst Toeslagen / Belastingdienst | https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws (old /berichten/nieuws redirects here; list loads via JavaScript, so also search `site:belastingdienst.nl toeslagen`) |
+| TOESLAGEN | official | Dienst Toeslagen / Belastingdienst | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json (title, path and date of every item; this is the data behind https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws) |
 | TK | official | Tweede Kamer (votes, adopted motions and bills) | https://www.tweedekamer.nl/nieuws/kamernieuws |
 | STAB | official | Officiële bekendmakingen (Staatsblad/Staatscourant: when a law or rule is formally published) | https://zoek.officielebekendmakingen.nl (search recent Staatsblad items on the topics below) |
 | NOS | media | NOS | RSS https://feeds.nos.nl/nosnieuwspolitiek and https://feeds.nos.nl/nosnieuwsbinnenland |
@@ -34,7 +35,7 @@ There are two kinds of sources:
 
 Run five agents in parallel (Agent tool), one per group:
 
-1. **Ministries:** BZK, SZW.
+1. **Ministries:** BZK, SZW, OCW.
 2. **Migration and education:** IND, DUO.
 3. **Money and benefits:** UWV, SVB, TOESLAGEN.
 4. **Parliament and law gazette:** TK, STAB.

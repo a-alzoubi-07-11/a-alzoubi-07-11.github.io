@@ -1,8 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:56:00+01:00",
-  "validUntil": "2026-12-24T18:56:00+01:00",
+  "updatedAt": "2026-12-26T01:25:22+01:00",
+  "validUntil": "2026-12-26T13:25:22+01:00",
   "items": [
+    {
+      "source": "TOESLAGEN",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "العمل الحر",
+        "nl": "Zzp en btw",
+        "en": "Self-employed"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "تطبيق Btw-Alert يتوقف في 1 يناير 2027: فعّل تذكير إقرار btw بالإيميل",
+        "nl": "Btw-Alert app stopt op 1 januari 2027: stel een e-mailherinnering in voor je btw-aangifte",
+        "en": "Btw-Alert app stops on 1 January 2027: set an email reminder for your VAT return (btw)"
+      },
+      "summary": {
+        "ar": "للمستقلين وأصحاب الشركات: في Mijn Belastingdienst Zakelijk اختر Mijn gegevens ثم Voorkeuren voor post en e-mail وفعّل btw. رمز التأكيد صالح 24 ساعة، ولا يصلك تذكير قبل تأكيد إيميلك.",
+        "nl": "Voor ondernemers: kies in Mijn Belastingdienst Zakelijk 'Mijn gegevens', dan 'Voorkeuren voor post en e-mail' en vink btw aan. De code is 24 uur geldig; zonder bevestiging krijg je geen herinnering.",
+        "en": "For business owners: in Mijn Belastingdienst Zakelijk choose Mijn gegevens, then Voorkeuren voor post en e-mail, and tick btw. The code is valid for 24 hours; no reminders until you confirm."
+      },
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/btw-herinnering-instellen",
+      "sourceName": {
+        "ar": "دائرة الضرائب (Belastingdienst)",
+        "nl": "Belastingdienst",
+        "en": "Belastingdienst"
+      },
+      "tier": "official",
+      "id": "toeslagen-2026-12-22-3e3408ed"
+    },
     {
       "source": "SZW",
       "publishedAt": "2026-12-22",
@@ -33,6 +62,35 @@
       "id": "szw-2026-12-22-74ffef10"
     },
     {
+      "source": "OCW",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "الدراسة",
+        "nl": "Opleiding",
+        "en": "Education"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: مدارس mbo تستطيع تقديم مسار أقصر لمن لديه دراسة أو خبرة عمل مناسبة",
+        "nl": "Vanaf 1 januari 2027: mbo-scholen mogen verkorte routes bieden bij relevante leer- of werkervaring",
+        "en": "From 1 January 2027: mbo schools may offer shorter routes if you have relevant study or work experience"
+      },
+      "summary": {
+        "ar": "اسأل مدرستك عن المسار المختصر؛ شروط الامتحان تبقى كما هي. ولطلاب leenstelsel السابقين المستوفين للشروط: 45,92 يورو عن كل شهر كان لهم فيه حق في prestatiebeurs، من أبريل 2027.",
+        "nl": "Vraag je school ernaar; de exameneisen blijven gelden. Oud-studenten uit het leenstelsel die aan de voorwaarden voldoen krijgen vanaf april 2027 € 45,92 per maand waarin zij recht hadden op een prestatiebeurs.",
+        "en": "Ask your school; exam requirements stay the same. Former loan-system students who meet the conditions get € 45.92 per month in which they were entitled to a prestatiebeurs, from April 2027."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/veranderingen-in-regelgeving-ocw-per-1-januari-2027",
+      "sourceName": {
+        "ar": "وزارة التعليم (OCW)",
+        "nl": "Ministerie van OCW",
+        "en": "Ministerie van OCW"
+      },
+      "tier": "official",
+      "id": "ocw-2026-12-21-4a80d42e"
+    },
+    {
       "source": "TOESLAGEN",
       "publishedAt": "2026-12-21",
       "firstSeen": "2026-12-24",
@@ -59,35 +117,6 @@
       },
       "tier": "official",
       "id": "toeslagen-2026-12-21-34c76793"
-    },
-    {
-      "source": "STAB",
-      "publishedAt": "2026-12-21",
-      "firstSeen": "2026-12-22",
-      "category": {
-        "ar": "التمويل الدراسي",
-        "nl": "Studiefinanciering",
-        "en": "Student finance"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "التعويض الإضافي لطلاب نظام القروض (leenstelsel): القانون يسري من 1 يناير 2027",
-        "nl": "Aanvullende tegemoetkoming voor studenten uit het leenstelsel: wet geldt vanaf 1 januari 2027",
-        "en": "Extra compensation for students under the loan system: law applies from 1 January 2027"
-      },
-      "summary": {
-        "ar": "نُشر في Stb. 2026, 481: تعديل قانون التمويل الدراسي يسري من 1 يناير 2027. الطلاب الحاليون والسابقون في نظام studievoorschot يمكن أن يحصلوا على التعويض الإضافي من أبريل 2027.",
-        "nl": "Stb. 2026, 481: de wijziging van de Wet studiefinanciering 2000 gaat op 1 januari 2027 in. (Oud-)studenten uit het studievoorschotstelsel kunnen de aanvullende tegemoetkoming vanaf april 2027 krijgen.",
-        "en": "Stb. 2026, 481: the amendment to the student finance law starts 1 January 2027. Current and former loan-system students can receive the extra compensation from April 2027."
-      },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-481.html",
-      "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen",
-        "en": "Official publications"
-      },
-      "tier": "official",
-      "id": "stab-2026-12-21-ac5e32f6"
     },
     {
       "source": "STAB",
@@ -262,107 +291,84 @@
       },
       "tier": "official",
       "id": "ind-2026-12-16-f3139f71"
-    },
-    {
-      "source": "IND",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel",
-        "en": "Asylum"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "طالبو اللجوء قبل 12 يونيو 2026 يستطيعون الآن رؤية موعد تقريبي لدراسة طلبهم على موقع IND",
-        "nl": "Asielzoekers met aanvraag van vóór 12 juni 2026 zien nu ongeveer wanneer de IND hun aanvraag behandelt",
-        "en": "Asylum applicants from before 12 June 2026 can now see roughly when the IND handles their case"
-      },
-      "summary": {
-        "ar": "منذ 16 ديسمبر تعرض صفحة على موقع IND سنة الدراسة حسب تاريخ تقديم الطلب، والجنسيات التي يأتي دورها خلال 3 أشهر، وتُحدَّث كل 3 أشهر. في 1 ديسمبر بقي 41.800 طلب مفتوحاً.",
-        "nl": "Sinds 16 december toont een IND-pagina het jaar van behandeling per indieningsdatum en welke nationaliteiten de komende 3 maanden aan de beurt zijn; elke 3 maanden bijgewerkt. Op 1 december stonden er nog 41.800 open.",
-        "en": "Since 16 December an IND page shows the year of handling per application date and which nationalities are next in 3 months. 41,800 were still open on 1 December."
-      },
-      "url": "https://ind.nl/nl/nieuws/inzicht-planning-behandeling-asielaanvragen-van-voor-12-juni-2026",
-      "sourceName": {
-        "ar": "دائرة الهجرة IND",
-        "nl": "IND",
-        "en": "IND"
-      },
-      "tier": "official",
-      "id": "ind-2026-12-16-be642473"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
+      "source": "OCW",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap.xml",
+      "result": "new"
+    },
+    {
       "source": "IND",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
       "result": "new"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-18&todate=2026-12-24",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-22&todate=2026-12-26",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "NU",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.nu.nl/rss/Politiek",
       "result": "error"
     },
     {
       "source": "RTL",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rtl.nl/nieuws/politiek",
       "result": "error"
     }
