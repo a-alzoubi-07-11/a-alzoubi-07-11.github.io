@@ -1,4 +1,4 @@
-/* Homepage "updates" strip: official news only (assets/news-ticker.json), in ONE quiet, rotating card.
+/* Homepage "updates" strip: official news, plus clearly labelled media reports (assets/news-ticker.json), in ONE quiet, rotating card.
    Partner offers are NOT mixed in here: they live in a separate, labelled "partner offers" box
    further down the page (partners-bar.js), so news and advertising stay clearly apart.
    - One item visible at a time, soft cross-fade; all items share one grid cell, so the height never jumps.
@@ -10,9 +10,9 @@ const base=new URL(".",script.src).href;
 const fixedLanguage=script.dataset.language;
 const ROTATE_MS=7000;
 const T={
- ar:{title:"المستجدات",region:"آخر المستجدات الرسمية",news:"خبر رسمي",ad:"إعلان",confirmed:"قرار نافذ",announced:"إعلان رسمي",proposed:"مقترح",reported:"حسب وسائل الإعلام",read:"اقرأ في المصدر",code:"كود الخصم",copy:"انسخ الكود",copied:"تم النسخ",visit:"زيارة الموقع",wa:"واتساب",all:"كل العروض",prev:"السابق",next:"التالي",pause:"إيقاف التقليب",play:"تشغيل التقليب",note:"تعاون مدفوع. لا نضمن خدمات الشركاء."},
- en:{title:"Updates",region:"Latest official updates",news:"Official news",ad:"Advertisement",confirmed:"Decision in force",announced:"Officially announced",proposed:"Proposal",reported:"According to media",read:"Read at the source",code:"Discount code",copy:"Copy code",copied:"Copied",visit:"Visit website",wa:"WhatsApp",all:"All offers",prev:"Previous",next:"Next",pause:"Pause rotation",play:"Resume rotation",note:"Paid partnership. We do not guarantee partner services."},
- nl:{title:"Updates",region:"Laatste officiële updates",news:"Officieel nieuws",ad:"Advertentie",confirmed:"Besluit van kracht",announced:"Officieel aangekondigd",proposed:"Voorstel",reported:"Volgens media",read:"Lees bij de bron",code:"Kortingscode",copy:"Kopieer code",copied:"Gekopieerd",visit:"Naar de website",wa:"WhatsApp",all:"Alle aanbiedingen",prev:"Vorige",next:"Volgende",pause:"Wisselen pauzeren",play:"Wisselen hervatten",note:"Betaalde samenwerking. Wij garanderen de diensten van partners niet."}
+ ar:{title:"المستجدات",region:"آخر المستجدات",news:"خبر رسمي",media:"خبر إعلامي",ad:"إعلان",confirmed:"قرار نافذ",announced:"إعلان رسمي",proposed:"مقترح",reported:"حسب وسائل الإعلام",read:"اقرأ في المصدر",code:"كود الخصم",copy:"انسخ الكود",copied:"تم النسخ",visit:"زيارة الموقع",wa:"واتساب",all:"كل العروض",prev:"السابق",next:"التالي",pause:"إيقاف التقليب",play:"تشغيل التقليب",note:"تعاون مدفوع. لا نضمن خدمات الشركاء."},
+ en:{title:"Updates",region:"Latest updates",news:"Official news",media:"Media report",ad:"Advertisement",confirmed:"Decision in force",announced:"Officially announced",proposed:"Proposal",reported:"According to media",read:"Read at the source",code:"Discount code",copy:"Copy code",copied:"Copied",visit:"Visit website",wa:"WhatsApp",all:"All offers",prev:"Previous",next:"Next",pause:"Pause rotation",play:"Resume rotation",note:"Paid partnership. We do not guarantee partner services."},
+ nl:{title:"Updates",region:"Laatste updates",news:"Officieel nieuws",media:"Nieuws uit de media",ad:"Advertentie",confirmed:"Besluit van kracht",announced:"Officieel aangekondigd",proposed:"Voorstel",reported:"Volgens media",read:"Lees bij de bron",code:"Kortingscode",copy:"Kopieer code",copied:"Gekopieerd",visit:"Naar de website",wa:"WhatsApp",all:"Alle aanbiedingen",prev:"Vorige",next:"Volgende",pause:"Wisselen pauzeren",play:"Wisselen hervatten",note:"Betaalde samenwerking. Wij garanderen de diensten van partners niet."}
 };
 const ICON={
  prev:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>',
@@ -36,7 +36,7 @@ function newsItems(data,l){
  return (Array.isArray(data&&data.items)?data.items:[]).filter(i=>i&&pair(i.title,l)&&okUrl(i.url)).slice(0,6).map(i=>{
   let date="";if(/^\d{4}-\d{2}-\d{2}$/.test(i.publishedAt||"")){const d=new Date(i.publishedAt+"T12:00:00");date=`<time datetime="${i.publishedAt}">${esc(new Intl.DateTimeFormat(LOCALE[l],{day:"numeric",month:"long"}).format(d))}</time>`}
   const status=t[i.status]||t.announced,src=pair(i.sourceName,l),sum=pair(i.summary,l),title=pair(i.title,l);
-  return `<p class="us-meta"><span class="us-label">${t.news}</span><span>${esc(status)}</span>${date?`<span>${date}</span>`:""}</p>`
+  return `<p class="us-meta"><span class="us-label">${i.tier==="media"?t.media:t.news}</span><span>${esc(status)}</span>${date?`<span>${date}</span>`:""}</p>`
    +`<a class="us-title" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>`
    +(sum?`<p class="us-sum">${esc(sum)}</p>`:"")
    +`<p class="us-foot">${src?`<span class="us-src">${esc(src)}</span>`:""}<a class="us-link" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${t.read}${ICON.ext}</a></p>`;
@@ -54,7 +54,7 @@ function checked(data,l){
 function render(news){
  const root=document.getElementById("news-ticker");if(!root)return;clearInterval(timer);
  const l=lang(),t=T[l];
- const items=newsItems(news,l).map(h=>({k:"news",h})); // official news only; offers have their own box
+ const items=newsItems(news,l).map(h=>({k:"news",h})); // news only; offers have their own box
  if(!items.length){root.hidden=true;return}
  root.className="us";root.hidden=false;root.lang=l;root.dir=l==="ar"?"rtl":"ltr";root.setAttribute("aria-label",t.region);root.removeAttribute("aria-live");
  const multi=items.length>1;

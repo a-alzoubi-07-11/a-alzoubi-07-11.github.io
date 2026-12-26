@@ -1,8 +1,95 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:56:00+01:00",
-  "validUntil": "2026-12-24T18:56:00+01:00",
+  "updatedAt": "2026-12-26T02:16:48+01:00",
+  "validUntil": "2026-12-26T14:16:48+01:00",
   "items": [
+    {
+      "source": "NOS",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "تنبيه احتيال",
+        "nl": "Fraude",
+        "en": "Fraud alert"
+      },
+      "status": "reported",
+      "title": {
+        "ar": "اختراق بيانات دفع لنحو 350 ألف زبون تأمين، منهم زبائن Zilveren Kruis وMenzis وDela: انتبه من الفواتير المزوّرة",
+        "nl": "Hack: betaalgegevens van zo'n 350.000 verzekerden ingezien, o.a. bij Zilveren Kruis, Menzis en Dela. Let op valse facturen",
+        "en": "Hack exposed payment data of about 350,000 insured people, including at Zilveren Kruis, Menzis and Dela. Watch out for fake bills"
+      },
+      "summary": {
+        "ar": "وفق NOS: يخص من يدفع القسط أو eigen risico عبر رابط بالإيميل. تأكد من الدفعة في التطبيق أو في حسابك على موقع شركتك قبل أن تضغط أي رابط.",
+        "nl": "Volgens NOS: het gaat om klanten die premie of eigen risico via een betaallink per e-mail betalen. Kijk eerst in de app of in je account of een betaling klopt en klik niet zomaar op een link.",
+        "en": "According to NOS: it concerns customers who pay their premium or eigen risico through an emailed payment link. Check the payment in the app or your online account before you click any link."
+      },
+      "url": "https://nos.nl/artikel/2645329-opnieuw-gegevens-buitgemaakt-nu-bij-verzekeraars-als-achmea-en-menzis",
+      "sourceName": {
+        "ar": "NOS",
+        "nl": "NOS",
+        "en": "NOS"
+      },
+      "tier": "media",
+      "id": "nos-2026-12-25-d98f5639"
+    },
+    {
+      "source": "RECHT",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "اللجوء",
+        "nl": "Asiel",
+        "en": "Asylum"
+      },
+      "status": "announced",
+      "title": {
+        "ar": "محكمة: إلغاء غرامة التأخير (dwangsom) على IND في قضايا اللجوء لا يخالف القانون الأوروبي",
+        "nl": "Rechtbank: afschaffen van de dwangsom voor de IND in asielzaken is niet in strijd met Europees recht",
+        "en": "Court: scrapping the late-decision penalty (dwangsom) for the IND in asylum cases does not breach EU law"
+      },
+      "summary": {
+        "ar": "القانون ألغى هذه الغرامة في 16 أكتوبر 2026. إذا تأخر قرار اللجوء، ما زال القاضي يحدد مهلة لـIND: في هذه القضية 4 أسابيع لطالب لجوء و12 أسبوعاً لآخر. هذا حكم محكمة واحدة في قضيتين.",
+        "nl": "De wet schrapte deze dwangsom op 16 oktober 2026. Beslist de IND te laat, dan kan de rechter nog wel een termijn opleggen: hier 4 weken en 12 weken. Dit is een uitspraak van één rechtbank in twee zaken.",
+        "en": "The law dropped this penalty on 16 October 2026. If the IND is late, a judge can still set a deadline: here 4 weeks for one asylum seeker and 12 for the other. This is one court's ruling in two cases."
+      },
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-noord-holland/nieuws/2026/12/dwangsom-voor-niet-tijdig-beslissen-over-asielaanvraag-mocht-worden-afgeschaft",
+      "sourceName": {
+        "ar": "القضاء الهولندي (Rechtspraak)",
+        "nl": "De Rechtspraak",
+        "en": "Dutch courts (Rechtspraak)"
+      },
+      "tier": "official",
+      "id": "recht-2026-12-24-619e3ce9"
+    },
+    {
+      "source": "TOESLAGEN",
+      "publishedAt": "2026-12-22",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "العمل الحر",
+        "nl": "Zzp en btw",
+        "en": "Self-employed"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "تطبيق Btw-Alert يتوقف في 1 يناير 2027: فعّل تذكير إقرار btw بالإيميل",
+        "nl": "Btw-Alert app stopt op 1 januari 2027: stel een e-mailherinnering in voor je btw-aangifte",
+        "en": "Btw-Alert app stops on 1 January 2027: set an email reminder for your VAT return (btw)"
+      },
+      "summary": {
+        "ar": "للمستقلين وأصحاب الشركات: في Mijn Belastingdienst Zakelijk اختر Mijn gegevens ثم Voorkeuren voor post en e-mail وفعّل btw. رمز التأكيد صالح 24 ساعة، ولا يصلك تذكير قبل تأكيد إيميلك.",
+        "nl": "Voor ondernemers: kies in Mijn Belastingdienst Zakelijk 'Mijn gegevens', dan 'Voorkeuren voor post en e-mail' en vink btw aan. De code is 24 uur geldig; zonder bevestiging krijg je geen herinnering.",
+        "en": "For business owners: in Mijn Belastingdienst Zakelijk choose Mijn gegevens, then Voorkeuren voor post en e-mail, and tick btw. The code is valid for 24 hours; no reminders until you confirm."
+      },
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/btw-herinnering-instellen",
+      "sourceName": {
+        "ar": "دائرة الضرائب (Belastingdienst)",
+        "nl": "Belastingdienst",
+        "en": "Belastingdienst"
+      },
+      "tier": "official",
+      "id": "toeslagen-2026-12-22-3e3408ed"
+    },
     {
       "source": "SZW",
       "publishedAt": "2026-12-22",
@@ -33,6 +120,35 @@
       "id": "szw-2026-12-22-74ffef10"
     },
     {
+      "source": "OCW",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "الدراسة",
+        "nl": "Opleiding",
+        "en": "Education"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: مدارس mbo تستطيع تقديم مسار أقصر لمن لديه دراسة أو خبرة عمل مناسبة",
+        "nl": "Vanaf 1 januari 2027: mbo-scholen mogen verkorte routes bieden bij relevante leer- of werkervaring",
+        "en": "From 1 January 2027: mbo schools may offer shorter routes if you have relevant study or work experience"
+      },
+      "summary": {
+        "ar": "اسأل مدرستك عن المسار المختصر؛ شروط الامتحان تبقى كما هي. ولطلاب leenstelsel السابقين المستوفين للشروط: 45,92 يورو عن كل شهر كان لهم فيه حق في prestatiebeurs، من أبريل 2027.",
+        "nl": "Vraag je school ernaar; de exameneisen blijven gelden. Oud-studenten uit het leenstelsel die aan de voorwaarden voldoen krijgen vanaf april 2027 € 45,92 per maand waarin zij recht hadden op een prestatiebeurs.",
+        "en": "Ask your school; exam requirements stay the same. Former loan-system students who meet the conditions get € 45.92 per month in which they were entitled to a prestatiebeurs, from April 2027."
+      },
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/veranderingen-in-regelgeving-ocw-per-1-januari-2027",
+      "sourceName": {
+        "ar": "وزارة التعليم (OCW)",
+        "nl": "Ministerie van OCW",
+        "en": "Ministerie van OCW"
+      },
+      "tier": "official",
+      "id": "ocw-2026-12-21-4a80d42e"
+    },
+    {
       "source": "TOESLAGEN",
       "publishedAt": "2026-12-21",
       "firstSeen": "2026-12-24",
@@ -59,35 +175,6 @@
       },
       "tier": "official",
       "id": "toeslagen-2026-12-21-34c76793"
-    },
-    {
-      "source": "STAB",
-      "publishedAt": "2026-12-21",
-      "firstSeen": "2026-12-22",
-      "category": {
-        "ar": "التمويل الدراسي",
-        "nl": "Studiefinanciering",
-        "en": "Student finance"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "التعويض الإضافي لطلاب نظام القروض (leenstelsel): القانون يسري من 1 يناير 2027",
-        "nl": "Aanvullende tegemoetkoming voor studenten uit het leenstelsel: wet geldt vanaf 1 januari 2027",
-        "en": "Extra compensation for students under the loan system: law applies from 1 January 2027"
-      },
-      "summary": {
-        "ar": "نُشر في Stb. 2026, 481: تعديل قانون التمويل الدراسي يسري من 1 يناير 2027. الطلاب الحاليون والسابقون في نظام studievoorschot يمكن أن يحصلوا على التعويض الإضافي من أبريل 2027.",
-        "nl": "Stb. 2026, 481: de wijziging van de Wet studiefinanciering 2000 gaat op 1 januari 2027 in. (Oud-)studenten uit het studievoorschotstelsel kunnen de aanvullende tegemoetkoming vanaf april 2027 krijgen.",
-        "en": "Stb. 2026, 481: the amendment to the student finance law starts 1 January 2027. Current and former loan-system students can receive the extra compensation from April 2027."
-      },
-      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-481.html",
-      "sourceName": {
-        "ar": "الجريدة الرسمية",
-        "nl": "Officiële bekendmakingen",
-        "en": "Official publications"
-      },
-      "tier": "official",
-      "id": "stab-2026-12-21-ac5e32f6"
     },
     {
       "source": "STAB",
@@ -204,167 +291,104 @@
       },
       "tier": "official",
       "id": "tk-2026-12-17-5961029e"
-    },
-    {
-      "source": "TK",
-      "publishedAt": "2026-12-17",
-      "firstSeen": "2026-12-18",
-      "category": {
-        "ar": "اللجوء والإقامة",
-        "nl": "Asiel en verblijf",
-        "en": "Asylum and residence"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "البرلمان يطلب التحضير لإعادة تقييم IND لإقامات السوريين عند سريان السياسة الجديدة الخاصة بسوريا",
-        "nl": "Tweede Kamer vraagt herbeoordeling van verblijfsvergunningen van Syriërs door de IND voor te bereiden",
-        "en": "House asks to prepare a review of Syrians' residence permits by the IND"
-      },
-      "summary": {
-        "ar": "اعتُمدت مذكرة (motie) Ceulemans وآخرين في 17 ديسمبر. المذكرة طلب للحكومة وليست قانوناً، ولا يتغير شيء في الإقامات الآن. ورُفضت مذكرة تقول إن الوضع في سوريا لا يسمح بالعودة.",
-        "nl": "Motie-Ceulemans c.s. aangenomen op 17 december: voorbereiden zodra het nieuwe landenbeleid geldt. Een motie is een verzoek, geen wet; er verandert nu niets. Motie dat terugkeer niet kan: verworpen.",
-        "en": "Ceulemans motion passed on 17 December: prepare once the new country policy applies. A motion is a request, not law; nothing changes now. A motion on no return was rejected."
-      },
-      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21405&did=2026P21405",
-      "sourceName": {
-        "ar": "البرلمان (Tweede Kamer)",
-        "nl": "Tweede Kamer",
-        "en": "House of Representatives"
-      },
-      "tier": "official",
-      "id": "tk-2026-12-17-bc9dafc6"
-    },
-    {
-      "source": "IND",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "الإقامة والرسوم",
-        "nl": "Verblijf en leges",
-        "en": "Residence and fees"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "رسوم IND ترتفع 3,6% من 1 يناير 2027، ومعها حدود الدخل الجديدة للمّ الشمل والإقامة",
-        "nl": "IND-leges stijgen per 1 januari 2027 met 3,6%; nieuwe normbedragen voor inkomen bekend",
-        "en": "IND fees rise 3.6% from 1 January 2027; new income requirements announced"
-      },
-      "summary": {
-        "ar": "حد الدخل الشهري (sv-loon إجمالي) من 1 يناير حتى 30 يونيو 2027: 2385 يورو للأزواج و1669,50 يورو للأعزب، دون بدل العطلة. المبالغ الجديدة للرسوم على موقع IND من 1 يناير.",
-        "nl": "Inkomensnorm 1 januari t/m 30 juni 2027 (bruto sv-loon per maand, zonder vakantiegeld): € 2385,00 voor gehuwden/samenwonenden, € 1669,50 voor alleenstaanden. Nieuwe leges vanaf 1 januari op ind.nl.",
-        "en": "Income norm 1 January to 30 June 2027 (gross monthly wage, without holiday pay): €2385.00 for couples, €1669.50 for singles. New fees from 1 January on ind.nl."
-      },
-      "url": "https://ind.nl/nl/nieuws/leges-en-normbedragen-2027-bekend",
-      "sourceName": {
-        "ar": "دائرة الهجرة IND",
-        "nl": "IND",
-        "en": "IND"
-      },
-      "tier": "official",
-      "id": "ind-2026-12-16-f3139f71"
-    },
-    {
-      "source": "IND",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "اللجوء",
-        "nl": "Asiel",
-        "en": "Asylum"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "طالبو اللجوء قبل 12 يونيو 2026 يستطيعون الآن رؤية موعد تقريبي لدراسة طلبهم على موقع IND",
-        "nl": "Asielzoekers met aanvraag van vóór 12 juni 2026 zien nu ongeveer wanneer de IND hun aanvraag behandelt",
-        "en": "Asylum applicants from before 12 June 2026 can now see roughly when the IND handles their case"
-      },
-      "summary": {
-        "ar": "منذ 16 ديسمبر تعرض صفحة على موقع IND سنة الدراسة حسب تاريخ تقديم الطلب، والجنسيات التي يأتي دورها خلال 3 أشهر، وتُحدَّث كل 3 أشهر. في 1 ديسمبر بقي 41.800 طلب مفتوحاً.",
-        "nl": "Sinds 16 december toont een IND-pagina het jaar van behandeling per indieningsdatum en welke nationaliteiten de komende 3 maanden aan de beurt zijn; elke 3 maanden bijgewerkt. Op 1 december stonden er nog 41.800 open.",
-        "en": "Since 16 December an IND page shows the year of handling per application date and which nationalities are next in 3 months. 41,800 were still open on 1 December."
-      },
-      "url": "https://ind.nl/nl/nieuws/inzicht-planning-behandeling-asielaanvragen-van-voor-12-juni-2026",
-      "sourceName": {
-        "ar": "دائرة الهجرة IND",
-        "nl": "IND",
-        "en": "IND"
-      },
-      "tier": "official",
-      "id": "ind-2026-12-16-be642473"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
       "result": "no-change"
     },
     {
+      "source": "OCW",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap.xml",
+      "result": "new"
+    },
+    {
       "source": "IND",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "no-change"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
       "result": "new"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-18&todate=2026-12-24",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-22&todate=2026-12-26",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
       "result": "no-change"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://feeds.nos.nl/nosnieuwsbinnenland",
+      "result": "new"
+    },
+    {
+      "source": "RIJK",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap.xml",
       "result": "no-change"
     },
     {
-      "source": "NU",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "error"
+      "source": "RECHT",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
+      "result": "new"
     },
     {
-      "source": "RTL",
-      "checkedAt": "2026-12-24",
-      "listingUrl": "https://www.rtl.nl/nieuws/politiek",
-      "result": "error"
+      "source": "RVS",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
+      "result": "no-change"
+    },
+    {
+      "source": "EENVANDAAG",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://eenvandaag.avrotros.nl/",
+      "result": "no-change"
+    },
+    {
+      "source": "DUTCHNEWS",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.dutchnews.nl/",
+      "result": "no-change"
     }
   ]
 }

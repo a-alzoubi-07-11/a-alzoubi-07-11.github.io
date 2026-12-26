@@ -4,24 +4,16 @@
   "note": "Hosts listed here are approved for repeated reading, monitoring, content capture and analysis by the site's agents. Anything not listed is NOT approved: add it here only after the owner says so.",
   "not_approved_yet": [
     {
-      "host": "nos.nl",
-      "reason": "news ticker playbook names it, but it is not in the allowlist"
-    },
-    {
       "host": "nu.nl",
-      "reason": "news ticker playbook names it, but it is not in the allowlist"
+      "reason": "refuses automated reading; replaced in the news check by EenVandaag and DutchNews"
     },
     {
       "host": "rtl.nl",
-      "reason": "news ticker playbook names it, but it is not in the allowlist"
+      "reason": "refuses automated reading; replaced in the news check by EenVandaag and DutchNews"
     },
     {
       "host": "tweedekamer.nl",
       "reason": "news ticker playbook names it, but it is not in the allowlist"
-    },
-    {
-      "host": "www.nos.nl",
-      "reason": "not in the allowlist"
     }
   ],
   "categories": {
@@ -361,6 +353,32 @@
       {
         "host": "www.uitvoeringvanbeleidszw.nl",
         "use": "SZW: subsidy schemes such as SLIM"
+      }
+    ],
+    "news_and_courts": [
+      {
+        "host": "www.rechtspraak.nl",
+        "use": "De Rechtspraak: court news and rulings"
+      },
+      {
+        "host": "www.raadvanstate.nl",
+        "use": "Raad van State: rulings and advice"
+      },
+      {
+        "host": "nos.nl",
+        "use": "NOS: public broadcaster, news articles"
+      },
+      {
+        "host": "feeds.nos.nl",
+        "use": "NOS: news feeds"
+      },
+      {
+        "host": "eenvandaag.avrotros.nl",
+        "use": "EenVandaag (AVROTROS): public broadcaster, news"
+      },
+      {
+        "host": "www.dutchnews.nl",
+        "use": "DutchNews.nl: news in English (not /feed/)"
       }
     ]
   }
