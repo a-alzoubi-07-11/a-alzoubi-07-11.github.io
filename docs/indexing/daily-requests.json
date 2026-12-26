@@ -53,7 +53,7 @@
     },
     {
       "date": "2026-12-26",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/articles/buying-first-home-netherlands.html",
         "https://gidsnederland.nl/articles/car-rdw-apk-buy-register.html",
@@ -65,7 +65,8 @@
         "https://gidsnederland.nl/articles/disability-work-wajong-support.html",
         "https://gidsnederland.nl/articles/dismissal-rights-transitievergoeding.html",
         "https://gidsnederland.nl/articles/divorce-children-alimony-custody.html"
-      ]
+      ],
+      "submitted_at": "2026-12-26T15:55:43+00:00"
     }
   ]
 }
