@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:16:48+01:00",
-  "validUntil": "2026-12-26T14:16:48+01:00",
+  "updatedAt": "2026-12-26T18:13:36+01:00",
+  "validUntil": "2026-12-27T06:13:36+01:00",
   "items": [
     {
       "source": "NOS",
@@ -310,7 +310,7 @@
       "source": "OCW",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "RIJK",
@@ -328,13 +328,13 @@
       "source": "DUO",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://duo.nl/particulier/",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "UWV",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "SVB",
@@ -346,49 +346,49 @@
       "source": "TOESLAGEN",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
-      "result": "new"
+      "result": "error"
     },
     {
       "source": "TK",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.tweedekamer.nl/nieuws/kamernieuws",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "STAB",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "RECHT",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
-      "result": "new"
+      "result": "error"
     },
     {
       "source": "RVS",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "NOS",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "EENVANDAAG",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://eenvandaag.avrotros.nl/",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "DUTCHNEWS",
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.dutchnews.nl/",
-      "result": "no-change"
+      "result": "error"
     }
   ]
 }
