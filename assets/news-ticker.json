@@ -297,20 +297,26 @@
     {
       "source": "BZK",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Binnenlandse%20Zaken%20en%20Koninkrijksrelaties&filters%5B0%5D%5Btype%5D=all",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "SZW",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws?size=n_10_n&filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Sociale%20Zaken%20en%20Werkgelegenheid&filters%5B0%5D%5Btype%5D=all",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "OCW",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.rijksoverheid.nl/sitemap.xml",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "new"
+    },
+    {
+      "source": "RIJK",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
+      "result": "no-change"
     },
     {
       "source": "IND",
@@ -345,25 +351,13 @@
     {
       "source": "TK",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen?fromdate=2026-12-22&todate=2026-12-26",
+      "listingUrl": "https://www.tweedekamer.nl/nieuws/kamernieuws",
       "result": "no-change"
     },
     {
       "source": "STAB",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://zoek.officielebekendmakingen.nl/resultaten?q=(c.product-area==%22officielepublicaties%22)and(w.publicatienaam==%22Staatsblad%22)&zv=&pg=50&col=Staatsblad&svel=Publicatiedatum&svol=Aflopend",
-      "result": "no-change"
-    },
-    {
-      "source": "NOS",
-      "checkedAt": "2026-12-26",
-      "listingUrl": "https://feeds.nos.nl/nosnieuwsbinnenland",
-      "result": "new"
-    },
-    {
-      "source": "RIJK",
-      "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.rijksoverheid.nl/sitemap.xml",
+      "listingUrl": "https://zoek.officielebekendmakingen.nl/",
       "result": "no-change"
     },
     {
@@ -377,6 +371,12 @@
       "checkedAt": "2026-12-26",
       "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
       "result": "no-change"
+    },
+    {
+      "source": "NOS",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
+      "result": "new"
     },
     {
       "source": "EENVANDAAG",

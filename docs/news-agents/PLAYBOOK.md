@@ -9,7 +9,7 @@ Every day, check the sources below for news that matters to Arabic-speaking
 newcomers in the Netherlands. Add what is new and keep what is still current. When
 nothing new is found, keep the existing items and only refresh the check timestamps.
 
-## Sources and the five agents
+## Sources
 
 There are two kinds of sources:
 
@@ -29,7 +29,7 @@ There are two kinds of sources:
 | SVB | official | Sociale Verzekeringsbank (kinderbijslag, AOW) | https://www.svb.nl/nl/pers-en-nieuws/nieuws. When it refuses: the same decisions and amounts are published by SZW (rijksoverheid.nl) and in the Staatscourant (STAB); mark SVB `error` and check those two |
 | TOESLAGEN | official | Dienst Toeslagen / Belastingdienst | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json (title, path and date of every item; this is the data behind https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws) |
 | TK | official | Tweede Kamer (votes, adopted motions and bills) | https://www.tweedekamer.nl/nieuws/kamernieuws |
-| STAB | official | Officiële bekendmakingen (Staatsblad/Staatscourant: when a law or rule is formally published) | https://zoek.officielebekendmakingen.nl (search recent Staatsblad items on the topics below) |
+| STAB | official | Officiële bekendmakingen (Staatsblad/Staatscourant: when a law or rule is formally published) | https://zoek.officielebekendmakingen.nl/stb-2026-483.html (numbered pages; robots.txt closes `/resultaten`, so the script tries the next numbers) |
 | RECHT | official | De Rechtspraak (rulings that touch residents: asylum, rent, work, benefits) | https://www.rechtspraak.nl/sitemap-news.xml (all court news of the last days, with title and date) |
 | RVS | official | Raad van State (highest administrative court) | https://www.raadvanstate.nl/actueel/nieuws/ (at most one page per 30 seconds, its robots.txt asks for that). The list with titles always answered; item pages sometimes show a bot check. Then do not add the item; look for the same news at RIJK or RECHT |
 | NOS | media | NOS | RSS https://feeds.nos.nl/nosnieuwspolitiek and https://feeds.nos.nl/nosnieuwsbinnenland |
@@ -43,23 +43,21 @@ Not used: COA (refuses; asylum reception news comes from RIJK), BNR (its robots.
 mining), Autoriteit Persoonsgegevens (its robots.txt closes the news list), Binnenlands Bestuur
 (asks written permission per article), NL Times (we could not confirm who is responsible for it).
 
-Run five agents in parallel (Agent tool), one per group:
+## How the check runs (one agent, few tokens)
 
-1. **Ministries:** BZK, SZW, OCW, RIJK.
-2. **Migration and education:** IND, DUO.
-3. **Money and benefits:** UWV, SVB, TOESLAGEN.
-4. **Parliament, law gazette and courts:** TK, STAB, RECHT, RVS.
-5. **Media:** NOS, EENVANDAAG, DUTCHNEWS. These usually report first, for example on budget deals,
-   votes and leaked plans.
+Owner's decision, 26 December 2026: no subagents and no tokens spent on reading lists.
 
-Each agent returns **candidates**: source code, title, publication date (YYYY-MM-DD), URL,
-and 2–3 sentences of facts read on the item page itself.
+1. `python3 tools/news_scan.py` reads every list in the table in a few seconds, without AI, and
+   prints only the headlines that are new since the last check. This replaces opening the lists.
+2. Read the headlines and pick only those that pass the selection rules. Most days that is zero to
+   three. Open only those pages (curl or a fetch tool) and read the facts there.
+3. Nothing relevant? Leave the items as they are and go straight to "Validate, then publish".
+4. A source marked `ERROR` refuses or changed its page. Do not work around a refusal. For SVB look at
+   RIJK and STAB in the same output. If a list that used to work finds no headlines, fix its
+   address or pattern in `SOURCES` of `tools/news_scan.py` and say so in the report.
 
-Official sites change their URLs. If a listing URL returns 404, find the new one with a
-search, use it, and update the table above in the same commit.
-
-Use Firecrawl (`firecrawl_scrape` / `firecrawl_search` with `includeDomains`) when it is
-available, otherwise WebFetch/WebSearch. The shell usually cannot reach these sites.
+`RIJK` in the output covers BZK, SZW and OCW too: use the ministry's own code in the item. Votes of
+the Tweede Kamer load only in a browser: open them only when a headline mentions a vote that matters.
 
 ## Selection rules (editor step)
 
@@ -110,16 +108,16 @@ available, otherwise WebFetch/WebSearch. The shell usually cannot reach these si
 - The Dutch text is a faithful short rewrite of the source, not a copy of a paragraph.
 - `sourceName` and `id` are filled in by the validator.
 
-Also update `checkedSources`: one entry per source with `checkedAt` (today, YYYY-MM-DD),
-the `listingUrl` you used, and `result` set to `new`, `no-change` or `error`.
+`checkedSources` is filled in by `tools/news_scan.py --save`.
 
 ## Validate, then publish
 
 ```bash
+python3 tools/news_scan.py --save                         # remembers the headlines, stamps checkedSources
 python3 .github/scripts/news_ticker_validate.py --write   # cleans, caps, stamps updatedAt/validUntil (+48h)
 python3 .github/scripts/news_ticker_validate.py           # must exit 0
 python3 .github/scripts/site_guard.py                     # must exit 0 (protects the whole site)
-git add assets/news-ticker.json docs/news-agents/PLAYBOOK.md
+git add assets/news-ticker.json docs/news-agents/
 git commit -m "News ticker: daily official check YYYY-MM-DD (new: N)"
 git push origin main
 ```
