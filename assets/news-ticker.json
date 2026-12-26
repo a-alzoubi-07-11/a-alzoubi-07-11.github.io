@@ -1,8 +1,66 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:25:22+01:00",
-  "validUntil": "2026-12-26T13:25:22+01:00",
+  "updatedAt": "2026-12-26T02:16:48+01:00",
+  "validUntil": "2026-12-26T14:16:48+01:00",
   "items": [
+    {
+      "source": "NOS",
+      "publishedAt": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "تنبيه احتيال",
+        "nl": "Fraude",
+        "en": "Fraud alert"
+      },
+      "status": "reported",
+      "title": {
+        "ar": "اختراق بيانات دفع لنحو 350 ألف زبون تأمين، منهم زبائن Zilveren Kruis وMenzis وDela: انتبه من الفواتير المزوّرة",
+        "nl": "Hack: betaalgegevens van zo'n 350.000 verzekerden ingezien, o.a. bij Zilveren Kruis, Menzis en Dela. Let op valse facturen",
+        "en": "Hack exposed payment data of about 350,000 insured people, including at Zilveren Kruis, Menzis and Dela. Watch out for fake bills"
+      },
+      "summary": {
+        "ar": "وفق NOS: يخص من يدفع القسط أو eigen risico عبر رابط بالإيميل. تأكد من الدفعة في التطبيق أو في حسابك على موقع شركتك قبل أن تضغط أي رابط.",
+        "nl": "Volgens NOS: het gaat om klanten die premie of eigen risico via een betaallink per e-mail betalen. Kijk eerst in de app of in je account of een betaling klopt en klik niet zomaar op een link.",
+        "en": "According to NOS: it concerns customers who pay their premium or eigen risico through an emailed payment link. Check the payment in the app or your online account before you click any link."
+      },
+      "url": "https://nos.nl/artikel/2645329-opnieuw-gegevens-buitgemaakt-nu-bij-verzekeraars-als-achmea-en-menzis",
+      "sourceName": {
+        "ar": "NOS",
+        "nl": "NOS",
+        "en": "NOS"
+      },
+      "tier": "media",
+      "id": "nos-2026-12-25-d98f5639"
+    },
+    {
+      "source": "RECHT",
+      "publishedAt": "2026-12-24",
+      "firstSeen": "2026-12-26",
+      "category": {
+        "ar": "اللجوء",
+        "nl": "Asiel",
+        "en": "Asylum"
+      },
+      "status": "announced",
+      "title": {
+        "ar": "محكمة: إلغاء غرامة التأخير (dwangsom) على IND في قضايا اللجوء لا يخالف القانون الأوروبي",
+        "nl": "Rechtbank: afschaffen van de dwangsom voor de IND in asielzaken is niet in strijd met Europees recht",
+        "en": "Court: scrapping the late-decision penalty (dwangsom) for the IND in asylum cases does not breach EU law"
+      },
+      "summary": {
+        "ar": "القانون ألغى هذه الغرامة في 16 أكتوبر 2026. إذا تأخر قرار اللجوء، ما زال القاضي يحدد مهلة لـIND: في هذه القضية 4 أسابيع لطالب لجوء و12 أسبوعاً لآخر. هذا حكم محكمة واحدة في قضيتين.",
+        "nl": "De wet schrapte deze dwangsom op 16 oktober 2026. Beslist de IND te laat, dan kan de rechter nog wel een termijn opleggen: hier 4 weken en 12 weken. Dit is een uitspraak van één rechtbank in twee zaken.",
+        "en": "The law dropped this penalty on 16 October 2026. If the IND is late, a judge can still set a deadline: here 4 weeks for one asylum seeker and 12 for the other. This is one court's ruling in two cases."
+      },
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-noord-holland/nieuws/2026/12/dwangsom-voor-niet-tijdig-beslissen-over-asielaanvraag-mocht-worden-afgeschaft",
+      "sourceName": {
+        "ar": "القضاء الهولندي (Rechtspraak)",
+        "nl": "De Rechtspraak",
+        "en": "Dutch courts (Rechtspraak)"
+      },
+      "tier": "official",
+      "id": "recht-2026-12-24-619e3ce9"
+    },
     {
       "source": "TOESLAGEN",
       "publishedAt": "2026-12-22",
@@ -233,64 +291,6 @@
       },
       "tier": "official",
       "id": "tk-2026-12-17-5961029e"
-    },
-    {
-      "source": "TK",
-      "publishedAt": "2026-12-17",
-      "firstSeen": "2026-12-18",
-      "category": {
-        "ar": "اللجوء والإقامة",
-        "nl": "Asiel en verblijf",
-        "en": "Asylum and residence"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "البرلمان يطلب التحضير لإعادة تقييم IND لإقامات السوريين عند سريان السياسة الجديدة الخاصة بسوريا",
-        "nl": "Tweede Kamer vraagt herbeoordeling van verblijfsvergunningen van Syriërs door de IND voor te bereiden",
-        "en": "House asks to prepare a review of Syrians' residence permits by the IND"
-      },
-      "summary": {
-        "ar": "اعتُمدت مذكرة (motie) Ceulemans وآخرين في 17 ديسمبر. المذكرة طلب للحكومة وليست قانوناً، ولا يتغير شيء في الإقامات الآن. ورُفضت مذكرة تقول إن الوضع في سوريا لا يسمح بالعودة.",
-        "nl": "Motie-Ceulemans c.s. aangenomen op 17 december: voorbereiden zodra het nieuwe landenbeleid geldt. Een motie is een verzoek, geen wet; er verandert nu niets. Motie dat terugkeer niet kan: verworpen.",
-        "en": "Ceulemans motion passed on 17 December: prepare once the new country policy applies. A motion is a request, not law; nothing changes now. A motion on no return was rejected."
-      },
-      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21405&did=2026P21405",
-      "sourceName": {
-        "ar": "البرلمان (Tweede Kamer)",
-        "nl": "Tweede Kamer",
-        "en": "House of Representatives"
-      },
-      "tier": "official",
-      "id": "tk-2026-12-17-bc9dafc6"
-    },
-    {
-      "source": "IND",
-      "publishedAt": "2026-12-16",
-      "firstSeen": "2026-12-17",
-      "category": {
-        "ar": "الإقامة والرسوم",
-        "nl": "Verblijf en leges",
-        "en": "Residence and fees"
-      },
-      "status": "confirmed",
-      "title": {
-        "ar": "رسوم IND ترتفع 3,6% من 1 يناير 2027، ومعها حدود الدخل الجديدة للمّ الشمل والإقامة",
-        "nl": "IND-leges stijgen per 1 januari 2027 met 3,6%; nieuwe normbedragen voor inkomen bekend",
-        "en": "IND fees rise 3.6% from 1 January 2027; new income requirements announced"
-      },
-      "summary": {
-        "ar": "حد الدخل الشهري (sv-loon إجمالي) من 1 يناير حتى 30 يونيو 2027: 2385 يورو للأزواج و1669,50 يورو للأعزب، دون بدل العطلة. المبالغ الجديدة للرسوم على موقع IND من 1 يناير.",
-        "nl": "Inkomensnorm 1 januari t/m 30 juni 2027 (bruto sv-loon per maand, zonder vakantiegeld): € 2385,00 voor gehuwden/samenwonenden, € 1669,50 voor alleenstaanden. Nieuwe leges vanaf 1 januari op ind.nl.",
-        "en": "Income norm 1 January to 30 June 2027 (gross monthly wage, without holiday pay): €2385.00 for couples, €1669.50 for singles. New fees from 1 January on ind.nl."
-      },
-      "url": "https://ind.nl/nl/nieuws/leges-en-normbedragen-2027-bekend",
-      "sourceName": {
-        "ar": "دائرة الهجرة IND",
-        "nl": "IND",
-        "en": "IND"
-      },
-      "tier": "official",
-      "id": "ind-2026-12-16-f3139f71"
     }
   ],
   "checkedSources": [
@@ -357,20 +357,38 @@
     {
       "source": "NOS",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
+      "listingUrl": "https://feeds.nos.nl/nosnieuwsbinnenland",
+      "result": "new"
+    },
+    {
+      "source": "RIJK",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap.xml",
       "result": "no-change"
     },
     {
-      "source": "NU",
+      "source": "RECHT",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.nu.nl/rss/Politiek",
-      "result": "error"
+      "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
+      "result": "new"
     },
     {
-      "source": "RTL",
+      "source": "RVS",
       "checkedAt": "2026-12-26",
-      "listingUrl": "https://www.rtl.nl/nieuws/politiek",
-      "result": "error"
+      "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
+      "result": "no-change"
+    },
+    {
+      "source": "EENVANDAAG",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://eenvandaag.avrotros.nl/",
+      "result": "no-change"
+    },
+    {
+      "source": "DUTCHNEWS",
+      "checkedAt": "2026-12-26",
+      "listingUrl": "https://www.dutchnews.nl/",
+      "result": "no-change"
     }
   ]
 }

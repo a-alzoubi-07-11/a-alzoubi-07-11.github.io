@@ -40,9 +40,13 @@ SOURCES = {
     "TK": ("official", {"ar": "البرلمان (Tweede Kamer)", "nl": "Tweede Kamer"}, {"tweedekamer.nl", "www.tweedekamer.nl"}),
     "STAB": ("official", {"ar": "الجريدة الرسمية", "nl": "Officiële bekendmakingen"},
              {"officielebekendmakingen.nl", "zoek.officielebekendmakingen.nl", "wetten.overheid.nl"}),
+    "RECHT": ("official", {"ar": "القضاء الهولندي (Rechtspraak)", "nl": "De Rechtspraak"},
+              {"rechtspraak.nl", "www.rechtspraak.nl"}),
+    "RVS": ("official", {"ar": "مجلس الدولة (Raad van State)", "nl": "Raad van State"},
+            {"raadvanstate.nl", "www.raadvanstate.nl"}),
     "NOS": ("media", {"ar": "NOS", "nl": "NOS"}, {"nos.nl", "www.nos.nl"}),
-    "NU": ("media", {"ar": "NU.nl", "nl": "NU.nl"}, {"nu.nl", "www.nu.nl"}),
-    "RTL": ("media", {"ar": "RTL Nieuws", "nl": "RTL Nieuws"}, {"rtl.nl", "www.rtl.nl", "rtlnieuws.nl", "www.rtlnieuws.nl"}),
+    "EENVANDAAG": ("media", {"ar": "EenVandaag", "nl": "EenVandaag"}, {"eenvandaag.avrotros.nl"}),
+    "DUTCHNEWS": ("media", {"ar": "DutchNews", "nl": "DutchNews"}, {"dutchnews.nl", "www.dutchnews.nl"}),
 }
 OFFICIAL_STATUSES = {"confirmed", "announced", "proposed"}
 MEDIA_STATUSES = {"reported"}

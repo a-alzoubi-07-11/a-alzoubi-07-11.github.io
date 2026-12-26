@@ -22,24 +22,34 @@ There are two kinds of sources:
 | BZK | official | Ministerie van Binnenlandse Zaken en Koninkrijksrelaties | https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties ("Nieuws" block + "Meer nieuws", which filters rijksoverheid.nl/actueel/nieuws by ministry) |
 | SZW | official | Ministerie van Sociale Zaken en Werkgelegenheid | https://www.rijksoverheid.nl/ministeries/ministerie-van-sociale-zaken-en-werkgelegenheid (same pattern) |
 | OCW | official | Ministerie van Onderwijs, Cultuur en Wetenschap (mbo, study finance) | https://www.rijksoverheid.nl/actueel/nieuws (same pattern); all article URLs with their date are also in https://www.rijksoverheid.nl/sitemap.xml |
+| RIJK | official | All other ministries on rijksoverheid.nl, first of all Asiel en Migratie, Financiën and VWS | https://www.rijksoverheid.nl/actueel/nieuws (or the sitemap above) |
 | IND | official | Immigratie- en Naturalisatiedienst | https://ind.nl/nl/nieuws |
 | DUO | official | Dienst Uitvoering Onderwijs | https://duo.nl/particulier/ (items under `/particulier/home/actueel/...`); search `site:duo.nl nieuws`. Often "no-change" |
 | UWV | official | Uitvoeringsinstituut Werknemersverzekeringen | https://www.uwv.nl/nl/actueel |
-| SVB | official | Sociale Verzekeringsbank (kinderbijslag, AOW) | https://www.svb.nl/nl/pers-en-nieuws/nieuws |
+| SVB | official | Sociale Verzekeringsbank (kinderbijslag, AOW) | https://www.svb.nl/nl/pers-en-nieuws/nieuws. When it refuses: the same decisions and amounts are published by SZW (rijksoverheid.nl) and in the Staatscourant (STAB); mark SVB `error` and check those two |
 | TOESLAGEN | official | Dienst Toeslagen / Belastingdienst | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json (title, path and date of every item; this is the data behind https://www.belastingdienst.nl/wps/wcm/connect/nl/productenoverzicht/?product=nws) |
 | TK | official | Tweede Kamer (votes, adopted motions and bills) | https://www.tweedekamer.nl/nieuws/kamernieuws |
 | STAB | official | Officiële bekendmakingen (Staatsblad/Staatscourant: when a law or rule is formally published) | https://zoek.officielebekendmakingen.nl (search recent Staatsblad items on the topics below) |
+| RECHT | official | De Rechtspraak (rulings that touch residents: asylum, rent, work, benefits) | https://www.rechtspraak.nl/sitemap-news.xml (all court news of the last days, with title and date) |
+| RVS | official | Raad van State (highest administrative court) | https://www.raadvanstate.nl/actueel/nieuws/ (at most one page per 30 seconds, its robots.txt asks for that). The list with titles always answered; item pages sometimes show a bot check. Then do not add the item; look for the same news at RIJK or RECHT |
 | NOS | media | NOS | RSS https://feeds.nos.nl/nosnieuwspolitiek and https://feeds.nos.nl/nosnieuwsbinnenland |
-| NU | media | NU.nl | https://www.nu.nl/politiek (or its RSS feed) |
-| RTL | media | RTL Nieuws | https://www.rtl.nl/nieuws/politiek |
+| EENVANDAAG | media | EenVandaag (public broadcaster AVROTROS) | https://eenvandaag.avrotros.nl/ |
+| DUTCHNEWS | media | DutchNews.nl (own newsroom, in English) | https://www.dutchnews.nl/ (use the home page; robots.txt closes `/feed/`) |
+
+**Replaced sources (owner's decision, 26 December 2026):** when a source refuses to be read, do not
+work around it; use another independent, reliable one and add it here and to `SOURCES` in the
+validator. NU.nl and RTL refuse automated reading and were replaced by EenVandaag and DutchNews.
+Not used: COA (refuses; asylum reception news comes from RIJK), BNR (its robots.txt forbids text
+mining), Autoriteit Persoonsgegevens (its robots.txt closes the news list), Binnenlands Bestuur
+(asks written permission per article), NL Times (we could not confirm who is responsible for it).
 
 Run five agents in parallel (Agent tool), one per group:
 
-1. **Ministries:** BZK, SZW, OCW.
+1. **Ministries:** BZK, SZW, OCW, RIJK.
 2. **Migration and education:** IND, DUO.
 3. **Money and benefits:** UWV, SVB, TOESLAGEN.
-4. **Parliament and law gazette:** TK, STAB.
-5. **Fast media:** NOS, NU, RTL. These usually report first, for example on budget deals,
+4. **Parliament, law gazette and courts:** TK, STAB, RECHT, RVS.
+5. **Media:** NOS, EENVANDAAG, DUTCHNEWS. These usually report first, for example on budget deals,
    votes and leaked plans.
 
 Each agent returns **candidates**: source code, title, publication date (YYYY-MM-DD), URL,
@@ -57,8 +67,11 @@ available, otherwise WebFetch/WebSearch. The shell usually cannot reach these si
    validator enforces this). Never use blogs, social media posts or other outlets.
    **Media items:** only about rules, money, deadlines or procedures that affect
    residents (not party politics or gossip); the summary starts with "وفق NOS:" /
-   "Volgens NOS:" (or NU.nl / RTL) and says what is not official yet. As soon as an
-   official source publishes the same news, replace the media item with the official one.
+   "Volgens NOS:" (or EenVandaag / DutchNews) and says what is not official yet. Look first for
+   the official page behind the story (NOS often links to it) and use that instead. If there is
+   none, a second independent newsroom must report the same facts; an article that quotes the
+   first one does not count. As soon as an official source publishes the same news, replace the
+   media item with the official one.
 2. **Recent.** Published within the last 60 days. The validator removes older items.
 3. **Relevant for newcomers.** Prefer residence, asylum, family reunification,
    naturalisation, civic integration, study finance, work, wages, benefits, allowances,
