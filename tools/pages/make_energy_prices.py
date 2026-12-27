@@ -45,7 +45,7 @@ NL = dict(
     lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='Stroomprijs vandaag: goedkoopste uren',
     page_title='Stroomprijs vandaag en morgen: wanneer zet je de wasmachine en droger aan?',
-    desc='De Nederlandse stroomprijs per uur vandaag en morgen, en het beste moment om de wasmachine, droger of auto te laden. Handig bij een dynamisch energiecontract; elke dag automatisch bijgewerkt.',
+    desc='De Nederlandse stroomprijs per uur vandaag en morgen, en het beste moment om de wasmachine, droger of auto te laden.',
     summary='Met een dynamisch energiecontract verandert de stroomprijs elk kwartier. Deze tool toont de prijs nu, de prijzen van vandaag en morgen, en het goedkoopste moment voor je apparaat, afhankelijk van hoe lang het draait.',
     form_h='Prijzen vandaag en morgen',
     noscript='Deze tool vraagt JavaScript. Bekijk de prijzen op Energy-Charts.',

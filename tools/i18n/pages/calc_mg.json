@@ -1,6 +1,6 @@
 {
- "Mijn gemeente: alles over je gemeente vanaf je postcode": "My municipality: everything about your municipality from your postcode",
- "<span>Mijn gemeente: alles over je gemeente vanaf je postcode</span>": "<span>My municipality: everything about your municipality from your postcode</span>",
+ "Mijn gemeente: alles over je gemeente vanaf je postcode": "My municipality: all about it from your postcode",
+ "<span>Mijn gemeente: alles over je gemeente vanaf je postcode</span>": "<span>My municipality: all about it from your postcode</span>",
  "<span>Mijn gemeente: vul je postcode in en zie je gemeente, adres en telefoon, het dichtstbijzijnde station en een plan voor de eerste 30 dagen</span>": "<span>My municipality: enter your postcode and see your municipality, address and phone, the nearest station and a plan for the first 30 days</span>",
  "<span>Net verhuisd of nieuw in een gemeente? Vul alleen je postcode in. Je ziet je gemeente en hoe je contact opneemt, het dichtstbijzijnde station en scholen in de buurt, wat je in de eerste 30 dagen regelt en naar welke regelingen je bij de gemeente kunt vragen.</span>": "<span>Just moved or new to a municipality? Enter only your postcode. You see your municipality and how to contact it, the nearest station and schools nearby, what to arrange in the first 30 days and which schemes you can ask the municipality about.</span>",
  "<span>Vind je gemeente</span>": "<span>Find your municipality</span>",
@@ -37,6 +37,6 @@
  "<a href=\"https://scholenopdekaart.nl/\" rel=\"noopener\" target=\"_blank\">Scholen op de kaart (PO-Raad en VO-raad)</a>": "<a href=\"https://scholenopdekaart.nl/\" rel=\"noopener\" target=\"_blank\">Scholen op de kaart (PO-Raad and VO-raad) (Dutch)</a>",
  "<a href=\"https://www.juridischloket.nl/\" rel=\"noopener\" target=\"_blank\">Juridisch Loket · Gratis juridisch advies</a>": "<a href=\"https://www.juridischloket.nl/\" rel=\"noopener\" target=\"_blank\">Juridisch Loket · Free legal advice (Dutch)</a>",
  "<a href=\"https://www.vluchtelingenwerk.nl/\" rel=\"noopener\" target=\"_blank\">VluchtelingenWerk Nederland</a>": "<a href=\"https://www.vluchtelingenwerk.nl/\" rel=\"noopener\" target=\"_blank\">VluchtelingenWerk Nederland (Dutch)</a>",
- "Voor nieuwkomers en statushouders: vul je postcode of adres in en zie je gemeente met adres, telefoon en website, de dichtstbijzijnde treinstations, een plan voor de eerste 30 dagen en regelingen om naar te vragen.": "For newcomers and status holders: enter your postcode or address and see your municipality with address, phone and website, the nearest train stations, a plan for the first 30 days and schemes to ask about.",
+ "Voor nieuwkomers en statushouders: vul je postcode in en zie je gemeente met adres en telefoon, treinstations en een plan voor de eerste 30 dagen.": "For newcomers: enter your postcode to see your municipality&#x27;s address, phone and website, nearest train stations and a plan for your first 30 days.",
  "Bijvoorbeeld 3511 AB 10 of Utrecht": "For example 3511 AB 10 or Utrecht"
 }

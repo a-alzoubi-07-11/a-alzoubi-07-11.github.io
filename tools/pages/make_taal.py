@@ -47,7 +47,7 @@ X = {
  'title': ('تدريب اللغة الهولندية A1 إلى C1: أسئلة مع شرح كل خطأ', 'Nederlands oefenen A1 tot C1: vragen met uitleg bij elke fout'),
  'h1': ('تدريب الهولندية من A1 إلى C1', 'Nederlands oefenen van A1 tot C1'),
  'desc': ('تدرّب مجاناً على القراءة والاستماع والكتابة والمحادثة والقواعد من A1 إلى C1. بعد كل جواب ترى القاعدة، ولماذا اختيارك خطأ، ولماذا الصحيح صحيح.',
-          'Oefen gratis lezen, luisteren, schrijven, spreken en grammatica van A1 tot C1. Bij elk antwoord zie je de regel, waarom jouw keuze fout is en waarom het goede antwoord klopt.'),
+          'Oefen gratis lezen, luisteren, schrijven, spreken en grammatica van A1 tot C1.'),
  'sum': ('اختر المستوى والمادة والتدريب وابدأ. بعد كل جواب ترى القاعدة، ولماذا الخطأ خطأ والصحيح صحيح.', 'Kies je niveau, een onderdeel en een oefening en begin. Na elk antwoord zie je de regel, waarom een keuze fout is en waarom het goede antwoord klopt.'),
  'own': ('هذه أسئلة تدريب كتبها الموقع، وليست أسئلة امتحان رسمية.', 'Deze oefenvragen zijn door deze site geschreven. Het zijn geen officiële examenvragen.'),
 }
@@ -89,7 +89,7 @@ P = {
  'title': ('امتحان تحديد مستوى الهولندية A1 إلى C1 مجاناً', 'Gratis niveautest Nederlands: A1 tot C1'),
  'h1': ('امتحان تحديد مستوى اللغة الهولندية', 'Niveautest Nederlands'),
  'desc': ('امتحان تحديد مستوى مجاني في الهولندية: قواعد وقراءة واستماع وكتابة ومحادثة. الأسئلة تتغير حسب أجوبتك، وفي النهاية ترى مستوى كل مهارة والصف المناسب.',
-          'Gratis niveautest Nederlands met grammatica, lezen, luisteren, schrijven en spreken. De vragen passen zich aan. Je ziet per onderdeel je niveau en welke cursus past.'),
+          'Gratis niveautest Nederlands met grammatica, lezen, luisteren, schrijven en spreken. De vragen passen zich aan.'),
  'sum': ('أجب عن الأسئلة وسترى مستواك في كل مهارة والصف المناسب لك. الوقت المتاح ساعة ويبدأ مع أول جواب. لا تعرف الجواب؟ اضغط «لا أعرف» ولا تخمّن، فالنتيجة تصير أدق. تقدر تكمّل بملء الشاشة، وإذا أغلقت الصفحة ترجع من نفس السؤال خلال ساعة. على الكمبيوتر تجيب أيضاً بالأرقام 1 و2 و3.',
          'Beantwoord de vragen en zie per onderdeel je niveau en welke cursus past. Je hebt een uur, vanaf je eerste antwoord. Weet je iets niet? Kies Weet ik niet en gok niet, dan klopt de uitslag beter. Je kunt de test op volledig scherm doen. Sluit je de pagina, dan ga je binnen een uur verder waar je was. Op de computer kun je ook met 1, 2 en 3 antwoorden.'),
 }

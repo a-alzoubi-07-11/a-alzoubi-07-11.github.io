@@ -18,7 +18,7 @@ SOURCES = [
 AR = dict(
     seo_title="برامج UAF للاجئين: دراسة وتدريب وعمل، للأطباء والمهندسين والمهن",
     title="برامج UAF للاجئين في هولندا: الدراسة والتدريب والعمل، وطريق الأطباء والمهندسين والباحثين والمهن",
-    desc="ما الذي يقدمه UAF فعلاً للاجئين: الشروط، دعم الدراسة والمصاريف، UAF Academy المجانية، طريق BIG للأطباء وأهل الزورخ، برنامج الباحثين، وتقييم الشهادات للمهن، مع المصادر.",
+    desc="ما الذي يقدمه UAF للاجئين: الشروط، دعم الدراسة، UAF Academy المجانية، طريق BIG للأطباء، برنامج الباحثين وتقييم الشهادات، مع المصادر.",
     summary="UAF مؤسسة تدعم اللاجئين الذين يريدون الدراسة أو العمل بمستواهم. <strong>مهم الآن:</strong> لا تقبل UAF طلبات دعم دراسة جديدة ممن ليس لديهم إقامة لجوء لأن ميزانيتها انتهت، لكن <strong>UAF Academy مجانية</strong> للجميع بالشروط الموضحة. بعد الإقامة تقدّم طلب دعم الدراسة إن كان عندك 10 سنوات تعليم ومستوى هولندي B1.",
     sections=[
         ("answer", "الجواب أولاً: أي مسار يناسبك؟", '''<table><thead><tr><th>وضعك</th><th>ما تفعله</th></tr></thead><tbody>
@@ -71,7 +71,7 @@ AR = dict(
 NL = dict(
     seo_title="UAF-programma’s voor vluchtelingen: studie, training en werk",
     title="UAF-programma’s voor vluchtelingen in Nederland: studie, training en werk, ook voor artsen, ingenieurs, wetenschappers en vakmensen",
-    desc="Wat UAF echt biedt: voorwaarden, studiesteun en kosten, gratis UAF Academy, de BIG-route voor zorgprofessionals, het programma voor wetenschappers en diplomawaardering, met bronnen.",
+    desc="Wat UAF echt biedt: voorwaarden, studiesteun, gratis UAF Academy, de BIG-route voor zorgprofessionals, wetenschappers en diplomawaardering.",
     summary="UAF steunt vluchtelingen die op hun eigen niveau willen studeren of werken. <strong>Let op:</strong> UAF neemt nu geen nieuwe aanvragen voor studiehulp aan van mensen zonder verblijfsvergunning asiel, omdat het budget op is. De <strong>UAF Academy is wel gratis</strong> onder de voorwaarden hieronder. Met een vergunning vraag je steun aan als je 10 jaar onderwijs hebt en Nederlands B1.",
     sections=[
         ("answer", "Eerst het antwoord: welke route past bij jou?", '''<table><thead><tr><th>Jouw situatie</th><th>Wat je doet</th></tr></thead><tbody>

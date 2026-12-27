@@ -17,7 +17,7 @@ SOURCES = [
 ]
 
 AR = dict(
-    seo_title="السنة الانتقالية (pre-master) والماجستير ونظام النقاط ECTS في هولندا",
+    seo_title="السنة الانتقالية (pre-master) ونقاط ECTS في هولندا",
     title="السنة الانتقالية (schakeljaar / pre-master) والماجستير ونظام النقاط في الجامعات الهولندية",
     desc="متى تحتاج سنة انتقالية قبل الماجستير، كم تكلف (44,90 € لكل نقطة في 2026-2027)، ما هي النقطة ECTS (28 ساعة)، النصيحة الملزمة BSA، والتمويل من DUO.",
     summary="لديك بكالوريوس hbo أو من تخصص آخر وتريد ماجستير جامعياً؟ غالباً تحتاج <strong>pre-master (سنة انتقالية)</strong>: من 15 إلى 60 نقطة، وبسعر <strong>44,90 € للنقطة</strong> في 2026-2027، أي 1.347 € لنصف سنة و2.694 € لسنة كاملة. النقطة الواحدة تساوي <strong>28 ساعة دراسة</strong>.",
@@ -65,9 +65,9 @@ AR = dict(
 )
 
 NL = dict(
-    seo_title="Pre-master en schakeljaar: kosten per EC, master en studiepunten (ECTS)",
+    seo_title="Pre-master en schakeljaar: kosten per EC en studiepunten (ECTS)",
     title="Pre-master (schakeljaar), master en studiepunten: zo werkt het in Nederland",
-    desc="Wanneer heb je een pre-master nodig, wat kost die (€ 44,90 per EC in 2026-2027), wat is een studiepunt (28 uur), hoe werkt het BSA en wanneer krijg je studiefinanciering?",
+    desc="Wanneer is een pre-master nodig, wat kost die (€ 44,90 per EC in 2026-2027), wat is een studiepunt (28 uur), BSA en studiefinanciering.",
     summary="Heb je een hbo-bachelor of een bachelor in een ander vak en wil je een universitaire master? Dan volg je meestal een <strong>pre-master (schakeljaar)</strong> van 15 tot 60 EC. Die kost in 2026-2027 <strong>€ 44,90 per EC</strong>: € 1.347 voor een half jaar, € 2.694 voor een heel jaar. Eén studiepunt staat voor <strong>28 uur studie</strong>.",
     sections=[
         ("answer", "Eerst het antwoord: wat kost een pre-master?", '''<div class="table-scroll"><table><thead><tr><th>Omvang</th><th>Studie-uren</th><th>2026-2027 (€ 44,90)</th><th>2027-2028 (€ 46,18)</th></tr></thead><tbody>

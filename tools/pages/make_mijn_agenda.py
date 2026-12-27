@@ -125,7 +125,7 @@ T = {
                src_h='Bronnen', src_i='De datums komen van deze officiële pagina’s, gelezen op 25 december 2026. Bij de andere data staat de bron op de pagina waar je naartoe klikt.',
                rev='Gecontroleerd door de uitgever Ahmad Alzoubi. De cijfers komen uit de officiële bronnen op deze pagina.', disc='Staat er in je eigen brief een andere datum? Dan geldt die.'),
     'en': dict(home='/en/', home_t='Home', tools='/en/tools.html', tools_t='Tools', pre='/en', name='My Dutch dates', title='Dutch payment dates 2027 and deadlines',
-               h1='My Dutch dates 2027: payments and deadlines', desc='When are toeslagen, child benefit, DUO and AOW paid in 2027, and what is the last day for your tax return, health insurance and school? Add them all to your calendar.',
+               h1='My Dutch dates 2027: payments and deadlines', desc='When are toeslagen, child benefit, DUO and AOW paid in 2027, and what is the last day for your tax return, health insurance and school?',
                sum='Choose what applies to you. You see the <b>next date</b> at once, and every day of the year that matters: when money comes in and when a deadline ends. One click puts them in your phone.',
                nav=[('#pay', 'When is money paid?'), ('#faq', 'Questions'), ('#sources', 'Sources')], form='What applies to you?', own='Your own dates (optional)', own_s='Fill in the date and you get a reminder in time.',
                priv='Your choices stay on your own phone. We send and store nothing.',

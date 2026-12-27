@@ -43,7 +43,7 @@ NL = dict(
     lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='Netto salaris berekenen',
     page_title='Bruto netto berekenen 2026 en 2027: wat houd je over van je salaris?',
-    desc='Vul je brutoloon in en zie direct je netto per maand en per jaar voor 2026 of 2027, met loonheffing, heffingskortingen en vakantiegeld, op basis van de officiële tabellen.',
+    desc='Vul je brutoloon in en zie je netto per maand en jaar voor 2026 of 2027, met loonheffing, kortingen en vakantiegeld, volgens officiële tabellen.',
     summary='Vul je <b>brutoloon</b> in en zie meteen je <b>netto per maand</b>, met de loonheffing, de algemene heffingskorting, de arbeidskorting en je vakantiegeld. Op basis van de tabellen van de Belastingdienst voor 2026 en 2027. Geen account; alles rekent op je apparaat.',
     form_h='Bereken je netto',
     noscript='Deze rekenhulp vraagt JavaScript.',

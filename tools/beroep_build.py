@@ -77,7 +77,7 @@ T = {
     "nl": {
         "lang": "nl", "dir": "ltr", "path": "/nl/beroep/", "other": "/beroep/", "other_lang": "ar", "other_label": "العربية",
         "title": "Beroepschrift tegen afwijzing asiel onbepaalde tijd | Gids Nederland",
-        "desc": "Gratis hulpmiddel: vul je gegevens in, kopieer je beroepschrift tegen de afwijzing van asiel onbepaalde tijd en stuur het online naar de rechtbank. Er wordt niets opgeslagen.",
+        "desc": "Gratis hulpmiddel: vul je gegevens in, kopieer je beroepschrift tegen de afwijzing van asiel onbepaalde tijd en stuur het online naar de rechtbank.",
         "home": "/nl/", "brand": "Gids Nederland",
         "nav": [("/nl/", "Home"), ("/nl/articles.html", "Artikelen"), ("/nl/tools.html", "Hulpmiddelen"), ("/nl/about.html", "Over ons"), ("/nl/cv.html", "Maak je cv")],
         "crumbs": [("/nl/", "Home"), ("/nl/tools.html", "Praktische hulpmiddelen voor Nederland")], "crumb_here": "Beroepschrift",

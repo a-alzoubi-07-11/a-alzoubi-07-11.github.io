@@ -49,7 +49,7 @@ CAREERS = [
  dict(id='doctor', icon='gi-health', color='red', name=('طبيب', 'Arts', 'Doctor'),
   title=('كيف تصبح طبيباً في هولندا بشهادة أجنبية', 'Arts worden in Nederland met een buitenlands diploma', 'Work as a doctor in the Netherlands with a foreign diploma'),
   desc=('خريطة طريق الطبيب الأجنبي في هولندا: لغة ‎B2+‎، شهادة الكفاءة، امتحان BI وتكلفته 5.371,50 €، ثم التسجيل في BIG. مع المدد والتكاليف وملف PDF.',
-        'Stappenplan voor artsen met een buitenlands diploma: Nederlands B2+, verklaring van vakbekwaamheid, BI-toets (€ 5.371,50) en BIG-registratie. Met duur, kosten en pdf.',
+        'Stappenplan voor artsen met een buitenlands diploma: Nederlands B2+, verklaring van vakbekwaamheid, BI-toets (€ 5.371,50) en BIG-registratie.',
         'Roadmap for doctors with a foreign diploma: Dutch B2+, certificate of competence, BI test (€5,371.50) and BIG registration. With duration, costs and a PDF.'),
   answer=('تحتاج <strong>هولندية ‎B2+‎</strong> ثم اعترافاً بالشهادة ثم التسجيل في <strong>سجل BIG</strong>. المدة الكاملة في المتوسط من <strong>6 أشهر إلى 3 سنوات</strong>، وامتحان الأطباء وحده يكلف <strong>5.371,50 €</strong>. حالياً لا أماكن في امتحان الأطباء قبل 1 مارس 2027.',
           'Je hebt <strong>Nederlands op B2+</strong> nodig, daarna erkenning van je diploma en registratie in het <strong>BIG-register</strong>. Het hele traject duurt gemiddeld <strong>6 maanden tot 3 jaar</strong>. De toets voor artsen kost <strong>€ 5.371,50</strong> en er zijn geen plekken vóór 1 maart 2027.',
