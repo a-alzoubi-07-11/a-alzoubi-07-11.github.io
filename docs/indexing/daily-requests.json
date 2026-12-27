@@ -70,7 +70,7 @@
     },
     {
       "date": "2026-12-27",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/articles/domestic-violence-forced-marriage.html",
         "https://gidsnederland.nl/articles/dutch-websites-social-media-guide.html",
@@ -82,7 +82,8 @@
         "https://gidsnederland.nl/articles/gifts-zakat-anbi-tax-savings-box-3.html",
         "https://gidsnederland.nl/articles/help-children-low-income-kindpakket.html",
         "https://gidsnederland.nl/articles/holiday-days-allowance.html"
-      ]
+      ],
+      "submitted_at": "2026-12-27T16:34:25+00:00"
     }
   ]
 }
