@@ -69,7 +69,7 @@ src_note='راجعنا صفحات IND في 18 أكتوبر 2026. القواعد 
 NL=dict(title='Van asielvergunning naar permanent verblijf 2026: de route stap voor stap',
 seo_title='Van asielvergunning naar permanent verblijf 2026',
 crumb='Van asiel naar permanent verblijf',
-desc='Sinds 12 juni 2026 geen asiel onbepaalde tijd meer. Zo kom je met een asielvergunning naar EU-langdurig ingezetene: inburgering, inkomen, 5 jaar en formulier 6011.',
+desc='Sinds 12 juni 2026 geen asiel onbepaalde tijd meer. Zo word je EU-langdurig ingezetene: inburgering, inkomen, 5 jaar en formulier 6011.',
 summary='<ol><li><strong>Sinds 12 juni 2026</strong> kun je geen asielvergunning voor onbepaalde tijd meer aanvragen. Wie er al een heeft, houdt die.</li><li>De route is nu <strong>EU-langdurig ingezetene</strong> na 5 jaar onafgebroken rechtmatig verblijf.</li><li>Dezelfde voorwaarden als voor iedereen: <strong>inkomen</strong> dat zelfstandig, duurzaam en voldoende is (€ 1.635,90), een <strong>inburgeringsdiploma</strong> of vrijstelling, en BRP-inschrijving.</li><li>Met een asielvergunning vraag je aan met formulier <strong>6011</strong>, per post of digitaal via <a href="/nl/calculators/aanvraag-versturen.html">veilig mailen</a>; leges € 254 voor volwassenen.</li><li>Nog niet genoeg inkomen? Verleng je asielvergunning (gratis), werk aan je inkomen en bekijk naturalisatie.</li></ol>',
 body=(
 '<h2 id="change">Wat veranderde op 12 juni 2026?</h2>'

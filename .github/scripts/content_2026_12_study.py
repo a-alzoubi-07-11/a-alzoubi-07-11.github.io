@@ -24,9 +24,9 @@ def ul(items):
 
 
 AR = dict(
-    seo_title="الدراسة في هولندا للطلاب الدوليين: الجامعات والمعاهد والتكاليف والإقامة",
+    seo_title="الدراسة في هولندا للأجانب: الجامعات والتكاليف والإقامة",
     title="الدراسة في هولندا للطلاب الدوليين والمحليين: الجامعات والمعاهد المعتمدة، التكاليف، وإقامة الدراسة",
-    desc="قائمة الجامعات والمعاهد (hogescholen) المسجلة لدى IND لاستقدام الطلاب، رسوم الدراسة القانونية 2026-2027 (2.694 يورو) ومتى تدفع رسماً أعلى، رسوم إقامة الدراسة 254 يورو، العمل أثناء الدراسة وسنة البحث عن عمل.",
+    desc="الجامعات والمعاهد المسجلة لدى IND، رسوم الدراسة القانونية 2026-2027 (2.694 يورو)، رسوم الإقامة 254 يورو، العمل أثناء الدراسة وسنة البحث.",
     summary="الجامعة التي تقبلك هي التي <strong>تقدّم طلب إقامة الدراسة</strong> إلى IND، ولا يحق لها ذلك إلا إن كانت <strong>كفيلاً معتمداً</strong>. رسم الدراسة القانوني للسنة 2026-2027 هو <strong>2.694 يورو</strong>، لكنه يخص من يستوفي شروطاً (منها الجنسية)، ومن لا يستوفيها يدفع «رسم المؤسسة» الذي تحدده كل جامعة وهو غالباً أعلى.",
     sections=[
         ("answer", "الجواب أولاً: ماذا أفعل وكم أدفع؟", '''<div class="table-scroll"><table><thead><tr><th>الوضع</th><th>الرسم</th><th>المصدر</th></tr></thead><tbody>
@@ -69,9 +69,9 @@ AR = dict(
 )
 
 NL = dict(
-    seo_title="Studeren in Nederland voor internationale studenten: instellingen, kosten en verblijf",
+    seo_title="Studeren in Nederland: instellingen, kosten en verblijf",
     title="Studeren in Nederland: erkende instellingen, collegegeld en verblijfsvergunning voor studie",
-    desc="Overzicht van universiteiten en hogescholen in het IND-register voor studie, wettelijk collegegeld 2026-2027 (€ 2.694) en instellingscollegegeld, leges € 254, werken naast je studie en het zoekjaar.",
+    desc="Universiteiten en hogescholen in het IND-register, collegegeld 2026-2027 (€ 2.694), instellingsgeld, leges € 254, werken en het zoekjaar.",
     summary="De instelling die je toelaat dient de <strong>verblijfsvergunning voor studie</strong> in bij de IND en mag dat alleen als <strong>erkend referent</strong>. Het wettelijk collegegeld voor 2026-2027 is <strong>€ 2.694</strong>, maar alleen als je aan voorwaarden voldoet (onder meer nationaliteit); anders betaal je instellingscollegegeld, dat de instelling zelf bepaalt en meestal hoger is.",
     sections=[
         ("answer", "Eerst het antwoord: wat doe ik en wat betaal ik?", '''<div class="table-scroll"><table><thead><tr><th>Situatie</th><th>Bedrag</th><th>Bron</th></tr></thead><tbody>

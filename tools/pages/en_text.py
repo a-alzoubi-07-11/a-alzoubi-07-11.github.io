@@ -7,7 +7,7 @@ EN_PAGES = {
     'netto-salaris': dict(
         L=dict(_BASE, title='Net salary calculator Netherlands',
                page_title='Gross to net salary calculator Netherlands 2026 and 2027',
-               desc='Enter your gross salary and instantly see your net pay per month and per year for 2026 or 2027, with Dutch income tax, tax credits and holiday pay, based on official Belastingdienst tables.',
+               desc='Enter your gross salary and see net pay per month and year for 2026 or 2027, with tax, tax credits and holiday pay, from Belastingdienst tables.',
                summary='Enter your <b>gross (bruto)</b> salary and see your <b>net pay per month</b> right away, including wage tax, the general tax credit, the employment tax credit and your holiday pay. Based on the Belastingdienst tables for 2026 and 2027. No account; everything is calculated on your device.',
                form_h='Calculate your net pay'),
         body='''

@@ -14,9 +14,9 @@ SOURCES = [
 ]
 
 AR = dict(
-    seo_title="الشركات الكفيلة في هولندا (recognised sponsor): كيف تحصل على إقامة عمل ودعوة",
+    seo_title="الشركات الكفيلة في هولندا: كيف تحصل على إقامة عمل",
     title="الشركات والجهات الكفيلة في هولندا (Recognised Sponsor): كيف تتحقق منها وكيف تحصل على إقامة عمل أو دراسة",
-    desc="ما هو الكفيل المعتمد لدى IND، كيف تتأكد أن شركتك أو جامعتك مسجلة في السجل الرسمي، مدة القرار، أنواع الإقامة والرسوم الرسمية (عمل 423 يورو، دراسة 254 يورو، سنة بحث عن عمل 254 يورو).",
+    desc="ما هو الكفيل المعتمد لدى IND، كيف تتأكد من السجل الرسمي، مدة القرار والرسوم (عمل 423 يورو، دراسة 254 يورو، سنة بحث عن عمل 254 يورو).",
     summary="في معظم حالات العمل والدراسة لا تقدّم أنت طلب الإقامة بل <strong>جهة كفيلة معتمدة لدى IND</strong>: شركة أو جامعة أو منظمة. قبل أي اتفاق <strong>تحقق من اسمها في السجل الرسمي</strong> (يتحدث شهرياً). عندما تقدّم الكفيلة المعتمدة الطلب يكون القرار عادةً خلال أسبوعين.",
     sections=[
         ("answer", "الجواب أولاً: كيف أعرف أن الشركة تستطيع فعلاً أن تكفلني؟", '''<ol><li>افتح <a href="#source-ind-register">السجل العام للكفلاء المعتمدين عند IND</a> واختر القسم: <strong>Work</strong> (عمل) أو <strong>Study</strong> (دراسة) أو <strong>Research</strong> (بحث) أو <strong>Exchange</strong> (تبادل).</li><li>ابحث عن اسم الشركة أو رقمها في غرفة التجارة (KVK).</li><li>إن لم تجدها فقد تكون أضيفت بعد آخر تحديث، والسجل يتحدث <strong>مرة في الشهر</strong>. اطلب منها إثبات الاعتماد.</li></ol>
@@ -58,9 +58,9 @@ AR = dict(
 )
 
 NL = dict(
-    seo_title="Erkend referent (recognised sponsor): werk- of studieverblijf regelen",
+    seo_title="Erkend referent: werk- of studieverblijf regelen",
     title="Erkend referent (recognised sponsor): zo controleer je je werkgever of school en regel je een verblijfsvergunning voor werk of studie",
-    desc="Wat een erkend referent is, hoe je in het openbare IND-register controleert of je werkgever of school erkend is, beslistermijn, soorten vergunningen en officiële leges (werk € 423, studie € 254, zoekjaar € 254).",
+    desc="Wat een erkend referent is, controleren in het IND-register, beslistermijn, vergunningen en leges (werk € 423, studie en zoekjaar € 254).",
     summary="Bij werk en studie vraagt vaak niet jij maar een <strong>door de IND erkende referent</strong> (bedrijf, school of organisatie) de verblijfsvergunning aan. <strong>Controleer de naam eerst in het openbare register</strong>, dat maandelijks wordt bijgewerkt. Dient een erkend referent de aanvraag in, dan beslist de IND doorgaans binnen twee weken.",
     sections=[
         ("answer", "Eerst het antwoord: hoe weet ik dat het bedrijf mij kan sponsoren?", '''<ol><li>Open het <a href="#source-ind-register">openbare register erkende referenten van de IND</a> en kies <strong>Work</strong>, <strong>Study</strong>, <strong>Research</strong> of <strong>Exchange</strong>.</li><li>Zoek op de naam of het KVK-nummer.</li><li>Staat het er niet? Het register wordt <strong>eens per maand</strong> bijgewerkt; vraag het bedrijf om bewijs van erkenning.</li></ol>

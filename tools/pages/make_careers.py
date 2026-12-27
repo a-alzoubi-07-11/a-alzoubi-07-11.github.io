@@ -11,7 +11,7 @@ HEAD = '<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="styleshee
 T = {
  'home': ('الرئيسية', 'Home', 'Home'),
  'hub': ('خرائط طريق المهن', 'Stappenplannen per beroep', 'Career roadmaps'),
- 'hub_title': ('خرائط طريق المهن في هولندا: طبيب، ممرض، معلم، مدرب قيادة', 'Stappenplan per beroep: arts, verpleegkundige, leraar, rijinstructeur', 'Career roadmaps for the Netherlands: doctor, nurse, teacher, instructor'),
+ 'hub_title': ('خرائط طريق المهن في هولندا: طبيب، ممرض، معلم، مدرب قيادة', 'Stappenplan per beroep: arts, verpleegkundige, leraar', 'Dutch career roadmaps: doctor, nurse, teacher, instructor'),
  'hub_desc': ('اختر مهنتك وشاهد الخطوات والمدة والتكلفة من المصادر الرسمية، مع ملف PDF للطباعة ونماذج امتحانات لكل اختصاص.',
               'Kies je beroep en zie stappen, duur en kosten uit officiële bronnen, met een pdf om te printen en oefenexamens per vak.',
               'Pick your profession and see the steps, duration and costs from official sources, with a printable PDF and practice exams.'),
@@ -29,7 +29,7 @@ T = {
  'sam_title': ('نماذج امتحانات رسمية في هولندا لكل اختصاص', 'Officiële oefenexamens per vak: taal, zorg, rijinstructeur', 'Official Dutch practice exams by subject'),
  'sam_desc': ('نماذج الامتحانات من الجهة الرسمية نفسها: الاندماج A2 وKNM، وNT2، ومدرب القيادة، ونظري السيارة، وامتحان BI للأطباء والتمريض، مع العدد ونوع المصدر.',
               'Oefenexamens rechtstreeks van de exameninstantie: inburgering A2, KNM, Nt2, rijinstructeur, autotheorie en BI-toets voor de zorg, met aantal en soort bron.',
-              'Practice exams straight from the exam body: civic integration A2, KNM, NT2, driving instructor, car theory and the BI test for health care, with count and source type.'),
+              'Practice exams from the exam bodies: civic integration A2, KNM, NT2, driving instructor, car theory and the BI test for health care.'),
  'sam_sum': ('كل رابط يفتح النموذج عند الجهة التي تضع الامتحان أو تنفذه. نذكر العدد فقط عندما يظهر في المصدر، وما لم نستطع عدّه نقوله بصراحة.',
              'Elke link opent het materiaal bij de organisatie die het examen maakt of afneemt. We noemen een aantal alleen als de bron dat laat zien.',
              'Every link opens the material at the organisation that sets or runs the exam. We give a number only when the source shows it.'),

@@ -38,7 +38,7 @@ T = {
   r='شروط الاستعمال', rl=['خلّي رابط المصدر لـ gidsnederland.nl ظاهر. الكود الجاهز بيحطه لحاله.', 'اعرض العنوان والملخص، ولا تنسخ الصفحة كاملة.', 'لا تكتب إنه نحنا جهة حكومية أو إنه منوصي بخدمتك.', 'المعلومات للشرح. القرار الرسمي دايماً عند الجهة الرسمية المذكورة بالصفحة.'],
   ask='سؤال أو طلب خاص؟ <a href="/contact.html">تواصل معنا</a>.'),
  'nl': dict(home='/nl/', home_t='Home', name='Koppelen', title='Koppelen met Gids Nederland: widget, API en vacatures',
-  desc='Voor gemeenten, organisaties en websites: toon onze uitleg in het Arabisch, Nederlands en Engels gratis op je site met een widget of JSON, en stuur ons je vacaturefeed.',
+  desc='Voor gemeenten en websites: toon onze uitleg in het Arabisch, Nederlands en Engels gratis met widget of JSON, en stuur ons je vacaturefeed.',
   h1='Toon onze uitleg op je site of stuur ons je vacatures', sum='Kies wat je wilt tonen, kopieer de code en plak die in je pagina. Gratis, zonder account en zonder sleutel.',
   w='Code voor je website', lang='Taal', show='Wat wil je tonen?', guides='Uitleg', tools='Hulpmiddelen', topic='Onderwerp', limit='Aantal', prev='Zo ziet het eruit', code='De code', copy='Kopieer code',
   wnote='De lijst werkt zichzelf bij. De widget plaatst geen cookies en volgt je bezoekers niet.', nojs='De codemaker heeft JavaScript nodig. De adressen van de gegevens staan hieronder.',

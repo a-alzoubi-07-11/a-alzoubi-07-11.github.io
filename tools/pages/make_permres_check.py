@@ -127,7 +127,7 @@ NL_MONTHS = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'au
 AR = dict(lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', tools_t='أدوات عملية للحياة في هولندا',
     title='فاحص الإقامة الدائمة والجنسية',
     page_title='فاحص الإقامة الدائمة والجنسية: ماذا يقول ملفك، ومتى تستحق EU-langdurig أو الجنسية؟',
-    desc='أداة مجانية بالعربية: تقرأ نوع إقامتك (asiel أو regulier) وتطبّق عليه شروط IND، فتعطيك تقييماً من 5، والتواريخ المتوقعة للإقامة الدائمة والجنسية، والاستمارة الصحيحة 6009 أو 6011.',
+    desc='أداة مجانية تطبّق شروط IND على إقامتك (asiel أو regulier): تقييم من 5، مواعيد الإقامة الدائمة والجنسية، والاستمارة 6009 أو 6011.',
     summary='جاوب على أسئلة قصيرة، كبسة وحدة لكل سؤال وبدون كتابة، وبتعرف فوراً: بتقدر تقدّم على <b>الإقامة الدائمة</b> أو <b>الجنسية الهولندية</b> هلق؟ وإذا لا، شو ناقصك ومن أي تاريخ بتقدر تقدّم. ولمين بدو تفاصيل أكتر، في فحص كامل مع الاستمارات والأوراق المطلوبة.',
     how_h='كيف يفكّر الفاحص؟',
     how=('يبدأ بنوع إقامتك لأن كل شيء يُبنى عليه: إقامة اللجوء تقدّم بالاستمارة 6011 للإقامة الأوروبية فقط، والإقامة العادية بالاستمارة 6009 للمسارين، '
@@ -210,7 +210,7 @@ AR = dict(lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', t
 NL = dict(lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='Check permanent verblijf en naturalisatie',
     page_title='Check permanent verblijf en naturalisatie: wat zegt jouw dossier en wanneer kun je EU-langdurig of Nederlander worden?',
-    desc='Gratis check: leest je verblijfsvergunning (asiel of regulier), past de IND-voorwaarden toe en geeft een score van 5, de verwachte data voor permanent verblijf en naturalisatie, en het juiste formulier 6009 of 6011.',
+    desc='Gratis check van je asiel- of reguliere vergunning volgens de IND-voorwaarden: score van 5, verwachte data en het formulier 6009 of 6011.',
     summary='Beantwoord korte vragen, één tik per vraag en niets typen, en je ziet meteen: kun je nu <b>permanent verblijf</b> of het <b>Nederlanderschap</b> aanvragen? Zo niet, wat ontbreekt er en vanaf welke datum kan het wel. Wil je meer detail, dan is er een volledige check met formulieren en documenten.',
     how_h='Hoe denkt de check?',
     how=('Alles begint bij je vergunning: met een asielvergunning vraag je met formulier 6011 alleen EU-langdurig aan, met een reguliere vergunning met 6009 beide routes, '

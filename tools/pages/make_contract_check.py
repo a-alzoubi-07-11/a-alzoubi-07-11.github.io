@@ -122,7 +122,7 @@ AR = dict(lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', t
 NL = dict(lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='Check arbeidscontract',
     page_title='Check arbeidscontract: zijn er signalen die je moet zien voordat je tekent?',
-    desc='Gratis check: upload je arbeidscontract of plak de tekst. De check vergelijkt het loon met het minimumloon, de proeftijd en de basisgegevens. Alles gebeurt in je browser.',
+    desc='Gratis check: upload je arbeidscontract of plak de tekst. De check vergelijkt het loon met het minimumloon, de proeftijd en de basisgegevens.',
     summary='Upload je contract of plak de tekst. <b>De uitslag verschijnt meteen</b>: eerst de rode signalen, daarna de punten om na te vragen. Het contract wordt niet verstuurd of opgeslagen.',
     how_h='Hoe werkt de check?',
     how='De tekst wordt op jouw apparaat gelezen. Daarna zoekt de check naar loon, proeftijd en de basisgegevens, en naar risicoclausules. Elke regel staat met de bron eronder.',
