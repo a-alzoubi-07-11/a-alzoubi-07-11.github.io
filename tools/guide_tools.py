@@ -169,6 +169,30 @@ def block(slug, lang):
     return f'<nav class="guide-tools" aria-label="{LABEL[lang]}"><p>{LABEL[lang]}</p>{a}</nav>'
 
 
+MORE = re.compile(r'<li data-more>.*?</li>', re.S)
+REL = re.compile(r'(<section class="related-guides">.*?)(</ul>\s*<a href="([^"]+)">)', re.S)
+
+
+def more_links(pages):
+    """Three more guides of the same category in "read also", as a ring, so each guide gets 3 more internal links.
+
+    pages: {url: html}. Returns {url: new html}."""
+    pages = {u: MORE.sub("", s) for u, s in pages.items()}
+    groups = {}
+    for u, s in pages.items():
+        m = REL.search(s)
+        if m:
+            groups.setdefault(m[3], []).append(u)
+    for urls in groups.values():
+        urls.sort()
+        for i, u in enumerate(urls):
+            m = REL.search(pages[u])
+            free = [t for t in urls[i + 1:] + urls[:i] if f'href="{t}"' not in m[1]][:3]
+            li = "".join(f'<li data-more><a href="{t}">{re.sub("<[^>]+>", "", re.search(r"<h1[^>]*>(.*?)</h1>", pages[t], re.S)[1]).strip()}</a></li>' for t in free)
+            pages[u] = pages[u][:m.end(1)] + li + pages[u][m.end(1):]
+    return pages
+
+
 if __name__ == "__main__":
     n = 0
     for lang in LANG:
@@ -180,3 +204,10 @@ if __name__ == "__main__":
                 p.write_text(s, encoding="utf-8")
                 n += 1
     print("guide tools:", n, "page(s) updated")
+    for lang in LANG:
+        folder = ("" if lang == "ar" else lang + "/") + "articles/"
+        old = {f"/{folder}{p.name}": p.read_text(encoding="utf-8") for p in (ROOT / folder).glob("*.html")}
+        for url, s in more_links(old).items():
+            if s != old[url]:
+                (ROOT / url.lstrip("/")).write_text(s, encoding="utf-8")
+        print("more links", lang, sum("data-more" in s for s in more_links(old).values()), "of", len(old), "guides")
