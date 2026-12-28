@@ -1,8 +1,11 @@
 """One line in every footer and one notice in every guide: who is responsible, and what the site is not (CLAUDE.md 3b).
+Also gives a WebPage JSON-LD block to indexable pages that have none.
 
 Run:  python3 tools/legal_line.py   (safe to run again; site_guard fails for a page without the line)
 The full text is the section #disclaimer in privacy.html (AR, NL, EN).
 """
+import html
+import json
 import re
 import subprocess
 from pathlib import Path
@@ -25,6 +28,25 @@ OLD_NOTICE = re.compile(r'(<aside class="notice">)<span>(?:هذا الدليل (
 
 def lang_of(rel):
     return "nl" if rel.startswith("nl/") or rel == "nl.html" else "en" if rel.startswith("en/") else "ar"
+
+OLD_LD = re.compile(r'<script type="application/ld\+json" id="ld-page">.*?</script>', re.S)
+
+
+def page_ld(s, rel):
+    """WebPage structured data for an indexable page that has no JSON-LD of its own."""
+    s = OLD_LD.sub("", s)
+    if "application/ld+json" in s or re.search(r'robots[^>]+noindex|http-equiv="refresh"', s):
+        return s
+    t = re.search(r"<title>(.*?)</title>", s, re.S)
+    u = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+    if not (t and u and "</head>" in s):
+        return s
+    d = re.search(r'<meta name="description" content="([^"]*)"', s)
+    data = {"@context": "https://schema.org", "@type": "WebPage", "name": html.unescape(t[1].strip()),
+            "description": html.unescape(d[1]) if d else None, "url": u[1], "inLanguage": lang_of(rel),
+            "isPartOf": {"@type": "WebSite", "name": "Gids Nederland", "url": "https://gidsnederland.nl/"}}
+    body = json.dumps({k: v for k, v in data.items() if v}, ensure_ascii=False).replace("<", "\\u003c")
+    return s.replace("</head>", f'<script type="application/ld+json" id="ld-page">{body}</script></head>', 1)
 
 
 def apply(s, rel):
@@ -50,8 +72,8 @@ if __name__ == "__main__":
             continue
         p = ROOT / rel
         old = p.read_text(encoding="utf-8")
-        new = apply(old, rel)
+        new = page_ld(apply(old, rel), rel)
         if new != old:
             p.write_text(new, encoding="utf-8")
             n += 1
-    print("legal line:", n, "page(s) updated")
+    print("legal line and page data:", n, "page(s) updated")
