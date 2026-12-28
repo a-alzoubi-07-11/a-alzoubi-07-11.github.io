@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-28",
  "pages_checked": 280,
- "links_checked": 0,
+ "links_checked": 1215,
  "broken_links": {},
  "queue": [
   {
@@ -552,8 +552,8 @@
    "page": "articles/municipal-taxes-exemption-kwijtschelding.html",
    "lang": "ar",
    "title": "إعفاء ضرائب البلدية kwijtschelding 2026 | دليل هولندا بالعربية",
-   "dateModified": "2026-12-25",
-   "age_days": 3,
+   "dateModified": "2026-12-28",
+   "age_days": 0,
    "score": 26,
    "reasons": [
     "milestone in 4 days (2027-01-01): prepare the update",
@@ -563,7 +563,7 @@
     {
      "date": "2027-01-01",
      "days": 4,
-     "context": "ارة قيمتها فوق 3,350 يورو، أو قيمة فائضة في منزل تملكه. الحالة (صافي شهرياً) 1 يوليو 2026 1 يناير 2027 حد الإعانة (bijstandsnorm) شخص وحيد 21 سنة حتى سن AOW 1,419"
+     "context": "هذا الاستئناف لا تُعرض على المحكمة، لكن يمكن تقديم شكوى لأمين المظالم الوطني. ملاحظة: من 1 يناير 2027 يتغير هذا الطريق للضرائب الوطنية فقط؛ للضرائب المحلية يستمر"
     },
     {
      "date": "2027-01-04",
@@ -572,7 +572,7 @@
     }
    ],
    "sources": [
-    "https://gblt.nl/kwijtschelding",
+    "https://gblt.nl/regels-voorwaarden-kwijtschelding",
     "https://gbtwente.nl/Alles-over/Kwijtschelding",
     "https://gbtwente.nl/Alles-over/Kwijtschelding-enschede",
     "https://lokaleregelgeving.overheid.nl/CVDR749442/1",
@@ -581,10 +581,11 @@
     "https://wetten.overheid.nl/BWBR0047157/2022-09-17/0",
     "https://www.nationaleombudsman.nl/vraag-en-antwoord/ik-heb-vragen-over-kwijtschelding-van-gemeentelijke-enof-waterschapsbelastingen",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/kan-ik-bezwaar-maken-tegen-de-gemeentelijke-belastingaanslag",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
    ]
   },
   {
@@ -858,8 +859,8 @@
    "page": "nl/articles/municipal-taxes-exemption-kwijtschelding.html",
    "lang": "nl",
    "title": "Kwijtschelding gemeentelijke belastingen 2026 | Gids Nederland",
-   "dateModified": "2026-12-25",
-   "age_days": 3,
+   "dateModified": "2026-12-28",
+   "age_days": 0,
    "score": 26,
    "reasons": [
     "milestone in 4 days (2027-01-01): prepare the update",
@@ -869,7 +870,7 @@
     {
      "date": "2027-01-01",
      "days": 4,
-     "context": "s, een auto boven € 3.350 of overwaarde in je huis. Bijstandsnorm (netto p/m) 1 juli 2026 1 januari 2027 Alleenstaande 21 jaar tot AOW € 1.419,46 € 1.448,05 Gehuwd/"
+     "context": "g. De uitkomst kun je niet aan de rechter voorleggen, wel aan de Nationale ombudsman. Per 1 januari 2027 verandert deze route alleen voor rijksbelastingen; voor gem"
     },
     {
      "date": "2027-01-04",
@@ -878,7 +879,7 @@
     }
    ],
    "sources": [
-    "https://gblt.nl/kwijtschelding",
+    "https://gblt.nl/regels-voorwaarden-kwijtschelding",
     "https://gbtwente.nl/Alles-over/Kwijtschelding",
     "https://gbtwente.nl/Alles-over/Kwijtschelding-enschede",
     "https://lokaleregelgeving.overheid.nl/CVDR749442/1",
@@ -887,10 +888,11 @@
     "https://wetten.overheid.nl/BWBR0047157/2022-09-17/0",
     "https://www.nationaleombudsman.nl/vraag-en-antwoord/ik-heb-vragen-over-kwijtschelding-van-gemeentelijke-enof-waterschapsbelastingen",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/kan-ik-bezwaar-maken-tegen-de-gemeentelijke-belastingaanslag",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
    ]
   },
   {
@@ -3095,9 +3097,9 @@
   {
    "page": "articles/social-assistance-bijstand.html",
    "lang": "ar",
-   "title": "المساعدة الاجتماعية bijstand 2027 | دليل هولندا بالعربية",
-   "dateModified": "2026-12-25",
-   "age_days": 3,
+   "title": "المساعدة الاجتماعية bijstand 2026 | دليل هولندا بالعربية",
+   "dateModified": "2026-12-28",
+   "age_days": 0,
    "score": 10,
    "reasons": [
     "milestone in 4 days (2027-01-01): prepare the update"
@@ -3106,24 +3108,24 @@
     {
      "date": "2027-01-01",
      "days": 4,
-     "context": "في هذا الدليل من يستحق المساعدة الاجتماعية؟ كم المبلغ؟ (1 يناير 2027، شاملة بدل العطلة) حد المدخرات والممتلكات (2027) الشباب تحت"
+     "context": "يدة 2026 و2027 كيف تطلب؟ العمل بجانب المساعدة أخطاء تكلّف غالياً المبالغ وحد الممتلكات من 1 يناير 2027 أمثلة توضيحية حالات خاصة: ماذا لو…؟ أسئلة شائعة من يستحق ال"
     }
    ],
    "sources": [
     "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/11/uitkeringsbedragen-per-1-juli-2026",
-    "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/fraude-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-met-een-eigen-huis-recht-op-bijstand",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-inkomsten-bijstand-afgetrokken",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-dak--en-thuislozen-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/participatiewet/individuele-inkomenstoeslag",
     "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/nieuwe-regels-bijstand-2026-en-2027",
-    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand"
+    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren"
    ]
   },
   {
@@ -4189,9 +4191,9 @@
   {
    "page": "nl/articles/social-assistance-bijstand.html",
    "lang": "nl",
-   "title": "Bijstand 2027: bedragen, voorwaarden en plichten | Gids Nederland",
-   "dateModified": "2026-12-25",
-   "age_days": 3,
+   "title": "Bijstand 2026: bedragen, voorwaarden en plichten | Gids Nederland",
+   "dateModified": "2026-12-28",
+   "age_days": 0,
    "score": 10,
    "reasons": [
     "milestone in 4 days (2027-01-01): prepare the update"
@@ -4200,24 +4202,24 @@
     {
      "date": "2027-01-01",
      "days": 4,
-     "context": "a de SVB ( AOW en AIO ). Bedragen (incl. vakantiegeld) Situatie (€ per maand) 1 juli 2026 1 januari 2027 Alleenstaande, 21 tot AOW 1.419,46 1.448,05 Gehuwd/samenwon"
+     "context": "s 2026 en 2027 Aanvragen Werken naast bijstand Dure fouten Bedragen en vermogensgrens per 1 januari 2027 Voorbeelden Bijzondere situaties: wat als …? Veelgestelde v"
     }
    ],
    "sources": [
     "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/11/uitkeringsbedragen-per-1-juli-2026",
-    "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/fraude-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-met-een-eigen-huis-recht-op-bijstand",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-inkomsten-bijstand-afgetrokken",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-dak--en-thuislozen-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/participatiewet/individuele-inkomenstoeslag",
     "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/nieuwe-regels-bijstand-2026-en-2027",
-    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand"
+    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
+    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren"
    ]
   },
   {
