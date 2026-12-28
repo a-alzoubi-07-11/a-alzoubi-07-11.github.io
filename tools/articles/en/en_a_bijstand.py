@@ -14,3 +14,30 @@ faq=[('How high is bijstand in 2026?','From 1 July 2026: € 1,419.46 single and
 src_labels=['Rijksoverheid · When am I entitled to bijstand? (Dutch)','Rijksoverheid · How high is my bijstand benefit? (Dutch)','Rijksoverheid · Bijstand for young people (Dutch)','Rijksoverheid · Rights and duties in bijstand (Dutch)','Rijksoverheid · Language requirement in bijstand (Dutch)','Rijksoverheid · New bijstand rules 2026 and 2027 (Dutch)','Rijksoverheid · Rules for bijstand (Dutch)','Rijksoverheid · Benefit amounts from 1 July 2026 (Dutch)'],
 src_note='Checked on the Rijksoverheid pages on bijstand on 5 October 2026. Municipalities carry it out and differ in details; go by your municipality. We could not officially confirm the percentages of the cost-sharing standard and the youth standard.',
 )
+
+#deepen-2026-12-28 (mirrors the AR/NL block; Rijksoverheid re-read 28-12-2026)
+from a_student_finance import T
+EN['body'] += ('<h2 id="amounts-2027">Amounts and asset limit from 1 January 2027</h2>'
++T([['Single, 21 to state pension age','€1,419.46','<strong>€1,448.05</strong>'],
+    ['Married or cohabiting, 21 to state pension age','€2,027.79','<strong>€2,068.63</strong>'],
+    ['Single from state pension age','€1,587.34','<strong>€1,621.78</strong>'],
+    ['Married from state pension age','€2,176.10','<strong>€2,223.80</strong>']],['Situation (per month, incl. holiday pay)','1 July 2026','1 January 2027'])
++T([['Single','€8,000','<strong>€8,265</strong>'],['Joint household','€16,000','<strong>€16,530</strong>'],['Single parent','€16,000','<strong>€16,530</strong>']],['Asset limit','2026','2027'])
++'<p>Single people get 70% of the amount for married people. If you have income from work, the municipality tops up to the norm. From 2027 the municipality may top up part-time workers with a fluctuating income by at most <strong>€1,000</strong> a year; this does not count as income for taxes and allowances.</p>'
+'<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Amounts from the Rijksoverheid for 2027.</p>'
++T([['Single person aged 35 earning €600 net a month in 2027','The municipality tops up to €1,448.05, so about <strong>€848</strong> a month, if no other rules change this.'],
+    ['Married couple with €17,000 savings in 2027','Above the €16,530 limit: no assistance until they have spent the €470 above it on living costs.'],
+    ['Single person with €9,000 and a provable debt of €1,000','The debt is deducted: €8,000, under the €8,265 limit. A student debt is not deducted.'],
+    ['Young person aged 23 applies','First 4 weeks looking for work or study, unless the young person is vulnerable; then assistance straight away.'],
+    ['€900 a year received from family','Under €1,200: no need to report, but keep track yourself.'],
+    ['30 days on holiday in a year','Keeping assistance: at most 28 days per calendar year, weekends included, after discussing it with the municipality. The 2 extra days fall outside that.']],
+   ['Situation','What it means']))
+EN['faq'] += [('How high is social assistance from 1 January 2027?','Single, 21 to state pension age: €1,448.05 a month; married or cohabiting: €2,068.63, including holiday pay.'),
+('What is the asset limit in 2027?','€8,265 for single people and €16,530 for a joint household and single parents.'),
+('What is the €1,000 buffer in 2027?','If you work part-time and drop below the social minimum in a month, the municipality may top up to at most €1,000 a year. It does not count as income for taxes and allowances.'),
+('Does my partner’s income count?','Yes. If you are married, cohabit or share a household, your income and assets count together.'),
+('May my debts be deducted from my assets?','Yes, if you can prove you must repay them. Student debts and debts you may repay later are not deducted.'),
+('I am a single parent and miss the ALO-kop because of an allowance partner. What now?','According to the Rijksoverheid you can get higher assistance since 2026 if you are left with too little to live on. Ask your municipality.'),
+('Can I get assistance retroactively?','Since 2026 the municipality may pay up to 3 months back, for example if you applied later because you first looked for work yourself.'),
+('Will I lose assistance if I move in with the person I care for?','No. Since 2026 a carer who temporarily moves in is no longer cut for living together.')]
+EN['src_note'] = 'Rijksoverheid pages on social assistance re-checked on 28 December 2026, including the norms and asset limit from 1 January 2027. Municipalities carry out the rules and differ in details; go by your municipality. Percentages of the cost-sharing norm and youth norm could not be confirmed officially.'

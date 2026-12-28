@@ -14,3 +14,31 @@ faq=[('For which taxes can I get remission?','Usually waste collection charge, s
 src_labels=['Rijksoverheid · When am I eligible for remission of municipal taxes? (Dutch)','Wetten.overheid.nl · Implementation Regulation Collection Act 1990 (Dutch)','Wetten.overheid.nl · Regulation on remission of taxes of other authorities (Dutch)','Wetten.overheid.nl · Collection Guideline 2008 (Dutch)','Rijksoverheid · How high is my bijstand benefit? (Dutch)','National Ombudsman · Questions about remission (Dutch)','Municipality of Enschede · Ordinance on remission of municipal taxes 2026 (Dutch)','GBTwente · Remission (Dutch)','GBTwente · Remission Enschede (Dutch)','GBLT · Rules and conditions of remission (Dutch)','Rijksoverheid · Applying for debt assistance (Dutch)','Rijksoverheid · Special assistance (Dutch)'],
 src_note='Rules checked in national legislation (wetten.overheid.nl), with the Rijksoverheid, the National Ombudsman and in the ordinances and pages of Enschede, GBTwente and GBLT on 4 October 2026. Your municipality may make other choices; go by its ordinance and your assessment.',
 )
+
+#deepen-2026-12-28 (mirrors the AR/NL block; Rijksoverheid re-read 28-12-2026)
+from a_student_finance import T
+EN['body'] += ('<h2 id="national">What the national rules say (Rijksoverheid)</h2><ul>'
+'<li>The municipality decides which taxes can be waived and whether you qualify.</li>'
+'<li>The asset limit for waivers is <strong>stricter</strong> than for social assistance: you can be refused even with assets under the assistance limit.</li>'
+'<li>The municipality assumes holiday pay of 7% of your net income, unless you show a different amount.</li>'
+'<li>Tax and allowance debts also count. If the municipality does not know about them, tell it.</li>'
+'<li>Some municipalities give an <strong>automatic waiver</strong>: as long as your income does not change, you need not apply again every year.</li>'
+'<li>Small self-employed people: only if the municipality chooses to, for taxes unrelated to the business, with income at or below assistance level and insufficient assets.</li>'
+'<li>A waiver is also possible for provincial and water board taxes; contact whoever levies the tax.</li></ul>'
+'<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Rules from the Rijksoverheid and this guide; your municipality may calculate differently.</p>'
++T([['After costs you have €100 a year of payment capacity left','At least 80%, so <strong>€80</strong>, goes to the tax; the rest is waived.'],
+    ['Waste tax paid in full on 1 March','Apply within 3 months of the last payment, so before about 1 June, unless your organisation allows longer.'],
+    ['Refusal with a decision dated 10 April','Administrative appeal within 10 days of the decision date, so until 20 April.'],
+    ['Self-employed person with income at assistance level','Possibly a waiver of private taxes only, if the municipality allows it.'],
+    ['Car worth €3,000','Under €3,350: does not count as an asset.'],
+    ['Income unchanged and a municipality with automatic waivers','No new application needed; check the text on your assessment.']],
+   ['Situation','What it means']))
+EN['faq'] += [('Why was I refused when my assets are under the assistance limit?','Because the asset limit for waivers is stricter than for social assistance, according to the Rijksoverheid.'),
+('How does the municipality count holiday pay?','It assumes 7% of your net income. If you get more or less, tell your municipality.'),
+('Do allowance debts count?','Yes, the municipality looks at tax and allowance debts. Report them if the municipality does not know about them.'),
+('What is an automatic waiver?','Some municipalities waive automatically as long as your income does not change, so you need not apply every year. Ask your municipality.'),
+('No waiver. Can I pay in instalments?','The municipality can agree a payment arrangement with you, but you have no right to one; it decides case by case.'),
+('Is there a waiver for provincial taxes?','Yes, also for provincial and water board taxes. Contact whoever levies the tax.'),
+('I am self-employed. Can I get a waiver?','Only if your municipality chooses to, for taxes unrelated to your business, with income at or below assistance level and insufficient assets.'),
+('What if my debts threaten eviction?','Ask the municipality for debt help; in a threatening situation it must help within 3 days of your report.')]
+EN['src_note'] = 'Rijksoverheid pages on waivers, social assistance and debt help re-checked on 28 December 2026. Details of Enschede (GBTwente), Vechtstromen (GBLT) and the National Ombudsman from the check of 4 October 2026. Your municipality may choose differently; go by its decision and your assessment.'

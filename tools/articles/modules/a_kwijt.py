@@ -76,3 +76,55 @@ faq=[('Voor welke belastingen kan ik kwijtschelding krijgen?','Meestal afvalstof
 ('Gaat kwijtschelding automatisch elk jaar?','Hangt af van de gemeente. In Enschede niet, tenzij «geautomatiseerde kwijtschelding» op je aanslag staat.'),
 ('Ik heb al betaald. Kan ik nog kwijtschelding vragen?','Meestal binnen 3 maanden na de laatste betaling; sommige organisaties geven langer.')],
 src_note='Regels gecontroleerd in de landelijke regelgeving (wetten.overheid.nl), bij de Rijksoverheid, de Nationale ombudsman en in de verordeningen en pagina’s van Enschede, GBTwente en GBLT op 4 oktober 2026. Jouw gemeente kan andere keuzes maken; ga uit van haar verordening en je aanslag.')
+
+#deepen-2026-12-28 (Rijksoverheid kwijtschelding, bijstand norms 2027 and schuldhulp re-read 28-12-2026; GBTwente/GBLT/Ombudsman not re-read)
+AR['body'] += ('<h2 id="national">ما تقوله القواعد الوطنية (Rijksoverheid)</h2><ul>'
+'<li>البلدية تحدد الضرائب التي يمكن إعفاؤك منها، وتقرر هي إن كنت تستحق.</li>'
+'<li>حد الممتلكات في الإعفاء <strong>أقسى</strong> من حد المساعدة الاجتماعية: قد لا تستحق الإعفاء حتى لو كانت ممتلكاتك تحت حد bijstand.</li>'
+'<li>تفترض البلدية أن بدل العطلة 7% من دخلك الصافي، إلا إن أثبتّ مبلغاً آخر.</li>'
+'<li>تنظر البلدية أيضاً في ديونك الضريبية وديون المرتجعات الضريبية (toeslagen). إن كانت لا تعرف بها فأخبرها.</li>'
+'<li>بعض البلديات تعطي <strong>إعفاءً تلقائياً</strong>: ما دام دخلك لا يتغير لا تحتاج طلباً جديداً كل سنة.</li>'
+'<li>لصاحب العمل الحر الصغير: إعفاء ممكن فقط إن قررت بلديته ذلك، ولضرائب لا علاقة لها بالشركة، بدخل عند حد المساعدة أو أقل وممتلكات غير كافية.</li>'
+'<li>الإعفاء ممكن أيضاً لضرائب المقاطعة والمياه (waterschap)؛ تواصل مع الجهة التي ترسل الفاتورة.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> القواعد من Rijksoverheid ومن هذا الدليل؛ بلديتك قد تحسب بطريقة أخرى.</p>'
++T([['بعد خصم المصاريف بقيت لك قدرة دفع 100 يورو في السنة','80% على الأقل، أي <strong>80 يورو</strong>، تذهب إلى الضريبة، والباقي يُعفى منه.'],
+    ['دفعت ضريبة النفايات كاملة في 1 مارس','اطلب الإعفاء خلال 3 أشهر من آخر دفعة، أي قبل 1 يونيو تقريباً، إن لم تعط جهتك مدة أطول.'],
+    ['رُفض طلبك بقرار مؤرخ 10 أبريل','قدّم الاعتراض الإداري خلال 10 أيام من تاريخ القرار، أي حتى 20 أبريل.'],
+    ['صاحب عمل حر دخله عند حد المساعدة','قد يُعفى من ضرائب البيت الخاصة فقط، إن كانت بلديته تسمح بذلك.'],
+    ['لديك سيارة قيمتها 3,000 يورو','تحت 3,350 يورو: لا تُحسب ضمن الممتلكات.'],
+    ['دخلك لم يتغير وبلديتك تعطي إعفاءً تلقائياً','لا تحتاج طلباً جديداً؛ تحقق من عبارة الإعفاء على فاتورتك.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="national">Wat de landelijke regels zeggen (Rijksoverheid)</h2><ul>'
+'<li>De gemeente bepaalt voor welke belastingen kwijtschelding mogelijk is en beoordeelt of jij in aanmerking komt.</li>'
+'<li>De vermogensgrens voor kwijtschelding is <strong>strenger</strong> dan die voor de bijstand: ook met vermogen onder de bijstandsgrens kun je worden afgewezen.</li>'
+'<li>De gemeente gaat uit van vakantiegeld van 7% van je netto-inkomen, tenzij je een ander bedrag aantoont.</li>'
+'<li>Ook belasting- en toeslagschulden tellen mee. Weet de gemeente er niet van, meld het dan.</li>'
+'<li>Sommige gemeenten geven <strong>automatische kwijtschelding</strong>: zolang je inkomen niet verandert, hoef je niet elk jaar opnieuw aan te vragen.</li>'
+'<li>Kleine zelfstandigen: alleen als de gemeente daarvoor kiest, voor belastingen zonder relatie met de onderneming, bij een inkomen op of onder bijstandsniveau en onvoldoende vermogen.</li>'
+'<li>Kwijtschelding kan ook voor provinciale en waterschapsbelastingen; neem contact op met wie de belasting heft.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Regels van de Rijksoverheid en uit deze gids; je gemeente kan anders rekenen.</p>'
++T([['Na aftrek van kosten blijft € 100 betalingscapaciteit per jaar over','Minstens 80%, dus <strong>€ 80</strong>, gaat naar de belasting; de rest wordt kwijtgescholden.'],
+    ['Afvalstoffenheffing helemaal betaald op 1 maart','Kwijtschelding aanvragen binnen 3 maanden na de laatste betaling, dus vóór ongeveer 1 juni, tenzij je organisatie langer geeft.'],
+    ['Afwijzing met beschikking van 10 april','Administratief beroep binnen 10 dagen na de datum van de beschikking, dus tot 20 april.'],
+    ['Zzp’er met inkomen op bijstandsniveau','Mogelijk kwijtschelding van alleen privébelastingen, als de gemeente dat toestaat.'],
+    ['Auto met een waarde van € 3.000','Onder € 3.350: telt niet mee als vermogen.'],
+    ['Inkomen niet veranderd en gemeente met automatische kwijtschelding','Geen nieuwe aanvraag nodig; controleer de tekst op je aanslag.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('لماذا رُفض طلبي مع أن ممتلكاتي تحت حد المساعدة الاجتماعية؟','لأن حد الممتلكات في الإعفاء أقسى من حد bijstand حسب Rijksoverheid.'),
+('كيف تحسب البلدية بدل العطلة؟','تفترض أنه 7% من دخلك الصافي. إن كان بدلك أكثر أو أقل فأخبر بلديتك.'),
+('هل تؤثر ديون المرتجعات الضريبية على الإعفاء؟','نعم، تنظر البلدية في ديونك الضريبية وديون المرتجعات الضريبية. أخبرها إن لم تكن تعرف بها.'),
+('ما هو الإعفاء التلقائي؟','بعض البلديات تعفيك تلقائياً ما دام دخلك لم يتغير، فلا تحتاج طلباً كل سنة. اسأل بلديتك إن كانت تفعل ذلك.'),
+('لا أستحق الإعفاء، هل أستطيع الدفع بالتقسيط؟','قد تتفق البلدية معك على ترتيب دفع، لكن ليس لك حق فيه؛ هي تقرر في كل حالة.'),
+('هل يوجد إعفاء من ضرائب المقاطعة؟','نعم، يمكن أيضاً لضرائب المقاطعة والمياه. تواصل مع الجهة التي ترسل الفاتورة.'),
+('أنا صاحب عمل حر، هل أستحق الإعفاء؟','فقط إن اختارت بلديتك ذلك، ولضرائب لا علاقة لها بشركتك، وبدخل عند حد المساعدة أو أقل وممتلكات غير كافية.'),
+('ماذا أفعل إن كانت ديوني تهدد بطردي من البيت؟','اطلب المساعدة في الديون من البلدية؛ في وضع خطير يجب أن تساعدك خلال 3 أيام من إبلاغها.')]
+NL['faq'] += [('Waarom ben ik afgewezen terwijl mijn vermogen onder de bijstandsgrens ligt?','Omdat de vermogensgrens voor kwijtschelding volgens de Rijksoverheid strenger is dan die voor de bijstand.'),
+('Hoe rekent de gemeente met vakantiegeld?','Ze gaat uit van 7% van je netto-inkomen. Krijg je meer of minder, laat het je gemeente weten.'),
+('Tellen toeslagschulden mee?','Ja, de gemeente kijkt naar belasting- en toeslagschulden. Meld ze als de gemeente ze niet kent.'),
+('Wat is automatische kwijtschelding?','Sommige gemeenten schelden automatisch kwijt zolang je inkomen niet verandert, zodat je niet elk jaar opnieuw hoeft aan te vragen. Vraag het je gemeente.'),
+('Geen kwijtschelding. Kan ik in termijnen betalen?','De gemeente kan een betalingsregeling met je afspreken, maar je hebt er geen recht op; ze beslist per geval.'),
+('Is er kwijtschelding voor provinciale belastingen?','Ja, ook voor provinciale en waterschapsbelastingen. Neem contact op met wie de belasting heft.'),
+('Ik ben zzp’er. Kan ik kwijtschelding krijgen?','Alleen als je gemeente daarvoor kiest, voor belastingen zonder relatie met je bedrijf, bij een inkomen op of onder bijstandsniveau en onvoldoende vermogen.'),
+('Wat als mijn schulden tot uitzetting dreigen te leiden?','Vraag schuldhulp bij de gemeente; in een bedreigende situatie moet de gemeente binnen 3 dagen na je melding helpen.')]
+AR['src_note'] = 'راجعنا صفحات Rijksoverheid عن الإعفاء والمساعدة الاجتماعية والديون في 28 ديسمبر 2026. تفاصيل إنسخده (GBTwente) وفيختسترومن (GBLT) وNationale ombudsman من مراجعة 4 أكتوبر 2026. بلديتك قد تختار غير ذلك؛ اعتمد على قرارها وفاتورتك.'
+NL['src_note'] = 'Rijksoverheid-pagina’s over kwijtschelding, bijstand en schuldhulp opnieuw gecontroleerd op 28 december 2026. Details van Enschede (GBTwente), Vechtstromen (GBLT) en de Nationale ombudsman uit de controle van 4 oktober 2026. Jouw gemeente kan andere keuzes maken; ga uit van haar beschikking en je aanslag.'

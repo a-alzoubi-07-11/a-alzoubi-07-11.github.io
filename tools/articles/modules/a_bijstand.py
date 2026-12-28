@@ -71,3 +71,53 @@ faq=[('Hoe hoog is de bijstand in 2026?','Per 1 juli 2026: € 1.419,46 alleenst
 ('Mijn volwassen zoon woont bij mij. Daalt mijn bijstand?','Alleen als hij 27 of ouder is (kostendelersnorm).'),
 ('Waar vraag ik aan?','Via werk.nl of de gemeente; vanaf AOW-leeftijd bij de SVB.')],
 src_note='Gecontroleerd op Rijksoverheid-pagina’s over bijstand op 5 oktober 2026. Gemeenten voeren uit en verschillen in details; ga uit van je gemeente. Percentages van de kostendelersnorm en de jongerennorm konden we niet officieel bevestigen.')
+
+#deepen-2026-12-28 (Rijksoverheid bijstand pages re-read 28-12-2026: norms and asset limits per 1-1-2027)
+AR['body'] += ('<h2 id="amounts-2027">المبالغ وحد الممتلكات من 1 يناير 2027</h2>'
++T([['شخص وحيد، من 21 سنة حتى سن التقاعد AOW','1,419.46 يورو','<strong>1,448.05 يورو</strong>'],
+    ['متزوج أو يعيش مع شريك، من 21 حتى AOW','2,027.79 يورو','<strong>2,068.63 يورو</strong>'],
+    ['شخص وحيد من سن AOW','1,587.34 يورو','<strong>1,621.78 يورو</strong>'],
+    ['متزوج من سن AOW','2,176.10 يورو','<strong>2,223.80 يورو</strong>']],['الحالة (شهرياً مع بدل العطلة)','من 1 يوليو 2026','من 1 يناير 2027'])
++T([['شخص وحيد','8,000 يورو','<strong>8,265 يورو</strong>'],['أسرة مشتركة','16,000 يورو','<strong>16,530 يورو</strong>'],['أب أو أم وحيد','16,000 يورو','<strong>16,530 يورو</strong>']],['حد الممتلكات (vermogen)','2026','2027'])
++'<p>المبلغ للشخص الوحيد هو 70% من مبلغ المتزوجين. وإن كان لك دخل من عمل، تكمّله البلدية حتى هذا المبلغ فقط. ومن 2027 يجوز للبلدية أن تكمّل لمن يعمل بدوام جزئي ودخله متقلب حتى <strong>1,000 يورو</strong> في السنة؛ وهذا المبلغ لا يُحسب دخلاً للضرائب ولا للمرتجعات الضريبية (toeslagen).</p>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> المبالغ من صفحات Rijksoverheid لعام 2027.</p>'
++T([['شخص وحيد عمره 35، يعمل ويكسب صافياً 600 يورو شهرياً في 2027','تكمّل البلدية حتى 1,448.05 يورو، أي نحو <strong>848 يورو</strong> شهرياً، إن لم يكن من القواعد الأخرى ما يغيّر ذلك.'],
+    ['زوجان لديهما مدخرات 17,000 يورو في 2027','فوق الحد 16,530 يورو: لا مساعدة حتى يصرفا الـ470 يورو الزائدة على معيشتهما.'],
+    ['شخص وحيد لديه 9,000 يورو ودين مثبت 1,000 يورو لجهة رسمية','الدين يُخصم: يبقى 8,000 يورو، تحت حد 8,265 يورو. أما قرض الدراسة فلا يُخصم.'],
+    ['شاب عمره 23 يطلب المساعدة','يبحث أولاً 4 أسابيع عن عمل أو دراسة، إلا إن كان في وضع صعب فيحصل على المساعدة فوراً.'],
+    ['تلقيت من العائلة 900 يورو في السنة','تحت 1,200 يورو: لا تحتاج أن تبلغ عنها، لكن احتفظ بحسابها بنفسك.'],
+    ['سافرت 30 يوماً في السنة','مع الاحتفاظ بالمساعدة: 28 يوماً كحد أقصى في السنة الميلادية، مع عطل نهاية الأسبوع، وبعد إبلاغ البلدية مسبقاً. اليومان الزائدان ليسا ضمن هذا الحد.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="amounts-2027">Bedragen en vermogensgrens per 1 januari 2027</h2>'
++T([['Alleenstaande, 21 tot AOW','€ 1.419,46','<strong>€ 1.448,05</strong>'],
+    ['Gehuwd of samenwonend, 21 tot AOW','€ 2.027,79','<strong>€ 2.068,63</strong>'],
+    ['Alleenstaande vanaf AOW','€ 1.587,34','<strong>€ 1.621,78</strong>'],
+    ['Gehuwd vanaf AOW','€ 2.176,10','<strong>€ 2.223,80</strong>']],['Situatie (per maand, incl. vakantiegeld)','1 juli 2026','1 januari 2027'])
++T([['Alleenstaande','€ 8.000','<strong>€ 8.265</strong>'],['Gezamenlijke huishouding','€ 16.000','<strong>€ 16.530</strong>'],['Alleenstaande ouder','€ 16.000','<strong>€ 16.530</strong>']],['Vermogensgrens','2026','2027'])
++'<p>Alleenstaanden krijgen 70% van het bedrag voor gehuwden. Heb je inkomen uit werk, dan vult de gemeente aan tot de norm. Vanaf 2027 mag de gemeente deeltijdwerkers met een schommelend inkomen aanvullen met maximaal <strong>€ 1.000</strong> per jaar; dat telt niet mee als inkomen voor belastingen en toeslagen.</p>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Bedragen van de Rijksoverheid voor 2027.</p>'
++T([['Alleenstaande van 35 die in 2027 netto € 600 per maand verdient','De gemeente vult aan tot € 1.448,05, dus circa <strong>€ 848</strong> per maand, als andere regels niets veranderen.'],
+    ['Echtpaar met € 17.000 spaargeld in 2027','Boven de grens van € 16.530: geen bijstand tot ze de € 470 erboven aan levensonderhoud hebben besteed.'],
+    ['Alleenstaande met € 9.000 en een aantoonbare schuld van € 1.000','De schuld gaat eraf: € 8.000, onder de grens van € 8.265. Een studieschuld gaat er niet af.'],
+    ['Jongere van 23 vraagt bijstand aan','Eerst 4 weken zoeken naar werk of opleiding, behalve als de jongere kwetsbaar is; dan direct bijstand.'],
+    ['€ 900 per jaar van familie gekregen','Onder € 1.200: niet melden, maar zelf bijhouden.'],
+    ['30 dagen op vakantie in een jaar','Met behoud van bijstand maximaal 28 dagen per kalenderjaar, inclusief weekenden, na overleg met de gemeente. De 2 extra dagen vallen daarbuiten.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('كم المساعدة الاجتماعية (bijstand) من 1 يناير 2027؟','للشخص الوحيد من 21 حتى AOW: 1,448.05 يورو شهرياً، وللمتزوجين: 2,068.63 يورو، مع بدل العطلة.'),
+('كم حد الممتلكات في 2027؟','8,265 يورو للشخص الوحيد، و16,530 يورو للأسرة المشتركة وللأب أو الأم الوحيد.'),
+('ما هو «الحاجز» (buffer) 1,000 يورو في 2027؟','إن كنت تعمل بدوام جزئي ودخلك ينزل في بعض الأشهر تحت الحد الأدنى، يجوز للبلدية أن تكمّل حتى 1,000 يورو في السنة. لا يُحسب دخلاً للضرائب ولا للمرتجعات الضريبية.'),
+('هل يحسب دخل شريكي؟','نعم. إن كنت متزوجاً أو تعيش مع شريك في أسرة مشتركة، يُحسب دخل وممتلكات الاثنين معاً.'),
+('هل تُخصم ديوني من الممتلكات؟','نعم إن أثبتّ أنك يجب أن تسددها. لا يُخصم قرض الدراسة ولا الديون التي يجوز سدادها لاحقاً.'),
+('أنا أب أو أم وحيد ولا أحصل على ALO-kop بسبب شريك ضريبي، ماذا أفعل؟','حسب Rijksoverheid يمكن أن تحصل على مساعدة أعلى منذ 2026 إن بقي لك أقل من الحد الأدنى. اسأل بلديتك.'),
+('هل يمكنني الحصول على المساعدة بأثر رجعي؟','منذ 2026 يجوز للبلدية أن تعطي المساعدة عن 3 أشهر سابقة، مثلاً إن تأخرت في الطلب لأنك كنت تبحث عن عمل.'),
+('هل تُخفَّض مساعدتي إن انتقلت للعيش عند من أعتني به؟','لا. منذ 2026 لا يُخفَّض مقدّم الرعاية (mantelzorger) لأنه سكن مؤقتاً عند الشخص الذي يرعاه.')]
+NL['faq'] += [('Hoe hoog is de bijstand per 1 januari 2027?','Alleenstaande van 21 tot AOW: € 1.448,05 per maand; gehuwd of samenwonend: € 2.068,63, inclusief vakantiegeld.'),
+('Wat is de vermogensgrens in 2027?','€ 8.265 voor alleenstaanden en € 16.530 voor een gezamenlijke huishouding en alleenstaande ouders.'),
+('Wat is de buffer van € 1.000 in 2027?','Werk je in deeltijd en kom je in een maand onder het sociaal minimum, dan mag de gemeente aanvullen tot maximaal € 1.000 per jaar. Dat telt niet mee als inkomen voor belastingen en toeslagen.'),
+('Telt het inkomen van mijn partner mee?','Ja. Ben je getrouwd, woon je samen of heb je een gezamenlijke huishouding, dan tellen inkomen en vermogen van jullie samen.'),
+('Mogen mijn schulden van mijn vermogen af?','Ja, als je kunt bewijzen dat je ze moet terugbetalen. Studieschulden en schulden die je later mag terugbetalen gaan er niet af.'),
+('Ik ben alleenstaande ouder en mis de ALO-kop door een toeslagpartner. Wat nu?','Volgens de Rijksoverheid kun je sinds 2026 een hogere bijstand krijgen als je te weinig overhoudt om van te leven. Vraag het je gemeente.'),
+('Kan ik bijstand met terugwerkende kracht krijgen?','Sinds 2026 mag de gemeente tot 3 maanden terug uitkeren, bijvoorbeeld als je later aanvroeg omdat je eerst zelf werk zocht.'),
+('Word ik gekort als ik bij degene ga wonen voor wie ik zorg?','Nee. Sinds 2026 wordt een mantelzorger die tijdelijk gaat inwonen niet meer gekort omdat hij of zij gaat samenwonen.')]
+AR['src_note'] = 'راجعنا صفحات Rijksoverheid عن المساعدة الاجتماعية في 28 ديسمبر 2026، ومنها المبالغ وحد الممتلكات من 1 يناير 2027. البلديات تطبق القواعد وتختلف في التفاصيل؛ اعتمد على بلديتك. نسب kostendelersnorm ومعيار الشباب لم نؤكدها من مصدر رسمي.'
+NL['src_note'] = 'Rijksoverheid-pagina’s over bijstand opnieuw gecontroleerd op 28 december 2026, waaronder normen en vermogensgrens per 1 januari 2027. Gemeenten voeren uit en verschillen in details; ga uit van je gemeente. Percentages van de kostendelersnorm en de jongerennorm konden we niet officieel bevestigen.'
