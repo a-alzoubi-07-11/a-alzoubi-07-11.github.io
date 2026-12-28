@@ -87,7 +87,7 @@
     },
     {
       "date": "2026-12-28",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html",
         "https://gidsnederland.nl/articles/home-insulation-subsidies.html",
@@ -99,7 +99,8 @@
         "https://gidsnederland.nl/articles/insurance-overview.html",
         "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
         "https://gidsnederland.nl/articles/job-search-step-by-step-netherlands.html"
-      ]
+      ],
+      "submitted_at": "2026-12-28T20:22:26+00:00"
     }
   ]
 }
