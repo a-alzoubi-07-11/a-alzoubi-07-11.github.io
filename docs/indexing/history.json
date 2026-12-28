@@ -382,5 +382,13 @@
     "pending": 383,
     "unknown": 0,
     "all_indexed": false
+  },
+  {
+    "checked_at": "2026-12-28T20:12:05+00:00",
+    "total": 588,
+    "indexed": 204,
+    "pending": 384,
+    "unknown": 0,
+    "all_indexed": false
   }
 ]

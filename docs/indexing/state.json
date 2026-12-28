@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "f4ced71f42948f467e0d6c64010c115db3b5f8be3ec3f81661724c0c6b77fe94",
-    "submitted_at": "2026-12-25T16:50:23+00:00",
+    "digest": "e7f7fced53ed43d07341d864664a3787a2b2500fb7d958182cf7077dfda41003",
+    "submitted_at": "2026-12-28T20:20:08+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -195,7 +195,7 @@
     "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html": "not_indexed",
     "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html": "not_indexed",
     "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html": "indexed",
-    "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html": "indexed",
+    "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html": "not_indexed",
     "https://gidsnederland.nl/affiliate-disclosure.html": "indexed",
     "https://gidsnederland.nl/nl/affiliate-disclosure.html": "indexed",
     "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html": "indexed",
