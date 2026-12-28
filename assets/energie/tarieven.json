@@ -1,9 +1,9 @@
 {
  "v": 1,
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "tax_basis": "Tarieven inclusief energiebelasting 2026 en 21% btw, zonder vaste leveringskosten, netbeheerkosten en vermindering energiebelasting.",
  "source": [
-  "Energievergelijk.nl · Prijzen per leverancier (laatst bijgewerkt 21-12-2026)",
+  "Energievergelijk.nl · Prijzen per leverancier (laatst bijgewerkt 28-12-2026)",
   "https://www.energievergelijk.nl/energieprijzen"
  ],
  "vast_lev_range": [
@@ -40,34 +40,34 @@
   {
    "s": "Budget Thuis",
    "t": "var",
-   "gas": 1.768,
-   "kwh": 0.385
+   "gas": 1.726,
+   "kwh": 0.373
   },
   {
    "s": "Budget Thuis",
    "t": "vast1",
-   "gas": 1.665,
-   "kwh": 0.32,
+   "gas": 1.635,
+   "kwh": 0.309,
    "k": 400
   },
   {
    "s": "Budget Thuis",
    "t": "vast3",
-   "gas": 1.55,
-   "kwh": 0.265,
+   "gas": 1.532,
+   "kwh": 0.275,
    "k": 525
   },
   {
    "s": "Coolblue",
    "t": "vast1",
-   "gas": 1.734,
-   "kwh": 0.328
+   "gas": 1.706,
+   "kwh": 0.325
   },
   {
    "s": "Coolblue",
    "t": "vast3",
-   "gas": 1.632,
-   "kwh": 0.292
+   "gas": 1.64,
+   "kwh": 0.291
   },
   {
    "s": "Delta Energie",
@@ -84,21 +84,21 @@
   {
    "s": "Eneco",
    "t": "var",
-   "gas": 1.791,
-   "kwh": 0.347
+   "gas": 1.781,
+   "kwh": 0.349
   },
   {
    "s": "Eneco",
    "t": "vast1",
-   "gas": 1.675,
-   "kwh": 0.306,
+   "gas": 1.667,
+   "kwh": 0.309,
    "k": 475
   },
   {
    "s": "Eneco",
    "t": "vast3",
-   "gas": 1.625,
-   "kwh": 0.277,
+   "gas": 1.599,
+   "kwh": 0.278,
    "k": 475
   },
   {
@@ -155,22 +155,22 @@
   {
    "s": "Energiek",
    "t": "vast1",
-   "gas": 1.574,
-   "kwh": 0.347,
+   "gas": 1.562,
+   "kwh": 0.317,
    "k": 0
   },
   {
    "s": "Energiek",
    "t": "vast3",
-   "gas": 1.55,
-   "kwh": 0.286,
+   "gas": 1.525,
+   "kwh": 0.268,
    "k": 0
   },
   {
    "s": "Engie",
    "t": "vast1",
-   "gas": 1.651,
-   "kwh": 0.303,
+   "gas": 1.675,
+   "kwh": 0.309,
    "k": 250
   },
   {
@@ -183,8 +183,8 @@
   {
    "s": "Engie",
    "t": "vast3",
-   "gas": 1.609,
-   "kwh": 0.275,
+   "gas": 1.601,
+   "kwh": 0.277,
    "k": 500
   },
   {
@@ -234,22 +234,22 @@
   {
    "s": "Greenchoice",
    "t": "vast1",
-   "gas": 1.662,
-   "kwh": 0.301,
+   "gas": 1.628,
+   "kwh": 0.286,
    "k": 300
   },
   {
    "s": "Greenchoice",
    "t": "vast2",
-   "gas": 1.646,
-   "kwh": 0.279,
+   "gas": 1.651,
+   "kwh": 0.282,
    "k": 300
   },
   {
    "s": "Greenchoice",
    "t": "vast3",
-   "gas": 1.63,
-   "kwh": 0.304
+   "gas": 1.637,
+   "kwh": 0.308
   },
   {
    "s": "Innova Energie",
@@ -318,22 +318,22 @@
   {
    "s": "Oxxio",
    "t": "vast1",
-   "gas": 1.639,
-   "kwh": 0.293,
+   "gas": 1.631,
+   "kwh": 0.296,
    "k": 350
   },
   {
    "s": "Oxxio",
    "t": "vast3",
-   "gas": 1.625,
-   "kwh": 0.266,
+   "gas": 1.598,
+   "kwh": 0.267,
    "k": 280
   },
   {
    "s": "Powerpeers",
    "t": "vast1",
-   "gas": 1.779,
-   "kwh": 0.338
+   "gas": 1.704,
+   "kwh": 0.32
   },
   {
    "s": "Pure Energie",
@@ -356,7 +356,7 @@
   {
    "s": "UnitedConsumers",
    "t": "vast1",
-   "gas": 1.711,
+   "gas": 1.67,
    "kwh": 0.323,
    "k": 475
   },
@@ -376,43 +376,43 @@
   {
    "s": "Vandebron",
    "t": "vast1",
-   "gas": 1.636,
-   "kwh": 0.282,
+   "gas": 1.632,
+   "kwh": 0.286,
    "k": 290
   },
   {
    "s": "Vandebron",
    "t": "vast2",
-   "gas": 1.607,
-   "kwh": 0.273,
+   "gas": 1.615,
+   "kwh": 0.274,
    "k": 460
   },
   {
    "s": "Vandebron",
    "t": "vast3",
-   "gas": 1.585,
-   "kwh": 0.264,
+   "gas": 1.574,
+   "kwh": 0.263,
    "k": 390
   },
   {
    "s": "Vattenfall",
    "t": "vast1",
-   "gas": 1.654,
+   "gas": 1.672,
    "kwh": 0.301,
    "k": 250
   },
   {
    "s": "Vattenfall",
    "t": "vast2",
-   "gas": 1.671,
+   "gas": 1.645,
    "kwh": 0.289,
    "k": 500
   },
   {
    "s": "Vattenfall",
    "t": "vast3",
-   "gas": 1.656,
-   "kwh": 0.299
+   "gas": 1.661,
+   "kwh": 0.3
   }
  ],
  "korting": {
