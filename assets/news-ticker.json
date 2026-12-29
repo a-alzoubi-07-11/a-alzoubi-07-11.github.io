@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:13:55+01:00",
-  "validUntil": "2026-12-29T06:13:55+01:00",
+  "updatedAt": "2026-12-29T18:14:20+01:00",
+  "validUntil": "2026-12-30T06:14:20+01:00",
   "items": [
+    {
+      "source": "RECHT",
+      "publishedAt": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "category": {
+        "ar": "اللجوء",
+        "nl": "Asiel",
+        "en": "Asylum"
+      },
+      "status": "announced",
+      "title": {
+        "ar": "محكمة لاهاي: لا يجوز إعادة صاحب حماية من اليونان بلا إقامة يونانية سارية دون تبرير كافٍ",
+        "nl": "Rechtbank Den Haag: statushouder zonder geldige verblijfsvergunning niet zomaar terug naar Griekenland",
+        "en": "Hague court: status holder without a valid Greek residence permit cannot simply be sent back to Greece"
+      },
+      "summary": {
+        "ar": "رأت المحكمة أن وزير اللجوء لم يشرح لماذا يُعامَل هؤلاء في اليونان وفق الالتزامات الأوروبية، فبلا إقامة لا عمل ولا سكن ولا إعانة. عليه قرار جديد خلال 8 أسابيع. حكم في قضية واحدة.",
+        "nl": "De minister legde onvoldoende uit dat zij in Griekenland volgens Europese regels worden behandeld; zonder vergunning geen werk, huur of uitkering. Nieuw besluit binnen 8 weken. Uitspraak in één zaak.",
+        "en": "The minister did not explain why they would be treated per EU rules in Greece; without a permit there is no work, rental or benefit. New decision due within 8 weeks. Ruling in one case."
+      },
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/2026/12/minister-mag-statushouder-zonder-geldige-verblijfsvergunning-niet-terugsturen-naar-griekenland",
+      "sourceName": {
+        "ar": "القضاء الهولندي (Rechtspraak)",
+        "nl": "De Rechtspraak"
+      },
+      "tier": "official",
+      "id": "recht-2026-12-29-668f4142"
+    },
     {
       "source": "NOS",
       "publishedAt": "2026-12-25",
@@ -262,133 +290,104 @@
       },
       "tier": "official",
       "id": "bzk-2026-12-17-8f658cd1"
-    },
-    {
-      "source": "TK",
-      "publishedAt": "2026-12-17",
-      "firstSeen": "2026-12-18",
-      "category": {
-        "ar": "الرعاية والدخل",
-        "nl": "Zorg en eigen bijdrage",
-        "en": "Care and co-payment"
-      },
-      "status": "proposed",
-      "title": {
-        "ar": "البرلمان يوافق على قانون يسمح للبلديات بطلب مساهمة شخصية في خدمات Wmo حسب الدخل",
-        "nl": "Tweede Kamer neemt wet aan: gemeenten mogen voor meer Wmo-voorzieningen een eigen bijdrage naar inkomen vragen",
-        "en": "House passes law: municipalities may ask an income-based contribution for more Wmo support"
-      },
-      "summary": {
-        "ar": "صوّت البرلمان بالموافقة في 17 ديسمبر، مع حد للثروة (vermogensgrens) يُثبَّت في القانون. ليس قانوناً نافذاً بعد: يجب أن يصوّت مجلس الشيوخ (Eerste Kamer)، ولا يوجد تاريخ بدء.",
-        "nl": "Aangenomen op 17 december, met een wettelijke vermogensgrens (amendement-Van Brenk). Nog geen wet: de Eerste Kamer moet nog stemmen; een ingangsdatum is er nog niet.",
-        "en": "Passed on 17 December with a legal asset limit (Van Brenk amendment). Not law yet: the Senate still has to vote and there is no start date."
-      },
-      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?id=2026P21401&did=2026P21401",
-      "sourceName": {
-        "ar": "البرلمان (Tweede Kamer)",
-        "nl": "Tweede Kamer",
-        "en": "House of Representatives"
-      },
-      "tier": "official",
-      "id": "tk-2026-12-17-5961029e"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "OCW",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "RIJK",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://duo.nl/particulier/",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
-      "result": "error"
+      "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
-      "result": "error"
+      "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.tweedekamer.nl/nieuws/kamernieuws",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/",
       "result": "error"
     },
     {
       "source": "RECHT",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
-      "result": "no-change"
+      "result": "new"
     },
     {
       "source": "RVS",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "EENVANDAAG",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://eenvandaag.avrotros.nl/",
       "result": "error"
     },
     {
       "source": "DUTCHNEWS",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "listingUrl": "https://www.dutchnews.nl/",
-      "result": "no-change"
+      "result": "error"
     }
   ]
 }
