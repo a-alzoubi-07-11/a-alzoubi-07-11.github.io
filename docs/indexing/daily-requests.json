@@ -104,7 +104,7 @@
     },
     {
       "date": "2026-12-29",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/articles/leerbedrijf-bbl-work-and-learn.html",
         "https://gidsnederland.nl/articles/marriage-partnership-cohabitation.html",
@@ -116,7 +116,8 @@
         "https://gidsnederland.nl/articles/organ-donor-register-choice.html",
         "https://gidsnederland.nl/articles/parental-authority-foster.html",
         "https://gidsnederland.nl/articles/passport-id-refugee-travel-document.html"
-      ]
+      ],
+      "submitted_at": "2026-12-29T17:35:26+00:00"
     }
   ]
 }
