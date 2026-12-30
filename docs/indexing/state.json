@@ -1,7 +1,7 @@
 {
   "submission": {
-    "digest": "e7f7fced53ed43d07341d864664a3787a2b2500fb7d958182cf7077dfda41003",
-    "submitted_at": "2026-12-28T20:20:08+00:00",
+    "digest": "532704594983190745a8eed8d4740cce466adfd74836083a894d55d27792b891",
+    "submitted_at": "2026-12-30T17:18:49+00:00",
     "url": "https://gidsnederland.nl/sitemap.xml"
   },
   "statuses": {
@@ -592,6 +592,9 @@
     "https://gidsnederland.nl/en/articles/woz-value-objection-2027.html": "not_indexed",
     "https://gidsnederland.nl/en/articles/youth-help-jeugdhulp.html": "not_indexed",
     "https://gidsnederland.nl/en/calculators/mijn-agenda.html": "not_indexed",
-    "https://gidsnederland.nl/nl/calculators/mijn-agenda.html": "not_indexed"
+    "https://gidsnederland.nl/nl/calculators/mijn-agenda.html": "not_indexed",
+    "https://gidsnederland.nl/articles/student-debt-repayment-duo.html": "not_indexed",
+    "https://gidsnederland.nl/nl/articles/student-debt-repayment-duo.html": "not_indexed",
+    "https://gidsnederland.nl/en/articles/student-debt-repayment-duo.html": "not_indexed"
   }
 }
