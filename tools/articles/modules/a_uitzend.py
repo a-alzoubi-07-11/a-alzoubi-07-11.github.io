@@ -99,3 +99,45 @@ faq=[('Wie is mijn werkgever als uitzendkracht?','Het uitzendbureau: dat sluit h
 ('Telt mijn uitzendtijd mee als de inlener me zelf aanneemt?','Mogelijk wel, via opvolgend werkgeverschap in de ketenregeling.'),
 ('Wanneer is toelating voor uitzendbureaus verplicht?','De wet geldt vanaf 1 januari 2027; vanaf 1 januari 2028 krijgen uitleners zonder toelating en hun inleners een boete.')],
 src_note='Regels en data gecontroleerd op Rijksoverheid op 4 oktober 2026. Fases en loondoorbetaling bij ziekte hangen af van de uitzend-cao (ABU of NBBU). Dit is algemene informatie, geen juridisch advies.')
+
+#deepen-2026-12-30 (Rijksoverheid uitzend/payroll/Wtta/flex pages re-read 30-12-2026; Staatsblad 2026, 206 for 31-12-2026)
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(AR, 'body', 'بحسب الحكومة، القانون الذي أُقر في <strong>7 يوليو 2026</strong> ويبدأ <strong>1 يناير 2028</strong> يعطي عمال الوكالات <strong>شروط عمل مساوية على الأقل</strong> لشروط الموظفين في الشركة، ويقصّر المراحل الأقل أماناً من <strong>سنة ونصف إلى سنة</strong>. حتى ذلك التاريخ تبقى القواعد الحالية.',
+ 'بحسب الحكومة، القانون الذي أُقر في <strong>7 يوليو 2026</strong> يعطي عمال الوكالات <strong>شروط عمل مساوية على الأقل</strong> لشروط الموظفين في الشركة. <strong>هذا الجزء يبدأ أبكر: في 31 ديسمبر 2026.</strong> أما تقصير المراحل الأقل أماناً من <strong>سنة ونصف إلى سنة</strong> فيبدأ مع بقية القانون في <strong>1 يناير 2028</strong>.')
+_rep(NL, 'body', 'Volgens de overheid krijgen uitzendkrachten met deze wet (aangenomen <strong>7 juli 2026</strong>, invoering <strong>1 januari 2028</strong>) minimaal gelijkwaardige arbeidsvoorwaarden als werknemers van de inlener, en worden de meest onzekere fases verkort van <strong>anderhalf jaar naar 1 jaar</strong>. Tot die datum gelden de huidige regels.',
+ 'Volgens de overheid krijgen uitzendkrachten met deze wet (aangenomen <strong>7 juli 2026</strong>) minimaal gelijkwaardige arbeidsvoorwaarden als werknemers van de inlener. <strong>Dit deel gaat eerder in: op 31 december 2026.</strong> Het verkorten van de meest onzekere fases van <strong>anderhalf jaar naar 1 jaar</strong> gaat in met de rest van de wet op <strong>1 januari 2028</strong>.')
+AR['body'] += ('<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> القواعد من صفحات Rijksoverheid.</p>'
++T([['عامل وكالة يعمل مع موظفين دائمين في نفس الوظيفة بالشركة','له نفس الأجر وبدل السفر وساعات العمل والاستراحة والعمل الإضافي والعطل والعمل الليلي ومدة الإجازة، ما لم تنص الـcao على غير ذلك. ومن 31 ديسمبر 2026 تُقرّ المساواة في شروط العمل بالقانون.'],
+    ['مرض والعقد مستمر','بعد يوم أو يومي انتظار تدفع الوكالة الأجر. وإن انتهى العقد أثناء المرض، قد تبدأ Ziektewet من UWV بعدها.'],
+    ['أنهت الشركة العقد عند أول يوم مرض (بند الوكالة، بلا cao)','يمكن أن تستحق Ziektewet من UWV ابتداءً من اليوم الثاني للمرض.'],
+    ['طلبت الوكالة 50 يورو رسوم تسجيل','ممنوع: لا يجوز للوكالة طلب مال أو مقابل للتوظيف. اشتكِ لدى Nederlandse Arbeidsinspectie.'],
+    ['تعمل عبر payroll وزملاؤك يأخذون راتب شهر 13','لك على الأقل نفس الشروط: الشهر 13 والإجازات والتدريب، ولا تُطبق عليك مراحل الوكالة.'],
+    ['وكالة تريد العمل في 2027','قانون الترخيص Wtta يبدأ في 1 يناير 2027: تقدّم الطلب قبل 1 يوليو 2027 مع شهادة حسن سيرة VOG وضمان 100,000 يورو. من 1 يناير 2028 غرامة لها وللشركة إن عملت بلا ترخيص.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Regels van de Rijksoverheid.</p>'
++T([['Uitzendkracht naast vaste collega’s in dezelfde functie','Zelfde loon, reiskosten, werk- en rusttijden, pauzes, overwerk, feestdagen, nachtdienst en vakantieduur, tenzij de cao anders bepaalt. Vanaf 31 december 2026 legt de wet gelijkwaardige arbeidsvoorwaarden vast.'],
+    ['Ziek terwijl het contract doorloopt','Na 1 of 2 wachtdagen betaalt het uitzendbureau loon door. Loopt het contract tijdens ziekte af, dan kan daarna Ziektewet van UWV volgen.'],
+    ['Inlener beëindigt het contract op de eerste ziektedag (uitzendbeding, geen cao)','Vanaf de 2e ziektedag mogelijk recht op Ziektewet van UWV.'],
+    ['Bureau vraagt € 50 inschrijfgeld','Niet toegestaan: een uitzendbureau mag geen geld of tegenprestatie vragen. Meld het bij de Nederlandse Arbeidsinspectie.'],
+    ['Payrollkracht, collega’s krijgen een 13e maand','Minimaal dezelfde voorwaarden: 13e maand, vakantiedagen, scholing; geen uitzendfases.'],
+    ['Uitlener die in 2027 wil blijven werken','Wtta vanaf 1 januari 2027: aanvraag vóór 1 juli 2027 met VOG en € 100.000 waarborgsom. Vanaf 1 januari 2028 boete voor uitlener én inlener zonder toelating.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('متى تبدأ المساواة القانونية في شروط العمل لعمال الوكالات؟','في 31 ديسمبر 2026. بقية قانون العقود المرنة، ومنها تقصير المراحل، تبدأ في 1 يناير 2028.'),
+('هل تُدفع أيام الانتظار عند المرض؟','إن استمر العقد، تدفع الوكالة الأجر بعد يوم أو يومي انتظار، حسب الـcao.'),
+('عند من أبلغ عن مرضي؟','عند الوكالة وعند الشركة التي تعمل فيها، الاثنتين.'),
+('متى تبدأ Ziektewet إن انتهى عقدي بسبب المرض؟','إن أنهت الشركة العقد فور مرضك، يمكن أن تستحقها من اليوم الثاني للمرض. اطلبها من UWV.'),
+('ما الفرق بين الوكالة والـpayroll في الشروط؟','عامل الـpayroll له على الأقل نفس شروط موظفي الشركة ونفس وضعهم، ولا تُطبق عليه مراحل cao الوكالات، وله حق في نظام تقاعد مناسب.'),
+('ماذا تحتاج الوكالة للترخيص في 2027؟','شهادة حسن سيرة (VOG) وضمان مالي 100,000 يورو وإثبات الالتزام بالقوانين مثل الحد الأدنى للأجر. الطلب قبل 1 يوليو 2027.'),
+('هل يُغرَّم من يعمل مع وكالة غير مرخصة؟','من 1 يناير 2028 تفرض Arbeidsinspectie غرامة على الوكالة غير المرخصة وعلى الشركة التي تستعملها.'),
+('هل يجوز أن أُرسل للعمل في شركة فيها إضراب؟','لا، لا يجوز أن تعمل في شركة فيها إضراب أو احتلال للمكان.')]
+NL['faq'] += [('Wanneer gaan gelijkwaardige arbeidsvoorwaarden voor uitzendkrachten wettelijk in?','Op 31 december 2026. De rest van de Wet meer zekerheid flexwerkers, waaronder kortere fases, gaat in op 1 januari 2028.'),
+('Krijg ik wachtdagen bij ziekte?','Loopt je contract door, dan betaalt het bureau na 1 of 2 wachtdagen loon door, volgens de cao.'),
+('Bij wie meld ik me ziek?','Bij het uitzendbureau én bij het bedrijf waar je werkt.'),
+('Wanneer krijg ik Ziektewet als mijn contract door ziekte eindigt?','Beëindigt de inlener het contract zodra je ziek wordt, dan kun je vanaf de 2e ziektedag recht hebben op Ziektewet. Vraag die aan bij UWV.'),
+('Wat is het verschil tussen uitzend en payroll voor mijn voorwaarden?','Een payrollkracht heeft minimaal dezelfde arbeidsvoorwaarden en rechtspositie als werknemers van de inlener, zonder uitzendfases, en recht op een adequate pensioenregeling.'),
+('Wat heeft een uitlener nodig voor toelating in 2027?','Een VOG, een waarborgsom van € 100.000 en bewijs dat het zich aan de regels houdt, zoals het minimumloon. Aanvragen vóór 1 juli 2027.'),
+('Krijgt een inlener een boete bij een bureau zonder toelating?','Vanaf 1 januari 2028 beboet de Arbeidsinspectie uitleners zonder toelating én de inleners die ze gebruiken.'),
+('Mag ik worden uitgezonden naar een bedrijf waar gestaakt wordt?','Nee, je mag niet werken bij bedrijven waar gestaakt wordt of die bezet zijn.')]
+AR['src_note'] = 'راجعنا صفحات Rijksoverheid عن عمال الوكالات والـpayroll والمرض وسلسلة العقود والترخيص وقانون العقود المرنة في 30 ديسمبر 2026. المراحل والأجر في المرض تتبع cao الوكالات (ABU أو NBBU). هذه معلومات عامة وليست استشارة قانونية.'
+NL['src_note'] = 'Rijksoverheid-pagina’s over uitzendwerk, payroll, ziekte, ketenregeling, Wtta en de Wet meer zekerheid flexwerkers opnieuw gecontroleerd op 30 december 2026. Fases en loondoorbetaling bij ziekte hangen af van de uitzend-cao (ABU of NBBU). Dit is algemene informatie, geen juridisch advies.'

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28",
- "pages_checked": 280,
- "links_checked": 1215,
+ "generated": "2026-12-30",
+ "pages_checked": 282,
+ "links_checked": 0,
  "broken_links": {},
  "queue": [
   {
@@ -9,39 +9,39 @@
    "lang": "nl",
    "title": "Nareis 2026: gezinshereniging asiel | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 91,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "date passed 2 days ago (2026-12-26): rewrite tense and check the new rule",
-    "milestone in 29 days (2027-01-26): prepare the update",
-    "milestone in 28 days (2027-01-25): prepare the update",
-    "milestone in 13 days (2027-01-10): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "date passed 4 days ago (2026-12-26): rewrite tense and check the new rule",
+    "milestone in 27 days (2027-01-26): prepare the update",
+    "milestone in 26 days (2027-01-25): prepare the update",
+    "milestone in 11 days (2027-01-10): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Voor wie wel leges betaalt: € 263 (was € 254). Gratis narei"
     },
     {
      "date": "2026-12-26",
-     "days": -2,
+     "days": -4,
      "context": "zonder broers/zussen onder 18). Maand van aanvraag Verwachte start IND Juli – september 2026 December 2026 Oktober – november 2026 Januari 2027 Andere aanvragen (bijv"
     },
     {
      "date": "2027-01-26",
-     "days": 29,
+     "days": 27,
      "context": "van aanvraag Verwachte start IND Juli – september 2026 December 2026 Oktober – november 2026 Januari 2027 Andere aanvragen (bijvoorbeeld: kind ouder dan 18, pleeg- o"
     },
     {
      "date": "2027-01-25",
-     "days": 28,
+     "days": 26,
      "context": ": Maand van aanvraag Verwachte start IND December 2024 December 2026 Januari – februari 2025 Januari 2027 Maart – mei 2025 Februari 2027 Juni – september 2025 Maart"
     },
     {
      "date": "2027-01-10",
-     "days": 13,
+     "days": 11,
      "context": "gels invloed, dan kan de aanvraag onder de tijdelijk aangehouden groep vallen. Besluit op 10 januari 2027 Mvv ophalen tot ongeveer 10 april 2027 (verlengbaar tot 6 m"
     }
    ],
@@ -63,33 +63,33 @@
    "lang": "ar",
    "title": "لم شمل اللاجئين nareis 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 52,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 29 days (2027-01-26): prepare the update",
-    "milestone in 28 days (2027-01-25): prepare the update",
-    "milestone in 13 days (2027-01-10): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 27 days (2027-01-26): prepare the update",
+    "milestone in 26 days (2027-01-25): prepare the update",
+    "milestone in 11 days (2027-01-10): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 لغير المعفيين من الرسوم: 263 يورو (كانت 254). لمّ الشمل الم"
     },
     {
      "date": "2027-01-26",
-     "days": 29,
+     "days": 27,
      "context": "شهر تقديم الطلب الشهر المتوقع لبدء IND يوليو – سبتمبر 2026 ديسمبر 2026 أكتوبر – نوفمبر 2026 يناير 2027 باقي الطلبات (مثلاً: ولد فوق 18، طفل بالتبني أو مكفول، زوج"
     },
     {
      "date": "2027-01-25",
-     "days": 28,
+     "days": 26,
      "context": "احد فقط): شهر تقديم الطلب الشهر المتوقع لبدء IND ديسمبر 2024 ديسمبر 2026 يناير – فبراير 2025 يناير 2027 مارس – مايو 2025 فبراير 2027 يونيو – سبتمبر 2025 مارس 2027"
     },
     {
      "date": "2027-01-10",
-     "days": 13,
+     "days": 11,
      "context": "لبات». وإن أثرت فيه القواعد الجديدة فقد يكون من الطلبات المجمّدة مؤقتاً. الموافقة صدرت في 10 يناير 2027 استلام MVV من السفارة حتى نحو 10 أبريل 2027 (قابل للتمديد إ"
     }
    ],
@@ -111,27 +111,27 @@
    "lang": "ar",
    "title": "التأمين الصحي zorgverzekering 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 39,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 35 days (2027-02-01): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 33 days (2027-02-01): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "القسط، نوع البوليصة (natura/restitutie)، المستشفيات المتعاقد معها، والتأمين الإضافي. حتى 31 ديسمبر 2026 ألغِ تأمينك بنفسك، أو اشترك في تأمين جديد قبل هذا التاريخ ف"
     },
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "ك بنفسك، أو اشترك في تأمين جديد قبل هذا التاريخ فتلغي الشركة الجديدة القديم تلقائياً. حتى 1 فبراير 2027 يمكنك الاشتراك في تأمين جديد يبدأ بأثر رجعي من 1 يناير (بشر"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "60 عاماً (برنامج تطعيم وليس جزءاً من التأمين). المخاطرة الذاتية واحدة من تغييرات كثيرة في 1 يناير 2027؛ القائمة الكاملة في دليل تغييرات 1 يناير 2027 . وإن كنت تفك"
     }
    ],
@@ -162,27 +162,27 @@
    "lang": "nl",
    "title": "Zorgverzekering 2027: eigen risico en premie | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 39,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 35 days (2027-02-01): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 33 days (2027-02-01): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ember Vergelijk premie, polisvorm, gecontracteerde zorg en aanvullende dekking. Uiterlijk 31 december 2026 Zelf opzeggen, of vóór die datum een nieuwe polis afsluiten"
     },
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "ie datum een nieuwe polis afsluiten; de nieuwe verzekeraar zegt dan je oude op. Uiterlijk 1 februari 2027 Nieuwe polis afsluiten met terugwerkende kracht tot 1 janua"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "mma, geen onderdeel van de verzekering). Het eigen risico is een van de veranderingen per 1 januari 2027; het hele overzicht staat in de gids over 1 januari 2027 ."
     }
    ],
@@ -213,27 +213,27 @@
    "lang": "ar",
    "title": "رخصة القيادة rijbewijs وامتحان CBR 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 30,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 13 days (2027-01-10): prepare the update",
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 11 days (2027-01-10): prepare the update",
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "طلب بعد. لكن يمكنك البدء بدراسة النظري. التكاليف الرسمية: 2026 و2027 البند 2026 (يورو) من 1 يناير 2027 (يورو) الامتحان النظري (بالهولندية) 50.50 52.20 النظري بالإ"
     },
     {
      "date": "2027-01-10",
-     "days": 13,
+     "days": 11,
      "context": "ريباً (185 يوماً)، ثم لا قيادة حتى تنجح في النظري والعملي لدى CBR. رخصة يابانية وتسجلت في 10 يناير 2027 اليابان في قائمة التبديل. قدّم مبكراً لأن RDW تحتاج 15 يوم"
     },
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "15 سنة من الإصدار) ما دامت سارية، ثم تبدّلها. رخصة إسبانية فئة B صدرت في 2008، وانتقلت في 1 فبراير 2027 مرّ أكثر من 15 سنة على الإصدار: تقود بها سنتين من بدء سكنك،"
     }
    ],
@@ -258,27 +258,27 @@
    "lang": "ar",
    "title": "قائمة نهاية السنة 2026 قبل 31 ديسمبر | دليل هولندا بالعربية",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 30,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ذا؟ أخطاء شائعة القائمة النهائية أسئلة شائعة التقويم: ماذا ومتى؟ التاريخ ماذا تفعل الآن – 31 ديسمبر 2026 اطلب المرتجعات الضريبية عن 2025 إن نسيتها (zorgtoeslag وhuu"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "طاقة (Noodfonds Energie) بالأسئلة 31 ديسمبر 2026 آخر يوم لعقد تأمين صحي جديد يبدأ 1 يناير 1 يناير 2027 eigen risico الجديد (400 يورو)، وقانون لجنة الإيجار الجديد"
     },
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "يد (400 يورو)، وقانون لجنة الإيجار الجديد 4 يناير – 7 مايو 2027 التقديم لصندوق الطاقة حتى 1 فبراير 2027 فقط إن ألغيت التأمين بنفسك: آخر موعد لعقد جديد بأثر رجعي من"
     }
    ],
@@ -307,27 +307,27 @@
    "lang": "nl",
    "title": "Rijbewijs halen in Nederland: CBR-examen 2027 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 30,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 13 days (2027-01-10): prepare the update",
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 11 days (2027-01-10): prepare the update",
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "niet aanvragen. Theorie leren kan wel. Officiële kosten 2026 en 2027 Onderdeel 2026 Vanaf 1 januari 2027 Theorie-examen (Nederlands) € 50,50 € 52,20 Theorie Engels"
     },
     {
      "date": "2027-01-10",
-     "days": 13,
+     "days": 11,
      "context": "rna pas weer na theorie- en praktijkexamen bij het CBR. Japans rijbewijs, ingeschreven op 10 januari 2027 Japan staat op de omwissellijst. Vraag op tijd aan (minimaa"
     },
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "fgifte) zolang het geldig is, daarna omwisselen. Spaans rijbewijs B uit 2008, verhuisd op 1 februari 2027 Ouder dan 15 jaar: nog 2 jaar na je verhuizing, dus tot 1 f"
     }
    ],
@@ -352,27 +352,27 @@
    "lang": "nl",
    "title": "Checklist jaareinde 2026: vóór 31 december | Gids Nederland",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 30,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "oet wat doen? Veelgemaakte fouten Checklist Veelgestelde vragen Kalender Datum Actie Nu – 31 december 2026 Toeslagen over 2025 aanvragen (zorgtoeslag, huurtoeslag, ki"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "bereikbaar voor vragen 31 december 2026 Laatste dag nieuwe zorgverzekering per 1 januari 1 januari 2027 Nieuw eigen risico (€ 400); nieuwe wet Huurcommissie 4 janu"
     },
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "(€ 400); nieuwe wet Huurcommissie 4 januari – 7 mei 2027 Noodfonds Energie aanvragen T/m 1 februari 2027 Alleen als je zelf opzegde: nieuwe polis met terugwerkende"
     }
    ],
@@ -401,21 +401,21 @@
    "lang": "ar",
    "title": "عقد الكهرباء والغاز energiecontract 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "تقال لمنزل آخر من أين تتكوّن فاتورتك؟ ضريبة الطاقة 2026 الألواح الشمسية: نهاية المقاصة في 1 يناير 2027 الدفعة الشهرية (termijnbedrag) والفاتورة السنوية قائمة التب"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "27 تحددها ACM في ديسمبر. الألواح الشمسية: نهاية المقاصة في 1 يناير 2027 القانون نافذ: حتى 31 ديسمبر 2026 تُخصم الكهرباء التي تردّها للشبكة من استهلاكك (salderen). م"
     }
    ],
@@ -442,21 +442,21 @@
    "lang": "ar",
    "title": "الإقامة الأوروبية الدائمة في هولندا 2026: خطوة بخطوة",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 شرط الدخل لدى IND من 1 يناير حتى 30 يونيو 2027، إجمالي شهري"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "أم لحاله € 1.635,90 € 1.766,77 قاعدة رسمية هالمبالغ إجمالية بالشهر، وسارية من 1 يوليو حتى 31 ديسمبر 2026 ، وبتتغير كل 1 يناير و1 يوليو. إذا بدل العطلة ( vakantiegel"
     }
    ],
@@ -480,21 +480,21 @@
    "lang": "ar",
    "title": "لمّ الشمل مع الشريك: الدخل وMVV 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 دخل المتزوجين والمساكنين لحد 30 يونيو 2027: 2,385.00 يورو b"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "أن يساوي دخل المعيل المبلغ المطلوب أو يزيد عليه. الأرقام من جدول IND وتسري من 1 يوليو إلى 31 ديسمبر 2026 ، وتتغير كل نصف سنة (يناير ويوليو). وضع المعيل إجمالي SV شه"
     }
    ],
@@ -520,21 +520,21 @@
    "lang": "ar",
    "title": "مخصصات الأطفال kinderbijslag 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 7 days (2027-01-04): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 5 days (2027-01-04): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-04",
-     "days": 7,
+     "days": 5,
      "context": "بداية الربع الثالث، فتبدأ kinderbijslag من الربع الرابع (أكتوبر إلى ديسمبر)، وأول دفعة في 4 يناير 2027 : 298.40 يورو. طفل وُلد في 1 أكتوبر 2026: وُلد في اليوم الأ"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "). وقت وصول المال إلى حسابك بنفس اليوم يعتمد على بنكك. مبالغ 2027: ترتفع kinderbijslag في 1 يناير 2027 مع التضخم بحسب وزارة SZW، لكن SVB لم تنشر المبالغ الجديدة ح"
     }
    ],
@@ -553,21 +553,21 @@
    "lang": "ar",
    "title": "إعفاء ضرائب البلدية kwijtschelding 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-28",
-   "age_days": 0,
+   "age_days": 2,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 7 days (2027-01-04): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 5 days (2027-01-04): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "هذا الاستئناف لا تُعرض على المحكمة، لكن يمكن تقديم شكوى لأمين المظالم الوطني. ملاحظة: من 1 يناير 2027 يتغير هذا الطريق للضرائب الوطنية فقط؛ للضرائب المحلية يستمر"
     },
     {
      "date": "2027-01-04",
-     "days": 7,
+     "days": 5,
      "context": "و الكهرباء يجب أن تساعدك البلدية خلال 3 أيام . الطاقة: صندوق طوارئ الطاقة يفتح للطلبات من 4 يناير 2027 ( دليل الطاقة ). الدعم في البيت: المساعدة المنزلية أو تعديل"
     }
    ],
@@ -581,11 +581,10 @@
     "https://wetten.overheid.nl/BWBR0047157/2022-09-17/0",
     "https://www.nationaleombudsman.nl/vraag-en-antwoord/ik-heb-vragen-over-kwijtschelding-van-gemeentelijke-enof-waterschapsbelastingen",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/kan-ik-bezwaar-maken-tegen-de-gemeentelijke-belastingaanslag",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
    ]
   },
   {
@@ -593,21 +592,21 @@
    "lang": "ar",
    "title": "إقامة اللجوء إلى الإقامة الدائمة 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 شرط الدخل لدى IND من 1 يناير حتى 30 يونيو 2027، إجمالي شهري"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "90 يورو sv-loon شهرياً بدون vakantiegeld (1.766,77 يورو مع vakantiegeld )، من 1 يوليو حتى 31 ديسمبر 2026. مع الشريك 2.337,00 يورو للدخلين معاً، إن كنتما متزوجين أو"
     }
    ],
@@ -630,21 +629,21 @@
    "lang": "ar",
    "title": "الإقامة الدائمة لأصحاب إقامة regulier 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 شرط الدخل لدى IND من 1 يناير حتى 30 يونيو 2027، إجمالي شهري"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "هولندا بعد 12 شهراً ببطاقة زرقاء في دولة أوروبية أخرى. الدخل وعقد العمل الحالة (1 يوليو – 31 ديسمبر 2026) بدون vakantiegeld مع vakantiegeld تثبت الدخل بنفسك 1.635,9"
     }
    ],
@@ -670,21 +669,21 @@
    "lang": "ar",
    "title": "تحديث الدخل في Toeslagen 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-23",
-   "age_days": 5,
+   "age_days": 7,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 سقف المدخرات لبدل التأمين الصحي وبدل الأطفال نزل: 119,122 ي"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "mulatief» واضبط التقدير لبقية السنة. ديسمبر آخر فرصة لطلب بدل السنة الماضية (بدل 2025 حتى 31 ديسمبر 2026). مساعدة مجانية Toeslagenservicepunt : نقاط مساعدة مجانية ف"
     }
    ],
@@ -708,21 +707,21 @@
    "lang": "nl",
    "title": "Energiecontract 2026–2027: vast of variabel | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "ding Verhuizen Opbouw van je rekening en energiebelasting Zonnepanelen: einde salderen op 1 januari 2027 Termijnbedrag en jaarafrekening Veilig overstappen (ACM) Ku"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ber vast. Zonnepanelen: einde salderen op 1 januari 2027 Wettelijk vastgelegd: tot en met 31 december 2026 kun je salderen, vanaf 1 januari 2027 niet meer. Je krijgt"
     }
    ],
@@ -749,21 +748,21 @@
    "lang": "nl",
    "title": "EU-langdurig ingezetene 2026: stap voor stap | Gids Nederland",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Inkomenseis IND van 1 januari tot en met 30 juni 2027, brut"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "inkomen aan € 1.635,90 € 1.766,77 Officiële regel Bruto per maand, geldig van 1 juli t/m 31 december 2026 ; de bedragen veranderen op 1 januari en 1 juli. Krijg je v"
     }
    ],
@@ -787,21 +786,21 @@
    "lang": "nl",
    "title": "Gezinshereniging partner: inkomenseis 2026 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Inkomenseis voor gehuwden en samenwonenden tot en met 30 ju"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "aan het normbedrag. Deze bedragen komen van de IND-tabel en gelden van 1 juli tot en met 31 december 2026 ; ze wijzigen halfjaarlijks (januari en juli). Situatie ref"
     }
    ],
@@ -827,21 +826,21 @@
    "lang": "nl",
    "title": "Kinderbijslag 2026: bedragen en aanvragen | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 7 days (2027-01-04): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 5 days (2027-01-04): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-04",
-     "days": 7,
+     "days": 5,
      "context": "de start van het 3e kwartaal, dus kinderbijslag vanaf het 4e kwartaal; eerste betaling op 4 januari 2027 : € 298,40. Kind geboren op 1 oktober 2026: op de eerste da"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "af van je bank. Bedragen 2027: volgens het ministerie van SZW stijgt de kinderbijslag per 1 januari 2027 door indexatie, maar op 24 december 2026 had de SVB de nieu"
     }
    ],
@@ -860,21 +859,21 @@
    "lang": "nl",
    "title": "Kwijtschelding gemeentelijke belastingen 2026 | Gids Nederland",
    "dateModified": "2026-12-28",
-   "age_days": 0,
+   "age_days": 2,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 7 days (2027-01-04): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 5 days (2027-01-04): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "g. De uitkomst kun je niet aan de rechter voorleggen, wel aan de Nationale ombudsman. Per 1 januari 2027 verandert deze route alleen voor rijksbelastingen; voor gem"
     },
     {
      "date": "2027-01-04",
-     "days": 7,
+     "days": 5,
      "context": "de gemeente binnen 3 dagen helpen. Energie: het Noodfonds Energie opent voor aanvragen op 4 januari 2027 ( gids energie ). Hulp thuis: huishoudelijke hulp of een wo"
     }
    ],
@@ -888,11 +887,10 @@
     "https://wetten.overheid.nl/BWBR0047157/2022-09-17/0",
     "https://www.nationaleombudsman.nl/vraag-en-antwoord/ik-heb-vragen-over-kwijtschelding-van-gemeentelijke-enof-waterschapsbelastingen",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/kan-ik-bezwaar-maken-tegen-de-gemeentelijke-belastingaanslag",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijzondere-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/gemeenten/wanneer-kom-ik-in-aanmerking-voor-kwijtschelding-van-gemeentelijke-belastingen",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen"
    ]
   },
   {
@@ -900,21 +898,21 @@
    "lang": "nl",
    "title": "Van asielvergunning naar permanent verblijf 2026 | Gids Nederland",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Inkomenseis IND van 1 januari tot en met 30 juni 2027, brut"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "€ 1.635,90 sv-loon per maand zonder vakantiegeld (€ 1.766,77 met), van 1 juli tot en met 31 december 2026. Met partner Samen € 2.337,00 als jullie getrouwd of geregi"
     }
    ],
@@ -937,21 +935,21 @@
    "lang": "nl",
    "title": "Permanent verblijf met een reguliere vergunning 2026",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Inkomenseis IND van 1 januari tot en met 30 juni 2027, brut"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "d na 12 maanden blauwe kaart in een ander EU-land. Inkomen en contract Situatie (1 juli – 31 december 2026) Zonder vakantiegeld Met vakantiegeld Eigen inkomen € 1.635"
     }
    ],
@@ -977,21 +975,21 @@
    "lang": "nl",
    "title": "Inkomen doorgeven bij Toeslagen 2026 | Gids Nederland",
    "dateModified": "2026-12-23",
-   "age_days": 5,
+   "age_days": 7,
    "score": 26,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 De vermogensgrens voor zorgtoeslag en kindgebonden budget i"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "en en schatting bijstellen. December Laatste kans voor toeslag over vorig jaar (2025: tot 31 december 2026). Gratis hulp Toeslagenservicepunt : gratis hulp op locatie"
     }
    ],
@@ -1015,21 +1013,21 @@
    "lang": "ar",
    "title": "ماذا يتغيّر في هولندا من 1 يناير 2027؟ | دليل هولندا بالعربية",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 20,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "التوظيف المؤقت (uitzendbureaus) يجب أن تكون في سجل عام ، لحماية العمال من الاستغلال. ومن 31 ديسمبر 2026 شروط عمل موظفي الوكالات مساوية أو مكافئة لزملائهم في الشركة"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "لمدعوم . السكن والإيجار نوع البيت أقصى زيادة من تاريخ القطاع الحر (vrije sector) حتى 4.1% 1 يناير 2027 الإيجار المتوسط (middenhuur) حتى 5.2% 1 يناير 2027 السكن ال"
     }
    ],
@@ -1052,25 +1050,63 @@
    ]
   },
   {
+   "page": "articles/dutch-school-system-basisschool.html",
+   "lang": "ar",
+   "title": "المدرسة الابتدائية basisschool 2026 | دليل هولندا بالعربية",
+   "dateModified": "2026-12-25",
+   "age_days": 5,
+   "score": 20,
+   "reasons": [
+    "milestone in 44 days (2027-02-12): prepare the update",
+    "milestone in 32 days (2027-01-31): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2027-02-12",
+     "days": 44,
+     "context": "لتعليم العملي حتى vwo. المرحلة (لأطفال المجموعة 8 الآن) التاريخ اختبار التوجيه 25 يناير – 12 فبراير 2027 النصيحة النهائية حتى 24 مارس 2027 أسبوع التسجيل المركزي في"
+    },
+    {
+     "date": "2027-01-31",
+     "days": 32,
+     "context": "غه بذلك كتابياً . المجموعة 8 في 2027: التقويم الكامل المرحلة التاريخ النصيحة المؤقتة 10 – 31 يناير 2027 اختبار التوجيه (في جزء أو جزأين من اليوم) 25 يناير – 12 فبر"
+    }
+   ],
+   "sources": [
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/kosten-basisschool-kind",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/mag-een-basisschool-mijn-kind-schorsen-of-verwijderen",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/moet-mijn-kind-deelnemen-aan-onderwijsactiviteiten-zoals-schoolzwemmen-en-schoolreisjes",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/wanneer-krijgt-mijn-kind-onderwijs-in-de-schakelklas-in-het-basisonderwijs",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/leerplicht/leerplicht-schoolvakanties",
+    "https://www.rijksoverheid.nl/themas/onderwijs/basisonderwijs/onderwijs-voor-nieuwkomers",
+    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht",
+    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht/vraag-en-antwoord/leerplicht/leerplicht-kind-niet-naar-school",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/tijdlijn-schooladvies-2027",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken"
+   ]
+  },
+  {
    "page": "articles/ind-income-requirement-bruto-netto.html",
    "lang": "ar",
    "title": "شرط الدخل IND: bruto أو netto؟ | دليل هولندا بالعربية",
    "dateModified": "2026-12-23",
-   "age_days": 5,
+   "age_days": 7,
    "score": 20,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 دخل IND المطلوب لحد 30 يونيو 2027، bruto بالشهر بدون مال ال"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "to: ماذا تقصد IND؟ أين أجد sv-loon على قسيمة الراتب (loonstrook)؟ جدول IND من 1 يوليو حتى 31 ديسمبر 2026 أي عمود أستعمل: مع أموال العطلة أو بدونها؟ الشروط الثلاثة:"
     }
    ],
@@ -1083,25 +1119,60 @@
    ]
   },
   {
+   "page": "articles/nt2-b1-exam-guide.html",
+   "lang": "ar",
+   "title": "امتحان NT2 staatsexamen B1 وB2 2026 | دليل هولندا بالعربية",
+   "dateModified": "2026-12-21",
+   "age_days": 9,
+   "score": 20,
+   "reasons": [
+    "milestone in 17 days (2027-01-16): prepare the update",
+    "milestone in 45 days (2027-02-13): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2027-01-16",
+     "days": 17,
+     "context": "َّل لك أصلاً أو لم تصدر نتيجته بعد. 2) جدول زمني نموذجي (امتحان افتراضي يوم 13 مارس 2027) 16 يناير 2027 تقريباً: يبدأ التسجيل، فهو ممكن قبل الموعد بنحو 8 أسابيع. 1"
+    },
+    {
+     "date": "2027-02-13",
+     "days": 45,
+     "context": "يوم 13 مارس 2027) 16 يناير 2027 تقريباً: يبدأ التسجيل، فهو ممكن قبل الموعد بنحو 8 أسابيع. 13 فبراير 2027: آخر يوم للإلغاء مع استرداد المال، أي قبل الامتحان بـ 4 أسا"
+    }
+   ],
+   "sources": [
+    "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp",
+    "https://www.duo.nl/particulier/staatsexamen-nt2/examengeld.jsp",
+    "https://www.duo.nl/particulier/staatsexamen-nt2/hoe-het-staatsexamen-nt2-werkt.jsp",
+    "https://www.duo.nl/particulier/staatsexamen-nt2/uitslag.jsp",
+    "https://www.inburgeren.nl/minder-of-geen-examens/staatsexamen-niveau-b1-of-b2-gehaald.jsp",
+    "https://www.staatsexamensnt2.nl/examen-doen-en-uitslag/herkansen",
+    "https://www.staatsexamensnt2.nl/over-het-staatsexamen-nt2/wat-is-het-staatsexamen-nt2",
+    "https://www.staatsexamensnt2.nl/voorbereiden/examens-oefenen",
+    "https://www.staatsexamensnt2.nl/voorbereiden/extra-tijd-bij-aangepast-examen"
+   ]
+  },
+  {
    "page": "articles/solar-panels-after-2027.html",
    "lang": "ar",
    "title": "الألواح الشمسية 2027 بعد انتهاء salderen | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 20,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "عد، هل ما زالت تستحق؟ أنا مستأجر حالات خاصة: ماذا لو…؟ أسئلة شائعة ماذا تغيّر بالضبط؟ حتى 31 ديسمبر 2026 من 1 يناير 2027 ترجّع 2500 كيلوواط في الصيف تُخصم من 2500 ت"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "حق؟ أنا مستأجر حالات خاصة: ماذا لو…؟ أسئلة شائعة ماذا تغيّر بالضبط؟ حتى 31 ديسمبر 2026 من 1 يناير 2027 ترجّع 2500 كيلوواط في الصيف تُخصم من 2500 تستهلكها في الشتا"
     }
    ],
@@ -1120,21 +1191,21 @@
    "lang": "ar",
    "title": "العمل عبر وكالة توظيف uitzendbureau 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 20,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "مات الوكالة غير النظامية قائمة أسئلة قبل البدء مع وكالة قانون الأمان للعاملين بعقود مرنة (31 ديسمبر 2026 و2028) حالات خاصة: ماذا لو…؟ أسئلة شائعة كيف يعمل العمل عبر"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "ة من الترتيب الانتقالي تسجل نفسها عبر الموقع الرسمي toelatinguitleenmarkt.nl (وزارة SZW). 1 يناير 2027 يدخل القانون حيز التنفيذ، وتبدأ سنة انتقالية. 1 مايو – 30 ي"
     }
    ],
@@ -1155,21 +1226,21 @@
    "lang": "ar",
    "title": "عقد الاستدعاء oproepcontract وصفر ساعات | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 20,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 قواعد عقد الاستدعاء بتضل متل ما هي بسنة 2027. عقد bandbreed"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "متل ما هي بسنة 2027. عقد bandbreedte بيجي بـ 1 يناير 2028 . بتشتغل عن طريق مكتب توظيف؟ من 31 ديسمبر 2026 لازم شروط شغلك تكون مساوية لموظفي الشركة بنفس الشغل. من 1 ي"
     }
    ],
@@ -1191,21 +1262,21 @@
    "lang": "nl",
    "title": "Wat verandert er per 1 januari 2027? | Gids Nederland",
    "dateModified": "2026-12-24",
-   "age_days": 4,
+   "age_days": 6,
    "score": 20,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "€ 106.000 . Uitzendbureaus moeten in een openbaar register staan, tegen uitbuiting. Vanaf 31 december 2026 krijgen uitzendkrachten gelijke of gelijkwaardige arbeidsvo"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "t toevoeging . Wonen en huur Soort woning Maximale verhoging Vanaf Vrije sector max. 4,1% 1 januari 2027 Middenhuur max. 5,2% 1 januari 2027 Sociale huur max. 3,7%"
     }
    ],
@@ -1228,25 +1299,63 @@
    ]
   },
   {
+   "page": "nl/articles/dutch-school-system-basisschool.html",
+   "lang": "nl",
+   "title": "Basisschool in Nederland 2026: leerplicht | Gids Nederland",
+   "dateModified": "2026-12-25",
+   "age_days": 5,
+   "score": 20,
+   "reasons": [
+    "milestone in 44 days (2027-02-12): prepare the update",
+    "milestone in 32 days (2027-01-31): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2027-02-12",
+     "days": 44,
+     "context": "van praktijkonderwijs tot vwo. Stap (huidige groep 8) Datum Doorstroomtoets 25 januari – 12 februari 2027 Definitief advies Uiterlijk 24 maart 2027 Centrale aanmeldw"
+    },
+    {
+     "date": "2027-01-31",
+     "days": 32,
+     "context": "lijk aan de directeur. Groep 8 in 2027: de hele tijdlijn Stap Datum Voorlopig advies 10 – 31 januari 2027 Doorstroomtoets (1 of 2 dagdelen) 25 januari – 12 februari"
+    }
+   ],
+   "sources": [
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/kosten-basisschool-kind",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/mag-een-basisschool-mijn-kind-schorsen-of-verwijderen",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/moet-mijn-kind-deelnemen-aan-onderwijsactiviteiten-zoals-schoolzwemmen-en-schoolreisjes",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/wanneer-krijgt-mijn-kind-onderwijs-in-de-schakelklas-in-het-basisonderwijs",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/leerplicht/leerplicht-schoolvakanties",
+    "https://www.rijksoverheid.nl/themas/onderwijs/basisonderwijs/onderwijs-voor-nieuwkomers",
+    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht",
+    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht/vraag-en-antwoord/leerplicht/leerplicht-kind-niet-naar-school",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/tijdlijn-schooladvies-2027",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs",
+    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken"
+   ]
+  },
+  {
    "page": "nl/articles/ind-income-requirement-bruto-netto.html",
    "lang": "nl",
    "title": "Inkomenseis IND: bruto of netto? | Gids Nederland",
    "dateModified": "2026-12-23",
-   "age_days": 5,
+   "age_days": 7,
    "score": 20,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Inkomenseis van de IND tot en met 30 juni 2027, bruto per m"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "wat bedoelt de IND? Waar staat het sv-loon op je loonstrook? IND-normbedragen 1 juli t/m 31 december 2026 Welke kolom: met of zonder vakantiegeld? De drie eisen: zel"
     }
    ],
@@ -1259,25 +1368,60 @@
    ]
   },
   {
+   "page": "nl/articles/nt2-b1-exam-guide.html",
+   "lang": "nl",
+   "title": "Staatsexamen Nt2 B1 en B2 2026: kosten | Gids Nederland",
+   "dateModified": "2026-12-21",
+   "age_days": 9,
+   "score": 20,
+   "reasons": [
+    "milestone in 17 days (2027-01-16): prepare the update",
+    "milestone in 45 days (2027-02-13): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2027-01-16",
+     "days": 17,
+     "context": "rvan de uitslag nog komt. 2) Een voorbeeldplanning (fictief examen op 13 maart 2027) Rond 16 januari 2027: aanmelden kan ongeveer 8 weken vóór de examendatum. 13 feb"
+    },
+    {
+     "date": "2027-02-13",
+     "days": 45,
+     "context": "13 maart 2027) Rond 16 januari 2027: aanmelden kan ongeveer 8 weken vóór de examendatum. 13 februari 2027: uiterste afmelddatum voor restitutie, 4 weken vóór het exa"
+    }
+   ],
+   "sources": [
+    "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp",
+    "https://www.duo.nl/particulier/staatsexamen-nt2/examengeld.jsp",
+    "https://www.duo.nl/particulier/staatsexamen-nt2/hoe-het-staatsexamen-nt2-werkt.jsp",
+    "https://www.duo.nl/particulier/staatsexamen-nt2/uitslag.jsp",
+    "https://www.inburgeren.nl/minder-of-geen-examens/staatsexamen-niveau-b1-of-b2-gehaald.jsp",
+    "https://www.staatsexamensnt2.nl/examen-doen-en-uitslag/herkansen",
+    "https://www.staatsexamensnt2.nl/over-het-staatsexamen-nt2/wat-is-het-staatsexamen-nt2",
+    "https://www.staatsexamensnt2.nl/voorbereiden/examens-oefenen",
+    "https://www.staatsexamensnt2.nl/voorbereiden/extra-tijd-bij-aangepast-examen"
+   ]
+  },
+  {
    "page": "nl/articles/solar-panels-after-2027.html",
    "lang": "nl",
    "title": "Zonnepanelen in 2027: salderen stopt, wat nu? | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 20,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "zondere situaties: wat als …? Veelgestelde vragen Wat is er precies veranderd? Tot en met 31 december 2026 Vanaf 1 januari 2027 Je levert in de zomer 2.500 kWh terug"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "als …? Veelgestelde vragen Wat is er precies veranderd? Tot en met 31 december 2026 Vanaf 1 januari 2027 Je levert in de zomer 2.500 kWh terug telt mee tegen 2.500"
     }
    ],
@@ -1296,21 +1440,21 @@
    "lang": "nl",
    "title": "Uitzendbureau 2026: je rechten als uitzendkracht | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 20,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update",
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update",
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "Signalen van een malafide bureau Checklist vóór je begint Wet meer zekerheid flexwerkers (31 december 2026 en 2028) Bijzondere situaties: wat als …? Veelgestelde vrag"
     },
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "an de overgangsregeling zich aanmelden via toelatinguitleenmarkt.nl (ministerie van SZW). 1 januari 2027 De wet treedt in werking; start van het overgangsjaar. 1 me"
     }
    ],
@@ -1331,21 +1475,21 @@
    "lang": "nl",
    "title": "Oproepcontract en nulurencontract: je rechten | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 20,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update",
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update",
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Voor oproepcontracten verandert er in 2027 niets. Het bandb"
     },
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "s. Het bandbreedtecontract komt per 1 januari 2028 . Werk je via een uitzendbureau? Vanaf 31 december 2026 moeten je arbeidsvoorwaarden gelijkwaardig zijn aan die van"
     }
    ],
@@ -1367,15 +1511,15 @@
    "lang": "ar",
    "title": "الإقرار الضريبي aangifte 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ى القرار؟ استعد للسنة القادمة: إقرار 2026 والتقدير المؤقت 2027 مسرد آخر فرصة لإقرار 2021: 31 ديسمبر 2026 التقدير المؤقت 2027: الأرقام التي تستعملها Belastingdienst"
     }
    ],
@@ -1404,15 +1548,15 @@
    "lang": "ar",
    "title": "التجنس naturalisatie والجنسية الهولندية | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 شخص واحد: 1,180 يورو (كانت 1,139). مع الشريك: 1,506 يورو (ك"
     }
    ],
@@ -1438,15 +1582,15 @@
    "lang": "ar",
    "title": "قسيمة الراتب loonstrook سطراً سطراً 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 الحد الأدنى للأجر 15.29 يورو إجمالي للساعة من 21 سنة (كان 1"
     }
    ],
@@ -1469,15 +1613,15 @@
    "lang": "ar",
    "title": "عقد العمل في هولندا arbeidscontract 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ل مساوية على الأقل لشروط الموظفين الذين يعملون مباشرة عند الشركة. هذا الجزء يبدأ أبكر: في 31 ديسمبر 2026. أما تقصير المراحل الأقل أماناً من سنة ونصف إلى سنة فهو مع"
     }
    ],
@@ -1504,15 +1648,15 @@
    "lang": "ar",
    "title": "التأمين الصحي zorgverzekering للقادمين | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 13 days (2027-01-10): prepare the update"
+    "milestone in 11 days (2027-01-10): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-10",
-     "days": 13,
+     "days": 11,
      "context": "م احتاج عملية في 2026 قد يدفع حتى 885 يورو (500 + 385) قبل أن تدفع الشركة شابة تبلغ 18 في 10 يناير 2027 تحتاج تأميناً باسمها وتدفع القسط وeigen risico (400 يورو في"
     }
    ],
@@ -1539,15 +1683,15 @@
    "lang": "ar",
    "title": "بدل الإيجار huurtoeslag 2026: الشروط | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "لو…؟ كان لي حق السنة الماضية ولم أطلب تستطيع أن تطلب بأثر رجعي: huurtoeslag لسنة 2025 حتى 31 ديسمبر 2026 ، ولسنة 2026 حتى 31 ديسمبر 2027 . تطلب مرة واحدة فقط، ثم تس"
     }
    ],
@@ -1565,15 +1709,15 @@
    "lang": "ar",
    "title": "ميزانية الطفل kindgebonden budget 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 المبلغ بيزيد شوي للوالد الوحيد بدخل لحد 30,910 يورو ، وللزو"
     }
    ],
@@ -1594,15 +1738,15 @@
    "lang": "ar",
    "title": "مساعدات طلاب mbo 2027: الصندوق وstudietoeslag",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "الإعاقة هي مال شهري لأنك لا تقدر أن تعمل بجانب الدراسة مثل زملائك. العمر صافي في الشهر من 1 يناير 2027 (على الأقل) 21 وأكبر 397.91 يورو 20 318.33 يورو 19 238.75 ي"
     }
    ],
@@ -1619,15 +1763,15 @@
    "lang": "ar",
    "title": "الحد الأدنى للأجر minimumloon 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "ي أو شهري؟ الشباب وطلاب BBL ما الذي سيتغير في 2027؟ كيف تتحقق من راتبك؟ أخطاء شائعة أرقام 1 يناير 2027 أصبحت رسمية أمثلة توضيحية حالات خاصة: ماذا لو…؟ أسئلة شائعة"
     }
    ],
@@ -1648,15 +1792,15 @@
    "lang": "ar",
    "title": "Prinsjesdag 2026: ما الذي يتغير في 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-22",
-   "age_days": 6,
+   "age_days": 8,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "تعني نافذ (definitief) قانون أو قرار مقرر مسبقاً. مثال: نهاية المقاصة للألواح الشمسية في 1 يناير 2027. مقترح (voorstel) خطة الحكومة التي يناقشها البرلمان. قد تتغ"
     }
    ],
@@ -1684,15 +1828,15 @@
    "lang": "ar",
    "title": "سائق تاكسي أو شاحنة أو باص في هولندا 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "نوات. للشاحنة مع تاكوغراف تحتاج أيضاً بطاقة السائق (bestuurderskaart). الأسعار الجديدة من 1 يناير 2027 على صفحة أسعار CBR . من يدفع التدريب؟ الطريق كيف؟ صاحب العم"
     }
    ],
@@ -1715,15 +1859,15 @@
    "lang": "ar",
    "title": "السكن الاجتماعي sociale huurwoning 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 حد الدخل للسكن الاجتماعي: 53,305 يورو لشخص لحاله و 58,863 ي"
     }
    ],
@@ -1755,15 +1899,15 @@
    "lang": "ar",
    "title": "تمويل الدراسة studiefinanciering DUO 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 المنحة الأساسية mbo: 110.76 يورو ساكن مع أهلك و 361.44 يورو"
     }
    ],
@@ -1781,15 +1925,15 @@
    "lang": "ar",
    "title": "شريك المرتجعات الضريبية toeslagpartner: من هو؟ | دليل هولندا",
    "dateModified": "2026-12-18",
-   "age_days": 10,
+   "age_days": 12,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "بدل لنفسك. بدأت الشراكة في 1 يونيو 2026: يُحسب دخل الشريك من 1 يونيو، أما ماله فيُحسب من 1 يناير 2027. أخوك البالغ يسكن معك ولا يوجد بينكما أي من الحالات الأربع:"
     }
    ],
@@ -1808,15 +1952,15 @@
    "lang": "ar",
    "title": "بدل الرعاية الصحية zorgtoeslag 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "يورو شهرياً للفرد و 270 للشريكين، وحد الدخل 43,017 يورو (54,290 مع الشريك)، وحد الأصول في 1 يناير 2027 119,122 يورو (158,748 مع الشريك). التفاصيل والأمثلة في قسم"
     }
    ],
@@ -1835,15 +1979,15 @@
    "lang": "nl",
    "title": "Aangifte inkomstenbelasting 2026 (inkomen 2025) | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ngifte over 2026 en voorlopige aanslag 2027 Begrippen Laatste kans voor de aangifte 2021: 31 december 2026 Voorlopige aanslag 2027: de cijfers van de Belastingdienst"
     }
    ],
@@ -1872,15 +2016,15 @@
    "lang": "nl",
    "title": "Naturalisatie 2026: voorwaarden en leges | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Eén persoon: € 1.180 (was € 1.139). Samen met partner: € 1."
     }
    ],
@@ -1906,15 +2050,15 @@
    "lang": "nl",
    "title": "Loonstrook uitgelegd: van bruto naar netto 2026 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Het minimumloon wordt € 15,29 bruto per uur vanaf 21 jaar ("
     }
    ],
@@ -1937,15 +2081,15 @@
    "lang": "nl",
    "title": "Arbeidscontract 2026: proeftijd en ontslag | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "ge arbeidsvoorwaarden als mensen die regulier in dienst zijn. Dit deel gaat eerder in: op 31 december 2026. Het verkorten van de meest onzekere fases van anderhalf ja"
     }
    ],
@@ -1972,15 +2116,15 @@
    "lang": "nl",
    "title": "Zorgverzekering nieuwkomers: termijn en boetes | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 13 days (2027-01-10): prepare the update"
+    "milestone in 11 days (2027-01-10): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-10",
-     "days": 13,
+     "days": 11,
      "context": "mogelijk tot € 885 (€ 500 + € 385) voordat de verzekeraar betaalt Jonge vrouw wordt 18 op 10 januari 2027 Eigen verzekering nodig, premie en eigen risico (€ 400 in 2"
     }
    ],
@@ -2007,15 +2151,15 @@
    "lang": "nl",
    "title": "Huurtoeslag 2026: voorwaarden en veranderingen | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "had vorig jaar recht, maar vroeg niets aan Dat kan nog: huurtoeslag over 2025 tot en met 31 december 2026 en over 2026 tot en met 31 december 2027 . Je vraagt maar 1"
     }
    ],
@@ -2033,15 +2177,15 @@
    "lang": "nl",
    "title": "Kindgebonden budget 2026: voorwaarden en bedrag | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Iets meer voor alleenstaande ouders met een inkomen tot € 3"
     }
    ],
@@ -2062,15 +2206,15 @@
    "lang": "nl",
    "title": "Mbo-studentenfonds en studietoeslag 2027 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "nd omdat je niet kunt bijverdienen zoals andere studenten. Leeftijd Netto per maand vanaf 1 januari 2027 (minimaal) 21 en ouder € 397,91 20 € 318,33 19 € 238,75 18"
     }
    ],
@@ -2087,15 +2231,15 @@
    "lang": "nl",
    "title": "Minimumloon 2026: uurloon per leeftijd | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "n bbl Wat verandert er in 2027? Zo controleer je je loon Veelgemaakte fouten Bedragen per 1 januari 2027 zijn nu officieel Rekenvoorbeelden Bijzondere situaties: wa"
     }
    ],
@@ -2116,15 +2260,15 @@
    "lang": "nl",
    "title": "Prinsjesdag 2026: wat verandert er in 2027 | Gids Nederland",
    "dateModified": "2026-12-22",
-   "age_days": 6,
+   "age_days": 8,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "abels: Status Betekenis Definitief Wet of eerder genomen besluit, bijv. einde salderen op 1 januari 2027. Voorstel Plan van het kabinet dat het parlement nog behand"
     }
    ],
@@ -2152,15 +2296,15 @@
    "lang": "nl",
    "title": "Taxi-, vrachtwagen- of buschauffeur worden | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "vrachtwagen met tachograaf heb je ook een bestuurderskaart nodig. De nieuwe prijzen vanaf 1 januari 2027 staan bij de tarieven van het CBR . Wie betaalt je opleidin"
     }
    ],
@@ -2183,15 +2327,15 @@
    "lang": "nl",
    "title": "Sociale huurwoning 2026: inkomensgrens, urgentie | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Inkomensgrens sociale huur: € 53.305 alleenstaand en € 58.8"
     }
    ],
@@ -2223,15 +2367,15 @@
    "lang": "nl",
    "title": "Studiefinanciering DUO 2026: bedragen | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Basisbeurs mbo: € 110,76 thuiswonend en € 361,44 uitwonend"
     }
    ],
@@ -2249,15 +2393,15 @@
    "lang": "nl",
    "title": "Toeslagpartner: wie telt mee voor je toeslagen | Gids Nederland",
    "dateModified": "2026-12-18",
-   "age_days": 10,
+   "age_days": 12,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "rden op 1 juni 2026: het inkomen van de partner telt vanaf 1 juni, het vermogen pas vanaf 1 januari 2027. Volwassen broer woont bij u, geen van de 4 situaties: geen"
     }
    ],
@@ -2276,15 +2420,15 @@
    "lang": "nl",
    "title": "Zorgtoeslag 2026: recht, grenzen en bedragen | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 13,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "alleenstaand en € 270 samen, inkomensgrens € 43.017 (€ 54.290 samen) en vermogensgrens op 1 januari 2027 € 119.122 (€ 158.748 samen). Details en voorbeelden in het"
     }
    ],
@@ -2303,15 +2447,15 @@
    "lang": "ar",
    "title": "قرض الدراسة للكبار Levenlanglerenkrediet | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": "تقنية، بناء، طاقة، رعاية أطفال، تعليم، زراعة/بيئة، ICT) مفتوح لأصحاب العمل من 26 مايو حتى 31 ديسمبر 2026 — اطلب من صاحب عملك UWV أثناء WW من يتلقى WW UWV يدفع فقط إ"
     }
    ],
@@ -2339,15 +2483,15 @@
    "lang": "ar",
    "title": "التقاعد AOW وتكملة AIO 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "مبلغ أقل، نحو 50% لكل شخص. AOW الناقصة = النسبة التي بنيتها × المبلغ الكامل. AOW كاملة من 1 يناير 2027 بحسب SVB: لمن يسكن وحده 1,697.79 يورو إجمالي شهرياً (صافي 1"
     }
    ],
@@ -2377,15 +2521,15 @@
    "lang": "ar",
    "title": "نظام الحالتين للجوء في هولندا 2026: ماذا يتغير؟ | دليل هولندا",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 لغير المعفيين من الرسوم: 263 يورو (كانت 254). لمّ الشمل الم"
     }
    ],
@@ -2409,15 +2553,15 @@
    "lang": "ar",
    "title": "الحساب البنكي والكاش في هولندا 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "تكتشف الاحتيال . الكاش: ما الجديد في 2027؟ القانون Wet chartaal betalingsverkeer يبدأ في 1 يناير 2027. البنوك الكبيرة ملزمة بعدد كافٍ من أجهزة الصرف والإيداع. سح"
     }
    ],
@@ -2435,15 +2579,15 @@
    "lang": "ar",
    "title": "الاعتراض على قرار حكومي bezwaar 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 رسوم المحكمة بقضايا المساعدات والمرتجعات الضريبية: 56 يورو"
     }
    ],
@@ -2471,15 +2615,15 @@
    "lang": "ar",
    "title": "إجازة الحمل والولادة والأبوة 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 سقف الأجر اليومي (maximumdagloon) بيصير 316.26 يورو إجمالي"
     }
    ],
@@ -2502,15 +2646,15 @@
    "lang": "ar",
    "title": "BOL أم BBL في MBO: الفرق والراتب والتكلفة | دليل هولندا بالعربية",
    "dateModified": "2026-12-12",
-   "age_days": 16,
+   "age_days": 18,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "بك؟ الراتب في BBL التكلفة والتمويل كيف أجد شركة لـBBL؟ شروط القبول أخطاء شائعة أجر BBL من 1 يناير 2027: أصبح رسمياً أمثلة توضيحية معلومة تساعدك مع صاحب العمل أسئل"
     }
    ],
@@ -2529,15 +2673,15 @@
    "lang": "ar",
    "title": "حجز امتحان السواقة CBR: النظري والعملي | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "ل 4 أسابيع ، وقد يُطلب تقرير طبيب. بدون قرار اللياقة لا يُحجز العملي. السعر 48.50 يورو من 1 يناير 2027. القرارات الممكنة: لائق، أو لائق لمدة محددة (1 أو 3 أو 5 وأ"
     }
    ],
@@ -2561,15 +2705,15 @@
    "lang": "ar",
    "title": "حقوق المستهلك في هولندا: إرجاع وضمان | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "ing . قرض أو «ادفع لاحقاً» أعلى فائدة قانونية على القروض الاستهلاكية هي 12%، وتصبح 13% من 1 يناير 2027 . ينطبق ذلك على القروض السريعة أيضاً. التأخر في «ادفع لاحقا"
     }
    ],
@@ -2595,15 +2739,15 @@
    "lang": "ar",
    "title": "Wajong والعمل مع إعاقة في هولندا 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "verheid.nl طالب عندي إعاقة ولا أقدر أعمل بجانب الدراسة اطلب من البلدية studietoeslag . من 1 يناير 2027 لا يقل المبلغ من عمر 21 عن 397.91 يورو صافي في الشهر ، ولعم"
     }
    ],
@@ -2617,51 +2761,19 @@
    ]
   },
   {
-   "page": "articles/dutch-school-system-basisschool.html",
-   "lang": "ar",
-   "title": "المدرسة الابتدائية basisschool 2026 | دليل هولندا بالعربية",
-   "dateModified": "2026-12-25",
-   "age_days": 3,
-   "score": 10,
-   "reasons": [
-    "milestone in 34 days (2027-01-31): prepare the update"
-   ],
-   "milestones": [
-    {
-     "date": "2027-01-31",
-     "days": 34,
-     "context": "غه بذلك كتابياً . المجموعة 8 في 2027: التقويم الكامل المرحلة التاريخ النصيحة المؤقتة 10 – 31 يناير 2027 اختبار التوجيه (في جزء أو جزأين من اليوم) 25 يناير – 12 فبر"
-    }
-   ],
-   "sources": [
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/kosten-basisschool-kind",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/mag-een-basisschool-mijn-kind-schorsen-of-verwijderen",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/moet-mijn-kind-deelnemen-aan-onderwijsactiviteiten-zoals-schoolzwemmen-en-schoolreisjes",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/wanneer-krijgt-mijn-kind-onderwijs-in-de-schakelklas-in-het-basisonderwijs",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/leerplicht/leerplicht-schoolvakanties",
-    "https://www.rijksoverheid.nl/themas/onderwijs/basisonderwijs/onderwijs-voor-nieuwkomers",
-    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht",
-    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht/vraag-en-antwoord/leerplicht/leerplicht-kind-niet-naar-school",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/tijdlijn-schooladvies-2027",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken"
-   ]
-  },
-  {
    "page": "articles/energy-emergency-fund-2027.html",
    "lang": "ar",
    "title": "صندوق الطاقة Noodfonds Energie 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 7 days (2027-01-04): prepare the update"
+    "milestone in 5 days (2027-01-04): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-04",
-     "days": 7,
+     "days": 5,
      "context": "ر 2026 يمكنك التواصل مع الصندوق وطرح الأسئلة والتحضير (Noodfonds-check على موقعه) الاثنين 4 يناير 2027 بدء التقديم الإلكتروني، وبدء طلب النموذج الورقي بالهاتف الج"
     }
    ],
@@ -2680,15 +2792,15 @@
    "lang": "ar",
    "title": "الكهرباء والغاز عند الانتقال والعداد الذكي | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "المبنى لا تختار الشركة، لكن القانون يضع سعراً أقصى حتى لا تدفع أكثر ممن عنده مرجل غاز. من 1 يناير 2027 يجب أن تكون كل عدادات التدفئة قابلة للقراءة عن بُعد. ويمكنك"
     }
    ],
@@ -2711,15 +2823,15 @@
    "lang": "ar",
    "title": "دليل إنسخيده: البلدية والسكن والدعم المحلي | دليل هولندا بالعربية",
    "dateModified": "2026-12-21",
-   "age_days": 7,
+   "age_days": 9,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "ان الدخل (inkomensverklaring) من Belastingdienst. مهم لعام 2027: بيانات دخل 2024 تُحذف في 1 يناير 2027، فأضف دخل 2025 (عبر الربط مع MijnOverheid أو inkomensverkla"
     }
    ],
@@ -2748,15 +2860,15 @@
    "lang": "ar",
    "title": "الطبيب العام huisarts: التسجيل والطوارئ | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "7 الأطفال تحت 18 سنة لا مخاطرة ذاتية لكل رعاية الحزمة الأساسية فاتورة الطوارئ في 2027: من 1 يناير 2027 تأتي فاتورة SEH على جزأين: مبلغ للزيارة نفسها، ومبلغ للعلاج"
     }
    ],
@@ -2775,15 +2887,15 @@
    "lang": "ar",
    "title": "HAP في هولندا: طبيب الليل والعطلة، متى تتصل وكم تدفع؟",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "التغطية تختلف باختلاف الوثيقة. للتفاصيل انظر دليل التأمين الصحي للقادمين الجدد . تغيير في 1 يناير 2027: تذكر Rijksoverheid أن طريقة ظهور زيارة قسم الطوارئ في فاتو"
     }
    ],
@@ -2803,15 +2915,15 @@
    "lang": "ar",
    "title": "الشركات الكفيلة في هولندا: كيف تحصل على إقامة عمل",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 عامل ماهر وبطاقة زرقاء وعمل بعقد (GVVA): 438 يورو (كانت 423"
     }
    ],
@@ -2833,15 +2945,15 @@
    "lang": "ar",
    "title": "العمل الحر ZZP والتسجيل في KvK 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 يبدأ «افتراض عقد العمل» (rechtsvermoeden): إذا كان أجرك كـz"
     }
    ],
@@ -2870,15 +2982,15 @@
    "lang": "ar",
    "title": "المحامي المدعوم toevoeging 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "شر مجلس المساعدة القانونية في 17 ديسمبر 2026 الحدود الجديدة. تسري على الطلبات المقدّمة من 1 يناير 2027 ، وسنة القياس هي 2025 . الخصم صار 72 يورو بدل 69، وحد المدخ"
     }
    ],
@@ -2903,15 +3015,15 @@
    "lang": "ar",
    "title": "الصيدلية والأدوية في هولندا: الوصفة والتكلفة",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "تطيع طلب تقسيط من شركة التأمين. وراجع دعم التأمين الصحي . جديد في 2027: أدوية الحساسية من 1 يناير 2027 يغطي التأمين أدوية الحساسية (antihistaminica وcromonen) فقط"
     }
    ],
@@ -2928,48 +3040,19 @@
    ]
   },
   {
-   "page": "articles/nt2-b1-exam-guide.html",
-   "lang": "ar",
-   "title": "امتحان NT2 staatsexamen B1 وB2 2026 | دليل هولندا بالعربية",
-   "dateModified": "2026-12-21",
-   "age_days": 7,
-   "score": 10,
-   "reasons": [
-    "milestone in 19 days (2027-01-16): prepare the update"
-   ],
-   "milestones": [
-    {
-     "date": "2027-01-16",
-     "days": 19,
-     "context": "َّل لك أصلاً أو لم تصدر نتيجته بعد. 2) جدول زمني نموذجي (امتحان افتراضي يوم 13 مارس 2027) 16 يناير 2027 تقريباً: يبدأ التسجيل، فهو ممكن قبل الموعد بنحو 8 أسابيع. 1"
-    }
-   ],
-   "sources": [
-    "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp",
-    "https://www.duo.nl/particulier/staatsexamen-nt2/examengeld.jsp",
-    "https://www.duo.nl/particulier/staatsexamen-nt2/hoe-het-staatsexamen-nt2-werkt.jsp",
-    "https://www.duo.nl/particulier/staatsexamen-nt2/uitslag.jsp",
-    "https://www.inburgeren.nl/minder-of-geen-examens/staatsexamen-niveau-b1-of-b2-gehaald.jsp",
-    "https://www.staatsexamensnt2.nl/examen-doen-en-uitslag/herkansen",
-    "https://www.staatsexamensnt2.nl/over-het-staatsexamen-nt2/wat-is-het-staatsexamen-nt2",
-    "https://www.staatsexamensnt2.nl/voorbereiden/examens-oefenen",
-    "https://www.staatsexamensnt2.nl/voorbereiden/extra-tijd-bij-aangepast-examen"
-   ]
-  },
-  {
    "page": "articles/renew-manage-driving-licence.html",
    "lang": "ar",
    "title": "تجديد رخصة القيادة في هولندا وضياعها والنقاط",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "السعر عادي حد أقصى 53.65 يورو مستعجل حد أقصى 93.30 يورو إفادة الصحة إن لزمت 48.50 يورو من 1 يناير 2027 سعر البلدية هو الحد الأقصى لعام 2026، وقد تأخذ بلديتك أقل."
     }
    ],
@@ -2999,15 +3082,15 @@
    "lang": "ar",
    "title": "فيزا زيارة الأهل لهولندا 2027: الكفالة والأوراق",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "لمبلغ 55 يورو لكل شخص عن كل يوم دخلك 2385 يورو إجمالي في الشهر (2575.80 مع بدل العطلة) من 1 يناير 2027 مثال 30 يوماً 1650 يورو لا يحتاج الزائر أن يثبت هذا المبلغ"
     }
    ],
@@ -3024,15 +3107,15 @@
    "lang": "ar",
    "title": "راتب المرض Ziektewet وWIA في هولندا 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 سقف الأجر اليومي (maximumdagloon) بيصير 316.26 يورو إجمالي"
     }
    ],
@@ -3069,15 +3152,15 @@
    "lang": "ar",
    "title": "دعم الوالد الوحيد alleenstaande ouder 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": ". وإن كان لك شريك مرتجعات ضريبية جزءاً من السنة فقط فلا تُحسب أصوله. إن توقعت أن أصولك في 1 يناير 2027 فوق الحد فأبلغ فوراً في Mijn toeslagen تحت «Wijziging doorg"
     }
    ],
@@ -3099,15 +3182,15 @@
    "lang": "ar",
    "title": "المساعدة الاجتماعية bijstand 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-28",
-   "age_days": 0,
+   "age_days": 2,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "يدة 2026 و2027 كيف تطلب؟ العمل بجانب المساعدة أخطاء تكلّف غالياً المبالغ وحد الممتلكات من 1 يناير 2027 أمثلة توضيحية حالات خاصة: ماذا لو…؟ أسئلة شائعة من يستحق ال"
     }
    ],
@@ -3116,16 +3199,15 @@
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/fraude-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-met-een-eigen-huis-recht-op-bijstand",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-inkomsten-bijstand-afgetrokken",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-dak--en-thuislozen-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/participatiewet/individuele-inkomenstoeslag",
     "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/nieuwe-regels-bijstand-2026-en-2027",
-    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren"
+    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand"
    ]
   },
   {
@@ -3133,15 +3215,15 @@
    "lang": "ar",
    "title": "المساعدة الخاصة bijzondere bijstand 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "أو ترتيب ودي) القدرة على الدفع = صفر للمقارنة: معيار Bijstand الشهري (يشمل بدل العطلة) من 1 يناير 2027 بحسب Rijksoverheid هو 1,448.05 يورو للشخص الوحيد أو الوالد"
     }
    ],
@@ -3159,19 +3241,56 @@
    ]
   },
   {
+   "page": "articles/student-debt-repayment-duo.html",
+   "lang": "ar",
+   "title": "سداد قرض الدراسة DUO 2027: المبلغ الشهري والتخفيض",
+   "dateModified": "2026-12-30",
+   "age_days": 0,
+   "score": 10,
+   "reasons": [
+    "milestone in 1 days (2026-12-31): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "days": 1,
+     "context": "الشهر، وتسدّد المتأخر خلال سنتين. لم تأخذ DUO فائدة على هذه الترتيبات من 1 أغسطس 2024 حتى 31 ديسمبر 2026، ولم تقل بعد ماذا بعد ذلك. جملة جاهزة للاتصال أو الرسالة: I"
+    }
+   ],
+   "sources": [
+    "https://duo.nl/particulier/betalingsachterstand/betalingsachterstand-in-het-buitenland.jsp",
+    "https://duo.nl/particulier/betalingsachterstand/betalingsachterstand-in-nederland.jsp",
+    "https://duo.nl/particulier/betalingsachterstand/wat-te-doen-bij-betalingsachterstand.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/aflosvrije-periode.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/kwijtschelding.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/maandbedrag-verlagen.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/schuldhulp-en-schuldsanering.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/u-studeert-nog.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/verlegging-peiljaar.jsp",
+    "https://duo.nl/particulier/rekenhulp-studiefinanciering.jsp#/nl/terugbetalen",
+    "https://duo.nl/particulier/rente.jsp",
+    "https://duo.nl/particulier/studiefinanciering/gift-of-terugbetalen.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/berekening-maandbedrag.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/terugbetalingsregels.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/uw-inkomen.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/zo-werkt-terugbetalen.jsp",
+    "https://duo.nl/particulier/tegemoetkoming-gemiste-basisbeurs.jsp"
+   ]
+  },
+  {
    "page": "articles/study-in-netherlands-universities-costs-international.html",
    "lang": "ar",
    "title": "الدراسة في هولندا للأجانب: الجامعات والتكاليف والإقامة",
    "dateModified": "2026-12-23",
-   "age_days": 5,
+   "age_days": 7,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 رسوم إقامة الدراسة: 263 يورو (كانت 254). سنة البحث عن عمل ب"
     }
    ],
@@ -3192,15 +3311,15 @@
    "lang": "ar",
    "title": "حقوق المستأجر huurrechten 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 أقصى زيادة سنوية: القطاع الحر 4.1% والإيجار المتوسط 5.2% ،"
     }
    ],
@@ -3240,15 +3359,15 @@
    "lang": "ar",
    "title": "المخالفات المرورية وCJIB: الدفع والاعتراض | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "وف في موقف المعاقين بلا بطاقة 410 يورو — بلا 9 يورو رسوماً إدارية. ارتفعت المبالغ 2.7% من 1 يناير 2027. السرعة هي بعد التصحيح، وفي مناطق أعمال الطرق المبلغ أعلى."
     }
    ],
@@ -3270,15 +3389,15 @@
    "lang": "ar",
    "title": "إعانة البطالة WW-uitkering 2026 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "من 1 يناير 2027 سقف الأجر اليومي (maximumdagloon) بيصير 316.26 يورو إجمالي"
     }
    ],
@@ -3307,15 +3426,15 @@
    "lang": "ar",
    "title": "التصويت بالإقامة في هولندا 17 مارس 2027 | دليل هولندا بالعربية",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "ا تبِع بطاقتك ولا تعطِها لمن يجمع البطاقات. جمع الأصوات جريمة. تواريخ للحفظ التاريخ ماذا؟ 1 فبراير 2027 عنوانك المسجّل في هذا اليوم يحدد حقك حتى 3 مارس تصل بطاقة ا"
     }
    ],
@@ -3332,19 +3451,51 @@
    ]
   },
   {
+   "page": "articles/waste-recycling-municipality.html",
+   "lang": "ar",
+   "title": "فرز النفايات في هولندا والأغراض الكبيرة | دليل هولندا بالعربية",
+   "dateModified": "2026-12-25",
+   "age_days": 5,
+   "score": 10,
+   "reasons": [
+    "milestone in 44 days (2027-02-12): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2027-02-12",
+     "days": 44,
+     "context": "moet mijn oude apparaat innemen. المصدر: rijksoverheid.nl آخذ القهوة أو الأكل في علبتي من 12 فبراير 2027 يجب على البائع قبول كوبك أو علبتك للأكل والشرب الجاهز، فلا"
+    }
+   ],
+   "sources": [
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/kan-ik-eten-en-drinken-afhalen-in-mijn-eigen-beker-of-bakje",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/plastic-afval-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/vape-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-klein-chemisch-afval-kca-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-ongebruikte-medicijnen-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-oude-en-gebruikte-huishoudelijke-apparaten-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-oude-kleding-en-textiel-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/wat-kan-ik-doen-met-bouwafval-en-sloopafval",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/wat-kan-ik-doen-met-grofvuil",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/wat-moet-ik-doen-met-mijn-bedrijfsafval",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/welk-afval-mag-ik-bij-het-oud-papier-doen",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/welk-afval-mag-ik-door-de-wc-of-gootsteen-spoelen"
+   ]
+  },
+  {
    "page": "nl/articles/adult-learning-finance.html",
    "lang": "nl",
    "title": "Levenlanglerenkrediet 2026: studeren na je 30e | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 3 days (2026-12-31): prepare the update"
+    "milestone in 1 days (2026-12-31): prepare the update"
    ],
    "milestones": [
     {
      "date": "2026-12-31",
-     "days": 3,
+     "days": 1,
      "context": ", bouw, energie, kinderopvang, onderwijs, groen, ICT) Open voor werkgevers van 26 mei t/m 31 december 2026 — vraag je werkgever UWV tijdens WW WW-gerechtigden UWV bet"
     }
    ],
@@ -3372,15 +3523,15 @@
    "lang": "nl",
    "title": "AOW en AIO voor migranten 2026 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "persoon. Onvolledige AOW = je opbouwpercentage × het volledige bedrag. Volledige AOW per 1 januari 2027 volgens de SVB: alleenwonend € 1.697,79 bruto per maand (ne"
     }
    ],
@@ -3410,15 +3561,15 @@
    "lang": "nl",
    "title": "Tweestatusstelsel asiel 2026: wat verandert er? | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Voor wie wel leges betaalt: € 263 (was € 254). Gratis narei"
     }
    ],
@@ -3442,15 +3593,15 @@
    "lang": "nl",
    "title": "Bankrekening en contant geld in 2027 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "kennen . Contant geld: wat is nieuw in 2027? De Wet chartaal betalingsverkeer geldt vanaf 1 januari 2027. Grote banken moeten zorgen voor genoeg automaten om geld o"
     }
    ],
@@ -3468,15 +3619,15 @@
    "lang": "nl",
    "title": "Bezwaar maken tegen een overheidsbesluit 2026 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Griffierecht bij uitkeringen en toeslagen: € 56 (was € 54)."
     }
    ],
@@ -3504,15 +3655,15 @@
    "lang": "nl",
    "title": "Zwangerschapsverlof en ouderschapsverlof 2026 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Het maximumdagloon wordt € 316,26 bruto per dag (was € 309,"
     }
    ],
@@ -3535,15 +3686,15 @@
    "lang": "nl",
    "title": "Bol of bbl: verschil, loon en kosten | Gids Nederland",
    "dateModified": "2026-12-12",
-   "age_days": 16,
+   "age_days": 18,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "anciering Een leerbedrijf vinden voor de bbl Toelating Veelgemaakte fouten Bbl-loon vanaf 1 januari 2027: nu officieel Rekenvoorbeelden Handig om te weten bij je we"
     }
    ],
@@ -3562,15 +3713,15 @@
    "lang": "nl",
    "title": "CBR-examen reserveren: theorie en praktijk | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "arts nodig. Zonder besluit kan het praktijkexamen niet worden gereserveerd. Tarief vanaf 1 januari 2027: € 48,50. Mogelijke besluiten: rijgeschikt, rijgeschikt voo"
     }
    ],
@@ -3594,15 +3745,15 @@
    "lang": "nl",
    "title": "Consumentenrechten: retour en garantie | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "en of achteraf betalen De maximale rente op consumptief krediet is 12% en wordt 13% vanaf 1 januari 2027 , ook voor flitskrediet. Te laat bij achteraf betalen? Dan"
     }
    ],
@@ -3628,15 +3779,15 @@
    "lang": "nl",
    "title": "Wajong en werken met een beperking in 2027 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "en kan door mijn beperking niet bijverdienen Vraag bij de gemeente studietoeslag . Vanaf 1 januari 2027 is dat minstens € 397,91 netto per maand vanaf 21 jaar en €"
     }
    ],
@@ -3650,51 +3801,19 @@
    ]
   },
   {
-   "page": "nl/articles/dutch-school-system-basisschool.html",
-   "lang": "nl",
-   "title": "Basisschool in Nederland 2026: leerplicht | Gids Nederland",
-   "dateModified": "2026-12-25",
-   "age_days": 3,
-   "score": 10,
-   "reasons": [
-    "milestone in 34 days (2027-01-31): prepare the update"
-   ],
-   "milestones": [
-    {
-     "date": "2027-01-31",
-     "days": 34,
-     "context": "lijk aan de directeur. Groep 8 in 2027: de hele tijdlijn Stap Datum Voorlopig advies 10 – 31 januari 2027 Doorstroomtoets (1 of 2 dagdelen) 25 januari – 12 februari"
-    }
-   ],
-   "sources": [
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/kosten-basisschool-kind",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/mag-een-basisschool-mijn-kind-schorsen-of-verwijderen",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/moet-mijn-kind-deelnemen-aan-onderwijsactiviteiten-zoals-schoolzwemmen-en-schoolreisjes",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/basisonderwijs/wanneer-krijgt-mijn-kind-onderwijs-in-de-schakelklas-in-het-basisonderwijs",
-    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/leerplicht/leerplicht-schoolvakanties",
-    "https://www.rijksoverheid.nl/themas/onderwijs/basisonderwijs/onderwijs-voor-nieuwkomers",
-    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht",
-    "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht/vraag-en-antwoord/leerplicht/leerplicht-kind-niet-naar-school",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/tijdlijn-schooladvies-2027",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs",
-    "https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/verplichte-doorstroomtoets-basisonderwijs/vraag-en-antwoord/schooladvies-en-doorstroomtoets-basisschool/wanneer-geen-doorstroomtoets-maken"
-   ]
-  },
-  {
    "page": "nl/articles/energy-emergency-fund-2027.html",
    "lang": "nl",
    "title": "Noodfonds Energie 2027: voorwaarden en aanvragen | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 7 days (2027-01-04): prepare the update"
+    "milestone in 5 days (2027-01-04): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-04",
-     "days": 7,
+     "days": 5,
      "context": "mber 2026 Contact met het fonds, vragen stellen en voorbereiden (Noodfonds-check) Maandag 4 januari 2027 Start online aanvragen en aanvragen papieren formulier Vrij"
     }
    ],
@@ -3713,15 +3832,15 @@
    "lang": "nl",
    "title": "Energie bij verhuizen, slimme meter en afsluiten | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "de wet stelt een maximumtarief . Je betaalt niet meer dan iemand met een gasketel. Vanaf 1 januari 2027 moeten alle warmtemeters op afstand af te lezen zijn. Je ma"
     }
    ],
@@ -3744,15 +3863,15 @@
    "lang": "nl",
    "title": "Enschede voor nieuwkomers: gemeente, wonen, hulp | Gids Nederland",
    "dateModified": "2026-12-21",
-   "age_days": 7,
+   "age_days": 9,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "laring van de Belastingdienst. Belangrijk voor 2027: inkomensgegevens over 2024 worden op 1 januari 2027 gewist; voeg je inkomen over 2025 toe (via MijnOverheid of"
     }
    ],
@@ -3781,15 +3900,15 @@
    "lang": "nl",
    "title": "Handige apps voor nieuwkomers in Nederland",
    "dateModified": "2026-12-13",
-   "age_days": 15,
+   "age_days": 17,
    "score": 10,
    "reasons": [
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "ternationale treinreis geboekt in de NS International-app: volgens NS wordt die app vanaf 1 februari 2027 niet meer ondersteund. Open de bevestigingsmail op je telef"
     }
    ],
@@ -3810,15 +3929,15 @@
    "lang": "nl",
    "title": "Huisarts inschrijven, huisartsenpost en kosten | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "18 jaar Geen eigen risico voor alle zorg uit het basispakket SEH-rekening in 2027: vanaf 1 januari 2027 bestaat de rekening uit 2 delen: een bedrag voor het bezoek"
     }
    ],
@@ -3837,15 +3956,15 @@
    "lang": "nl",
    "title": "Huisartsenpost: dokter &#x27;s avonds, &#x27;s nachts en in het weekend",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "zorgverzekeraar. Zie ook de gids over zorgverzekering voor nieuwkomers . Verandering per 1 januari 2027: Rijksoverheid meldt dat de rekening voor een bezoek aan de"
     }
    ],
@@ -3865,15 +3984,15 @@
    "lang": "nl",
    "title": "Erkend referent: werk- of studieverblijf regelen",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Kennismigrant, blauwe kaart en arbeid in loondienst (GVVA):"
     }
    ],
@@ -3895,15 +4014,15 @@
    "lang": "nl",
    "title": "Zzp’er worden 2026: inschrijven bij KVK | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Er komt een rechtsvermoeden van een arbeidsovereenkomst: ve"
     }
    ],
@@ -3932,15 +4051,15 @@
    "lang": "nl",
    "title": "Advocaat met toevoeging 2026: grenzen en kosten | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "bijstand publiceerde op 17 december 2026 de nieuwe normen. Ze gelden voor aanvragen vanaf 1 januari 2027 , met peiljaar 2025 . De korting wordt € 72 (was € 69) en d"
     }
    ],
@@ -3965,15 +4084,15 @@
    "lang": "nl",
    "title": "Medicijnen: recept, kosten en mee op reis | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "betalen, en kijk of je zorgtoeslag klopt. Nieuw in 2027: medicijnen tegen allergie Vanaf 1 januari 2027 vergoedt de basisverzekering antihistaminica en cromonen al"
     }
    ],
@@ -3990,48 +4109,19 @@
    ]
   },
   {
-   "page": "nl/articles/nt2-b1-exam-guide.html",
-   "lang": "nl",
-   "title": "Staatsexamen Nt2 B1 en B2 2026: kosten | Gids Nederland",
-   "dateModified": "2026-12-21",
-   "age_days": 7,
-   "score": 10,
-   "reasons": [
-    "milestone in 19 days (2027-01-16): prepare the update"
-   ],
-   "milestones": [
-    {
-     "date": "2027-01-16",
-     "days": 19,
-     "context": "rvan de uitslag nog komt. 2) Een voorbeeldplanning (fictief examen op 13 maart 2027) Rond 16 januari 2027: aanmelden kan ongeveer 8 weken vóór de examendatum. 13 feb"
-    }
-   ],
-   "sources": [
-    "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp",
-    "https://www.duo.nl/particulier/staatsexamen-nt2/examengeld.jsp",
-    "https://www.duo.nl/particulier/staatsexamen-nt2/hoe-het-staatsexamen-nt2-werkt.jsp",
-    "https://www.duo.nl/particulier/staatsexamen-nt2/uitslag.jsp",
-    "https://www.inburgeren.nl/minder-of-geen-examens/staatsexamen-niveau-b1-of-b2-gehaald.jsp",
-    "https://www.staatsexamensnt2.nl/examen-doen-en-uitslag/herkansen",
-    "https://www.staatsexamensnt2.nl/over-het-staatsexamen-nt2/wat-is-het-staatsexamen-nt2",
-    "https://www.staatsexamensnt2.nl/voorbereiden/examens-oefenen",
-    "https://www.staatsexamensnt2.nl/voorbereiden/extra-tijd-bij-aangepast-examen"
-   ]
-  },
-  {
    "page": "nl/articles/renew-manage-driving-licence.html",
    "lang": "nl",
    "title": "Rijbewijs verlengen, kwijt of beginnerspunten | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "maximaal € 53,65 Spoed maximaal € 93,30 Gezondheidsverklaring, indien nodig € 48,50 vanaf 1 januari 2027 Dit is het maximum voor 2026; je gemeente kan minder vragen"
     }
    ],
@@ -4061,15 +4151,15 @@
    "lang": "nl",
    "title": "Visum familiebezoek 2027: garantstelling | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "5 per persoon per dag inkomen € 2.385 bruto per maand (€ 2.575,80 met vakantiegeld) vanaf 1 januari 2027 Voorbeeld 30 dagen € 1.650 je gast hoeft dit bedrag niet te"
     }
    ],
@@ -4086,15 +4176,15 @@
    "lang": "nl",
    "title": "Schooladvies en doorstroomtoets 2027 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 41 days (2027-02-07): prepare the update"
+    "milestone in 39 days (2027-02-07): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-02-07",
-     "days": 41,
+     "days": 39,
      "context": "ondere situaties: wat als …? De doorstroomtoets valt in de ramadan De ramadan begint rond 7 februari 2027 ; de toetsperiode is 25 januari tot en met 12 februari . De"
     }
    ],
@@ -4118,15 +4208,15 @@
    "lang": "nl",
    "title": "Ziektewet en WIA 2026: loon bij ziekte | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Het maximumdagloon wordt € 316,26 bruto per dag (was € 309,"
     }
    ],
@@ -4163,15 +4253,15 @@
    "lang": "nl",
    "title": "Alleenstaande ouder 2026: alle steun op een rij | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "en deel van het jaar een toeslagpartner, dan telt diens vermogen niet mee. Verwacht je op 1 januari 2027 te veel vermogen, geef het dan direct door in Mijn toeslage"
     }
    ],
@@ -4193,15 +4283,15 @@
    "lang": "nl",
    "title": "Bijstand 2026: bedragen, voorwaarden en plichten | Gids Nederland",
    "dateModified": "2026-12-28",
-   "age_days": 0,
+   "age_days": 2,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "s 2026 en 2027 Aanvragen Werken naast bijstand Dure fouten Bedragen en vermogensgrens per 1 januari 2027 Voorbeelden Bijzondere situaties: wat als …? Veelgestelde v"
     }
    ],
@@ -4210,16 +4300,15 @@
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/fraude-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/hoe-hoog-is-mijn-bijstandsuitkering",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-met-een-eigen-huis-recht-op-bijstand",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-inkomsten-bijstand-afgetrokken",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-dak--en-thuislozen-in-de-bijstand",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/participatiewet/individuele-inkomenstoeslag",
     "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/nieuwe-regels-bijstand-2026-en-2027",
-    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wanneer-heb-ik-recht-op-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-is-de-taaleis-in-de-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/wat-zijn-mijn-rechten-en-plichten-in-de-bijstand",
-    "https://www.rijksoverheid.nl/vraag-en-antwoord/bijstand/welke-regels-gelden-er-voor-de-bijstand-voor-jongeren"
+    "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/bijstand/regels-voor-bijstand"
    ]
   },
   {
@@ -4227,15 +4316,15 @@
    "lang": "nl",
    "title": "Bijzondere bijstand en inkomenstoeslag 2026 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "t nihil Ter vergelijking: de bijstandsnorm per maand (inclusief vakantietoeslag) is vanaf 1 januari 2027 volgens de Rijksoverheid € 1.448,05 voor een alleenstaande"
     }
    ],
@@ -4253,19 +4342,56 @@
    ]
   },
   {
+   "page": "nl/articles/student-debt-repayment-duo.html",
+   "lang": "nl",
+   "title": "Studieschuld DUO 2027: maandbedrag en minder betalen",
+   "dateModified": "2026-12-30",
+   "age_days": 0,
+   "score": 10,
+   "reasons": [
+    "milestone in 1 days (2026-12-31): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2026-12-31",
+     "days": 1,
+     "context": "maand, en de achterstand is binnen 2 jaar afgelost. DUO rekende tussen 1 augustus 2024 en 31 december 2026 geen rente over betalingsregelingen; wat daarna geldt, heef"
+    }
+   ],
+   "sources": [
+    "https://duo.nl/particulier/betalingsachterstand/betalingsachterstand-in-het-buitenland.jsp",
+    "https://duo.nl/particulier/betalingsachterstand/betalingsachterstand-in-nederland.jsp",
+    "https://duo.nl/particulier/betalingsachterstand/wat-te-doen-bij-betalingsachterstand.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/aflosvrije-periode.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/kwijtschelding.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/maandbedrag-verlagen.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/schuldhulp-en-schuldsanering.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/u-studeert-nog.jsp",
+    "https://duo.nl/particulier/minder-of-niets-aflossen/verlegging-peiljaar.jsp",
+    "https://duo.nl/particulier/rekenhulp-studiefinanciering.jsp#/nl/terugbetalen",
+    "https://duo.nl/particulier/rente.jsp",
+    "https://duo.nl/particulier/studiefinanciering/gift-of-terugbetalen.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/berekening-maandbedrag.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/terugbetalingsregels.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/uw-inkomen.jsp",
+    "https://duo.nl/particulier/studieschuld-terugbetalen/zo-werkt-terugbetalen.jsp",
+    "https://duo.nl/particulier/tegemoetkoming-gemiste-basisbeurs.jsp"
+   ]
+  },
+  {
    "page": "nl/articles/study-in-netherlands-universities-costs-international.html",
    "lang": "nl",
    "title": "Studeren in Nederland: instellingen, kosten en verblijf",
    "dateModified": "2026-12-23",
-   "age_days": 5,
+   "age_days": 7,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Leges verblijfsvergunning studie: € 263 (was € 254). Het zo"
     }
    ],
@@ -4286,15 +4412,15 @@
    "lang": "nl",
    "title": "Huurrechten 2026: huurverhoging en waarborgsom | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Maximale jaarlijkse verhoging: vrije sector 4,1% en middenh"
     }
    ],
@@ -4334,15 +4460,15 @@
    "lang": "nl",
    "title": "Verkeersboete CJIB: betalen, termijnen en beroep | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "keerplaats zonder kaart € 410 — Exclusief € 9 administratiekosten. De bedragen stegen per 1 januari 2027 met 2,7%. Het gaat om de snelheid na correctie; bij wegwerk"
     }
    ],
@@ -4364,15 +4490,15 @@
    "lang": "nl",
    "title": "WW-uitkering 2026: voorwaarden, duur en hoogte | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 4 days (2027-01-01): prepare the update"
+    "milestone in 2 days (2027-01-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-01-01",
-     "days": 4,
+     "days": 2,
      "context": "Vanaf 1 januari 2027 Het maximumdagloon wordt € 316,26 bruto per dag (was € 309,"
     }
    ],
@@ -4401,15 +4527,15 @@
    "lang": "nl",
    "title": "Stemmen met verblijfsvergunning, maart 2027 | Gids Nederland",
    "dateModified": "2026-12-25",
-   "age_days": 3,
+   "age_days": 5,
    "score": 10,
    "reasons": [
-    "milestone in 35 days (2027-02-01): prepare the update"
+    "milestone in 33 days (2027-02-01): prepare the update"
    ],
    "milestones": [
     {
      "date": "2027-02-01",
-     "days": 35,
+     "days": 33,
      "context": "mand die passen verzamelt. Stemmen ronselen is strafbaar. Data om te onthouden Datum Wat? 1 februari 2027 Je inschrijving op deze dag bepaalt of je mag stemmen Uiter"
     }
    ],
@@ -4423,6 +4549,38 @@
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkiezingen/wat-heb-ik-nodig-om-te-stemmen",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkiezingen/waterschapsverkiezingen",
     "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkiezingen/wie-mag-stemmen"
+   ]
+  },
+  {
+   "page": "nl/articles/waste-recycling-municipality.html",
+   "lang": "nl",
+   "title": "Afval scheiden: wat hoort waar en grofvuil | Gids Nederland",
+   "dateModified": "2026-12-25",
+   "age_days": 5,
+   "score": 10,
+   "reasons": [
+    "milestone in 44 days (2027-02-12): prepare the update"
+   ],
+   "milestones": [
+    {
+     "date": "2027-02-12",
+     "days": 44,
+     "context": "innemen. Bron: rijksoverheid.nl Ik wil koffie of eten in mijn eigen beker of bakje Vanaf 12 februari 2027 moeten verkopers dat accepteren bij eten en drinken dat kla"
+    }
+   ],
+   "sources": [
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/kan-ik-eten-en-drinken-afhalen-in-mijn-eigen-beker-of-bakje",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/plastic-afval-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/vape-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-klein-chemisch-afval-kca-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-ongebruikte-medicijnen-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-oude-en-gebruikte-huishoudelijke-apparaten-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/waar-kan-ik-oude-kleding-en-textiel-inleveren",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/wat-kan-ik-doen-met-bouwafval-en-sloopafval",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/wat-kan-ik-doen-met-grofvuil",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/wat-moet-ik-doen-met-mijn-bedrijfsafval",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/welk-afval-mag-ik-bij-het-oud-papier-doen",
+    "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/afval/welk-afval-mag-ik-door-de-wc-of-gootsteen-spoelen"
    ]
   }
  ]

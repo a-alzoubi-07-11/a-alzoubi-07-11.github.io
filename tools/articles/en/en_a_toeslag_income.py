@@ -14,3 +14,34 @@ faq=[('Do I report net or gross income?','Your assessment income; for employees 
 src_labels=['Dienst Toeslagen · What income do you use to calculate my allowance for 2026? (Dutch)','Dienst Toeslagen · Reporting changes for your allowance (Dutch)','Dienst Toeslagen · I want to report a change (Dutch)','Belastingdienst · My income changes – must I report it? (Dutch)','Dienst Toeslagen · What is my assessment income? (Dutch)','Dienst Toeslagen · Allowance changes 2026 (Dutch)','Dienst Toeslagen · Can I get a payment plan? (Dutch)','Dienst Toeslagen · Personal payment plan for allowances (Dutch)','Dienst Toeslagen · How can I repay an allowance? (Dutch)','Dienst Toeslagen · Allowances trial calculation (Dutch)','Dienst Toeslagen · Allowance service points (Dutch)'],
 src_note='All rules checked on the Dienst Toeslagen (Belastingdienst) pages on 4 October 2026. Amounts and limits can change; always go by your own letter and Mijn toeslagen.',
 )
+
+#deepen-2026-12-30 (mirrors the AR/NL block; Dienst Toeslagen re-read 30-12-2026)
+from a_student_finance import T
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+EN['src_labels'][5] = 'Dienst Toeslagen · What changes in 2027 for your allowances? (Dutch)'
+_rep(EN, 'body', '<li>A new calculation follows within 5 weeks.</li>', '<li>Within 4 weeks you hear the new amount you will get or have to pay.</li>')
+_rep(EN, 'body', '<li>According to the page on allowance changes 2026, there is a limit (€121 per allowance) below which a recovery at the <strong>final calculation</strong> is not collected. <strong>Corrections to the advance are always recovered.</strong> Check the official page, because limits can change.</li>', '')
+EN['body'] += ('<h2 id="y2027">Allowances in 2027: what is new?</h2><ul>'
+'<li><strong>Estimate for 2027:</strong> if you reported your 2026 income, the Allowances office uses it; otherwise, for example, your 2025 tax assessment or pay data, plus a small increase because wages usually rise. You see the estimate in Mijn toeslagen under «Meldingen». If your work changes, make your own estimate.</li>'
+'<li><strong>Lower asset limits from 1 January 2027</strong> for healthcare allowance and child budget: €119,122 without an allowance partner (was €146,011) and €158,748 with one (was €184,633).</li>'
+'<li><strong>New allowance partner rule:</strong> from 1 January 2027 you are no longer allowance partners only because you live with another adult at the same address where a minor child of one of you is registered. You can still be partners for another reason.</li>'
+'<li><strong>Childcare allowance 2027:</strong> maximum hourly rates day care €11.60, out-of-school care €10.31, childminder €8.77.</li>'
+'<li><strong>Rent allowance:</strong> about the same for most people. If you host a refugee from Ukraine, that person counts as a co-resident from 2027; with income or assets your rent allowance can go down.</li></ul>'
+'<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Amounts from the Allowances office pages.</p>'
++T([['Repaying €1,200 healthcare allowance','Payment arrangement up to 24 months: at least €50 a month, or €100 if you want to finish in 1 year.'],
+    ['Repaying €300 and receiving €400 child budget each month','You can ask to offset it against your child budget.'],
+    ['Cannot repay in 24 months, owns a house','Apply for a personal payment arrangement with the form, at most 72 months. Acknowledgement within 10 working days, decision within 8 weeks.'],
+    ['Single person with €125,000 savings on 1 January 2027','Above the €119,122 limit: no healthcare allowance and no child budget in 2027.'],
+    ['Mother with child and an adult friend at the same address','From 2027 that alone does not make them allowance partners; the allowance may go up. Check whether there is another reason for partnership.'],
+    ['Day care at €12 an hour in 2027','Allowance only up to €11.60 an hour; you pay the €0.40 above it yourself.']],
+   ['Situation','What it means']))
+EN['faq'] += [('How does the Allowances office estimate my income for 2027?','With your reported 2026 income, or your 2025 tax assessment or pay data, plus a small increase. You see it in Mijn toeslagen under «Meldingen».'),
+('Did the asset limits change in 2027?','Yes, lower: €119,122 without and €158,748 with an allowance partner, for healthcare allowance and child budget.'),
+('What changes in allowance partnership in 2027?','Two adults at the same address with a registered minor child of one of them are no longer partners for that reason alone.'),
+('Can I take longer than 24 months to repay?','Yes, with a personal payment arrangement if 24 months is not possible; for example up to 72 months with a house.'),
+('When will I hear back after a change?','Within 4 weeks you hear the new amount.'),
+('Can I offset the debt against another allowance?','Yes, you can ask to offset it against another allowance, such as child budget. Call the Allowances office.'),
+('Can I still change 2025 in the app?','No, changes for 2025 or earlier go through Mijn toeslagen, not the app. For 2024 or earlier call the BelastingTelefoon.'),
+('What are the maximum childcare hourly rates in 2027?','Day care €11.60, out-of-school care €10.31, childminder €8.77.')]
+EN['src_note'] = 'Allowances office (Belastingdienst) pages re-checked on 30 December 2026, including the page on 2027. The page on allowance changes 2026 is no longer online; we removed the €121 limit that came from it. Always go by your own letter and Mijn toeslagen.'

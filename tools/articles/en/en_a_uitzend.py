@@ -14,3 +14,27 @@ faq=[('Who is my employer as a temp worker?','The temp agency: it signs the cont
 src_labels=['Rijksoverheid · What working conditions do I have as a temp worker? (Dutch)','Rijksoverheid · Is my pay continued if I am sick as a temp worker? (Dutch)','Rijksoverheid · When does my temporary contract become permanent? (Dutch)','Rijksoverheid · Stricter rules for temp agencies from 2027 (Dutch)','Rijksoverheid · What working conditions do I have as a payroll worker? (Dutch)','Rijksoverheid · More security for people with a flex contract (7-7-2026) (Dutch)','Dutch Labour Authority · Reporting (Dutch)'],
 src_note='Rules and dates checked on the Rijksoverheid on 4 October 2026. Phases and continued pay in sickness depend on the temp collective agreement (ABU or NBBU). This is general information, not legal advice.',
 )
+
+#deepen-2026-12-30 (mirrors the AR/NL block; Rijksoverheid re-read 30-12-2026)
+from a_student_finance import T
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep(EN, 'body', 'According to the government, with this law (passed on <strong>7 July 2026</strong>, introduction <strong>1 January 2028</strong>) temp workers get at least equivalent working conditions as the client’s employees, and the most insecure phases are shortened from <strong>one and a half years to 1 year</strong>. Until that date the current rules apply.',
+ 'According to the government, with this law (passed on <strong>7 July 2026</strong>) temp workers get at least equivalent working conditions as the client’s employees. <strong>This part starts earlier: on 31 December 2026.</strong> Shortening the most insecure phases from <strong>one and a half years to 1 year</strong> starts with the rest of the law on <strong>1 January 2028</strong>.')
+EN['body'] += ('<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Rules from the Rijksoverheid.</p>'
++T([['Temp worker next to permanent colleagues in the same job','Same pay, travel allowance, working and rest times, breaks, overtime, public holidays, night shifts and holiday length, unless the collective agreement says otherwise. From 31 December 2026 the law sets equivalent working conditions.'],
+    ['Ill while the contract continues','After 1 or 2 waiting days the agency continues your pay. If the contract ends during illness, Sickness Benefits from UWV may follow.'],
+    ['Client ends the contract on the first day of illness (agency clause, no collective agreement)','From the 2nd day of illness possibly entitled to Sickness Benefits from UWV.'],
+    ['Agency asks a €50 registration fee','Not allowed: an agency may not ask money or anything in return. Report it to the Netherlands Labour Authority.'],
+    ['Payroll worker, colleagues get a 13th month','At least the same conditions: 13th month, holidays, training; no agency phases.'],
+    ['Agency that wants to keep working in 2027','Wtta from 1 January 2027: apply before 1 July 2027 with a certificate of conduct (VOG) and a €100,000 deposit. From 1 January 2028 a fine for agency and client without admission.']],
+   ['Situation','What it means']))
+EN['faq'] += [('When do equivalent working conditions for temp workers start by law?','On 31 December 2026. The rest of the Flex Workers Security Act, including shorter phases, starts on 1 January 2028.'),
+('Do I get waiting days when ill?','If your contract continues, the agency pays after 1 or 2 waiting days, according to the collective agreement.'),
+('Whom do I report sick to?','The agency and the company where you work, both.'),
+('When do I get Sickness Benefits if my contract ends because of illness?','If the client ends the contract as soon as you fall ill, you may be entitled from the 2nd day of illness. Apply at UWV.'),
+('What is the difference between agency and payroll work for my conditions?','A payroll worker has at least the same conditions and legal position as the client’s employees, without agency phases, and a right to an adequate pension scheme.'),
+('What does an agency need for admission in 2027?','A certificate of conduct (VOG), a €100,000 deposit and proof that it follows the rules, such as the minimum wage. Apply before 1 July 2027.'),
+('Is a client fined for using an agency without admission?','From 1 January 2028 the Labour Authority fines agencies without admission and the clients that use them.'),
+('May I be sent to a company where there is a strike?','No, you may not work at companies where there is a strike or an occupation.')]
+EN['src_note'] = 'Rijksoverheid pages on agency work, payroll, illness, the chain rule, the Wtta and the Flex Workers Security Act re-checked on 30 December 2026. Phases and sick pay depend on the agency collective agreement (ABU or NBBU). This is general information, not legal advice.'

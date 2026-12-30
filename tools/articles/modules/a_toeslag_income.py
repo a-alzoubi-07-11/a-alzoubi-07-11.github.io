@@ -104,3 +104,58 @@ src_note='Alle regels gecontroleerd op de pagina’s van Dienst Toeslagen (Belas
 #xlink
 AR['body']+='<p><strong>مصطلح غير مفهوم في رسالتك؟</strong> ابحث عنه في <a href="/articles/dutch-government-terms-glossary.html">قاموس المصطلحات الحكومية الهولندية</a> (141 مصطلحاً مع النطق والمعنى).</p><p><strong>جرّب الحاسبة:</strong> <a href="/calculators/zorgtoeslag.html">حاسبة zorgtoeslag 2026</a> تقدّر مرتجعك الضريبي من دخلك وأصولك.</p><p><strong>جرّب الحاسبة:</strong> <a href="/calculators/kindgebonden-budget.html">حاسبة kindgebonden budget 2026</a> تقدّر المبلغ حسب الدخل وعدد الأطفال وأعمارهم.</p>'
 NL['body']+='<p><strong>Een woord in uw brief niet begrepen?</strong> Zoek het op in <a href="/nl/articles/dutch-government-terms-glossary.html">Overheidstaal uitgelegd</a> (141 begrippen met het Arabische woord).</p><p><strong>Probeer de rekenhulp:</strong> <a href="/nl/calculators/zorgtoeslag.html">Zorgtoeslag berekenen 2026</a> geeft een schatting op basis van inkomen en vermogen.</p><p><strong>Probeer de rekenhulp:</strong> <a href="/nl/calculators/kindgebonden-budget.html">Kindgebonden budget berekenen 2026</a> geeft een schatting per jaar en maand.</p>'
+
+#deepen-2026-12-30 (Dienst Toeslagen pages re-read 30-12-2026; the 2026 changes page is offline, replaced by the 2027 page)
+def _rep(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+SRC[5] = ('Dienst Toeslagen · Wat verandert er in 2027 voor uw toeslagen?', 'https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen-2027/topics/veranderingen-toeslagen-2027')
+_rep(AR, 'body', '<li>انتظر الحسبة الجديدة (خلال 5 أسابيع)، وقارنها بما توقعت.</li>', '<li>خلال 4 أسابيع يصلك رد بالمبلغ الجديد الذي ستحصل عليه أو تدفعه. قارنه بما توقعت.</li>')
+_rep(NL, 'body', '<li>Binnen 5 weken volgt een nieuwe berekening.</li>', '<li>Binnen 4 weken krijg je bericht over het nieuwe bedrag dat je krijgt of moet betalen.</li>')
+_rep(AR, 'body', '<li>Belastingdienst أعلنت ضمن تغييرات 2026 حداً لا تسترد تحته المبالغ الصغيرة في <strong>الحسبة النهائية</strong> (121 يورو لكل بدل حسب صفحة تغييرات 2026). <strong>تصحيحات الدفعات المقدمة خلال السنة تُسترد دائماً</strong>. اقرأ الصفحة الرسمية في المصادر لأن الحد قد يتغير.</li>', '')
+_rep(NL, 'body', '<li>Volgens de pagina Veranderingen toeslagen 2026 geldt een grens (€121 per toeslag) waaronder een terugvordering bij de <strong>definitieve berekening</strong> niet wordt geïnd. <strong>Correcties op het voorschot worden altijd teruggevorderd.</strong> Controleer de officiële pagina, want grenzen kunnen wijzigen.</li>', '')
+AR['body'] += ('<h2 id="y2027">المرتجعات الضريبية في 2027: ما الجديد؟</h2><ul>'
+'<li><strong>تقدير دخلك لعام 2027:</strong> إن أبلغت عن دخل 2026 تستعمله Dienst Toeslagen، وإلا تستعمل بيانات ضريبة 2025 أو بيانات راتبك، وتزيد عليه قليلاً لأن الرواتب ترتفع عادة. ترى هذا التقدير في Mijn toeslagen تحت «Meldingen». إن تغيّر عملك فأدخل تقديرك أنت.</li>'
+'<li><strong>حد الممتلكات أقل من 1 يناير 2027</strong> لمرتجع الرعاية الصحية (zorgtoeslag) والميزانية المرتبطة بالأطفال (kindgebonden budget): 119,122 يورو بلا شريك (كان 146,011)، و158,748 يورو مع شريك (كان 184,633).</li>'
+'<li><strong>قاعدة جديدة للشريك:</strong> من 1 يناير 2027 لا تُعتبران شريكين في المرتجعات الضريبية لمجرد أنكما بالغان على نفس العنوان ومعكما طفل قاصر مسجل لأحدكما. قد تكونان شريكين لسبب آخر.</li>'
+'<li><strong>مرتجع رعاية الأطفال 2027:</strong> الحد الأقصى للساعة: الحضانة اليومية 11.60 يورو، ما بعد المدرسة 10.31 يورو، الحاضنة المنزلية 8.77 يورو.</li>'
+'<li><strong>مرتجع السكن:</strong> لمعظم الناس يبقى تقريباً كما هو. من يستضيف لاجئاً أوكرانياً يُحسب الضيف من 2027 ساكناً معه، وقد ينقص المرتجع إن كان له دخل أو ممتلكات.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> الأرقام من صفحات Dienst Toeslagen.</p>'
++T([['عليك إرجاع 1,200 يورو من مرتجع الرعاية الصحية','ترتيب دفع حتى 24 شهراً: 50 يورو شهرياً على الأقل، أو 100 يورو إن أردت الانتهاء في سنة.'],
+    ['عليك إرجاع 300 يورو وتحصل شهرياً على 400 يورو kindgebonden budget','يمكنك طلب خصم الـ300 من الـkindgebonden budget بدل الدفع.'],
+    ['لا تستطيع الدفع خلال 24 شهراً ولديك بيت ملك','اطلب ترتيباً شخصياً بالاستمارة؛ قد يصل حتى 72 شهراً. تأكيد الاستلام خلال 10 أيام عمل والقرار خلال 8 أسابيع.'],
+    ['شخص وحيد لديه مدخرات 125,000 يورو في 1 يناير 2027','فوق الحد 119,122 يورو: لا zorgtoeslag ولا kindgebonden budget في 2027.'],
+    ['أم مع طفل وصديق بالغ على نفس العنوان','من 2027 هذا وحده لا يجعلهما شريكين في المرتجعات الضريبية؛ قد يرتفع المبلغ. تحقق إن كان هناك سبب آخر للشراكة.'],
+    ['حضانة يومية بسعر 12 يورو للساعة في 2027','المرتجع يُحسب حتى 11.60 يورو للساعة فقط؛ الـ0.40 يورو الزائدة تدفعها بنفسك.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="y2027">Toeslagen in 2027: wat is nieuw?</h2><ul>'
+'<li><strong>Schatting voor 2027:</strong> heb je je inkomen over 2026 doorgegeven, dan gebruikt Dienst Toeslagen dat; anders bijvoorbeeld je belastingaanslag over 2025 of loongegevens, plus een kleine verhoging omdat lonen meestal stijgen. Je ziet de schatting in Mijn toeslagen onder «Meldingen». Verandert je werk, maak dan zelf een schatting.</li>'
+'<li><strong>Lagere vermogensgrenzen per 1 januari 2027</strong> voor zorgtoeslag en kindgebonden budget: € 119.122 zonder toeslagpartner (was € 146.011) en € 158.748 met toeslagpartner (was € 184.633).</li>'
+'<li><strong>Nieuwe regel toeslagpartner:</strong> vanaf 1 januari 2027 ben je geen toeslagpartners alleen omdat je met een andere volwassene op hetzelfde adres woont waar ook een minderjarig kind van een van jullie staat ingeschreven. Je kunt om een andere reden nog wel toeslagpartners zijn.</li>'
+'<li><strong>Kinderopvangtoeslag 2027:</strong> maximale uurprijzen dagopvang € 11,60, buitenschoolse opvang € 10,31, gastouderopvang € 8,77.</li>'
+'<li><strong>Huurtoeslag:</strong> voor de meeste mensen ongeveer hetzelfde. Vang je een vluchteling uit Oekraïne op, dan telt die vanaf 2027 mee als medebewoner; met inkomen of vermogen kan je huurtoeslag lager worden.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Bedragen van de pagina’s van Dienst Toeslagen.</p>'
++T([['€ 1.200 zorgtoeslag terugbetalen','Betalingsregeling tot 24 maanden: minstens € 50 per maand, of € 100 als je in 1 jaar klaar wilt zijn.'],
+    ['€ 300 terugbetalen en elke maand € 400 kindgebonden budget','Je kunt vragen het te verrekenen met je kindgebonden budget.'],
+    ['Niet in 24 maanden terug te betalen, met een eigen huis','Persoonlijke betalingsregeling aanvragen met het formulier, maximaal 72 maanden. Ontvangstbevestiging binnen 10 werkdagen, besluit binnen 8 weken.'],
+    ['Alleenstaande met € 125.000 spaargeld op 1 januari 2027','Boven de grens van € 119.122: geen zorgtoeslag en geen kindgebonden budget in 2027.'],
+    ['Moeder met kind en een volwassen vriend op hetzelfde adres','Vanaf 2027 maakt dat alleen hen geen toeslagpartners; de toeslag kan hoger worden. Check of er een andere reden voor partnerschap is.'],
+    ['Dagopvang van € 12 per uur in 2027','Toeslag alleen over maximaal € 11,60 per uur; de € 0,40 erboven betaal je zelf.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('كيف تقدّر Dienst Toeslagen دخلي لعام 2027؟','من دخل 2026 الذي أبلغت عنه، أو من بيانات ضريبة 2025 أو الراتب، مع زيادة صغيرة. التقدير في Mijn toeslagen تحت «Meldingen».'),
+('هل تغيّر حد الممتلكات في 2027؟','نعم، صار أقل: 119,122 يورو بلا شريك و158,748 يورو مع شريك، لمرتجع الرعاية الصحية والـkindgebonden budget.'),
+('ما الذي تغيّر في قاعدة الشريك في 2027؟','لم يعد البالغان على نفس العنوان مع طفل قاصر مسجل لأحدهما شريكين لهذا السبب وحده.'),
+('هل يمكن أن أدفع الدين خلال أكثر من 24 شهراً؟','نعم، بترتيب دفع شخصي إن لم تستطع في 24 شهراً؛ حتى 72 شهراً مثلاً إن كان لديك بيت لا يسهل بيعه.'),
+('متى يصلني رد بعد تغيير دخلي؟','خلال 4 أسابيع يصلك رد بالمبلغ الجديد.'),
+('هل أستطيع خصم الدين من مرتجع آخر؟','نعم، يمكنك طلب خصمه من مرتجع آخر تحصل عليه، مثل الـkindgebonden budget. اتصل بـDienst Toeslagen.'),
+('هل أستطيع تغيير بيانات 2025 في التطبيق؟','لا، تغييرات 2025 أو ما قبلها لم تعد ممكنة في التطبيق، بل في Mijn toeslagen. ولـ2024 أو ما قبلها اتصل بـBelastingTelefoon.'),
+('كم الحد الأقصى لسعر الساعة في الحضانة 2027؟','الحضانة اليومية 11.60 يورو، ما بعد المدرسة 10.31 يورو، الحاضنة المنزلية 8.77 يورو.')]
+NL['faq'] += [('Hoe schat Dienst Toeslagen mijn inkomen voor 2027?','Met je doorgegeven inkomen over 2026, of je belastingaanslag over 2025 of loongegevens, plus een kleine verhoging. Je ziet het in Mijn toeslagen onder «Meldingen».'),
+('Zijn de vermogensgrenzen veranderd in 2027?','Ja, lager: € 119.122 zonder en € 158.748 met toeslagpartner, voor zorgtoeslag en kindgebonden budget.'),
+('Wat verandert er aan het toeslagpartnerschap in 2027?','Twee volwassenen op hetzelfde adres met een ingeschreven minderjarig kind van een van hen zijn daardoor alleen geen toeslagpartners meer.'),
+('Kan ik langer dan 24 maanden over terugbetalen doen?','Ja, met een persoonlijke betalingsregeling als het niet in 24 maanden lukt; bijvoorbeeld tot 72 maanden bij een eigen huis.'),
+('Wanneer hoor ik iets na een wijziging?','Binnen 4 weken krijg je bericht over het nieuwe bedrag.'),
+('Kan ik de schuld verrekenen met een andere toeslag?','Ja, je kunt vragen het te verrekenen met een andere toeslag, zoals kindgebonden budget. Bel Dienst Toeslagen.'),
+('Kan ik 2025 nog in de app wijzigen?','Nee, wijzigingen voor 2025 of eerder doe je in Mijn toeslagen, niet meer in de app. Voor 2024 of eerder bel je de BelastingTelefoon.'),
+('Wat zijn de maximale uurprijzen kinderopvang in 2027?','Dagopvang € 11,60, buitenschoolse opvang € 10,31, gastouderopvang € 8,77.')]
+AR['src_note'] = 'راجعنا صفحات Dienst Toeslagen (Belastingdienst) في 30 ديسمبر 2026، ومنها صفحة تغييرات 2027. صفحة تغييرات 2026 لم تعد متاحة، فحذفنا الحد 121 يورو الذي أخذناه منها. اعتمد دائماً على رسالتك وعلى Mijn toeslagen.'
+NL['src_note'] = 'Pagina’s van Dienst Toeslagen (Belastingdienst) opnieuw gecontroleerd op 30 december 2026, waaronder de pagina over 2027. De pagina Veranderingen toeslagen 2026 staat niet meer online; de grens van € 121 die daaruit kwam, hebben we weggehaald. Ga altijd uit van je eigen brief en Mijn toeslagen.'

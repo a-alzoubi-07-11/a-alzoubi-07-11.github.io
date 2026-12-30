@@ -51,8 +51,8 @@
 - [x] nt2-b1-exam-guide (2026-12-21)
 - [x] prinsjesdag-2026-changes | FAQ 6 | examples 0 | tools/articles/modules/a_prinsjesdag.py | done 2026-12-22 (freshness run, FAQ 16)
 - [x] social-assistance-bijstand | FAQ 6 | examples 0 | tools/articles/modules/a_bijstand.py | done 2026-12-28
-- [ ] temporary-agency-work-rights | FAQ 6 | examples 0 | tools/articles/modules/a_uitzend.py
-- [ ] toeslagen-income-update | FAQ 6 | examples 0 | tools/articles/modules/a_toeslag_income.py
+- [x] temporary-agency-work-rights | FAQ 6 | examples 0 | tools/articles/modules/a_uitzend.py | done 2026-12-30
+- [x] toeslagen-income-update | FAQ 6 | examples 0 | tools/articles/modules/a_toeslag_income.py | done 2026-12-30
 - [x] unemployment-benefit-ww (2026-12-21)
 - [ ] zero-hours-contract | FAQ 6 | examples 0 | tools/articles/modules/a_zero_hours.py
 - [ ] permanent-residence-asylum-route | FAQ 6 | examples 1 | tools/articles/modules/a_permres_asiel.py
