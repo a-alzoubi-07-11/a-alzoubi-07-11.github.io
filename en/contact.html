@@ -28,7 +28,7 @@ window.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_pe
 .hero{padding:55px 5px 22px}.tag{color:#0059b8;font-weight:800;font-size:12px;letter-spacing:.08em}.hero h1{font-size:clamp(38px,8vw,64px);line-height:1.05;letter-spacing:-.055em;margin:10px 0 14px}.hero>p{max-width:760px;color:var(--muted);font-size:17px}
 .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:var(--shadow);margin:0 0 18px}.card h2{margin:0 0 8px;font-size:23px}.muted{color:var(--muted)}
 .form{display:grid;gap:14px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:7px}.field label{font-weight:800;font-size:14px}.field input,.field textarea,.field select{width:100%;border:1px solid #d2d2d7;background:#fbfbfd;border-radius:15px;padding:13px 14px;font:inherit;color:var(--text);outline:none;transition:.2s}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 4px #0071e31a}.field textarea{min-height:150px;resize:vertical}
-.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:999px;padding:12px 18px;font-weight:800;font:inherit;cursor:pointer}.primary{background:var(--blue);color:#fff}.secondary{background:#eef0f3;color:var(--text)}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:999px;padding:12px 18px;font-weight:800;font:inherit;cursor:pointer}.primary{background:#15803d;color:#fff}.primary:hover{background:#116530}.primary:disabled{opacity:.6}.secondary{background:#eef0f3;color:var(--text)}
 .status{display:none;padding:12px 14px;border-radius:14px;background:#eaf7ee;color:#176b2d;font-weight:700}.status.show{display:block}
 .socials{display:grid;gap:11px}.social{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--text);background:#fff;transition:.2s}.social:hover{transform:translateY(-2px);box-shadow:0 10px 25px #0000000b}.icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#f2f2f7;color:#1d1d1f;font-size:20px}.social strong{display:block}.social span{display:block;color:var(--muted);font-size:12px}
 .note{font-size:13px;color:var(--muted);margin-top:12px}.contact-link{display:inline-flex;margin-top:10px;color:var(--blue);font-weight:800;text-decoration:none}
@@ -55,7 +55,7 @@ window.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_pe
 <div>
 <div class="card">
 <h2><i class=gi-mail aria-hidden=true></i> Contact form</h2><a class="contact-email" href="mailto:info@gidsnederland.nl">Official email address: info@gidsnederland.nl</a>
-<p class="muted">Write your message and we will turn it into a clear email. Do not share sensitive data.</p>
+<p class="muted">Write your message and press “Send”. Do not share sensitive data.</p>
 <form class="form" id="contactForm">
 <div class="row">
 <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
@@ -64,10 +64,10 @@ window.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_pe
 <div class="field"><label for="topic">Subject</label>
 <select id="topic" name="topic"><option value="suggestion">Suggestion</option><option value="correction">Correction or update</option><option value="collaboration">Cooperation</option><option value="other">Other</option></select></div>
 <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
-<div class="actions"><button class="btn primary" type="submit"><i class=gi-clipboard aria-hidden=true></i> Prepare message</button><button class="btn secondary" type="reset">Clear</button></div>
+<div class="actions"><button class="btn primary" type="submit">Send message</button><button class="btn secondary" type="reset">Clear</button></div>
 <div class="status" id="status" role="status"></div>
 </form>
-<p class="note">The button opens your email program with a prepared message. Check it and send it yourself; the website sends nothing automatically. Do not share sensitive data.</p>
+<p class="note">Your message goes straight to the publisher and is kept on Cloudflare for up to 180 days. <a href="/en/privacy.html#hosting">Privacy</a>.</p>
 </div>
 
 <div class="card"><h2><i class=gi-search aria-hidden=true></i> Report an error or update</h2><p class="muted">State the page, the information that needs changing and, if possible, the official source. That way the content can be updated accurately.</p></div>
@@ -87,5 +87,5 @@ window.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_pe
 </main>
 
 <script src="/assets/chatbot.js?v=7" defer></script>
-<script src="/assets/contact-static.js?v=4" defer></script><footer><nav class="site-footer-nav" aria-label="Footer"><a href="/en/">Home</a><a href="/en/articles.html">Guides</a><a href="/en/tools.html">Calculators</a><a href="/en/about.html">About</a><a href="/en/contact.html">Contact</a><a href="/en/privacy.html">Privacy</a><a href="/en/editorial-policy.html">Editorial policy</a><a href="/en/affiliate-disclosure.html">Affiliate disclosure</a><a href="/en/privacy.html#cookie-settings" data-cookie-settings="">Cookie settings</a></nav><p class="legal-line">Publisher, responsible for the content: Ahmad Alzoubi. Independent website, not a government or official body. The information is general and <a href="/en/privacy.html#disclaimer">not legal advice</a>.</p></footer><script src="/assets/site-chrome.js?v=15" defer></script>
+<script src="/assets/contact-static.js?v=5" defer></script><footer><nav class="site-footer-nav" aria-label="Footer"><a href="/en/">Home</a><a href="/en/articles.html">Guides</a><a href="/en/tools.html">Calculators</a><a href="/en/about.html">About</a><a href="/en/contact.html">Contact</a><a href="/en/privacy.html">Privacy</a><a href="/en/editorial-policy.html">Editorial policy</a><a href="/en/affiliate-disclosure.html">Affiliate disclosure</a><a href="/en/privacy.html#cookie-settings" data-cookie-settings="">Cookie settings</a></nav><p class="legal-line">Publisher, responsible for the content: Ahmad Alzoubi. Independent website, not a government or official body. The information is general and <a href="/en/privacy.html#disclaimer">not legal advice</a>.</p></footer><script src="/assets/site-chrome.js?v=15" defer></script>
 </body></html>
