@@ -1,6 +1,6 @@
 {
  "language": "en",
- "count": 140,
+ "count": 141,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "Housing and daily life",
@@ -1606,6 +1606,19 @@
     "en": "https://gidsnederland.nl/en/articles/special-education-passend-onderwijs.html"
    },
    "updated": "2026-12-25"
+  },
+  {
+   "id": "student-debt-repayment-duo",
+   "title": "Repaying your DUO student debt in 2027",
+   "summary": "When DUO repayment starts, what you pay by income (4% or 12%), the 2027 interest, paying less or nothing for up to 5 years, and when the rest is cancelled.",
+   "url": "https://gidsnederland.nl/en/articles/student-debt-repayment-duo.html",
+   "topic": "education",
+   "topic_label": "Study and education",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/student-debt-repayment-duo.html",
+    "nl": "https://gidsnederland.nl/nl/articles/student-debt-repayment-duo.html",
+    "en": "https://gidsnederland.nl/en/articles/student-debt-repayment-duo.html"
+   }
   },
   {
    "id": "student-finance",

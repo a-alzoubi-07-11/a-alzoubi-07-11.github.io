@@ -1,0 +1,484 @@
+slug: student-debt-repayment-duo
+read: 30
+=== src
+DUO · Zo werkt terugbetalen | DUO · How repayment works (Dutch) | https://duo.nl/particulier/studieschuld-terugbetalen/zo-werkt-terugbetalen.jsp
+DUO · Terugbetalingsregels | DUO · Repayment rules (Dutch) | https://duo.nl/particulier/studieschuld-terugbetalen/terugbetalingsregels.jsp
+DUO · Berekening maandbedrag | DUO · How the monthly amount is calculated (Dutch) | https://duo.nl/particulier/studieschuld-terugbetalen/berekening-maandbedrag.jsp
+DUO · Uw inkomen | DUO · Your income (Dutch) | https://duo.nl/particulier/studieschuld-terugbetalen/uw-inkomen.jsp
+DUO · Rente bij DUO | DUO · Interest (Dutch) | https://duo.nl/particulier/rente.jsp
+DUO · Maandbedrag verlagen | DUO · Lowering the monthly amount (Dutch) | https://duo.nl/particulier/minder-of-niets-aflossen/maandbedrag-verlagen.jsp
+DUO · Verlegging peiljaar | DUO · Using a more recent income year (Dutch) | https://duo.nl/particulier/minder-of-niets-aflossen/verlegging-peiljaar.jsp
+DUO · Aflosvrije periode | DUO · Repayment-free period (Dutch) | https://duo.nl/particulier/minder-of-niets-aflossen/aflosvrije-periode.jsp
+DUO · U studeert nog | DUO · You are studying again (Dutch) | https://duo.nl/particulier/minder-of-niets-aflossen/u-studeert-nog.jsp
+DUO · Kwijtschelding | DUO · Debt remission (Dutch) | https://duo.nl/particulier/minder-of-niets-aflossen/kwijtschelding.jsp
+DUO · Gift of terugbetalen | DUO · Gift or repay (Dutch) | https://duo.nl/particulier/studiefinanciering/gift-of-terugbetalen.jsp
+DUO · Wat te doen bij betalingsachterstand | DUO · What to do with payment arrears (Dutch) | https://duo.nl/particulier/betalingsachterstand/wat-te-doen-bij-betalingsachterstand.jsp
+DUO · Betalingsachterstand in Nederland | DUO · Arrears while living in the Netherlands (Dutch) | https://duo.nl/particulier/betalingsachterstand/betalingsachterstand-in-nederland.jsp
+DUO · Betalingsachterstand in het buitenland | DUO · Arrears while living abroad (Dutch) | https://duo.nl/particulier/betalingsachterstand/betalingsachterstand-in-het-buitenland.jsp
+DUO · Schuldhulp en schuldsanering | DUO · Debt help and debt restructuring (Dutch) | https://duo.nl/particulier/minder-of-niets-aflossen/schuldhulp-en-schuldsanering.jsp
+DUO · Tegemoetkoming gemiste basisbeurs | DUO · Compensation for the missed basic grant (Dutch) | https://duo.nl/particulier/tegemoetkoming-gemiste-basisbeurs.jsp
+=== ar
+title: سداد قرض الدراسة لـ DUO في 2027: كم تدفع شهرياً، ومتى تبدأ، وكيف تخفّض المبلغ
+crumb: سداد قرض الدراسة DUO
+seo_title: سداد قرض الدراسة DUO 2027: المبلغ الشهري والتخفيض
+desc: متى يبدأ سداد قرض DUO، كم تدفع حسب دخلك (4% أو 12%)، فائدة 2027، كيف تخفّض القسط أو توقفه حتى 5 سنوات، ومتى يُشطب الباقي.
+note: أرقام 2027 من صفحات DUO، وقُرئت كلها في 30 ديسمبر 2026.
+--- sum
+- لا تبدأ الدفع فور انتهاء الدراسة: بعد آخر شهر من الـ studiefinanciering تأتي **فترة سماح سنتين** (*aanloopfase*) تبدأ في 1 يناير من السنة التالية.
+- بعدها تدفع كل شهر لمدة **35 سنة** (قواعد SF35) أو **15 سنة** (SF15). تعرف قاعدتك في Mijn DUO تحت *Mijn schulden*.
+- القسط حسب دخلك: في SF35 لا تدفع أكثر من **4%** من دخلك فوق الحد المعفى (**28,405.73 يورو** في السنة للأعزب بلا أولاد في 2027). دخلك أقل من الحد؟ تدفع **0 يورو**.
+- دخلك انخفض **15%** أو أكثر؟ اطلب أن ينظروا إلى سنة أحدث. وتستطيع إيقاف الدفع حتى **60 شهراً** بلا سبب، لكن الفائدة تستمر.
+- ما يبقى بعد نهاية المدة يُشطب تلقائياً. الأقساط المتأخرة لا تُشطب، فلا تترك رسالة تذكير بلا ردّ.
+--- body
+## numbers | الأرقام الأساسية لسنة 2027
+| القاعدة | مدة السداد | أقصى نسبة من الدخل فوق الحد | الحد المعفى: أعزب بلا أولاد | الحد المعفى: مع شريك أو والد وحيد | الفائدة إذا بدأت فترتك في 2027 |
+| SF35 | حتى 35 سنة | 4% | 28,405.73 يورو | 40,620.19 يورو | 2.70% |
+| SF15 | حتى 15 سنة | 12% | 23,860.81 يورو | 34,086.88 يورو | 3.28% |
+| SF15-oud | 15 سنة | 7.9% إلى 30% بالشرائح | 14,202.87 يورو | 28,405.73 يورو | 3.28% |
+
+> الحدود المعفاة سنوية، وهي لسنة السداد 2027. في SF35 لا تدفع شيئاً إذا كان القسط المحسوب أقل من 5 يورو في الشهر. الفائدة تبقى ثابتة **5 سنوات** من بداية فترة السماح، وكانت في 2026: SF35 بنسبة 2.33% وSF15 بنسبة 2.29%.
+
+### من يقع تحت SF35؟
+- كل من أخذ الـ studiefinanciering أول مرة في السنة الدراسية 2023-2024 أو بعدها.
+- من أخذها أول مرة لـ HBO أو الجامعة في 2015-2016 أو بعدها، حتى لو أخذ قبلها لـ MBO.
+- طالب MBO أخذها بلا انقطاع قبل 1 أغسطس 2023 وبعده. هذا يستطيع أن ينتقل إلى SF15 قبل بداية السداد.
+
+غيرهم يقع غالباً تحت إحدى قواعد الـ 15 سنة.
+
+### أيام سحب القسط في 2027
+يُسحب القسط بالـ *automatische incasso* في هذه الأيام: 25 يناير، 25 فبراير، 25 مارس، 26 أبريل، 25 مايو، 25 يونيو، 26 يوليو، 25 أغسطس، 27 سبتمبر، 25 أكتوبر، 25 نوفمبر، 27 ديسمبر. ضع المبلغ في الحساب قبل اليوم بيوم. لتنظيم الميزانية: [أداة الميزانية الشهرية](t:maandbudget).
+
+## what | ما الذي تردّه بالضبط؟
+| الجزء | نلت الشهادة خلال 10 سنوات | بلا شهادة خلال 10 سنوات |
+| المنحة الأساسية والمنحة الإضافية | هدية | تردّها |
+| بطاقة المواصلات للطلاب | هدية | تردّها |
+| القرض (*rentedragende lening*) | تردّه مع الفائدة | تردّه مع الفائدة |
+| قرض الرسوم (*collegegeldkrediet*) | تردّه | تردّه |
+
+هذا للـ MBO مستوى 3 و4 وللـ HBO والجامعة. في MBO مستوى 1 و2 المنحة دائماً هدية، وتردّ فقط ما اقترضته. التفاصيل في [دليل الـ studiefinanciering](a:student-finance#ten).
+
+## steps | خطوة بخطوة من آخر شهر دراسة حتى أول قسط
+1. **آخر شهر studiefinanciering:** تبدأ فترة السماح في 1 يناير من السنة التالية، ومدتها سنتان. الفائدة تُحسب من البداية.
+2. **رسالة في فبراير أو مارس:** تخبرك DUO إن كنت تستطيع تغيير القاعدة (مثلاً من SF35 إلى SF15). القرار يكون **قبل** بداية السداد، وبعدها لا يمكن.
+3. **قبل السداد بأشهر:** افتح Mijn DUO بالـ [DigiD](a:digid-registration-guide)، وتأكد من رقم حسابك وعنوانك وبريدك الإلكتروني.
+4. **1 يناير بعد السنتين:** يبدأ السداد الإجباري. DUO تحسب أولاً *wettelijk maandbedrag* (المبلغ الذي ينهي الدين في المدة)، ثم تقارنه بقدرتك حسب دخلك. تدفع الأقل.
+5. **كل سنة:** تحسب DUO القسط من جديد بدخلك قبل سنتين (*peiljaar*)، تأخذه من مصلحة الضرائب. لا تفعل شيئاً، إلا إذا طلبوا منك أن ترسل دخلك.
+6. **إذا تغيّر شيء** (شريك جديد، طلاق، دخل أقل، سفر): أبلغ في Mijn DUO فوراً.
+
+## lower | تخفيض القسط أو إيقافه
+### الطريق 1: دخلك انخفض (*verlegging peiljaar*)
+DUO تنظر عادة إلى دخلك قبل سنتين. إذا انخفض دخلك (مع الشريك) **15%** أو أكثر، اطلب أن تنظر إلى سنة أحدث. الأعزب الذي صار دخله دخلاً أدنى يستطيع الطلب حتى لو كان الانخفاض أقل: الحد لسنة الدخل 2026 و2027 هو **23,416.72 يورو**.
+
+الطلب: Mijn DUO ← *Mijn schulden* ← *Minder of niets betalen* ← *Inkomen gedaald* ← *Peiljaar verleggen*.
+
+### الطريق 2: إيقاف السداد (*aflosvrije periode*)
+- حتى **60 شهراً** في كل حياتك، مرة واحدة أو على دفعات، وبلا ذكر سبب وبلا أوراق.
+- الفائدة تستمر، فيكبر الدين. ومدة السداد الكلية تطول بعدد الأشهر.
+- اطلبها في Mijn DUO قبل الأول من الشهر الذي تريد أن تبدأ فيه. أول فرصة: شهران قبل بداية السداد.
+
+### الطريق 3: SF15-oud فقط
+من يقع تحت SF15-oud لا يُحسب قسطه حسب الدخل تلقائياً. اطلب التخفيض مرة واحدة في Mijn DUO، وبعدها يتجدد كل سنة.
+
+> مهم: طلب التخفيض لا يوقف الدفع. ادفع القسط القديم حتى تصلك رسالة القرار. إذا خُفّض القسط، يرجع لك ما دفعته زيادة تلقائياً. الطلب قبل 1 يناير يسري من 1 يناير، وخلال السنة يسري من الشهر التالي. الاستمارة الورقية قد تأخذ حتى 8 أسابيع.
+
+### أعد الدراسة؟
+إذا أخذت studiefinanciering من جديد، يتوقف السداد تلقائياً. إذا كنت تدرس بلا منحة في دراسة تستوفي الشروط، اطلب الإيقاف بنفسك في Mijn DUO: *Uw gegevens wijzigen* ← *Terugbetaling uitstellen*.
+
+## examples | أمثلة محسوبة (أمثلة توضيحية وليست حالات أشخاص حقيقيين)
+> أمثلة توضيحية وليست حالات أشخاص حقيقيين. الحساب لقدرة السداد فقط، لسنة السداد 2027، بدخل سنة 2025. إذا كان المبلغ القانوني لدينك أقل من هذه النتيجة، تدفع المبلغ القانوني.
+
+### 1. أعزب بلا أولاد، SF35، دخل 35,000 يورو
+- الدخل فوق الحد: 35,000 − 28,405.73 = 6,594.27 يورو.
+- 4% منه في السنة: 6,594.27 × 4% = 263.77 يورو.
+- في الشهر: 263.77 ÷ 12 ≈ 21.98 يورو كحد أقصى.
+
+### 2. زوجان، SF35، دخلهما معاً 55,000 يورو
+- فوق الحد: 55,000 − 40,620.19 = 14,379.81 يورو.
+- في السنة: 14,379.81 × 4% = 575.19 يورو، أي في الشهر 575.19 ÷ 12 ≈ 47.93 يورو كحد أقصى.
+
+### 3. أعزب، SF15، دخل 30,000 يورو
+- فوق الحد: 30,000 − 23,860.81 = 6,139.19 يورو.
+- في السنة: 6,139.19 × 12% = 736.70 يورو، أي في الشهر 736.70 ÷ 12 ≈ 61.39 يورو كحد أقصى.
+
+### 4. أعزب، SF35، دخل 26,000 يورو
+الدخل أقل من الحد المعفى 28,405.73 يورو، فالقسط **0 يورو**. السنوات تمرّ رغم ذلك، وما يبقى بعد 35 سنة يُشطب.
+
+> احسب حالتك بالأرقام الحقيقية في [حاسبة DUO للسداد](https://duo.nl/particulier/rekenhulp-studiefinanciering.jsp#/nl/terugbetalen).
+
+## basisbeurs | تعويض من درس بلا منحة أساسية (2015 إلى 2023)
+- من درس في HBO أو الجامعة في سنوات نظام القرض (*leenstelsel*) ونال الشهادة خلال 10 سنوات، يأخذ تعويضاً: **34.17 يورو** عن كل شهر إذا نال الشهادة في 2025 أو قبلها، و**35.31 يورو** إذا نالها في 2026.
+- مثال DUO لبكالوريوس 4 سنوات: 48 × 35.31 = 1,694.88 يورو.
+- يُخصم أولاً من دينك، فينقص القسط. إذا لم يكن عليك دين، يُدفع لك خلال 7 أسابيع من الرسالة.
+- **جديد:** تعويض إضافي **44.50 يورو** في الشهر، يبدأ منحه من أبريل 2027، وغالباً تلقائياً. لـ 4 سنوات: 48 × 44.50 = 2,136 يورو.
+- التعويض ليس دخلاً، لكنه قد يُحسب من أموالك (*vermogen*) في ضريبة box 3 وفي [المرتجعات الضريبية](a:toeslagen-income-update).
+
+## mortgage | قرض الدراسة وشراء بيت
+دين الدراسة يُحسب عند حساب أقصى قرض للبيت. اختيار 35 سنة يعطي قسطاً أصغر، فغالباً تحصل على قرض بيت أعلى، لكن الدين يبقى أطول وقد تدفع فائدة أكثر. التفاصيل في [دليل شراء أول بيت](a:buying-first-home-netherlands).
+
+## late | تأخرت في الدفع: ماذا يحدث؟
+1. رسالة من DUO، ثم طلب دفع، ثم تذكير بموعد جديد.
+2. **إنذار** (*aanmaning*): تكلفته **9 يورو** إذا كان التأخير حتى 500 يورو. ادفع قبل التاريخ المكتوب فيه.
+3. بعده ينتقل الدين إلى **CJIB** (أو مكتب تحصيل دولي إذا كنت تعيش خارج هولندا). عندها لا تستطيع الاتفاق مع DUO، والتكاليف تزيد بالفائدة والمحضر. اقرأ [دليل CJIB](a:traffic-fines-cjib).
+
+**قبل CJIB** تستطيع ترتيب دفع للمتأخر: **45 يورو** على الأقل في الشهر، وتسدّد المتأخر خلال سنتين. لم تأخذ DUO فائدة على هذه الترتيبات من 1 أغسطس 2024 حتى 31 ديسمبر 2026، ولم تقل بعد ماذا بعد ذلك.
+
+جملة جاهزة للاتصال أو الرسالة: *Ik heb een betalingsachterstand op mijn studieschuld en wil graag een betalingsregeling treffen. Kunt u ook kijken of mijn maandbedrag omlaag kan op basis van mijn inkomen?*
+
+عندك ديون كثيرة؟ [مساعدة الديون من البلدية](a:debt-help-schuldhulp) مجانية. في التسوية تدخل فقط الأقساط المتأخرة، لا الأقساط القادمة، وDUO توقف السداد أثناء التسوية.
+
+## forgive | متى يُشطب الدين؟
+- **نهاية مدة السداد:** الباقي يُشطب تلقائياً وتصلك رسالة. المتأخرات لا تُشطب.
+- **الوفاة:** يُشطب الدين كله، ولا يُطلب من الشريك أو الأولاد أو العائلة.
+- **أسباب طبية:** نادرة جداً وفقط في حالات شديدة الآن (مثل مرض قاتل متوقع خلال سنة أو غيبوبة طويلة). ترفض DUO نحو 88% من هذه الطلبات.
+- **المنحة الإضافية بلا شهادة:** أحياناً تُشطب حسب دخلك. تصلك رسالة في نهاية السنة الثانية من السداد، وفيها آخر موعد للطلب.
+- **أهالي فضيحة المرتجعات الضريبية:** بعد أن تقرر مصلحة الضرائب نهائياً أنهم متضررون، تشطب DUO ديونهم وديون شريكهم في المرتجعات.
+
+لا يوجد شطب بسبب ضيق المال أثناء مدة السداد. الحل هو تخفيض القسط أو إيقافه.
+
+## mistakes | أخطاء شائعة
+- **ترك رسائل DUO في Mijn DUO بلا قراءة.** القرارات والتذكيرات هناك. تأكد من بريدك الإلكتروني.
+- **انتظار "الشطب" بدل طلب التخفيض.** الشطب لا يأتي إلا في النهاية أو في حالات قليلة جداً.
+- **عدم الإبلاغ عن الشريك.** دخله يُحسب من الشهر التالي للعيش معاً، وعدم الإبلاغ يعني فرقاً تدفعه لاحقاً.
+- **السفر للخارج بلا عنوان جديد.** DUO لا تعرف دخلك، والمتأخرات تكبر. أبلغ عنوانك ودخلك.
+- **استعمال الإيقاف (60 شهراً) أولاً.** إذا كان دخلك منخفضاً، فالتخفيض حسب الدخل قد يعطيك 0 يورو بلا أن تخسر أشهر الإيقاف.
+- **تغيير القاعدة متأخراً.** الانتقال من SF35 إلى SF15 (أو العكس حيث يُسمح) يجب قبل بداية السداد.
+
+## refused | لا توافق على قرار DUO؟
+- تحقق أولاً من دخلك عند مصلحة الضرائب. إذا كان خطأ، أرسل *inkomensverklaring* صحيحة إلى DUO.
+- على القرار نفسه (مثلاً القسط أو رفض الإيقاف) تستطيع تقديم **اعتراض** (*bezwaar*). المهلة مكتوبة في القرار. احسب آخر يوم بـ [أداة مهلة الاعتراض](t:bezwaartermijn)، واكتب الرسالة بمساعدة [دليل الاعتراض](a:bezwaar-objection-letter).
+- أثناء الاعتراض ادفع القسط الحالي، حتى لا تتراكم متأخرات.
+--- faq
+? متى يبدأ أول قسط؟
+بعد سنتين من نهاية الـ studiefinanciering. تبدأ فترة السماح في 1 يناير من السنة التي تلي آخر شهر، ويبدأ السداد في 1 يناير بعد السنتين.
+? كيف أعرف هل أنا SF35 أو SF15؟
+في Mijn DUO، صفحة *Mijn schulden*. بشكل عام: من بدأ HBO أو الجامعة من 2015-2016، أو أخذ المنحة أول مرة من 2023-2024، هو SF35.
+? كم الفائدة في 2027؟
+لمن تبدأ فترته الثابتة في 2027: SF35 بنسبة 2.70% وSF15 بنسبة 3.28%. الفائدة ثابتة 5 سنوات، فإذا كنت تسدّد من قبل تبقى نسبتك حتى تنتهي فترتها.
+? هل يُحسب دخل زوجي أو شريكي؟
+نعم في SF35 وSF15، دائماً. في SF15-oud فقط تستطيع أن تختار ألا يُحسب، لكن عندها تستمر بالدفع حتى ينتهي الدين كله بلا شطب.
+? هل أستطيع أن أدفع أكثر لأخلص أسرع؟
+نعم، دائماً وبلا غرامة. ارفع القسط في Mijn DUO أو حوّل مبلغاً إضافياً. تدفع بذلك فائدة أقل.
+? دخلي قليل، هل أدفع؟
+ربما لا. في SF35 إذا كان دخلك تحت 28,405.73 يورو (أعزب بلا أولاد، لسنة السداد 2027) فالقسط 0 يورو. السنوات تمرّ، والباقي يُشطب في النهاية.
+? أنا على المساعدة (bijstand)، ماذا أفعل؟
+DUO تأخذ دخلك من قبل سنتين. إذا انخفض الآن، اطلب سنة أحدث (*verlegging peiljaar*). القسط قد يصير 0 يورو.
+? هل يشطبون الدين إذا مرضت؟
+فقط في حالات طبية شديدة جداً، وأغلب الطلبات تُرفض. الطريق العادي: تخفيض القسط حسب الدخل، أو الإيقاف حتى 60 شهراً.
+? سافرت للعيش خارج هولندا، هل يبقى الدين؟
+نعم. أبلغ عنوانك الجديد، وأرسل دخلك الإجمالي كل سنة مع ورقة ضرائب ذلك البلد، بالهولندية أو الإنجليزية. إذا لم تفعل وكبرت المتأخرات، قد ترسلها DUO لمكتب تحصيل دولي.
+? ماذا يحدث إذا مات صاحب الدين؟
+يُشطب الدين كله. لا يُطلب من الشريك أو الأولاد أو العائلة.
+? هل يؤثر قرض الدراسة على قرض البيت؟
+نعم، يُحسب في حساب أقصى قرض للبيت. قسط 35 سنة يعطي غالباً قرضاً أعلى من 15 سنة.
+? وصلتني رسالة من CJIB عن DUO، هل أتصل بـ DUO؟
+لا. بعد انتقال الدين إلى CJIB تتعامل مع CJIB، ولا تستطيع ترتيب دفع مع DUO. اتصل بالرقم في رسالة CJIB بسرعة قبل المحضر.
+=== nl
+title: Studieschuld terugbetalen aan DUO in 2027: maandbedrag, start en lager betalen
+crumb: Studieschuld terugbetalen
+seo_title: Studieschuld DUO 2027: maandbedrag en minder betalen
+desc: Wanneer je DUO-schuld start, hoeveel je betaalt naar inkomen (4% of 12%), de rente 2027, lager of tot 5 jaar niet betalen, en wanneer de rest vervalt.
+note: Bedragen 2027 van de DUO-pagina’s, allemaal gelezen op 30 december 2026.
+--- sum
+- Je betaalt niet direct na je studie: na je laatste maand studiefinanciering komt een **aanloopfase van 2 jaar**, die op 1 januari van het jaar erna begint.
+- Daarna betaal je maandelijks, **35 jaar** (SF35) of **15 jaar** (SF15). Welke regels voor jou gelden, staat in Mijn DUO bij *Mijn schulden*.
+- Je betaalt naar inkomen: onder SF35 nooit meer dan **4%** van je inkomen boven de vrijstelling (**€ 28.405,73** per jaar voor een alleenstaande zonder kinderen in 2027). Zit je eronder, dan betaal je **€ 0**.
+- Is je inkomen **15%** of meer gedaald? Vraag DUO naar een recenter jaar te kijken. Je kunt ook tot **60 maanden** zonder reden niet aflossen, maar de rente loopt door.
+- Wat na de looptijd over is, wordt automatisch kwijtgescholden. Achterstallige bedragen niet: laat een herinnering nooit liggen.
+--- body
+## numbers | De belangrijkste bedragen voor 2027
+| Regels | Looptijd | Maximaal deel van inkomen boven vrijstelling | Vrijstelling alleenstaand zonder kinderen | Vrijstelling met partner of alleenstaande ouder | Rente bij start rentevaste periode in 2027 |
+| SF35 | maximaal 35 jaar | 4% | € 28.405,73 | € 40.620,19 | 2,70% |
+| SF15 | maximaal 15 jaar | 12% | € 23.860,81 | € 34.086,88 | 3,28% |
+| SF15-oud | 15 jaar | 7,9% tot 30% in schijven | € 14.202,87 | € 28.405,73 | 3,28% |
+
+> De vrijstellingen zijn jaarbedragen voor terugbetalingsjaar 2027. Onder SF35 betaal je niets als je draagkracht lager is dan € 5 per maand. De rente staat **5 jaar** vast vanaf de start van de aanloopfase. In 2026 was die 2,33% (SF35) en 2,29% (SF15).
+
+### Wie valt onder SF35?
+- Wie voor het eerst studiefinanciering krijgt in of na studiejaar 2023-2024.
+- Wie voor het eerst studiefinanciering kreeg voor hbo of universiteit in of na 2015-2016, ook na eerdere mbo-studiefinanciering.
+- Een mbo-student die vóór en na 1 augustus 2023 zonder onderbreking studiefinanciering krijgt. Die mag vóór het terugbetalen overstappen naar SF15.
+
+Anderen vallen meestal onder een van de regels met 15 jaar.
+
+### Afschrijvingsdata 2027
+Het maandbedrag gaat via *automatische incasso* van je rekening op: 25 januari, 25 februari, 25 maart, 26 april, 25 mei, 25 juni, 26 juli, 25 augustus, 27 september, 25 oktober, 25 november en 27 december. Zorg dat het geld er een dag eerder staat. Hulp bij je budget: [maandbudget](t:maandbudget).
+
+## what | Wat moet je precies terugbetalen?
+| Onderdeel | Diploma binnen 10 jaar | Geen diploma binnen 10 jaar |
+| Basisbeurs en aanvullende beurs | gift | terugbetalen |
+| Studentenreisproduct | gift | terugbetalen |
+| Rentedragende lening | terugbetalen met rente | terugbetalen met rente |
+| Collegegeldkrediet | terugbetalen | terugbetalen |
+
+Dit geldt voor mbo 3 en 4, hbo en universiteit. Voor mbo 1 en 2 is de beurs altijd een gift en betaal je alleen terug wat je leent. Meer in de [gids studiefinanciering](a:student-finance#ten).
+
+## steps | Stap voor stap van je laatste studiemaand tot je eerste termijn
+1. **Laatste maand studiefinanciering:** op 1 januari daarna begint de aanloopfase van 2 jaar. De rente loopt vanaf het begin.
+2. **Brief in februari of maart:** DUO laat weten of je mag overstappen naar andere terugbetalingsregels (bijvoorbeeld van SF35 naar SF15). Kies **vóór** de start van de aflosfase; daarna kan het niet meer.
+3. **Een paar maanden vooraf:** log in op Mijn DUO met [DigiD](a:digid-registration-guide) en controleer rekeningnummer, adres en e-mailadres.
+4. **1 januari na de 2 jaar:** de verplichte aflosfase begint. DUO berekent eerst het *wettelijk maandbedrag* (wat nodig is om binnen de looptijd af te lossen) en daarna je draagkracht. Je betaalt het laagste.
+5. **Elk jaar:** DUO rekent opnieuw met je inkomen van 2 jaar terug (*peiljaar*), dat het van de Belastingdienst krijgt. Je hoeft niets te doen, tenzij DUO je vraagt je inkomen door te geven.
+6. **Verandert er iets** (nieuwe partner, relatie voorbij, minder inkomen, verhuizing naar het buitenland)? Geef het direct door in Mijn DUO.
+
+## lower | Lager maandbedrag of tijdelijk niet betalen
+### Route 1: je inkomen is gedaald (verlegging peiljaar)
+DUO kijkt standaard naar je inkomen van 2 jaar geleden. Is je (gezamenlijke) inkomen **15%** of meer gedaald, vraag dan om een recenter jaar. Ben je alleenstaand en heb je door de daling een minimuminkomen, dan kan het ook bij een kleinere daling: de grens voor inkomensjaar 2026 en 2027 is **€ 23.416,72**.
+
+Aanvragen: Mijn DUO, *Mijn schulden*, *Minder of niets betalen*, *Inkomen gedaald*, *Peiljaar verleggen*.
+
+### Route 2: aflosvrije periode
+- Maximaal **60 maanden** in totaal, in één keer of verspreid, zonder reden en zonder bewijsstukken.
+- De rente loopt door, dus je schuld wordt hoger. De looptijd schuift op met het aantal aflosvrije maanden.
+- Aanvragen in Mijn DUO, uiterlijk op de 1e van de maand waarin het moet ingaan. De eerste keer kan 2 maanden voor de start van de aflosfase.
+
+### Route 3: alleen bij SF15-oud
+Onder SF15-oud kijkt DUO niet vanzelf naar je inkomen. Vraag één keer verlaging aan in Mijn DUO; daarna vraagt DUO je inkomen jaarlijks op.
+
+> Let op: een aanvraag geeft geen uitstel van betaling. Betaal het oude bedrag tot je bericht krijgt. Wordt het lager, dan krijg je het te veel betaalde vanzelf terug. Vraag je aan vóór 1 januari, dan geldt het vanaf 1 januari; anders vanaf de maand na je aanvraag. Een papieren formulier duurt maximaal 8 weken.
+
+### Weer gaan studeren?
+Krijg je weer studiefinanciering, dan stopt DUO het aflossen vanzelf. Studeer je zonder studiefinanciering aan een opleiding die aan de voorwaarden voldoet, vraag het dan zelf aan in Mijn DUO: *Uw gegevens wijzigen*, *Terugbetaling uitstellen*.
+
+## examples | Rekenvoorbeelden (illustratief, geen echte personen)
+> Illustratief, geen echte personen. Dit is alleen de draagkracht, voor terugbetalingsjaar 2027 met inkomen 2025. Is het wettelijk maandbedrag van je schuld lager, dan betaal je dat lagere bedrag.
+
+### 1. Alleenstaand zonder kinderen, SF35, inkomen € 35.000
+- Boven de vrijstelling: 35.000 − 28.405,73 = 6.594,27 euro.
+- 4% per jaar: 6.594,27 × 4% = 263,77 euro.
+- Per maand: 263,77 ÷ 12 ≈ 21,98 euro maximaal.
+
+### 2. Stel met partner, SF35, samen € 55.000
+- Boven de vrijstelling: 55.000 − 40.620,19 = 14.379,81 euro.
+- Per jaar: 14.379,81 × 4% = 575,19 euro, per maand 575,19 ÷ 12 ≈ 47,93 euro maximaal.
+
+### 3. Alleenstaand, SF15, inkomen € 30.000
+- Boven de vrijstelling: 30.000 − 23.860,81 = 6.139,19 euro.
+- Per jaar: 6.139,19 × 12% = 736,70 euro, per maand 736,70 ÷ 12 ≈ 61,39 euro maximaal.
+
+### 4. Alleenstaand, SF35, inkomen € 26.000
+Het inkomen ligt onder de vrijstelling van € 28.405,73, dus het maandbedrag is **€ 0**. De looptijd loopt wel door, en wat na 35 jaar over is, vervalt.
+
+> Reken je eigen situatie na met de [rekenhulp Terugbetalen van DUO](https://duo.nl/particulier/rekenhulp-studiefinanciering.jsp#/nl/terugbetalen).
+
+## basisbeurs | Tegemoetkoming voor wie geen basisbeurs kreeg (2015-2023)
+- Studeerde je hbo of universiteit onder het leenstelsel en haal je je diploma binnen 10 jaar, dan krijg je een tegemoetkoming: **€ 34,17** per maand bij een diploma in 2025 of eerder, **€ 35,31** bij een diploma in 2026.
+- Het voorbeeld van DUO voor een 4-jarige bachelor: 48 × 35,31 = 1.694,88 euro.
+- Het bedrag wordt eerst verrekend met je schuld, waardoor je maandbedrag omlaag kan. Geen schuld? Dan krijg je het binnen 7 weken na het bericht uitbetaald.
+- **Nieuw:** een aanvullende tegemoetkoming van **€ 44,50** per maand, toegekend vanaf april 2027, meestal automatisch. Bij 4 jaar: 48 × 44,50 = 2.136 euro.
+- Het is geen inkomen, maar kan meetellen als vermogen voor box 3 en [toeslagen](a:toeslagen-income-update).
+
+## mortgage | Studieschuld en een huis kopen
+Je studieschuld telt mee bij je maximale hypotheek. Met 35 jaar terugbetalen zijn je maandlasten lager, dus krijg je vaak een hogere hypotheek, maar de schuld blijft langer en je kunt meer rente betalen. Meer in [je eerste huis kopen](a:buying-first-home-netherlands).
+
+## late | Te laat betaald: wat gebeurt er?
+1. DUO stuurt een bericht, dan een betalingsverzoek, dan een herinnering met een nieuwe datum.
+2. **Aanmaning:** € 9 kosten bij een achterstand tot € 500. Betaal vóór de vervaldatum op de aanmaning.
+3. Daarna gaat de achterstand naar het **CJIB** (of een internationaal incassobureau als je in het buitenland woont). Dan kun je geen regeling meer treffen met DUO, en komen er rente en deurwaarderskosten bij. Zie [CJIB](a:traffic-fines-cjib).
+
+**Vóór het CJIB** kun je een betalingsregeling voor de achterstand aanvragen: minimaal **€ 45** per maand, en de achterstand is binnen 2 jaar afgelost. DUO rekende tussen 1 augustus 2024 en 31 december 2026 geen rente over betalingsregelingen; wat daarna geldt, heeft DUO nog niet gezegd.
+
+Een zin om te gebruiken: *Ik heb een betalingsachterstand op mijn studieschuld en wil graag een betalingsregeling treffen. Kunt u ook kijken of mijn maandbedrag omlaag kan op basis van mijn inkomen?*
+
+Veel schulden? [Schuldhulp van de gemeente](a:debt-help-schuldhulp) is gratis. In een schuldsanering kunnen alleen achterstallige termijnen mee, geen toekomstige; DUO zet het aflossen tijdens de sanering stop.
+
+## forgive | Wanneer vervalt de schuld?
+- **Einde aflosfase:** de restschuld wordt automatisch kwijtgescholden en je krijgt bericht. Achterstallige bedragen niet.
+- **Overlijden:** de hele studieschuld vervalt. Die wordt niet verhaald op partner, kinderen of familie.
+- **Medische gronden:** alleen in zeer uitzonderlijke, huidige situaties (zoals een terminale ziekte met verwacht overlijden binnen een jaar of langdurig coma). Ongeveer 88% van de verzoeken wordt afgewezen.
+- **Aanvullende beurs zonder diploma:** soms kwijtschelding, afhankelijk van je inkomen. Je krijgt een brief aan het eind van het 2e jaar van je aflosfase, met de uiterste aanvraagdatum.
+- **Gedupeerde ouders toeslagenaffaire:** zodra de Belastingdienst dat definitief vaststelt, scheldt DUO hun schulden en die van hun toeslagpartner kwijt.
+
+Kwijtschelding wegens geldproblemen tijdens de aflosfase bestaat niet. Dan helpen een lager maandbedrag of een aflosvrije periode.
+
+## mistakes | Veelgemaakte fouten
+- **Berichten in Mijn DUO niet lezen.** Besluiten en herinneringen staan daar. Controleer je e-mailadres.
+- **Wachten op kwijtschelding in plaats van verlaging aanvragen.** Kwijtschelding komt pas aan het eind of in heel weinig gevallen.
+- **Een partner niet doorgeven.** Het inkomen telt vanaf de maand nadat je een partner hebt; te laat melden kan later een naheffing betekenen.
+- **Naar het buitenland zonder nieuw adres.** DUO kent je inkomen dan niet en de achterstand groeit. Geef adres en inkomen door.
+- **Eerst de 60 aflosvrije maanden gebruiken.** Bij een laag inkomen kan verlaging naar draagkracht al € 0 geven, zonder dat je aflosvrije maanden opmaakt.
+- **Te laat overstappen.** Een keuze voor andere terugbetalingsregels moet vóór de start van de aflosfase.
+
+## refused | Niet eens met DUO?
+- Controleer eerst je inkomen bij de Belastingdienst. Klopt het niet, stuur DUO dan een juiste *inkomensverklaring*.
+- Tegen een besluit (bijvoorbeeld je maandbedrag) kun je **bezwaar** maken. De termijn staat in het besluit. Reken de laatste dag uit met de [bezwaartermijn-rekenhulp](t:bezwaartermijn) en gebruik de [bezwaarbrief-gids](a:bezwaar-objection-letter).
+- Betaal tijdens het bezwaar het huidige bedrag door, zodat er geen achterstand ontstaat.
+--- faq
+? Wanneer betaal ik mijn eerste termijn?
+Twee jaar na het einde van je studiefinanciering. De aanloopfase begint op 1 januari na je laatste maand, de aflosfase op 1 januari na die 2 jaar.
+? Hoe weet ik of ik onder SF35 of SF15 val?
+In Mijn DUO bij *Mijn schulden*. Globaal: wie vanaf 2015-2016 hbo of universiteit begon, of vanaf 2023-2024 voor het eerst studiefinanciering kreeg, valt onder SF35.
+? Wat is de rente in 2027?
+Voor wie in 2027 een nieuwe rentevaste periode begint: 2,70% onder SF35 en 3,28% onder SF15. De rente staat 5 jaar vast; betaal je al terug, dan houd je je percentage tot die periode afloopt.
+? Telt het inkomen van mijn partner mee?
+Ja, onder SF35 en SF15 altijd. Alleen onder SF15-oud mag je kiezen om het niet mee te tellen; dan los je af tot je hele schuld weg is, zonder kwijtschelding.
+? Mag ik extra aflossen?
+Ja, altijd en zonder boete. Verhoog je maandbedrag in Mijn DUO of maak extra geld over. Zo betaal je minder rente.
+? Ik verdien weinig. Moet ik betalen?
+Misschien niet. Onder SF35 is het maandbedrag € 0 als je inkomen onder € 28.405,73 ligt (alleenstaand zonder kinderen, terugbetalingsjaar 2027). De looptijd loopt door en de rest vervalt aan het eind.
+? Ik zit in de bijstand. Wat nu?
+DUO kijkt naar je inkomen van 2 jaar terug. Is het nu gedaald, vraag dan verlegging van het peiljaar aan. Je maandbedrag kan € 0 worden.
+? Schelden ze mijn schuld kwijt als ik ziek word?
+Alleen in zeer ernstige medische situaties, en de meeste verzoeken worden afgewezen. De gewone route is een lager maandbedrag naar inkomen of tot 60 aflosvrije maanden.
+? Ik ga in het buitenland wonen. Blijft de schuld?
+Ja. Geef je nieuwe adres door en stuur elk jaar je bruto inkomen met een bewijs van de belastingdienst daar, in het Nederlands of Engels. Doe je dat niet en groeit de achterstand, dan kan DUO een internationaal incassobureau inschakelen.
+? Wat gebeurt er met de schuld bij overlijden?
+De hele studieschuld vervalt. Die wordt niet verhaald op partner, kinderen of familie.
+? Telt mijn studieschuld mee voor een hypotheek?
+Ja, bij de berekening van je maximale hypotheek. Met 35 jaar terugbetalen kun je vaak meer lenen dan met 15 jaar.
+? Ik kreeg een brief van het CJIB over DUO. Bel ik DUO?
+Nee. Is de achterstand overgedragen aan het CJIB, dan regel je het met het CJIB; een regeling met DUO kan dan niet meer. Neem snel contact op via de gegevens in de brief, vóór er een deurwaarder komt.
+=== en
+title: Repaying your DUO student debt in 2027: monthly amount, start date and paying less
+crumb: Repaying student debt
+seo_title: DUO student debt 2027: monthly amount and paying less
+desc: When DUO repayment starts, what you pay by income (4% or 12%), the 2027 interest, paying less or nothing for up to 5 years, and when the rest is cancelled.
+note: 2027 amounts from the DUO pages, all read on 30 December 2026.
+--- sum
+- You do not pay straight after your studies: after your last month of student finance comes a **2-year grace period** (*aanloopfase*), which starts on 1 January of the next year.
+- Then you pay every month for **35 years** (SF35) or **15 years** (SF15). Your rules are in Mijn DUO under *Mijn schulden*.
+- You pay by income: under SF35 never more than **4%** of your income above the exemption (**€28,405.73** a year for a single person without children in 2027). Below it, you pay **€0**.
+- Has your income dropped by **15%** or more? Ask DUO to look at a more recent year. You can also stop repaying for up to **60 months** without a reason, but interest keeps running.
+- Whatever is left at the end of the term is cancelled automatically. Arrears are not: never ignore a reminder.
+--- body
+## numbers | The key figures for 2027
+| Rules | Term | Maximum share of income above exemption | Exemption single without children | Exemption with partner or single parent | Interest if your fixed period starts in 2027 |
+| SF35 | up to 35 years | 4% | €28,405.73 | €40,620.19 | 2.70% |
+| SF15 | up to 15 years | 12% | €23,860.81 | €34,086.88 | 3.28% |
+| SF15-oud | 15 years | 7.9% to 30% in brackets | €14,202.87 | €28,405.73 | 3.28% |
+
+> The exemptions are yearly amounts for repayment year 2027. Under SF35 you pay nothing if your capacity is below €5 a month. Interest is fixed for **5 years** from the start of the grace period. In 2026 it was 2.33% (SF35) and 2.29% (SF15).
+
+### Who falls under SF35?
+- Anyone who first receives student finance in or after academic year 2023-2024.
+- Anyone who first received student finance for hbo or university in or after 2015-2016, even after earlier mbo student finance.
+- An mbo student with student finance without a break before and after 1 August 2023. They may switch to SF15 before repayment starts.
+
+Others usually fall under one of the 15-year rules.
+
+### Collection dates 2027
+The monthly amount is taken by *automatische incasso* on: 25 January, 25 February, 25 March, 26 April, 25 May, 25 June, 26 July, 25 August, 27 September, 25 October, 25 November and 27 December. Make sure the money is there a day before. Budget help: [monthly budget](t:maandbudget).
+
+## what | What exactly do you repay?
+| Part | Diploma within 10 years | No diploma within 10 years |
+| Basic grant and supplementary grant | gift | repay |
+| Student travel product | gift | repay |
+| Interest-bearing loan | repay with interest | repay with interest |
+| Tuition fee loan | repay | repay |
+
+This applies to mbo levels 3 and 4, hbo and university. For mbo levels 1 and 2 the grant is always a gift and you only repay what you borrow. More in the [student finance guide](a:student-finance#ten).
+
+## steps | Step by step from your last month of study to your first payment
+1. **Last month of student finance:** the 2-year grace period starts on 1 January after it. Interest runs from the start.
+2. **Letter in February or March:** DUO tells you whether you may switch to other repayment rules (for example from SF35 to SF15). Choose **before** repayment starts; after that it is not possible.
+3. **A few months before:** log in to Mijn DUO with [DigiD](a:digid-registration-guide) and check your bank account, address and email.
+4. **1 January after the 2 years:** compulsory repayment starts. DUO first calculates the *wettelijk maandbedrag* (what is needed to repay within the term), then your capacity. You pay the lower one.
+5. **Every year:** DUO recalculates with your income from 2 years earlier (*peiljaar*), which it gets from the Tax Administration. You do nothing unless DUO asks you to report your income.
+6. **Something changes** (new partner, relationship ends, lower income, moving abroad)? Report it in Mijn DUO straight away.
+
+## lower | Paying less or pausing
+### Route 1: your income has dropped (verlegging peiljaar)
+DUO normally looks at your income from 2 years ago. If your (joint) income has dropped by **15%** or more, ask for a more recent year. If you are single and now have a minimum income because of the drop, a smaller drop is enough: the limit for income years 2026 and 2027 is **€23,416.72**.
+
+Apply: Mijn DUO, *Mijn schulden*, *Minder of niets betalen*, *Inkomen gedaald*, *Peiljaar verleggen*.
+
+### Route 2: repayment-free period (aflosvrije periode)
+- Up to **60 months** in total, at once or spread out, without a reason and without documents.
+- Interest keeps running, so your debt grows. The term moves on by the number of free months.
+- Apply in Mijn DUO, by the 1st of the month in which it should start. The first time is possible 2 months before repayment starts.
+
+### Route 3: only under SF15-oud
+Under SF15-oud DUO does not look at your income by itself. Apply once for a lower amount in Mijn DUO; after that DUO checks your income every year.
+
+> Note: applying does not pause payment. Keep paying the old amount until you hear from DUO. If it is lowered, you get the overpayment back automatically. Apply before 1 January and it applies from 1 January; otherwise from the month after your application. A paper form takes up to 8 weeks.
+
+### Studying again?
+If you receive student finance again, DUO stops repayment automatically. If you study without student finance on a course that meets the conditions, apply yourself in Mijn DUO: *Uw gegevens wijzigen*, *Terugbetaling uitstellen*.
+
+## examples | Worked examples (illustrative, not real people)
+> Illustrative, not real people. This is only the repayment capacity, for repayment year 2027 using 2025 income. If the statutory monthly amount for your debt is lower, you pay that lower amount.
+
+### 1. Single without children, SF35, income €35,000
+- Above the exemption: 35,000 − 28,405.73 = 6,594.27 euros.
+- 4% a year: 6,594.27 × 4% = 263.77 euros.
+- Per month: 263.77 ÷ 12 ≈ 21.98 euros at most.
+
+### 2. Couple, SF35, joint income €55,000
+- Above the exemption: 55,000 − 40,620.19 = 14,379.81 euros.
+- Per year: 14,379.81 × 4% = 575.19 euros, per month 575.19 ÷ 12 ≈ 47.93 euros at most.
+
+### 3. Single, SF15, income €30,000
+- Above the exemption: 30,000 − 23,860.81 = 6,139.19 euros.
+- Per year: 6,139.19 × 12% = 736.70 euros, per month 736.70 ÷ 12 ≈ 61.39 euros at most.
+
+### 4. Single, SF35, income €26,000
+The income is below the €28,405.73 exemption, so the monthly amount is **€0**. The term still runs, and whatever is left after 35 years is cancelled.
+
+> Work out your own case with the [DUO repayment calculator](https://duo.nl/particulier/rekenhulp-studiefinanciering.jsp#/nl/terugbetalen).
+
+## basisbeurs | Compensation for students without a basic grant (2015-2023)
+- If you studied at hbo or university under the loan system (*leenstelsel*) and get your diploma within 10 years, you receive compensation: **€34.17** per month for a diploma in 2025 or earlier, **€35.31** for a diploma in 2026.
+- DUO's example for a 4-year bachelor: 48 × 35.31 = 1,694.88 euros.
+- It is first set off against your debt, which can lower your monthly amount. No debt? It is paid out within 7 weeks of the notice.
+- **New:** an additional compensation of **€44.50** per month, granted from April 2027, mostly automatically. For 4 years: 48 × 44.50 = 2,136 euros.
+- It is not income, but it can count as assets for box 3 and [benefits (toeslagen)](a:toeslagen-income-update).
+
+## mortgage | Student debt and buying a home
+Your student debt counts when your maximum mortgage is calculated. Repaying over 35 years means lower monthly costs, so you often get a higher mortgage, but the debt lasts longer and you may pay more interest. More in [buying your first home](a:buying-first-home-netherlands).
+
+## late | Paid late: what happens?
+1. DUO sends a notice, then a payment request, then a reminder with a new date.
+2. **Formal demand** (*aanmaning*): €9 costs for arrears up to €500. Pay before the due date on it.
+3. After that the arrears go to the **CJIB** (or an international collection agency if you live abroad). Then you can no longer agree a plan with DUO, and interest and bailiff costs are added. See [CJIB](a:traffic-fines-cjib).
+
+**Before the CJIB** you can ask for a payment plan for the arrears: at least **€45** a month, with the arrears paid off within 2 years. DUO charged no interest on payment plans between 1 August 2024 and 31 December 2026; it has not yet said what applies after that.
+
+A sentence to use: *Ik heb een betalingsachterstand op mijn studieschuld en wil graag een betalingsregeling treffen. Kunt u ook kijken of mijn maandbedrag omlaag kan op basis van mijn inkomen?*
+
+Many debts? [Debt help from the municipality](a:debt-help-schuldhulp) is free. Only overdue instalments can go into a debt arrangement, not future ones; DUO pauses repayment during the arrangement.
+
+## forgive | When is the debt cancelled?
+- **End of the term:** the remaining debt is cancelled automatically and you get a notice. Arrears are not.
+- **Death:** the whole student debt is cancelled. It is not claimed from a partner, children or family.
+- **Medical grounds:** only in very exceptional current situations (such as a terminal illness with death expected within a year, or a long coma). About 88% of requests are refused.
+- **Supplementary grant without a diploma:** sometimes cancelled, depending on your income. You get a letter at the end of the 2nd year of repayment, with the final date to apply.
+- **Parents affected by the childcare benefits scandal:** once the Tax Administration has confirmed this, DUO cancels their debts and those of their benefits partner.
+
+There is no cancellation for money problems during the term. A lower amount or a repayment-free period is what helps.
+
+## mistakes | Common mistakes
+- **Not reading messages in Mijn DUO.** Decisions and reminders are there. Check your email address.
+- **Waiting for cancellation instead of asking for a lower amount.** Cancellation only comes at the end or in very few cases.
+- **Not reporting a partner.** Their income counts from the month after you have a partner; reporting late can mean paying the difference later.
+- **Moving abroad without a new address.** DUO then does not know your income and arrears grow. Report your address and income.
+- **Using the 60 free months first.** With a low income, paying by capacity may already give €0 without using up free months.
+- **Switching too late.** A choice for other repayment rules must be made before repayment starts.
+
+## refused | Disagree with DUO?
+- First check your income with the Tax Administration. If it is wrong, send DUO a correct *inkomensverklaring*.
+- You can **object** (*bezwaar*) to a decision, for example your monthly amount. The deadline is in the decision. Work out the last day with the [objection deadline calculator](t:bezwaartermijn) and use the [objection letter guide](a:bezwaar-objection-letter).
+- Keep paying the current amount during the objection, so no arrears build up.
+--- faq
+? When do I pay my first instalment?
+Two years after your student finance ends. The grace period starts on 1 January after your last month, and repayment on 1 January after those 2 years.
+? How do I know if I am under SF35 or SF15?
+In Mijn DUO under *Mijn schulden*. Roughly: if you started hbo or university from 2015-2016, or first got student finance from 2023-2024, you are under SF35.
+? What is the interest in 2027?
+For anyone whose new fixed period starts in 2027: 2.70% under SF35 and 3.28% under SF15. It is fixed for 5 years; if you already repay, you keep your rate until that period ends.
+? Does my partner's income count?
+Yes, always under SF35 and SF15. Only under SF15-oud can you choose to leave it out; then you repay until the whole debt is gone, without cancellation.
+? May I pay extra?
+Yes, always and without a penalty. Raise your monthly amount in Mijn DUO or transfer extra money. You then pay less interest.
+? I earn little. Do I have to pay?
+Maybe not. Under SF35 the monthly amount is €0 if your income is below €28,405.73 (single without children, repayment year 2027). The term still runs and the rest is cancelled at the end.
+? I receive social assistance (bijstand). What now?
+DUO looks at your income from 2 years ago. If it has dropped now, ask for a more recent income year (*verlegging peiljaar*). Your monthly amount may become €0.
+? Will they cancel my debt if I get ill?
+Only in very serious medical situations, and most requests are refused. The usual route is a lower amount by income or up to 60 repayment-free months.
+? I am moving abroad. Does the debt stay?
+Yes. Report your new address and send your gross income every year with proof from the tax office there, in Dutch or English. If you do not and arrears grow, DUO can use an international collection agency.
+? What happens to the debt when someone dies?
+The whole student debt is cancelled. It is not claimed from a partner, children or family.
+? Does student debt count for a mortgage?
+Yes, when your maximum mortgage is calculated. Repaying over 35 years often lets you borrow more than over 15 years.
+? I got a CJIB letter about DUO. Should I call DUO?
+No. Once the arrears are with the CJIB, you deal with the CJIB; a plan with DUO is no longer possible. Contact them quickly using the details in the letter, before a bailiff gets involved.

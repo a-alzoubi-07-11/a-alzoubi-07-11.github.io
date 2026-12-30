@@ -180,6 +180,7 @@ ALIASES = {
  'temporary-agency-work-rights':'مكتب عمل مكتب تشغيل وكالة توظيف اوتسيند اوتزيند uitzendbureau uitzend وكالة العمالة اوتسيندبورو اتسيند شركة تشغيل عقد A B C مرحلة عقد وكالة uitzendkracht fase A fase B uitzendovereenkomst inlener ABU NBBU',
  'kvk-zzp-business-netherlands':'شغل حر عمل حر فريلانسر شركة مشروع تسجيل شركة كاكافا KVK ZZP zelfstandige فتح شركة سجل تجاري رقم كي في كي ضريبة BTW عمل مستقل فري لانس بيزنس eenmanszaak btw-nummer ondernemer kleineondernemersregeling KOR',
  'trending-jobs-2026':'وظائف مطلوبة شغل مطلوب نقص العمال مهن مطلوبة شغل سريع وظائف كثيرة نقص عمالة شغل في التمريض شغل في البناء فنيين وظائف للأجانب kansberoepen tekortberoepen vacatures UWV beroepen werk zoeken',
+ 'student-debt-repayment-duo':'سداد قرض الدراسة رجع القرض ترجيع الستوفي دين الدراسة دين الستوفي قسط DUO كم ادفع لدوو تخفيض القسط ايقاف الدفع اعفاء من القرض شطب الدين فائدة القرض studieschuld terugbetalen aflossen DUO schuld aflosfase aanloopfase maandbedrag verlagen aflosvrije periode draagkracht SF35 SF15 rente studieschuld kwijtschelding studielening terugbetalen betalingsregeling DUO',
  'student-finance':'منحة قرض الدراسة قرض ستوفي ستودي studiefinanciering DUO دعم الطلاب تمويل الدراسة ستوفي فلوس الدراسة منحة أداء منحة إضافية تذكرة السفر للطلاب studiefinanciering aanvullende beurs studentenreisproduct',
  'mbo-conditions':'ام بي او امبو MBO شروط التسجيل معهد مهني التسجيل في المعهد شروط المعهد المهني MBO مستوى 1 2 3 4 انتري entree toelatingseisen mbo inschrijven mbo niveau 1 2 3 4 lesgeld',
  'mbo-hbo-wo-comparison':'جامعة هبو HBO WO الفرق بين MBO HBO',

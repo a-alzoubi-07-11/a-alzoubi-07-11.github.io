@@ -79,4 +79,12 @@
 - [x] vaccinations-children-adults
 - [x] gifts-zakat-anbi-tax-savings-box-3
 
+## دفعة 30 ديسمبر 2026 (دليل واحد في الأسبوع)
+- [x] student-debt-repayment-duo — سداد قرض الدراسة لـ DUO: aanloopfase، SF35/SF15، الحد المعفى 2027، تخفيض القسط، الإيقاف 60 شهراً، الشطب (duo.nl)
+- [ ] medical-expenses-tax-deduction — خصم مصاريف العلاج الخاصة من الضريبة (aftrek specifieke zorgkosten): ما يُخصم وما لا يُخصم، الحد الأدنى حسب الدخل، أمثلة (belastingdienst.nl)
+- [ ] motor-vehicle-tax-mrb — ضريبة السيارة (motorrijtuigenbelasting): كيف تُحسب حسب الوزن والوقود والمقاطعة، إيقاف اللوحة (schorsing)، الإعفاء للإعاقة (belastingdienst.nl، rdw.nl)
+- [ ] rent-arrears-eviction-ontruiming — تأخر الإيجار والطرد: متى يحق للمؤجر، دور المحكمة والمحضر، الاتصال المبكر من البلدية، أين تجد مساعدة (rijksoverheid.nl، juridischloket.nl)
+- [ ] provisional-tax-refund-voorlopige-aanslag — الاسترداد الضريبي الشهري (voorlopige teruggave) والتقدير المؤقت: من يطلبه، خصم فوائد البيت، تغيير المبلغ، ماذا لو أخذت أكثر (belastingdienst.nl)
+- [ ] commuting-travel-homeworking-allowance — بدل المواصلات والعمل من البيت: المبلغ المعفى من الضريبة لكل كيلومتر ولكل يوم، ومن يدفعه، وماذا تسأل صاحب العمل (belastingdienst.nl، rijksoverheid.nl)
+
 قاعدة 1ب في `CLAUDE.md`: كل دليل جديد يُضاف إلى `USE` في `tools/guide_tools.py` حتى تظهر أدوات موضوعه تحت الخلاصة.

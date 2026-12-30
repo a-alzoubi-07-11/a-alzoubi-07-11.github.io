@@ -1,6 +1,6 @@
 {
  "language": "ar",
- "count": 140,
+ "count": 141,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "السكن والحياة اليومية",
@@ -1606,6 +1606,20 @@
     "en": "https://gidsnederland.nl/en/articles/special-education-passend-onderwijs.html"
    },
    "updated": "2026-12-25"
+  },
+  {
+   "id": "student-debt-repayment-duo",
+   "title": "سداد قرض الدراسة لـ DUO في 2027: كم تدفع شهرياً، ومتى تبدأ، وكيف تخفّض المبلغ",
+   "summary": "متى يبدأ سداد قرض DUO، كم تدفع حسب دخلك (4% أو 12%)، فائدة 2027، كيف تخفّض القسط أو توقفه حتى 5 سنوات، ومتى يُشطب الباقي.",
+   "url": "https://gidsnederland.nl/articles/student-debt-repayment-duo.html",
+   "topic": "education",
+   "topic_label": "الدراسة والتعليم",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/student-debt-repayment-duo.html",
+    "nl": "https://gidsnederland.nl/nl/articles/student-debt-repayment-duo.html",
+    "en": "https://gidsnederland.nl/en/articles/student-debt-repayment-duo.html"
+   },
+   "updated": "2026-12-30"
   },
   {
    "id": "student-finance",

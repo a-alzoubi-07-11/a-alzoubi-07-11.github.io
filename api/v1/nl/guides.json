@@ -1,6 +1,6 @@
 {
  "language": "nl",
- "count": 140,
+ "count": 141,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "topics": {
   "housing": "Wonen en dagelijks leven",
@@ -1606,6 +1606,20 @@
     "en": "https://gidsnederland.nl/en/articles/special-education-passend-onderwijs.html"
    },
    "updated": "2026-12-25"
+  },
+  {
+   "id": "student-debt-repayment-duo",
+   "title": "Studieschuld terugbetalen aan DUO in 2027: maandbedrag, start en lager betalen",
+   "summary": "Wanneer je DUO-schuld start, hoeveel je betaalt naar inkomen (4% of 12%), de rente 2027, lager of tot 5 jaar niet betalen, en wanneer de rest vervalt.",
+   "url": "https://gidsnederland.nl/nl/articles/student-debt-repayment-duo.html",
+   "topic": "education",
+   "topic_label": "Studie en onderwijs",
+   "languages": {
+    "ar": "https://gidsnederland.nl/articles/student-debt-repayment-duo.html",
+    "nl": "https://gidsnederland.nl/nl/articles/student-debt-repayment-duo.html",
+    "en": "https://gidsnederland.nl/en/articles/student-debt-repayment-duo.html"
+   },
+   "updated": "2026-12-30"
   },
   {
    "id": "student-finance",
