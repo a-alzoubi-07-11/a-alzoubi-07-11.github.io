@@ -1,5 +1,5 @@
 /* Residence & citizenship checker (EU-langdurig ingezetene / regulier onbepaalde tijd / naturalisatie).
-   Rules: IND pages, forms 6009 / 6011 / bijlage 7111 and naturalisation pages, checked 19-10-2026.
+   Rules: IND pages, forms 6009 / 6011 / bijlage 7111 and naturalisation pages, checked 19-10-2026; asylum and naturalisation rules re-checked 30-12-2026.
    Independent tool — not from the IND. Everything runs in the browser; nothing is stored or sent. */
 (function () {
   'use strict';
@@ -46,7 +46,7 @@
     upgrade: 'تستوفي شروط الإقامة الأوروبية: يمكنك ترقية إقامتك الدائمة إليها (254 يورو) لتحصل على حقوق إضافية داخل الاتحاد الأوروبي. هذا اختياري.',
     years: 'سنوات محسوبة', ref: 'رقم المرجع', date: 'التاريخ',
     permit: {
-      asiel_bt: { t: 'إقامة لجوء محددة المدة', code: 'verblijfsvergunning asiel bepaalde tijd · النوع III', d: 'إقامة على أساس الحماية. منذ 12 يونيو 2026 تُمنح وتُجدَّد لـ 3 سنوات، والتجديد مجاني. لم يعد ممكناً طلب asiel onbepaalde tijd، فطريقك إلى الإقامة الدائمة هو الإقامة الأوروبية (6011)، وإلى الجنسية هو التجنّس.', work: 'العمل حر دون تصريح عمل (TWV).' },
+      asiel_bt: { t: 'إقامة لجوء محددة المدة', code: 'verblijfsvergunning asiel bepaalde tijd · النوع III', d: 'إقامة على أساس الحماية. منذ 12 يونيو 2026 تُمنح وتُجدَّد لـ 3 سنوات، والتجديد مجاني. لم يعد ممكناً طلب asiel onbepaalde tijd، فطريقك إلى الإقامة الدائمة هو الإقامة الأوروبية (6011)، ولا تُطلب الجنسية بهذه الإقامة المؤقتة إلا في استثناءات.', work: 'العمل حر دون تصريح عمل (TWV).' },
       asiel_ot: { t: 'إقامة لجوء غير محددة المدة', code: 'asiel onbepaalde tijd · النوع IV', d: 'إقامتك دائمة ولا تحتاج تجديداً للحق نفسه، فقط البطاقة كل 5 سنوات. الخطوة الكبيرة التالية هي التجنّس، أو الإقامة الأوروبية إن أردت حقوق الاتحاد الأوروبي.', work: 'العمل حر دون TWV.' },
       reg_bt: { t: 'إقامة عادية محددة المدة', code: 'verblijfsvergunning regulier bepaalde tijd · النوع I', d: 'إقامة مرتبطة بغرض (شريك، عمل، دراسة…). كل شيء يتوقف على هذا الغرض: إن كان غير مؤقت فطريقك مفتوح إلى الإقامة الدائمة والجنسية، وإن كان مؤقتاً فالطريق مغلق حتى تغيّره.', work: 'حق العمل مكتوب على ظهر البطاقة ويختلف حسب الغرض.' },
       reg_ot: { t: 'إقامة عادية غير محددة المدة', code: 'regulier onbepaalde tijd · النوع II', d: 'إقامتك دائمة. يمكنك ترقيتها إلى الإقامة الأوروبية إن استوفيت شرط الدخل، والخطوة الكبيرة التالية هي التجنّس.', work: 'العمل حر دون TWV.' },
@@ -113,6 +113,7 @@
       natNoIncome: 'التجنّس لا يشترط أي دخل.',
       natYears: function (rule, d) { return 'القاعدة التي تنطبق عليك: <b>' + rule + '</b>' + (d ? '. تستوفيها في <b>' + d + '</b>.' : '.'); },
       rule5: '5 سنوات إقامة متواصلة', rule3p: '3 سنوات سكن مع شريك هولندي + 3 سنوات إقامة', rule2: 'سنتان إقامة متواصلة + 10 سنوات إجمالاً', rule3s: '3 سنوات (بلا جنسية)',
+      natAsiel: 'إقامة اللجوء المؤقتة تُعدّ إقامة <b>مؤقتة</b>، فلا يمكنك طلب الجنسية بها الآن (صفحة IND، 17 سبتمبر 2026). الطريق المعتاد: احصل أولاً على الإقامة الأوروبية الدائمة (الاستمارة 6011)، ثم تجنّس.',
       natPermitTemp: 'التجنّس يحتاج يوم التقديم إقامة دائمة أو بغرض غير مؤقت. غيّر غرضك أولاً.',
       natAge: 'التجنّس للبالغين؛ القاصر يتجنّس مع والديه (مجاناً تقريباً: 168 يورو لكل طفل).',
       renRef: 'معفى: لديك إقامة لجوء، فلا يطلب IND التخلي عن جنسيتك.', renMarried: 'معفى إن بقيت متزوجاً من هولندي أو شريكاً مسجلاً له يوم توقيع المرسوم الملكي.', renBorn: 'معفى: وُلدت في المملكة الهولندية وتسكن فيها.',
@@ -123,6 +124,7 @@
       renEU: 'غير محسوم: يجب عادة التخلي عن جنسيتك الأوروبية، إلا في استثناءات IND (مثل الزواج من هولندي يوم توقيع المرسوم الملكي).'
     },
     adv: {
+      asielNat: 'طريقك إلى الجنسية يمرّ عبر <b>الإقامة الأوروبية الدائمة</b>: لا تتجنّس بإقامة اللجوء المؤقتة. ركّز على الاندماج والدخل. (الحكومة تعلن أنها تعمل في 2027 على قانون يسمح بالتجنّس بإقامة مؤقتة بعد 6 سنوات في الأصل وبمستوى B1؛ ليس قانوناً بعد.)',
       natBetter: function (d) { return '<b>طريقك الأذكى قد يكون الجنسية مباشرة:</b> دخلك لا يكفي للإقامة الدائمة، لكن التجنّس لا يشترط دخلاً. ركّز على الاندماج (A2) وقدّم للتجنّس عبر البلدية' + (d ? ' من <b>' + d + '</b>' : '') + '.'; },
       both: 'تستوفي شروط الإقامة الدائمة، فاطلبها الآن: هي أرخص وأسرع، وتحميك إن طالت إجراءات التجنّس أو تغيّرت قواعدها.',
       asielRenew: function (d) { return 'جدّد إقامة اللجوء قبل انتهائها دائماً' + (d ? '؛ أقرب موعد مهم لك: <b>' + d + '</b>' : '') + '. فجوة واحدة قد تعيد عدّ السنوات من الصفر.'; },
@@ -140,7 +142,7 @@
       eu: 'الإقامة الأوروبية الدائمة', reg: 'الإقامة الدائمة العادية', nat: 'الجنسية الهولندية',
       euNote: 'الدخل + الاندماج + 5 سنوات', regNote: 'الدخل (أو إعفاء) + A2 + 5 سنوات', natNote: 'A2 + لا شرط دخل',
       renew: 'جدّد الإقامة في وقتها', change: 'غيّر غرض الإقامة إلى غير مؤقت', closed: 'غير متاح لنوع إقامتك',
-      missing: 'ينقصك: ', inb: 'الاندماج', income: 'الدخل', years: 'المدة', absence: 'الغياب', brp: 'BRP', permit: 'الغرض'
+      asiel: 'الإقامة الأوروبية أولاً', missing: 'ينقصك: ', inb: 'الاندماج', income: 'الدخل', years: 'المدة', absence: 'الغياب', brp: 'BRP', permit: 'الغرض'
     },
     contract: {
       vast: 'عقد دائم (vast)', t12: 'عقد مؤقت متبقٍّ منه 12 شهراً أو أكثر', t6: 'عقد متبقٍّ منه 6–12 شهراً',
@@ -192,6 +194,7 @@
       inb: 'أكمل الاندماج (شهادة أو certificaat أو Z-route) أو جهّز إثبات الإعفاء.',
       income: 'ارفع دخلك إلى المبلغ المطلوب: ساعات أكثر، أو احسب دخل الشريك المتزوج الساكن معك.',
       dur: 'اطلب تمديد العقد إلى 12 شهراً أو عقداً دائماً قبل التقديم.', bijstand: 'يجب أن يأتي الدخل من عمل أو WW/ZW، لا من bijstand.',
+      natAsiel: 'للجنسية: اطلب أولاً الإقامة الأوروبية الدائمة (6011) عندما تستوفي شروطها.',
       asylumKeep: 'جدّد إقامة اللجوء في وقتها (مجاناً) لتبقى إقامتك قانونية.', regKeep: 'جدّد إقامتك الحالية قبل انتهائها.',
       ready: 'جهّز الأوراق وقدّم بالاستمارة الصحيحة أدناه.', natReady: 'احجز موعداً في البلدية لطلب التجنّس.'
     }
@@ -210,7 +213,7 @@
     upgrade: 'You meet the EU long-term conditions: you can convert your permanent permit to it (€254) for extra EU rights. That is optional.',
     years: 'years count', ref: 'Reference', date: 'Date',
     permit: {
-      asiel_bt: { t: 'Asylum, fixed term', code: 'type III', d: 'Residence on the ground of protection. Since 12 June 2026 granted and extended for 3 years, free of charge. Applying for indefinite asylum is no longer possible; your route to permanent residence is EU long-term (6011), and to Dutch nationality naturalisation.', work: 'Work freely allowed, no TWV needed.' },
+      asiel_bt: { t: 'Asylum, fixed term', code: 'type III', d: 'Residence on the ground of protection. Since 12 June 2026 granted and extended for 3 years, free of charge. Applying for indefinite asylum is no longer possible; your route to permanent residence is EU long-term (6011), and you cannot apply for Dutch nationality on this temporary permit, apart from a few exceptions.', work: 'Work freely allowed, no TWV needed.' },
       asiel_ot: { t: 'Asylum, indefinite', code: 'type IV', d: 'Your residence is permanent; you only renew the document every 5 years. The next big step is naturalisation, or EU long-term for extra EU rights.', work: 'Work free, no TWV.' },
       reg_bt: { t: 'Regular, fixed term', code: 'type I', d: 'Residence linked to a purpose (partner, work, study…). Everything depends on that purpose: non-temporary opens the road to permanent residence and naturalisation, temporary closes it until you change the purpose.', work: 'Your right to work is on the back of your card and depends on the purpose.' },
       reg_ot: { t: 'Regular, indefinite', code: 'type II', d: 'Your residence is permanent. You can apply for EU long-term if you meet the income requirement; the next big step is naturalisation.', work: 'Work free, no TWV.' },
@@ -266,6 +269,7 @@
       natNoIncome: 'Naturalisation has no income requirement.',
       natYears: function (rule, d) { return 'The rule that applies to you: <b>' + rule + '</b>' + (d ? '. You reach it on <b>' + d + '</b>.' : '.'); },
       rule5: '5 years of uninterrupted residence', rule3p: '3 years living together with a Dutch partner + 3 years of residence', rule2: '2 years uninterrupted + 10 years in total', rule3s: '3 years (stateless)',
+      natAsiel: 'A temporary asylum permit counts as <b>temporary</b> residence, so you cannot apply for Dutch nationality with it now (IND page of 17 September 2026). The usual route: first get EU long-term residence (form 6011), then naturalise.',
       natPermitTemp: 'For naturalisation you need a permanent or non-temporary permit on the application date. Change your purpose first.',
       natAge: 'Naturalisation is for adults; a child naturalises together with a parent (€168 per child).',
       renRef: 'Exempt: with an asylum residence permit the IND does not ask you to renounce.', renMarried: 'Exempt if on the date of the Royal Decree you are married to, or a registered partner of, a Dutch person.', renBorn: 'Exempt: born in the Kingdom and you live there now.',
@@ -275,6 +279,7 @@
       renStateless: 'You have no nationality to renounce.', renEU: 'Still uncertain: usually you must renounce your EU nationality, except for IND exceptions (such as marriage to a Dutch person on the date of the Royal Decree).'
     },
     adv: {
+      asielNat: 'Your road to Dutch nationality goes through <b>EU long-term residence</b>: you cannot naturalise on a temporary asylum permit. Focus on civic integration and income. (The government says it will work in 2027 on a law allowing naturalisation on a temporary permit, in principle after 6 years and at level B1; it is not law yet.)',
       natBetter: function (d) { return '<b>Your smartest route may be naturalisation directly:</b> your income is too low for permanent residence, but naturalisation has no income requirement. Focus on civic integration (A2) and apply through the municipality' + (d ? ' from <b>' + d + '</b>' : '') + '.'; },
       both: 'You meet permanent residence: apply for it now. It is cheaper and faster, and protects you if naturalisation takes long or the rules change.',
       asielRenew: function (d) { return 'Always renew your asylum permit before the expiry date' + (d ? '; most important date: <b>' + d + '</b>' : '') + '. One gap can make the period start again.'; },
@@ -291,7 +296,7 @@
       now: function (t) { return 'Today: ' + t; }, eu: 'EU long-term resident', reg: 'Regular indefinite residence', nat: 'Dutch nationality',
       euNote: 'income + integration + 5 years', regNote: 'income (or exemption) + A2 + 5 years', natNote: 'A2 + no income requirement',
       renew: 'Renew on time', change: 'Change to a non-temporary purpose', closed: 'Not possible with your permit',
-      missing: 'You are missing: ', inb: 'integration', income: 'income', years: 'duration', absence: 'absence', brp: 'BRP', permit: 'purpose'
+      asiel: 'EU long-term residence first', missing: 'You are missing: ', inb: 'integration', income: 'income', years: 'duration', absence: 'absence', brp: 'BRP', permit: 'purpose'
     },
     contract: {
       vast: 'Permanent contract', t12: 'Temporary, 12 months or more left', t6: 'Contract with 6–12 months left', t0: 'Contract shorter than 6 months', faseA: 'Phase A temp contract', flex: 'Flexible contract',
@@ -334,6 +339,7 @@
       brp: 'Register with your municipality (BRP).', crime: 'Ask a lawyer (possibly with legal aid) before your application.',
       inb: 'Finish your civic integration or collect proof for an exemption.', income: 'Raise your income to the standard amount or count your partner\'s income.',
       dur: 'Ask for an extension to at least 12 months or a permanent contract.', bijstand: 'Your income must come from work or WW/ZW, not from social assistance.',
+      natAsiel: 'For Dutch nationality: first apply for EU long-term residence (6011) once you meet its conditions.',
       asylumKeep: 'Renew your asylum permit on time (free).', regKeep: 'Renew your current permit before it expires.',
       ready: 'Collect the documents and submit with the right form below.', natReady: 'Make an appointment at the municipality for naturalisation.'
     }
@@ -352,7 +358,7 @@
     upgrade: 'Je voldoet aan EU-langdurig: je kunt je permanente vergunning daarnaar omzetten (€ 254) voor extra EU-rechten. Dat is optioneel.',
     years: 'jaar telt', ref: 'Kenmerk', date: 'Datum',
     permit: {
-      asiel_bt: { t: 'Asiel bepaalde tijd', code: 'type III', d: 'Verblijf op grond van bescherming. Sinds 12 juni 2026 voor 3 jaar verleend en verlengd, gratis. Asiel onbepaalde tijd aanvragen kan niet meer; je route naar permanent verblijf is EU-langdurig (6011), naar het Nederlanderschap naturalisatie.', work: 'Arbeid vrij toegestaan, geen TWV nodig.' },
+      asiel_bt: { t: 'Asiel bepaalde tijd', code: 'type III', d: 'Verblijf op grond van bescherming. Sinds 12 juni 2026 voor 3 jaar verleend en verlengd, gratis. Asiel onbepaalde tijd aanvragen kan niet meer; je route naar permanent verblijf is EU-langdurig (6011), en met deze tijdelijke vergunning kun je niet naturaliseren, op enkele uitzonderingen na.', work: 'Arbeid vrij toegestaan, geen TWV nodig.' },
       asiel_ot: { t: 'Asiel onbepaalde tijd', code: 'type IV', d: 'Je verblijf is permanent; alleen het document vernieuw je elke 5 jaar. De volgende grote stap is naturalisatie, of EU-langdurig voor extra EU-rechten.', work: 'Arbeid vrij, geen TWV.' },
       reg_bt: { t: 'Regulier bepaalde tijd', code: 'type I', d: 'Verblijf gekoppeld aan een doel (partner, werk, studie…). Alles hangt van dat doel af: niet-tijdelijk opent de weg naar permanent verblijf en naturalisatie, tijdelijk sluit hem tot je het doel wijzigt.', work: 'Je arbeidsrecht staat op de achterkant van je pas en hangt van het doel af.' },
       reg_ot: { t: 'Regulier onbepaalde tijd', code: 'type II', d: 'Je verblijf is permanent. Je kunt EU-langdurig aanvragen als je aan de inkomenseis voldoet; de volgende grote stap is naturalisatie.', work: 'Arbeid vrij, geen TWV.' },
@@ -408,6 +414,7 @@
       natNoIncome: 'Naturalisatie heeft geen inkomenseis.',
       natYears: function (rule, d) { return 'De regel die voor jou geldt: <b>' + rule + '</b>' + (d ? '. Je haalt die in <b>' + d + '</b>.' : '.'); },
       rule5: '5 jaar onafgebroken verblijf', rule3p: '3 jaar samenwonen met een Nederlandse partner + 3 jaar verblijf', rule2: '2 jaar onafgebroken + 10 jaar in totaal', rule3s: '3 jaar (staatloos)',
+      natAsiel: 'Een tijdelijke asielvergunning geldt als <b>tijdelijk</b> verblijf: daarmee kun je nu geen Nederlander worden (IND-pagina van 17 september 2026). De gewone route: eerst EU-langdurig ingezetene (formulier 6011), dan naturaliseren.',
       natPermitTemp: 'Bij naturalisatie heb je op de aanvraagdatum een permanente of niet-tijdelijke vergunning nodig. Wijzig eerst je doel.',
       natAge: 'Naturalisatie is voor volwassenen; een kind naturaliseert mee met een ouder (€ 168 per kind).',
       renRef: 'Vrijgesteld: met een verblijfsvergunning asiel vraagt de IND geen afstand.', renMarried: 'Vrijgesteld als je op de datum van het Koninklijk Besluit getrouwd of geregistreerd partner bent van een Nederlander.', renBorn: 'Vrijgesteld: geboren in het Koninkrijk en je woont er nu.',
@@ -417,6 +424,7 @@
       renStateless: 'Je hebt geen nationaliteit om afstand van te doen.', renEU: 'Nog onzeker: meestal afstand van je EU-nationaliteit, behalve bij IND-uitzonderingen (zoals huwelijk met een Nederlander op de datum van het Koninklijk Besluit).'
     },
     adv: {
+      asielNat: 'Je weg naar het Nederlanderschap loopt via <b>EU-langdurig ingezetene</b>: met een tijdelijke asielvergunning kun je niet naturaliseren. Richt je op inburgering en inkomen. (Het kabinet zegt in 2027 te werken aan een wet die naturalisatie met een tijdelijke vergunning mogelijk maakt, in beginsel na 6 jaar en op niveau B1; dat is nog geen wet.)',
       natBetter: function (d) { return '<b>Je slimste route is misschien direct naturalisatie:</b> je inkomen is te laag voor permanent verblijf, maar naturalisatie heeft geen inkomenseis. Focus op inburgering (A2) en vraag aan via de gemeente' + (d ? ' vanaf <b>' + d + '</b>' : '') + '.'; },
       both: 'Je voldoet aan permanent verblijf: vraag dat nu aan. Het is goedkoper en sneller, en beschermt je als naturalisatie lang duurt of de regels veranderen.',
       asielRenew: function (d) { return 'Verleng je asielvergunning altijd vóór de vervaldatum' + (d ? '; belangrijkste datum: <b>' + d + '</b>' : '') + '. Eén gat kan de termijn opnieuw laten beginnen.'; },
@@ -433,7 +441,7 @@
       now: function (t) { return 'Vandaag: ' + t; }, eu: 'EU-langdurig ingezetene', reg: 'Regulier onbepaalde tijd', nat: 'Nederlanderschap',
       euNote: 'inkomen + inburgering + 5 jaar', regNote: 'inkomen (of vrijstelling) + A2 + 5 jaar', natNote: 'A2 + geen inkomenseis',
       renew: 'Verleng op tijd', change: 'Wijzig naar een niet-tijdelijk doel', closed: 'Niet mogelijk met jouw vergunning',
-      missing: 'Je mist: ', inb: 'inburgering', income: 'inkomen', years: 'duur', absence: 'afwezigheid', brp: 'BRP', permit: 'doel'
+      asiel: 'eerst EU-langdurig', missing: 'Je mist: ', inb: 'inburgering', income: 'inkomen', years: 'duur', absence: 'afwezigheid', brp: 'BRP', permit: 'doel'
     },
     contract: {
       vast: 'Vast contract', t12: 'Tijdelijk, nog 12 maanden of langer', t6: 'Contract nog 6–12 maanden', t0: 'Contract korter dan 6 maanden', faseA: 'Fase A-uitzendcontract', flex: 'Flexibel contract',
@@ -476,6 +484,7 @@
       brp: 'Schrijf je in bij je gemeente (BRP).', crime: 'Vraag een advocaat (eventueel met toevoeging) vóór je aanvraag.',
       inb: 'Rond je inburgering af of verzamel bewijs voor vrijstelling.', income: 'Verhoog je inkomen tot het normbedrag of tel het inkomen van je partner mee.',
       dur: 'Vraag verlenging tot minimaal 12 maanden of een vast contract.', bijstand: 'Je inkomen moet uit werk of WW/ZW komen, niet uit bijstand.',
+      natAsiel: 'Voor het Nederlanderschap: vraag eerst EU-langdurig (6011) aan zodra je aan de voorwaarden voldoet.',
       asylumKeep: 'Verleng je asielvergunning op tijd (gratis).', regKeep: 'Verleng je huidige vergunning vóór die verloopt.',
       ready: 'Verzamel de documenten en dien in met het juiste formulier hieronder.', natReady: 'Maak een afspraak bij de gemeente voor naturalisatie.'
     }
@@ -502,7 +511,7 @@
     var p = val('permit'), src = val('src'), ct = val('contract');
     var reg = p === 'reg_bt' || p === 'reg_ot' || p === 'bluecard' || p === 'chavez' || p === 'eu_lt';
     var show = {
-      ground: p === 'asiel_bt' || p === 'asiel_ot', purpose: p === 'reg_bt', studyYears: reg,
+      ground: p === 'asiel_bt' || p === 'asiel_ot', how: p === 'asiel_bt', purpose: p === 'reg_bt', studyYears: reg,
       origin: p !== 'none' && p !== '', dpartner: p !== 'none' && p !== '', dpyears: val('dpartner') === 'married' || val('dpartner') === 'cohab',
       contract: src === 'loon' || src === 'uitzend' || src === 'dga',
       fasea: (src === 'loon' || src === 'uitzend') && ct === 'faseA',
@@ -589,6 +598,8 @@
     var partner = val('partner') === 'yes', pDur = val('pDur') !== 'no', pInc = partner && pDur ? (num('pIncome') || 0) : 0;
     var asylum = p === 'asiel_bt' || p === 'asiel_ot';
     var tempPurpose = p === 'reg_bt' && TEMP.indexOf(purpose) >= 0;
+    // IND: a temporary asylum permit is temporary residence; no naturalisation except stateless adults and some family members of refugees
+    var natAsiel = p === 'asiel_bt' && !(nat === 'stateless' && age >= 18) && val('how') !== 'nareis_ok';
     var permanent = p === 'reg_ot' || p === 'asiel_ot' || p === 'eu_lt';
     R.p = p; R.asylum = asylum; R.age = age; R.nat = nat; R.src = src; R.partner = partner; R.tempPurpose = tempPurpose; R.ground = ground;
     R.permanent = permanent; R.startAbs = startAbs; R.years = years;
@@ -713,7 +724,7 @@
       var best = cands[0]; R.natDue = NOWM + best.m; R.natRule = best.rule;
       var nl1 = [];
       nl1.push(crit('age', age >= 18 ? 'ok' : 'fail', age >= 18 ? '' : T.n.natAge));
-      nl1.push(crit('permit', tempPurpose ? 'fail' : 'ok', tempPurpose ? T.n.natPermitTemp : ''));
+      nl1.push(crit('permit', tempPurpose || natAsiel ? 'fail' : 'ok', natAsiel ? T.n.natAsiel : tempPurpose ? T.n.natPermitTemp : ''));
       nl1.push(crit('years', best.m === 0 ? 'ok' : (best.m <= 3 ? 'warn' : 'fail'), T.n.natYears(best.rule, best.m ? mdate(R.natDue) : '')));
       nl1.push(absCrit('nat'));
       nl1.push(crit('gap', gap ? 'warn' : 'ok', gap ? T.n.gap : ''));
@@ -732,17 +743,19 @@
       else ren = crit('renounce', 'warn', T.n.renDefault);
       nl1.push(ren);
       R.nat = score({ list: nl1 });
+      R.nat.asiel = natAsiel;
     }
     R.best = R.eu.avail && !R.eu.fails ? 'eu' : (R.reg.avail && !R.reg.fails ? 'reg' : null);
 
     // --- advice (most important first)
     var permFailsOnlyIncome = function (r) { return r.avail && r.fails && r.list.every(function (c) { return c.st !== 'fail' || ['zelf', 'duur', 'vold'].indexOf(c.id) >= 0; }); };
     if (tempPurpose) R.advice.push(T.adv.temp);
+    if (natAsiel && age >= 18) R.advice.push(T.adv.asielNat);
     if (R.restart) R.advice.push(T.adv.absence);
     if (permanent && p !== 'eu_lt') R.advice.push(T.adv.haveOT);
     if (inbCrit('nat').st === 'fail') R.advice.push(T.adv.inb);
-    if (dpart !== 'no' && R.nat.avail !== false && R.natRule === T.n.rule3p && !tempPurpose) R.advice.push(T.adv.partner(R.natDue > NOWM ? mdate(R.natDue) : ''));
-    if ((permFailsOnlyIncome(R.eu) || (asylum && R.eu.avail && R.eu.fails)) && !(R.reg.avail && !R.reg.fails) && R.nat.avail !== false && !tempPurpose && age >= 18)
+    if (dpart !== 'no' && R.nat.avail !== false && R.natRule === T.n.rule3p && !tempPurpose && !natAsiel) R.advice.push(T.adv.partner(R.natDue > NOWM ? mdate(R.natDue) : ''));
+    if ((permFailsOnlyIncome(R.eu) || (asylum && R.eu.avail && R.eu.fails)) && !(R.reg.avail && !R.reg.fails) && R.nat.avail !== false && !tempPurpose && !natAsiel && age >= 18)
       R.advice.push(T.adv.natBetter(R.natDue > NOWM ? mdate(R.natDue) : ''));
     if (R.best && !tempPurpose && !permanent) R.advice.push(T.adv.both);
     if (p === 'reg_ot' && R.best === 'eu') R.advice.push(T.upgrade);
@@ -778,7 +791,7 @@
   function list(a) { return '<ul class="prc-list">' + a.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>'; }
   function missing(r) {
     if (!r.avail || !r.list) return '';
-    var map = { permit: T.map.permit, years: T.map.years, absence: T.map.absence, brp: T.map.brp, inb: T.map.inb, zelf: T.map.income, duur: T.map.income, vold: T.map.income, age: '18+' };
+    var map = { permit: r.asiel ? T.map.asiel : T.map.permit, years: T.map.years, absence: T.map.absence, brp: T.map.brp, inb: T.map.inb, zelf: T.map.income, duur: T.map.income, vold: T.map.income, age: '18+' };
     var m = []; r.list.forEach(function (c) { if (c.st === 'fail' && map[c.id] && m.indexOf(map[c.id]) < 0) m.push(map[c.id]); });
     return m.length ? T.map.missing + m.join('، '.replace('، ', AR ? '، ' : ', ')) : '';
   }
@@ -847,6 +860,7 @@
     });
     if (R.best) todo.push(T.todo.ready);
     else if (!R.permanent) todo.push(R.asylum ? T.todo.asylumKeep : T.todo.regKeep);
+    if (R.nat.asiel) todo.push(T.todo.natAsiel);
     if (R.nat.avail && !R.nat.fails) todo.push(T.todo.natReady);
     if (!todo.length) todo.push(T.todo.ready);
     h += '<section><h3><i class=gi-check aria-hidden=true></i> ' + T.todoH + '</h3><ol class="prc-todo">' + todo.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ol></section>';
@@ -899,6 +913,7 @@
     months: ['كانون الثاني (1)', 'شباط (2)', 'آذار (3)', 'نيسان (4)', 'أيار (5)', 'حزيران (6)', 'تموز (7)', 'آب (8)', 'أيلول (9)', 'تشرين الأول (10)', 'تشرين الثاني (11)', 'كانون الأول (12)'],
     q: {
       permit: ['شو نوع إقامتك هلق؟', 'شوف بطاقة الإقامة (verblijfsdocument). النوع مكتوب عليها.'],
+      how: ['كيف أخدت إقامة اللجوء؟', 'بيفرق كتير بطلب الجنسية.'],
       purpose: ['ليش أعطوك هالإقامة؟', 'مكتوب على البطاقة تحت «verblijfsdoel» أو بالرسالة من IND.'],
       year: ['من أي سنة عندك إقامة بهولندا بدون انقطاع؟', 'السنة اللي بلشت فيها أول إقامة، وما انقطعت بعدها.'],
       month: ['بأي شهر تقريباً؟', 'إذا ما بتذكر، اكبس «ما بتذكر».'],
@@ -919,6 +934,7 @@
       permit: [['asiel_bt', 'إقامة لجوء مؤقتة', 'asiel bepaalde tijd · النوع III'], ['asiel_ot', 'إقامة لجوء دائمة', 'asiel onbepaalde tijd · النوع IV'],
         ['reg_bt', 'إقامة لمّ شمل أو زواج أو شغل أو دراسة', 'regulier bepaalde tijd · النوع I'], ['reg_ot', 'إقامة عادية دائمة', 'regulier onbepaalde tijd · النوع II'],
         ['eu_lt', 'إقامة أوروبية دائمة', 'EU-langdurig ingezetene · النوع V'], ['none', 'ما عندي إقامة هلق', '']],
+      how: [['self', 'قدّمت طلب اللجوء بنفسي', ''], ['nareis', 'جيت لمّ شمل، ومن لحقته لسا بإقامة لجوء مؤقتة', 'nareis'], ['nareis_ok', 'جيت لمّ شمل على لاجئ، وهو اليوم هولندي أو إقامته دائمة وأنا ساكن معه', 'أو إقامته عادية لغرض غير مؤقت']],
       purpose: [['partner', 'لأعيش مع زوجي أو عيلتي', 'verblijf bij partner / gezinslid'], ['arbeid', 'للشغل', 'arbeid in loondienst / kennismigrant'],
         ['studie', 'للدراسة', 'studie'], ['other_t', 'سبب تاني مؤقت', 'مثلاً علاج أو تدريب أو au pair']],
       age: [['16', 'أقل من 18', ''], ['35', 'من 18 لـ 66', ''], ['70', '67 أو أكبر', '']],
@@ -947,6 +963,7 @@
     months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     q: {
       permit: ['Which residence permit do you have now?', 'Look at your residence document; the type is on it.'],
+      how: ['How did you get your asylum permit?', 'It matters a lot for Dutch nationality.'],
       purpose: ['What did you get this permit for?', 'This is on your card under residence purpose or in the IND letter.'],
       year: ['Since which year have you lived legally in the Netherlands without interruption?', 'The year of your first permit, with no break after it.'],
       month: ['Roughly which month?', 'Don\'t remember? Tap "I don\'t know".'],
@@ -966,6 +983,7 @@
     o: {
       permit: [['asiel_bt', 'Asylum, fixed term', 'type III'], ['asiel_ot', 'Asylum, indefinite', 'type IV'], ['reg_bt', 'Family reunification, partner, work or study', 'regular fixed term · type I'],
         ['reg_ot', 'Regular, indefinite', 'type II'], ['eu_lt', 'EU long-term resident', 'type V'], ['none', 'I have no permit now', '']],
+      how: [['self', 'I applied for asylum myself', ''], ['nareis', 'I joined family, and that person still has a temporary asylum permit', 'nareis'], ['nareis_ok', 'I joined a refugee who is now Dutch or has a permanent permit, and I live with them', 'or a regular permit with a non-temporary purpose']],
       purpose: [['partner', 'With my partner or family', 'stay with partner / family member'], ['arbeid', 'Work', 'employment / highly skilled migrant'], ['studie', 'Study', ''], ['other_t', 'Another temporary purpose', 'e.g. medical treatment, internship, au pair']],
       age: [['16', 'Under 18', ''], ['35', '18 to 66', ''], ['70', '67 or older', '']],
       travel: [['ok', 'No, or only short trips', 'together less than 10 months'], ['tot', 'A lot of travel', 'together more than 10 months in the last 5 years'], ['long', 'Ever away for more than 6 months in a row', '']],
@@ -993,6 +1011,7 @@
     months: ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
     q: {
       permit: ['Welke verblijfsvergunning heb je nu?', 'Kijk op je verblijfsdocument; het type staat erop.'],
+      how: ['Hoe kreeg je je asielvergunning?', 'Dat maakt veel uit voor het Nederlanderschap.'],
       purpose: ['Waarvoor kreeg je deze vergunning?', 'Dit staat op je pas bij het verblijfsdoel of in de brief van de IND.'],
       year: ['Sinds welk jaar woon je onafgebroken legaal in Nederland?', 'Het jaar van je eerste vergunning, zonder onderbreking daarna.'],
       month: ['In welke maand ongeveer?', 'Weet je het niet meer? Tik op «Weet ik niet».'],
@@ -1012,6 +1031,7 @@
     o: {
       permit: [['asiel_bt', 'Asiel bepaalde tijd', 'type III'], ['asiel_ot', 'Asiel onbepaalde tijd', 'type IV'], ['reg_bt', 'Gezinshereniging, partner, werk of studie', 'regulier bepaalde tijd · type I'],
         ['reg_ot', 'Regulier onbepaalde tijd', 'type II'], ['eu_lt', 'EU-langdurig ingezetene', 'type V'], ['none', 'Ik heb nu geen vergunning', '']],
+      how: [['self', 'Ik heb zelf asiel aangevraagd', ''], ['nareis', 'Ik kwam via nareis; die persoon heeft nog een tijdelijke asielvergunning', 'nareis'], ['nareis_ok', 'Ik kwam bij een vluchteling die nu Nederlander is of permanent verblijf heeft, en ik woon bij die persoon', 'of een reguliere vergunning met niet-tijdelijk doel']],
       purpose: [['partner', 'Bij mijn partner of gezin', 'verblijf bij partner / gezinslid'], ['arbeid', 'Werk', 'arbeid in loondienst / kennismigrant'], ['studie', 'Studie', ''], ['other_t', 'Ander tijdelijk doel', 'bijv. medische behandeling, stage, au pair']],
       age: [['16', 'Jonger dan 18', ''], ['35', '18 tot en met 66', ''], ['70', '67 of ouder', '']],
       travel: [['ok', 'Nee, of alleen korte reizen', 'samen minder dan 10 maanden'], ['tot', 'Veel reizen', 'samen meer dan 10 maanden in de laatste 5 jaar'], ['long', 'Ooit langer dan 6 maanden aaneen weg', '']],
@@ -1036,7 +1056,7 @@
   })();
   var A = {};
   var FLOW = [
-    ['permit'], ['purpose', function () { return A.permit === 'reg_bt'; }],
+    ['permit'], ['how', function () { return A.permit === 'asiel_bt'; }], ['purpose', function () { return A.permit === 'reg_bt'; }],
     ['year', function () { return A.permit !== 'none'; }], ['month', function () { return A.permit !== 'none'; }],
     ['age', function () { return A.permit !== 'none'; }], ['travel', function () { return A.permit !== 'none'; }], ['gap', function () { return A.permit !== 'none'; }],
     ['inb', function () { return A.permit !== 'none'; }], ['src', function () { return A.permit !== 'none'; }],
@@ -1067,7 +1087,7 @@
     var abs = { ok: [1, 2], tot: [3, 11], long: [7, 7] }[A.travel || 'ok'];
     var m = A.month === 'x' || !A.month ? 12 : +A.month, yv = A.year || String(Y0);
     if (+yv === Y0 && m > NOW.getMonth() + 1) m = NOW.getMonth() + 1;
-    var V = { permit: A.permit, purpose: A.purpose || '', nat: 'other', age: A.age || '35', origin: 'adult', startMonth: String(m), startYear: yv,
+    var V = { permit: A.permit, how: A.how || 'self', purpose: A.purpose || '', nat: 'other', age: A.age || '35', origin: 'adult', startMonth: String(m), startYear: yv,
       studyYears: A.purpose === 'studie' ? '0' : '0', absLong: String(abs[0]), absTotal: String(abs[1]), gap: A.gap || 'no', brp: 'yes', crime: 'no',
       inb: A.inb || 'none', src: A.src || 'none', contract: A.contract || 'vast', hist12: A.hist || 'no', hist36: A.hist || 'no', bij3: 'no',
       salary: A.salary || '0', vg: 'yearly', zzpMonths: A.dur === 'yes' ? '24' : '6', zzpProfit: A.salary || '0', benMonths: A.dur === 'yes' ? '24' : '6',
@@ -1103,7 +1123,7 @@
     else {
       var onlyYears = r.fails && r.list.every(function (c) { return c.st !== 'fail' || c.id === 'years'; });
       var yearsFail = r.list.some(function (c) { return c.id === 'years' && c.st === 'fail'; });
-      var miss = []; var mp = { permit: T.map.permit, absence: T.map.absence, brp: T.map.brp, inb: T.map.inb, zelf: T.map.income, duur: T.map.income, vold: T.map.income, age: '18+' };
+      var miss = []; var mp = { permit: r.asiel ? T.map.asiel : T.map.permit, absence: T.map.absence, brp: T.map.brp, inb: T.map.inb, zelf: T.map.income, duur: T.map.income, vold: T.map.income, age: '18+' };
       r.list.forEach(function (c) { if (c.st === 'fail' && mp[c.id] && miss.indexOf(mp[c.id]) < 0) miss.push(mp[c.id]); });
       if (!r.fails && due <= NOWM + 3) t = r.warns ? Q.close : Q.ready;
       else if (onlyYears) t = Q.from(mdate(due));
