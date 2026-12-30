@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:14:20+01:00",
-  "validUntil": "2026-12-30T06:14:20+01:00",
+  "updatedAt": "2026-12-30T18:14:08+01:00",
+  "validUntil": "2026-12-31T06:14:08+01:00",
   "items": [
     {
       "source": "RECHT",
@@ -295,97 +295,97 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-29",
-      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
+      "checkedAt": "2026-12-30",
+      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-29",
-      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
+      "checkedAt": "2026-12-30",
+      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
       "result": "no-change"
     },
     {
       "source": "OCW",
-      "checkedAt": "2026-12-29",
-      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
+      "checkedAt": "2026-12-30",
+      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
       "result": "no-change"
     },
     {
       "source": "RIJK",
-      "checkedAt": "2026-12-29",
-      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
+      "checkedAt": "2026-12-30",
+      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "error"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
       "result": "no-change"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
       "result": "no-change"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.tweedekamer.nl/nieuws/kamernieuws",
       "result": "no-change"
     },
     {
       "source": "STAB",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://zoek.officielebekendmakingen.nl/",
       "result": "error"
     },
     {
       "source": "RECHT",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
-      "result": "new"
+      "result": "no-change"
     },
     {
       "source": "RVS",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
       "result": "error"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "EENVANDAAG",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://eenvandaag.avrotros.nl/",
       "result": "error"
     },
     {
       "source": "DUTCHNEWS",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "listingUrl": "https://www.dutchnews.nl/",
       "result": "error"
     }
