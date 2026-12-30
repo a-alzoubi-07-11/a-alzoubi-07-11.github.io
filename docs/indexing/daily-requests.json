@@ -121,7 +121,7 @@
     },
     {
       "date": "2026-12-30",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/articles/pre-master-schakeljaar-ects-credits.html",
         "https://gidsnederland.nl/articles/privacy-rights-avg.html",
@@ -133,7 +133,8 @@
         "https://gidsnederland.nl/articles/secondary-school-advice-2027.html",
         "https://gidsnederland.nl/articles/social-life-volunteering-netherlands.html",
         "https://gidsnederland.nl/articles/solar-panels-after-2027.html"
-      ]
+      ],
+      "submitted_at": "2026-12-30T17:20:04+00:00"
     }
   ]
 }
