@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T18:14:08+01:00",
-  "validUntil": "2026-12-31T06:14:08+01:00",
+  "updatedAt": "2026-12-31T18:15:12+01:00",
+  "validUntil": "2027-01-01T06:15:12+01:00",
   "items": [
     {
       "source": "RECHT",
@@ -148,6 +148,34 @@
       "id": "szw-2026-12-22-74ffef10"
     },
     {
+      "source": "STAB",
+      "publishedAt": "2026-12-21",
+      "firstSeen": "2026-12-31",
+      "category": {
+        "ar": "السكن",
+        "nl": "Wonen",
+        "en": "Housing"
+      },
+      "status": "confirmed",
+      "title": {
+        "ar": "من 1 يناير 2027: يمكن بناء بيت لابنك أو أحد والديك في الحديقة الخلفية بلا رخصة، بشروط",
+        "nl": "Vanaf 1 januari 2027 vergunningvrij een familiewoning in de achtertuin voor familie in de eerste graad",
+        "en": "From 1 January 2027: a permit-free family home in the back garden for first-degree relatives"
+      },
+      "summary": {
+        "ar": "نُشر في Stb. 2026, 483: لم يعد شرط الرعاية (mantelzorg) لازماً، فالبيت يجوز لأقارب الدرجة الأولى كالأبناء البالغين. يكون في الحديقة الخلفية، وفوق 3 م يلزم سقف مائل، ولا يزيد عن 5 م.",
+        "nl": "Stb. 2026, 483: naast mantelzorg mag de woning ook voor familieleden in de eerste graad zijn, zoals volwassen kinderen. Alleen in het achtererf; boven 3 m een schuin dak, maximaal 5 m hoog.",
+        "en": "Stb. 2026, 483: besides informal care (mantelzorg), the home may now house first-degree relatives such as adult children. Back garden only; above 3 m a sloping roof, at most 5 m high."
+      },
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-483.pdf",
+      "sourceName": {
+        "ar": "الجريدة الرسمية",
+        "nl": "Officiële bekendmakingen"
+      },
+      "tier": "official",
+      "id": "stab-2026-12-21-e404503a"
+    },
+    {
       "source": "OCW",
       "publishedAt": "2026-12-21",
       "firstSeen": "2026-12-26",
@@ -261,131 +289,102 @@
       },
       "tier": "official",
       "id": "szw-2026-12-18-edb6f3fb"
-    },
-    {
-      "source": "BZK",
-      "publishedAt": "2026-12-17",
-      "firstSeen": "2026-12-18",
-      "category": {
-        "ar": "السكن والإيجار",
-        "nl": "Wonen en huur",
-        "en": "Housing and rent"
-      },
-      "status": "announced",
-      "title": {
-        "ar": "الحد الأقصى لزيادة الإيجار في 2027: 4,1% للقطاع الحر و5,2% للإيجار المتوسط و3,7% للسكن الاجتماعي",
-        "nl": "Maximale huurverhoging 2027: vrije sector 4,1%, middenhuur 5,2%, sociale huur 3,7%",
-        "en": "Maximum rent increase 2027: free sector 4.1%, mid-rent 5.2%, social rent 3.7%"
-      },
-      "summary": {
-        "ar": "القطاع الحر والإيجار المتوسط من 1 يناير 2027، والسكن الاجتماعي من 1 يوليو 2027. من يدفع 350 يورو أو أقل: زيادة أقصاها 25 يورو. نسبة السكن الاجتماعي تُنشر رسمياً في Staatscourant هذا الشهر.",
-        "nl": "Vrije sector en middenhuur vanaf 1 januari 2027, sociale huur vanaf 1 juli 2027. Huur van € 350 of minder: maximaal € 25 erbij. Het sociale percentage wordt deze maand nog officieel vastgesteld (Staatscourant).",
-        "en": "Free and mid-rent from 1 January 2027, social rent from 1 July 2027. Rent of €350 or less: at most €25 more. The social rate is still to be fixed officially this month."
-      },
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/maximale-huurverhoging-2027-vrije-sector-41-middenhuur-52-en-sociale-sector-37",
-      "sourceName": {
-        "ar": "وزارة الداخلية (BZK)",
-        "nl": "Ministerie van BZK",
-        "en": "Ministerie van BZK"
-      },
-      "tier": "official",
-      "id": "bzk-2026-12-17-8f658cd1"
     }
   ],
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2026-12-30",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
+      "checkedAt": "2026-12-31",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2026-12-30",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
+      "checkedAt": "2026-12-31",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "OCW",
-      "checkedAt": "2026-12-30",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
+      "checkedAt": "2026-12-31",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "RIJK",
-      "checkedAt": "2026-12-30",
-      "listingUrl": "https://www.rijksoverheid.nl/actueel/nieuws",
+      "checkedAt": "2026-12-31",
+      "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
     {
       "source": "DUO",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://duo.nl/particulier/",
       "result": "error"
     },
     {
       "source": "UWV",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.uwv.nl/nl/actueel",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "SVB",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.svb.nl/nl/pers-en-nieuws/nieuws",
-      "result": "no-change"
+      "result": "error"
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
       "result": "no-change"
     },
     {
       "source": "TK",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.tweedekamer.nl/nieuws/kamernieuws",
-      "result": "no-change"
-    },
-    {
-      "source": "STAB",
-      "checkedAt": "2026-12-30",
-      "listingUrl": "https://zoek.officielebekendmakingen.nl/",
       "result": "error"
     },
     {
+      "source": "STAB",
+      "checkedAt": "2026-12-31",
+      "listingUrl": "https://zoek.officielebekendmakingen.nl/stb-2026-483.html",
+      "result": "new"
+    },
+    {
       "source": "RECHT",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
       "result": "no-change"
     },
     {
       "source": "RVS",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.raadvanstate.nl/actueel/nieuws/",
       "result": "error"
     },
     {
       "source": "NOS",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
     {
       "source": "EENVANDAAG",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://eenvandaag.avrotros.nl/",
       "result": "error"
     },
     {
       "source": "DUTCHNEWS",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "listingUrl": "https://www.dutchnews.nl/",
       "result": "error"
     }
