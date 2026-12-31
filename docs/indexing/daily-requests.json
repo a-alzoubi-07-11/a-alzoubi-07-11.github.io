@@ -138,7 +138,7 @@
     },
     {
       "date": "2026-12-31",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/articles/special-education-passend-onderwijs.html",
         "https://gidsnederland.nl/articles/student-debt-repayment-duo.html",
@@ -150,7 +150,8 @@
         "https://gidsnederland.nl/articles/voting-netherlands-march-2027.html",
         "https://gidsnederland.nl/articles/waste-recycling-municipality.html",
         "https://gidsnederland.nl/articles/work-pension-netherlands.html"
-      ]
+      ],
+      "submitted_at": "2026-12-31T17:32:24+00:00"
     }
   ]
 }
