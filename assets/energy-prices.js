@@ -1,13 +1,13 @@
 /* أرخص ساعات الكهرباء / Stroomprijs vandaag — Dutch day-ahead electricity prices (AR/NL).
  * Data: assets/energy/nl-prices.json, refreshed by .github/workflows/energy-prices.yml from Energy-Charts
  * (Fraunhofer ISE; CC BY 4.0, data Bundesnetzagentur | SMARD.de). Prices are wholesale EUR/MWh per 15 minutes.
- * The «with taxes» estimate adds the 2026 energy tax on electricity (9.161 ct/kWh excl. VAT, first bracket)
+ * The «with taxes» estimate adds the energy tax on electricity per year (2027: 8.802 ct/kWh excl. VAT, first bracket)
  * and 21% VAT, as in our guide energy-contracts-saving-2026; supplier fees are not included.
  */
 (function () {
   'use strict';
   var LANG = (document.documentElement.lang || 'ar').slice(0, 2); LANG = LANG === 'nl' || LANG === 'en' ? LANG : 'ar';
-  var TAX = { 2026: 0.09161, 2027: 0.0880 }, VAT = 0.21; // 2027: proposed in the tax plan
+  var TAX = { 2026: 0.09161, 2027: 0.08802 }, VAT = 0.21; // 2027: Belastingdienst tariff table
   var TZ = 'Europe/Amsterdam';
   var T = {
     ar: { loading: 'جاري تحميل الأسعار…', err: 'تعذّر تحميل الأسعار الآن. حاول بعد قليل.', now: 'السعر الآن', market: 'سعر السوق', incl: 'تقريباً مع ضريبة الطاقة وضريبة القيمة المضافة',
@@ -15,19 +15,19 @@
       start: 'ابدأ الساعة', until: 'حتى', avg: 'متوسط السعر', cheap: 'الأرخص', exp: 'الأغلى', today: 'اليوم', tomorrow: 'بكرا', todayIn: 'اليوم', tomorrowIn: 'بكرا', notyet: 'أسعار بكرا بتنزل عادةً بعد الساعة 1 الظهر.',
       saving: 'مقارنة بأغلى وقت بنفس المدة، بتوفّر تقريباً', per: 'لكل كيلوواط ساعة', chart: 'سعر كل ساعة (سنت/كيلوواط ساعة، سعر السوق)', updated: 'آخر تحديث',
       note: 'هذه أسعار سوق الجملة (day-ahead). إذا عندك عقد كهرباء ديناميكي بتدفع هالسعر مع ضريبة الطاقة وضريبة القيمة المضافة ورسوم شركتك. إذا عقدك ثابت أو متغير، سعرك ما بيتغير كل ساعة.',
-      neg: 'سعر سالب: المنتجين عم يدفعوا لحتى حدا يستهلك.', proposed: '(ضريبة 2027 مقترحة)' },
+      neg: 'سعر سالب: المنتجين عم يدفعوا لحتى حدا يستهلك.' },
     nl: { loading: 'Prijzen laden…', err: 'De prijzen kunnen nu niet worden geladen. Probeer het zo opnieuw.', now: 'Prijs nu', market: 'Marktprijs', incl: 'ongeveer met energiebelasting en btw',
       ct: 'ct/kWh', best: 'Beste starttijd', dur: 'Hoe lang draait het apparaat?', h1: '1 uur (vaatwasser, laden)', h2: '2 uur (wasmachine)', h3: '3 uur (droger, elektrische auto)',
       start: 'Start om', until: 'tot', avg: 'Gemiddelde prijs', cheap: 'Goedkoopst', exp: 'Duurst', today: 'vandaag', tomorrow: 'morgen', todayIn: 'vandaag', tomorrowIn: 'morgen', notyet: 'De prijzen van morgen verschijnen meestal na 13.00 uur.',
       saving: 'Vergeleken met het duurste moment van dezelfde duur bespaar je ongeveer', per: 'per kWh', chart: 'Prijs per uur (ct/kWh, marktprijs)', updated: 'Laatst bijgewerkt',
       note: 'Dit zijn groothandelsprijzen (day-ahead). Met een dynamisch energiecontract betaal je deze prijs plus energiebelasting, btw en de vergoeding van je leverancier. Met een vast of variabel contract verandert je prijs niet per uur.',
-      neg: 'Negatieve prijs: producenten betalen om stroom kwijt te raken.', proposed: '(belasting 2027 voorgesteld)' },
+      neg: 'Negatieve prijs: producenten betalen om stroom kwijt te raken.' },
     en: { loading: 'Loading prices…', err: 'The prices cannot be loaded right now. Please try again shortly.', now: 'Price now', market: 'Market price', incl: 'approx. including energy tax and VAT',
       ct: 'ct/kWh', best: 'Best start time', dur: 'How long does the appliance run?', h1: '1 hour (dishwasher, charging)', h2: '2 hours (washing machine)', h3: '3 hours (dryer, electric car)',
       start: 'Start at', until: 'until', avg: 'Average price', cheap: 'Cheapest', exp: 'Most expensive', today: 'today', tomorrow: 'tomorrow', todayIn: 'today', tomorrowIn: 'tomorrow', notyet: "Tomorrow's prices usually appear after 1 pm.",
       saving: 'Compared with the most expensive moment of the same length you save about', per: 'per kWh', chart: 'Price per hour (ct/kWh, market price)', updated: 'Last updated',
       note: 'These are wholesale prices (day-ahead). With a dynamic energy contract you pay this price plus energy tax, VAT and your supplier\'s fee. With a fixed or variable contract your price does not change per hour.',
-      neg: 'Negative price: producers pay to get rid of electricity.', proposed: '(2027 tax proposed)' }
+      neg: 'Negative price: producers pay to get rid of electricity.' }
   }[LANG];
 
   function parts(unix) {
@@ -88,7 +88,7 @@
     if (cur) {
       var y = parts(cur[0]).y;
       html += '<div class="ep-now-box"><span>' + T.now + ' (' + parts(cur[0]).hm + ')</span><strong dir="ltr">' + fmt(ctIncl(cur[1], y)) + ' <small>' + T.ct + '</small></strong>'
-        + '<span class="muted">' + T.incl + (y >= 2027 ? ' ' + T.proposed : '') + ' · ' + T.market + ': <b dir="ltr">' + fmt(ctMarket(cur[1])) + '</b></span>'
+        + '<span class="muted">' + T.incl + ' · ' + T.market + ': <b dir="ltr">' + fmt(ctMarket(cur[1])) + '</b></span>'
         + (cur[1] < 0 ? '<span class="ep-negnote">' + T.neg + '</span>' : '') + '</div>';
     }
     if (w.best) {
