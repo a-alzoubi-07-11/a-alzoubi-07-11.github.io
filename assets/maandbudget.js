@@ -29,7 +29,7 @@
       ok: function (r) { return '🟢 منيح: عم تدّخر ' + r + '% من دخلك. إذا قدرت توصل لـ 20%، بتبني احتياطي أسرع.'; },
       good: function (r) { return '🟢 ممتاز: عم تدّخر ' + r + '% من دخلك. حطّه بحساب توفير منفصل حتى ما تصرفه.'; },
       buffer: function (x) { return '💡 نصيحة: اعمل احتياطي للطوارئ بحدود 3 أشهر من مصاريفك الثابتة، يعني تقريباً <b>' + x + '</b>.'; },
-      rentHigh: function (r) { return '🏠 الإيجار ' + r + '% من دخلك، وهاد كتير. شوف إذا بتستحق <a href="' + P + '/articles/housing-rent-allowance-2026.html">بدل الإيجار huurtoeslag</a>، أو اسأل عن <a href="' + P + '/articles/social-housing-sociale-huurwoning.html">بيت اجتماعي</a>.'; },
+      rentHigh: function (r) { return '🏠 الإيجار ' + r + '% من دخلك، وهاد كتير. شوف إذا بتستحق <a href="' + P + '/articles/housing-rent-allowance-2026.html">المرتجعات الضريبية للإيجار huurtoeslag</a>، أو اسأل عن <a href="' + P + '/articles/social-housing-sociale-huurwoning.html">بيت اجتماعي</a>.'; },
       zorg: function (x) { return '🏥 تأمينك الصحي أغلى من أرخص بوليصة 2027 بحوالي <b>' + x + '</b> بالسنة. شوف <a href="' + P + '/calculators/zorgverzekering-2027.html">أنسب تأمين صحي إلك بـ 2027</a>، والتبديل لحد 31 ديسمبر.'; },
       energy: '⚡ فاتورة الطاقة عالية. <a href="' + P + '/calculators/energiecontract-vergelijken.html">قارن عقود الكهربا والغاز</a> و<a href="' + P + '/calculators/stroomprijs-vandaag.html">أرخص ساعات الكهرباء اليوم</a>.',
       transport: '🚆 احسب إذا في اشتراك أرخص لمواصلاتك بـ <a href="' + P + '/calculators/ov-reiskosten.html">حاسبة المواصلات</a>.',

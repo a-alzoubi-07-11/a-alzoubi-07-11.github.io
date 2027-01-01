@@ -12,7 +12,7 @@ SLUG = 'maandbudget'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/maandbudget.css?v=2">'
-        '<script src="/assets/maandbudget.js?v=4" defer></script>')
+        '<script src="/assets/maandbudget.js?v=5" defer></script>')
 
 SOURCES = [
     ('Rijksoverheid · Schulden', 'https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/schulden'),

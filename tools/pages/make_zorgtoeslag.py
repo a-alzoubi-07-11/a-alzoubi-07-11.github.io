@@ -12,7 +12,7 @@ SLUG = 'zorgtoeslag'
 AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 k.HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1">'
-          '<script src="/assets/calc-zorgtoeslag.js?v=5" defer></script>')
+          '<script src="/assets/calc-zorgtoeslag.js?v=6" defer></script>')
 T_ = 'https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/'
 k.SOURCES = [
     ('Dienst Toeslagen · Berekening zorgtoeslag 2026 (pdf)', 'https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z61fd.pdf'),
@@ -48,9 +48,9 @@ e = k.eur
 
 AR = dict(lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', tools_t='أدوات عملية للحياة في هولندا',
     title='حاسبة Zorgtoeslag 2026',
-    page_title='حاسبة Zorgtoeslag 2026 بالعربية: كم بدل التأمين الصحي الذي تستحقه؟',
+    page_title='حاسبة Zorgtoeslag 2026 بالعربية: كم المرتجعات الضريبية للتأمين الصحي التي تستحقها؟',
     desc='احسب تقديرياً zorgtoeslag لعام 2026 بالعربية: حسب دخلك المتوقع، وجود شريك مرتجعات ضريبية، والأصول في 1 يناير. بالأرقام الرسمية من Dienst Toeslagen، دون حفظ أي بيانات.',
-    summary='أدخل دخلك المتوقع لعام 2026 وأصولك في 1 يناير ووضع الشريك، فتحصل على تقدير شهري وسنوي لبدل التأمين الصحي (zorgtoeslag) أو سبب عدم الاستحقاق.',
+    summary='أدخل دخلك المتوقع لعام 2026 وأصولك في 1 يناير ووضع الشريك، فتحصل على تقدير شهري وسنوي للمرتجعات الضريبية للتأمين الصحي (zorgtoeslag) أو سبب عدم الاستحقاق.',
     how_h='كيف تعمل الحاسبة؟',
     how=('نتّبع طريقة Dienst Toeslagen لعام 2026: القسط المعياري (standaardpremie) ناقص القسط المفترض (normpremie) الذي يرتفع مع دخلك. '
          'إن كان الدخل أو الأصول فوق الحد، أو لم تستوفِ الشروط، فلا استحقاق. الحساب يتم داخل متصفحك ولا نرسل أي بيانات.'),

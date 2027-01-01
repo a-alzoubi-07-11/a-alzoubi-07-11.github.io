@@ -14,7 +14,7 @@ NEW = {
    nl=('Prinsjesdag 2026: wat verandert er voor jou in 2027?', 'Belasting, heffingskortingen, toeslagen, zorg en energie in de plannen voor 2027, met de status van elke maatregel.'),
    related=['toeslagen-income-update', 'health-insurance-2027', 'energy-contracts-saving-2026', 'annual-tax-return-2026']),
  'health-insurance-2027': dict(tpl='health-insurance-newcomers', cat='housing', listing='life',
-   ar=('التأمين الصحي 2027: من ألغى يختار حتى 1 فبراير', 'المخاطرة الذاتية 400 يورو، أقساط الشركات، بدل الرعاية، قواعد التبديل، وما يحدث إن لم تكن مؤمَّناً.'),
+   ar=('التأمين الصحي 2027: من ألغى يختار حتى 1 فبراير', 'المخاطرة الذاتية 400 يورو، أقساط الشركات، المرتجعات الضريبية للتأمين الصحي، قواعد التبديل، وما يحدث إن لم تكن مؤمَّناً.'),
    nl=('Zorgverzekering 2027: nieuwe polis kiezen tot 1 februari', 'Eigen risico € 400, premies, zorgtoeslag, overstapregels en wat er gebeurt als je niet verzekerd bent.'),
    related=['health-insurance-newcomers', 'zorgtoeslag-guide', 'prinsjesdag-2026-changes', 'huisarts-registration']),
  'municipal-taxes-exemption-kwijtschelding': dict(tpl='annual-tax-return-2026', cat='money', listing='support',
@@ -75,7 +75,7 @@ NEW.update({
 
 NEW.update({
  'single-parent-support': dict(tpl='kindgebonden-budget-guide', cat='benefits', listing='family',
-   ar=('دعم الوالد الوحيد في هولندا 2026', 'ميزانية الأطفال وإضافة الوالد الوحيد، خصم الجمع بين العمل والأطفال حتى 3,032 يورو، بدل الحضانة 96%، والمساعدة الاجتماعية الأعلى منذ 2026، مع أمثلة محسوبة.'),
+   ar=('دعم الوالد الوحيد في هولندا 2026', 'ميزانية الأطفال وإضافة الوالد الوحيد، خصم الجمع بين العمل والأطفال حتى 3,032 يورو، المرتجعات الضريبية للحضانة 96%، والمساعدة الاجتماعية الأعلى منذ 2026، مع أمثلة محسوبة.'),
    nl=('Steun voor alleenstaande ouders in 2026', 'Kindgebonden budget met alleenstaande-ouderkop, IACK tot € 3.032, kinderopvangtoeslag 96% en hogere bijstand sinds 2026, met rekenvoorbeelden.'),
    related=['kindgebonden-budget-guide', 'childcare-allowance-kinderopvangtoeslag', 'social-assistance-bijstand', 'toeslagpartner-guide']),
  'birth-parental-leave': dict(tpl='employment-contracts-labor-law-2026', cat='work', listing='family',
