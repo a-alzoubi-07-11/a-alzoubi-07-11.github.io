@@ -37,3 +37,19 @@ EN['faq'] += [('How high is the energy tax reduction in 2027?','According to the
 ('Will the Fund close when the budget runs out?','No, not this time. Everyone who is entitled and applies gets support.'),
 ('Can my municipality help with my energy bill?','Yes, for example with an energy coach, help with small saving measures such as draught strips, or information on special assistance. Contact your municipality.')]
 EN['src_note'] = 'Rijksoverheid pages re-checked on 24 December 2026 (including the 2027 energy tax reduction). ACM ConsuWijzer rules on contracts and cancelling checked on 4 October 2026; savings amounts from Milieu Centraal. The 2027 energy tax rates per kWh and m³ have not yet been checked at an official source.'
+
+#deepen-2027-01-01 (mirrors the AR/NL freshness block: net metering ended on 1-1-2027)
+def _rep2(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep2(EN, 'body', '<h2 id="solar">Solar panels: end of net metering on 1 January 2027</h2>', '<h2 id="solar">Solar panels: net metering ended on 1 January 2027</h2>')
+_rep2(EN, 'body', '<li>Laid down by law: until and including <strong>31 December 2026</strong> you can net, from <strong>1 January 2027</strong> you cannot.</li>',
+ '<li>According to the Rijksoverheid <strong>net metering has stopped since 1 January 2027</strong>: you can no longer set self-generated electricity off against your use.</li><li>Feed-in costs and feed-in compensation are on your monthly energy bill and are offset. With most contracts the compensation is slightly higher than the costs.</li>')
+_rep2(EN, 'body', '<li>Does your fixed contract run across the year boundary? Read what it says about net metering and put it on your <a href="/nl/articles/year-end-checklist-2026.html">year-end checklist 2026</a>.</li>',
+ '<li>Check the feed-in compensation and feed-in costs on your monthly bill. If the costs are higher, compare other contracts.</li>')
+_rep2(EN, 'summary', '<li><strong>Net metering stops on 1 January 2027.</strong></li>', '<li><strong>Net metering has stopped since 1 January 2027.</strong> Check feed-in compensation and costs on your bill.</li>')
+_rep2(EN, 'body', '<li>From <strong>1 January 2027</strong> at most 8 types of service costs for new contracts.</li>', '<li>Since <strong>1 January 2027</strong> at most 8 types of service costs for new contracts.</li>')
+_rep2(EN, 'body', '<li>With solar panels, not checking the contract before 1 January 2027.</li>', '<li>With solar panels, not checking feed-in compensation and costs after net metering ended.</li>')
+EN['desc'] = EN['desc'].replace('net metering ends 1 January 2027', 'net metering ended on 1 January 2027')
+EN['faq'][3] = ('What has changed for solar panels?', 'Net metering has stopped since 1 January 2027. You get a feed-in compensation of at least 50% of the bare supply rate until 2030; feed-in costs are offset against it on your monthly bill.')
+EN['faq'][7] = ('What must my supplier show about feed-in costs?', 'Since 1 January 2027 the supplier must explain in a contract offer how feed-in costs are calculated, and the invoice must show the cost per kWh fed back.')
+EN['src_note'] = 'Rijksoverheid pages checked on 24 December 2026 and the page on net metering again on 1 January 2027. ACM ConsuWijzer rules on contracts and cancelling checked on 4 October 2026; savings amounts from Milieu Centraal. We have not yet found the 2027 energy tax rates per kWh and m³ at an official source.'

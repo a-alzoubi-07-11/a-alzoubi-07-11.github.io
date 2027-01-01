@@ -14,3 +14,30 @@ faq=[('Must I come if I am called today for tomorrow?','No, with a call of less 
 src_labels=['Rijksoverheid · Which contracts are there for on-call workers? (Dutch)','Rijksoverheid · Are zero-hours contracts banned? (Dutch)','Rijksoverheid · When do I get a right to a fixed number of working hours per week? (Dutch)','Rijksoverheid · Do I get pay as an on-call worker when I am sick? (Dutch)','Rijksoverheid · Labour Market in Balance Act (WAB): what has changed (Dutch)','Rijksoverheid · How high is my holiday allowance? (Dutch)','Rijksoverheid · What is in an employment contract? (Dutch)','Rijksoverheid · More security for people with a flex contract (7-7-2026) (Dutch)'],
 src_note='All rules checked on the Rijksoverheid on 4 October 2026. Your collective agreement may differ (for example the notice period). This is general information, not legal advice; in a dispute contact the Juridisch Loket or your trade union.',
 )
+
+#deepen-2027-01-01 (mirrors the AR/NL block; Rijksoverheid re-read 1-1-2027)
+from a_student_finance import T
+EN['body'] = '<section id="y2027" class="notice"><h2>From 1 January 2027</h2><ul><li>Nothing changes for on-call contracts in 2027. The bandwidth contract (bandbreedtecontract) starts on <strong>1 January 2028</strong>.</li><li>Do you work through a temp agency? From <strong>31 December 2026</strong> your conditions must be equivalent to those of employees doing similar work at the company.</li><li>From 1 January 2027 a temp agency needs an official admission (toelating).</li></ul></section>' + EN['body']
+EN['body'] += ('<h2 id="more-rules">More rules from the Rijksoverheid</h2><ul>'
+'<li>Your employer must state on your payslip whether you have an on-call contract.</li>'
+'<li>With an on-call contract with a preliminary agreement you decide whether to accept a call; each period you work is a new temporary employment contract.</li>'
+'<li>The Minister of Social Affairs can ban zero-hours contracts in a sector at the request of the Labour Foundation. In healthcare, employers and employees agreed in collective agreements to use them as little as possible.</li>'
+'<li>If you fall ill outside a call period within 4 weeks after your last contract ended, report it to UWV; it assesses your right to Sickness Benefits.</li>'
+'<li><strong>From 1 January 2028</strong> the bandwidth contract replaces the zero-hours contract: a minimum and maximum number of hours with at most 30% difference, for example at least 10 and at most 13 hours. You may refuse calls above the maximum; if you structurally work more, a contract must be offered.</li></ul>'
+'<h2 id="examples">Examples</h2><p><strong>Illustrative, not real people.</strong> Rules from the Rijksoverheid; your collective agreement may shorten the call notice.</p>'
++T([['Called on Monday for Wednesday','Less than 4 days: you may refuse without consequences, unless your collective agreement has a shorter notice (at least 1 day).'],
+    ['6-hour shift cancelled 2 days in advance','Cancellation within 4 days: you get paid for the 6 planned hours.'],
+    ['10 hours a week without fixed times, sent home after 1 hour','At least 3 hours of pay for that call.'],
+    ['Worked 12 months, on average 60 hours a month','Within a month an offer of at least 60 hours a month, and again every 12 months.'],
+    ['Bandwidth contract in 2028 with a minimum of 20 hours','At most 26 hours (30% difference); you may refuse calls above that.'],
+    ['Ill 2 weeks after your last on-call contract ended','Report it to UWV; it assesses your right to Sickness Benefits.']],
+   ['Situation','What it means']))
+EN['faq'] += [('How do I know I have an on-call contract?','Your employer must state it on your payslip. An on-call contract means you get no pay when you do not work, or your hours are not fixed over a period of at most a month or a year.'),
+('Must I accept a call under a preliminary agreement?','No, you decide. If you accept, a temporary employment contract starts for that period.'),
+('Can zero-hours contracts be banned in my sector?','Yes, the Minister of Social Affairs can ban them in a sector at the request of the Labour Foundation.'),
+('I fell ill after my last call. What now?','Within 4 weeks after your last contract ended: report it to UWV, which assesses your right to Sickness Benefits.'),
+('My employer no longer calls me now that I am ill. Do I get pay?','If you have worked there at least 3 months, you may be entitled to pay over your average hours. Ask your employer; if refused, ask the Juridisch Loket.'),
+('What is a bandwidth contract?','From 1 January 2028 it replaces the zero-hours contract: a minimum and maximum number of hours with at most 30% difference. You may refuse calls above the maximum.'),
+('What is the notice period for a zero-hours contract?','For the employer at least 4 days.'),
+('Do successive on-call contracts count for the chain rule?','Yes, successive on-call contracts count towards the chain rule.')]
+EN['src_note'] = 'All rules re-checked on Rijksoverheid pages on on-call contracts, illness, pay and the Flex Workers Security Act on 1 January 2027. Your collective agreement may differ (for example the call notice). This is general information, not legal advice; in a dispute contact the Juridisch Loket.'

@@ -129,3 +129,29 @@ NL['faq'] += [('Hoe hoog is de vermindering energiebelasting in 2027?','Volgens 
 ('Kan mijn gemeente helpen met de energierekening?','Ja, bijvoorbeeld met een energiecoach, hulp bij kleine besparende maatregelen zoals tochtstrips, of informatie over bijzondere bijstand. Neem contact op met je gemeente.')]
 AR['src_note'] = 'راجعنا صفحات Rijksoverheid في 24 ديسمبر 2026 (ومنها تخفيض ضريبة الطاقة 2027). قواعد ACM ConsuWijzer عن العقود والإلغاء من مراجعة 4 أكتوبر 2026، ونصائح التوفير من Milieu Centraal. أسعار ضريبة الطاقة لكل kWh ولكل م³ في 2027 لم نتحقق منها بعد في مصدر رسمي.'
 NL['src_note'] = 'Rijksoverheid-pagina’s opnieuw gecontroleerd op 24 december 2026 (waaronder de vermindering energiebelasting 2027). Regels van ACM ConsuWijzer over contracten en opzeggen gecontroleerd op 4 oktober 2026; besparingsbedragen van Milieu Centraal. De tarieven energiebelasting per kWh en m³ voor 2027 zijn nog niet bij een officiële bron gecontroleerd.'
+
+#deepen-2027-01-01 (freshness: net metering ended on 1-1-2027; Rijksoverheid salderingsregeling page re-read 1-1-2027)
+def _rep2(d, k, a, b):
+    assert d[k].count(a) == 1, (k, a[:50]); d[k] = d[k].replace(a, b)
+_rep2(AR, 'body', '<h2 id="solar">الألواح الشمسية: نهاية المقاصة في 1 يناير 2027</h2>', '<h2 id="solar">الألواح الشمسية: انتهت المقاصة في 1 يناير 2027</h2>')
+_rep2(NL, 'body', '<h2 id="solar">Zonnepanelen: einde salderen op 1 januari 2027</h2>', '<h2 id="solar">Zonnepanelen: salderen is gestopt op 1 januari 2027</h2>')
+_rep2(AR, 'body', '<li>القانون نافذ: حتى <strong>31 ديسمبر 2026</strong> تُخصم الكهرباء التي تردّها للشبكة من استهلاكك (salderen). من <strong>1 يناير 2027</strong> لا مقاصة.</li>',
+ '<li>حسب Rijksoverheid <strong>توقفت المقاصة (salderen) منذ 1 يناير 2027</strong>: لم تعد الكهرباء التي تردّها للشبكة تُخصم من استهلاكك.</li><li>تعويض الإرجاع وتكاليف الإرجاع يظهران في فاتورتك الشهرية ويُخصمان من بعضهما. في معظم العقود يكون التعويض أعلى قليلاً من التكاليف.</li>')
+_rep2(NL, 'body', '<li>Wettelijk vastgelegd: tot en met <strong>31 december 2026</strong> kun je salderen, vanaf <strong>1 januari 2027</strong> niet meer.</li>',
+ '<li>Volgens de Rijksoverheid is <strong>de salderingsregeling sinds 1 januari 2027 gestopt</strong>: je kunt zelf opgewekte stroom niet meer wegstrepen tegen je verbruik.</li><li>Terugleverkosten en terugleververgoeding staan op je maandelijkse energierekening en worden verrekend. Bij de meeste contracten is de vergoeding iets hoger dan de kosten.</li>')
+_rep2(AR, 'body', '<li>إن كان عقدك الثابت يمتد بعد 1 يناير 2027 فاقرأ ما يقوله عن المقاصة، وضعه على <a href="/articles/year-end-checklist-2026.html">قائمة نهاية السنة 2026</a>.</li>',
+ '<li>افحص في فاتورتك الشهرية تعويض الإرجاع وتكاليفه. إن كانت التكاليف أعلى، قارن مع عقود أخرى.</li>')
+_rep2(NL, 'body', '<li>Loopt je vaste contract over de jaargrens? Lees wat er over salderen in staat en zet het op je <a href="/nl/articles/year-end-checklist-2026.html">checklist jaareinde 2026</a>.</li>',
+ '<li>Controleer op je maandrekening de terugleververgoeding en terugleverkosten. Zijn de kosten hoger, vergelijk dan met andere contracten.</li>')
+_rep2(AR, 'summary', '<li><strong>من 1 يناير 2027 تنتهي المقاصة</strong> لأصحاب الألواح الشمسية: افحص عقدك.</li>', '<li><strong>انتهت المقاصة منذ 1 يناير 2027</strong> لأصحاب الألواح الشمسية: افحص تعويض الإرجاع وتكاليفه في فاتورتك.</li>')
+_rep2(NL, 'summary', '<li><strong>Salderen stopt op 1 januari 2027.</strong></li>', '<li><strong>Salderen is sinds 1 januari 2027 gestopt.</strong> Check terugleververgoeding en -kosten op je rekening.</li>')
+_rep2(AR, 'body', '<li>من <strong>1 يناير 2027</strong>: حد أقصى 8 أنواع من تكاليف الخدمات للعقود الجديدة.</li>', '<li>منذ <strong>1 يناير 2027</strong>: حد أقصى 8 أنواع من تكاليف الخدمات للعقود الجديدة.</li>')
+_rep2(NL, 'body', '<li>Vanaf <strong>1 januari 2027</strong> maximaal 8 soorten servicekosten bij nieuwe contracten.</li>', '<li>Sinds <strong>1 januari 2027</strong> maximaal 8 soorten servicekosten bij nieuwe contracten.</li>')
+_rep2(AR, 'body', '<li>أصحاب الألواح: عدم فحص العقد قبل 1 يناير 2027.</li>', '<li>أصحاب الألواح: عدم فحص تعويض الإرجاع وتكاليفه في الفاتورة بعد انتهاء المقاصة.</li>')
+_rep2(NL, 'body', '<li>Met zonnepanelen het contract niet controleren vóór 1 januari 2027.</li>', '<li>Met zonnepanelen na het einde van salderen de terugleververgoeding en -kosten niet controleren.</li>')
+AR['faq'][3] = ('ماذا تغيّر لأصحاب الألواح الشمسية؟', 'توقفت المقاصة منذ 1 يناير 2027. تحصل على تعويض عن الكهرباء المرتجعة لا يقل حتى 2030 عن 50% من سعر التوريد الصافي، وتُخصم منه تكاليف الإرجاع في فاتورتك الشهرية.')
+NL['faq'][3] = ('Wat is er veranderd voor zonnepanelen?', 'Salderen is sinds 1 januari 2027 gestopt. Je krijgt een terugleververgoeding van minimaal 50% van het kale leveringstarief tot 2030; terugleverkosten worden daarmee verrekend op je maandrekening.')
+AR['faq'][7] = ('ماذا يجب أن يوضح المورد عن تكاليف الإرجاع؟', 'منذ 1 يناير 2027 يجب أن يشرح في عرض العقد كيف تُحسب تكاليف الإرجاع، وأن تظهر في الفاتورة تكلفة كل kWh أرجعتها.')
+NL['faq'][7] = ('Wat moet mijn leverancier laten zien over terugleverkosten?', 'Sinds 1 januari 2027 moet de leverancier bij een contractaanbod uitleggen hoe de terugleverkosten worden berekend, en op de factuur staan de kosten per teruggeleverde kWh.')
+AR['src_note'] = 'راجعنا صفحات Rijksoverheid في 24 ديسمبر 2026، وصفحة المقاصة مرة أخرى في 1 يناير 2027. قواعد ACM ConsuWijzer عن العقود والإلغاء من مراجعة 4 أكتوبر 2026، ونصائح التوفير من Milieu Centraal. أسعار ضريبة الطاقة لكل kWh ولكل م³ في 2027 لم نجدها بعد في مصدر رسمي.'
+NL['src_note'] = 'Rijksoverheid-pagina’s gecontroleerd op 24 december 2026 en de pagina over salderen opnieuw op 1 januari 2027. Regels van ACM ConsuWijzer over contracten en opzeggen gecontroleerd op 4 oktober 2026; besparingsbedragen van Milieu Centraal. De tarieven energiebelasting per kWh en m³ voor 2027 vonden we nog niet bij een officiële bron.'

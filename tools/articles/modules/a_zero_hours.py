@@ -104,3 +104,54 @@ faq=[('Moet ik komen als ik vandaag word opgeroepen voor morgen?','Nee, bij een 
 ('Heb ik op een nulurencontract recht op vakantie?','Ja: 4 keer je wekelijkse arbeidsduur per jaar en minimaal 8% vakantiegeld.'),
 ('Verdwijnen nulurencontracten?','Volgens de wet van juli 2026 worden ze per 1 januari 2028 vervangen door een bandbreedtecontract.')],
 src_note='Alle regels gecontroleerd op Rijksoverheid op 4 oktober 2026. Je cao kan afwijken (bijvoorbeeld de oproeptermijn). Dit is algemene informatie, geen juridisch advies; neem bij een conflict contact op met het Juridisch Loket of je vakbond.')
+
+#deepen-2027-01-01: keep the 2027 notice that was added to the pages directly
+AR['body'] = '<section id="y2027" class="notice"><h2>من 1 يناير 2027</h2><ul><li>قواعد عقد الاستدعاء بتضل متل ما هي بسنة 2027. عقد bandbreedte بيجي بـ<strong>1 يناير 2028</strong>.</li><li>بتشتغل عن طريق مكتب توظيف؟ من <strong>31 ديسمبر 2026</strong> لازم شروط شغلك تكون مساوية لموظفي الشركة بنفس الشغل.</li><li>من 1 يناير 2027 مكتب التوظيف لازم يكون معه إذن رسمي (toelating).</li></ul></section>' + AR['body']
+NL['body'] = '<section id="y2027" class="notice"><h2>Vanaf 1 januari 2027</h2><ul><li>Voor oproepcontracten verandert er in 2027 niets. Het bandbreedtecontract komt per <strong>1 januari 2028</strong>.</li><li>Werk je via een uitzendbureau? Vanaf <strong>31 december 2026</strong> moeten je arbeidsvoorwaarden gelijkwaardig zijn aan die van werknemers in dienst bij het bedrijf met soortgelijk werk.</li><li>Vanaf 1 januari 2027 heeft een uitzendbureau een toelating (vergunning) nodig.</li></ul></section>' + NL['body']
+#deepen-2027-01-01 (Rijksoverheid oproep pages and flex-law news re-read 1-1-2027)
+AR['body'] += ('<h2 id="more-rules">قواعد إضافية من Rijksoverheid</h2><ul>'
+'<li>يجب أن يكتب صاحب العمل في قسيمة الراتب (loonstrook) إن كان عقدك عقد استدعاء.</li>'
+'<li>في عقد الاستدعاء مع اتفاق مسبق (voorovereenkomst) أنت حر أن تقبل الاستدعاء أو ترفضه، وكل فترة عمل عقد مؤقت جديد.</li>'
+'<li>يجوز لوزير الشؤون الاجتماعية أن يمنع عقود صفر ساعات في قطاع معين، بطلب من Stichting van de Arbeid. وفي قطاع الرعاية اتفق أصحاب العمل والعمال على أقل عدد ممكن منها عبر الـcao.</li>'
+'<li>إن مرضت خارج فترة الاستدعاء خلال 4 أسابيع من نهاية آخر عقد، أبلغ UWV ليقرر إن كنت تستحق Ziektewet.</li>'
+'<li><strong>من 1 يناير 2028</strong> يحل محل عقد صفر ساعات عقد «النطاق» (bandbreedtecontract): حد أدنى وأقصى للساعات والفرق بينهما 30% على الأكثر، مثلاً 10 ساعات حداً أدنى و13 حداً أقصى. يجوز رفض الاستدعاء فوق الحد الأقصى، وإن عملت أكثر بشكل دائم يجب أن يُعرض عليك عقد.</li></ul>'
+'<h2 id="examples">أمثلة توضيحية</h2><p><strong>أمثلة توضيحية وليست حالات أشخاص حقيقيين.</strong> القواعد من Rijksoverheid؛ الـcao قد تغيّر مهلة الاستدعاء.</p>'
++T([['استدعاء يوم الاثنين للعمل يوم الأربعاء','أقل من 4 أيام: يجوز لك الرفض بلا عواقب، إلا إن سمحت الـcao بمهلة أقصر (يوم واحد على الأقل).'],
+    ['أُلغيت مناوبة 6 ساعات قبل يومين','الإلغاء خلال 4 أيام: تستحق أجر الساعات الست المخططة.'],
+    ['تعمل 10 ساعات أسبوعياً بلا أوقات ثابتة، وأُرسلت للبيت بعد ساعة','تستحق أجر 3 ساعات على الأقل عن هذا الاستدعاء.'],
+    ['عملت 12 شهراً بمتوسط 60 ساعة شهرياً','خلال شهر يجب أن يعرض عليك صاحب العمل عقداً بـ60 ساعة شهرياً على الأقل، ويكرر العرض كل 12 شهراً.'],
+    ['عقد نطاق في 2028 بحد أدنى 20 ساعة','الحد الأقصى 26 ساعة على الأكثر (فرق 30%)؛ يجوز لك رفض الاستدعاء فوقه.'],
+    ['مرضت بعد أسبوعين من نهاية آخر عقد استدعاء','أبلغ UWV؛ هو يقرر إن كنت تستحق Ziektewet.']],
+   ['الحالة','ماذا يعني ذلك']))
+NL['body'] += ('<h2 id="more-rules">Meer regels van de Rijksoverheid</h2><ul>'
+'<li>Je werkgever moet op je loonstrook vermelden of je een oproepovereenkomst hebt.</li>'
+'<li>Bij een oproepcontract met voorovereenkomst beslis je zelf of je op een oproep ingaat; voor elke periode waarin je werkt krijg je een nieuwe tijdelijke arbeidsovereenkomst.</li>'
+'<li>De minister van SZW kan op verzoek van de Stichting van de Arbeid nulurencontracten in een sector verbieden. In de zorg hebben werkgevers en werknemers in cao’s afgesproken ze zo min mogelijk te gebruiken.</li>'
+'<li>Word je ziek buiten een oproepperiode binnen 4 weken na het einde van je laatste contract, geef dat dan door aan UWV; die beoordeelt je recht op Ziektewet.</li>'
+'<li><strong>Vanaf 1 januari 2028</strong> komt het bandbreedtecontract in plaats van het nulurencontract: een minimum en maximum aantal uren met maximaal 30% verschil, bijvoorbeeld minimaal 10 en maximaal 13 uur. Oproepen boven het maximum mag je weigeren; werk je structureel meer, dan moet er een contract worden aangeboden.</li></ul>'
+'<h2 id="examples">Voorbeelden</h2><p><strong>Illustratief, geen echte personen.</strong> Regels van de Rijksoverheid; je cao kan de oproeptermijn verkorten.</p>'
++T([['Maandag opgeroepen voor woensdag','Minder dan 4 dagen: je mag zonder gevolgen weigeren, tenzij je cao een kortere termijn heeft (minimaal 1 dag).'],
+    ['Dienst van 6 uur 2 dagen van tevoren afgezegd','Afzegging binnen 4 dagen: je krijgt het loon voor de 6 geplande uren.'],
+    ['10 uur per week zonder vaste tijden, na 1 uur naar huis gestuurd','Minimaal 3 uur loon voor die oproep.'],
+    ['12 maanden gewerkt, gemiddeld 60 uur per maand','Binnen een maand een aanbod van minimaal 60 uur per maand, en elke 12 maanden opnieuw.'],
+    ['Bandbreedtecontract in 2028 met minimaal 20 uur','Maximaal 26 uur (30% verschil); oproepen daarboven mag je weigeren.'],
+    ['Ziek 2 weken na het einde van je laatste oproepcontract','Geef het door aan UWV; die beoordeelt je recht op Ziektewet.']],
+   ['Situatie','Wat betekent het']))
+AR['faq'] += [('كيف أعرف أن عقدي عقد استدعاء؟','يجب أن يكتب صاحب العمل ذلك في قسيمة الراتب. وعقد الاستدعاء يعني أنك لا تأخذ أجراً حين لا تعمل، أو أن الساعات غير محددة في فترة أقصاها شهر أو سنة.'),
+('هل يجب أن أقبل الاستدعاء في عقد مع اتفاق مسبق (voorovereenkomst)؟','لا، أنت تقرر. إن قبلت يبدأ عقد مؤقت لتلك الفترة.'),
+('هل يمكن منع عقود صفر ساعات في قطاعي؟','نعم، يجوز للوزير منعها في قطاع معين بطلب من Stichting van de Arbeid.'),
+('مرضت بعد انتهاء آخر استدعاء، ماذا أفعل؟','إن كان خلال 4 أسابيع من نهاية آخر عقد، أبلغ UWV ليقرر إن كنت تستحق Ziektewet.'),
+('لم يعد صاحب العمل يستدعيني وأنا مريض، هل أستحق أجراً؟','إن عملت عنده 3 أشهر على الأقل، فقد تستحق أجر متوسط ساعاتك. اطلبه منه، وإن رفض اسأل Juridisch Loket.'),
+('ما هو عقد النطاق (bandbreedtecontract)؟','من 1 يناير 2028 يحل محل عقد صفر ساعات: حد أدنى وأقصى للساعات والفرق 30% على الأكثر. الاستدعاء فوق الحد الأقصى يجوز رفضه.'),
+('كم مدة الإنذار في عقد صفر ساعات؟','على صاحب العمل 4 أيام على الأقل.'),
+('هل يُحسب الاستدعاء المتكرر ضمن سلسلة العقود؟','نعم، عقود الاستدعاء المتتالية تُحسب في سلسلة العقود المؤقتة.')]
+NL['faq'] += [('Hoe weet ik of ik een oproepcontract heb?','Je werkgever moet het op je loonstrook vermelden. Een oproepovereenkomst betekent dat je geen loon krijgt als je niet werkt, of dat je uren niet vastliggen in een tijdvak van hoogstens een maand of een jaar.'),
+('Moet ik ingaan op een oproep bij een voorovereenkomst?','Nee, je beslist zelf. Ga je in op de oproep, dan ontstaat een tijdelijke arbeidsovereenkomst voor die periode.'),
+('Kunnen nulurencontracten in mijn sector worden verboden?','Ja, de minister van SZW kan ze in een sector verbieden op verzoek van de Stichting van de Arbeid.'),
+('Ik werd ziek na mijn laatste oproep. Wat nu?','Binnen 4 weken na het einde van je laatste contract: geef het door aan UWV, die beoordeelt je recht op Ziektewet.'),
+('Mijn werkgever roept me niet meer op nu ik ziek ben. Krijg ik loon?','Werk je minimaal 3 maanden bij de werkgever, dan heb je mogelijk recht op loon over je gemiddelde uren. Vraag het je werkgever; weigert hij, vraag het Juridisch Loket.'),
+('Wat is een bandbreedtecontract?','Vanaf 1 januari 2028 vervangt het het nulurencontract: een minimum en maximum aantal uren met maximaal 30% verschil. Oproepen boven het maximum mag je weigeren.'),
+('Wat is de opzegtermijn bij een nulurencontract?','Voor de werkgever minimaal 4 dagen.'),
+('Tellen opeenvolgende oproepcontracten mee voor de ketenregeling?','Ja, opeenvolgende oproepcontracten tellen mee in de ketenregeling.')]
+AR['src_note'] = 'راجعنا كل القواعد في صفحات Rijksoverheid عن عقود الاستدعاء والمرض والراتب وقانون العقود المرنة في 1 يناير 2027. الـcao الخاصة بك قد تختلف (مثل مهلة الاستدعاء). هذه معلومات عامة وليست استشارة قانونية؛ في النزاع تواصل مع Juridisch Loket.'
+NL['src_note'] = 'Alle regels opnieuw gecontroleerd op Rijksoverheid-pagina’s over oproepcontracten, ziekte, loon en de Wet meer zekerheid flexwerkers op 1 januari 2027. Je cao kan afwijken (bijvoorbeeld de oproeptermijn). Dit is algemene informatie, geen juridisch advies; neem bij een conflict contact op met het Juridisch Loket.'

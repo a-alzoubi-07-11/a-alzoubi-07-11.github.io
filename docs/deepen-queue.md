@@ -54,7 +54,7 @@
 - [x] temporary-agency-work-rights | FAQ 6 | examples 0 | tools/articles/modules/a_uitzend.py | done 2026-12-30
 - [x] toeslagen-income-update | FAQ 6 | examples 0 | tools/articles/modules/a_toeslag_income.py | done 2026-12-30
 - [x] unemployment-benefit-ww (2026-12-21)
-- [ ] zero-hours-contract | FAQ 6 | examples 0 | tools/articles/modules/a_zero_hours.py
+- [x] zero-hours-contract | FAQ 6 | examples 0 | tools/articles/modules/a_zero_hours.py | done 2027-01-01
 - [ ] permanent-residence-asylum-route | FAQ 6 | examples 1 | tools/articles/modules/a_permres_asiel.py
 - [ ] dutch-payslip-explained | FAQ 6 | examples 2 | tools/articles/modules/a_payslip.py
 - [ ] birth-parental-leave | FAQ 6 | examples 6 | tools/articles/modules/a_leave.py

@@ -1,48 +1,48 @@
-# Freshness report — 2026-12-30
+# Freshness report — 2027-01-01
 
-Pages checked: 282 · needing attention: 134 · broken official links: 0
+Pages checked: 282 · needing attention: 154 · broken official links: 0
 
 | # | Page | Score | Why |
 |---|---|---|---|
-| 1 | `nl/articles/asylum-family-reunification.html` | 91 | milestone in 2 days (2027-01-01): prepare the update<br>date passed 4 days ago (2026-12-26): rewrite tense and check the new rule<br>milestone in 27 days (2027-01-26): prepare the update<br>milestone in 26 days (2027-01-25): prepare the update<br>milestone in 11 days (2027-01-10): prepare the update |
-| 2 | `articles/asylum-family-reunification.html` | 52 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 27 days (2027-01-26): prepare the update<br>milestone in 26 days (2027-01-25): prepare the update<br>milestone in 11 days (2027-01-10): prepare the update |
-| 3 | `articles/health-insurance-2027.html` | 39 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 33 days (2027-02-01): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 4 | `nl/articles/health-insurance-2027.html` | 39 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 33 days (2027-02-01): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 5 | `articles/cbr-driving-license-netherlands.html` | 30 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 11 days (2027-01-10): prepare the update<br>milestone in 33 days (2027-02-01): prepare the update |
-| 6 | `articles/year-end-checklist-2026.html` | 30 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update<br>milestone in 33 days (2027-02-01): prepare the update |
-| 7 | `nl/articles/cbr-driving-license-netherlands.html` | 30 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 11 days (2027-01-10): prepare the update<br>milestone in 33 days (2027-02-01): prepare the update |
-| 8 | `nl/articles/year-end-checklist-2026.html` | 30 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update<br>milestone in 33 days (2027-02-01): prepare the update |
-| 9 | `articles/energy-contracts-saving-2026.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 10 | `articles/eu-permanent-residence-netherlands.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 11 | `articles/family-reunification-mvv-ind.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 12 | `articles/kinderbijslag-guide.html` | 26 | milestone in 5 days (2027-01-04): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 13 | `articles/municipal-taxes-exemption-kwijtschelding.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 5 days (2027-01-04): prepare the update |
-| 14 | `articles/permanent-residence-asylum-route.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 15 | `articles/permanent-residence-regular-route.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 16 | `articles/toeslagen-income-update.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 17 | `nl/articles/energy-contracts-saving-2026.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 18 | `nl/articles/eu-permanent-residence-netherlands.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 19 | `nl/articles/family-reunification-mvv-ind.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 20 | `nl/articles/kinderbijslag-guide.html` | 26 | milestone in 5 days (2027-01-04): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 21 | `nl/articles/municipal-taxes-exemption-kwijtschelding.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 5 days (2027-01-04): prepare the update |
-| 22 | `nl/articles/permanent-residence-asylum-route.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 23 | `nl/articles/permanent-residence-regular-route.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 24 | `nl/articles/toeslagen-income-update.html` | 26 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 25 | `articles/changes-1-january-2027.html` | 20 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 26 | `articles/dutch-school-system-basisschool.html` | 20 | milestone in 44 days (2027-02-12): prepare the update<br>milestone in 32 days (2027-01-31): prepare the update |
-| 27 | `articles/ind-income-requirement-bruto-netto.html` | 20 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 28 | `articles/nt2-b1-exam-guide.html` | 20 | milestone in 17 days (2027-01-16): prepare the update<br>milestone in 45 days (2027-02-13): prepare the update |
-| 29 | `articles/solar-panels-after-2027.html` | 20 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 30 | `articles/temporary-agency-work-rights.html` | 20 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 31 | `articles/zero-hours-contract.html` | 20 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 32 | `nl/articles/changes-1-january-2027.html` | 20 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 33 | `nl/articles/dutch-school-system-basisschool.html` | 20 | milestone in 44 days (2027-02-12): prepare the update<br>milestone in 32 days (2027-01-31): prepare the update |
-| 34 | `nl/articles/ind-income-requirement-bruto-netto.html` | 20 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 35 | `nl/articles/nt2-b1-exam-guide.html` | 20 | milestone in 17 days (2027-01-16): prepare the update<br>milestone in 45 days (2027-02-13): prepare the update |
-| 36 | `nl/articles/solar-panels-after-2027.html` | 20 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 37 | `nl/articles/temporary-agency-work-rights.html` | 20 | milestone in 1 days (2026-12-31): prepare the update<br>milestone in 2 days (2027-01-01): prepare the update |
-| 38 | `nl/articles/zero-hours-contract.html` | 20 | milestone in 2 days (2027-01-01): prepare the update<br>milestone in 1 days (2026-12-31): prepare the update |
-| 39 | `articles/annual-tax-return-2026.html` | 13 | milestone in 1 days (2026-12-31): prepare the update |
-| 40 | `articles/dutch-naturalisation-guide.html` | 13 | milestone in 2 days (2027-01-01): prepare the update |
+| 1 | `nl/articles/asylum-family-reunification.html` | 117 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 6 days ago (2026-12-26): rewrite tense and check the new rule<br>milestone in 25 days (2027-01-26): prepare the update<br>milestone in 24 days (2027-01-25): prepare the update<br>milestone in 9 days (2027-01-10): prepare the update |
+| 2 | `articles/asylum-family-reunification.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>milestone in 25 days (2027-01-26): prepare the update<br>milestone in 24 days (2027-01-25): prepare the update<br>milestone in 9 days (2027-01-10): prepare the update |
+| 3 | `articles/energy-contracts-saving-2026.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 4 | `articles/eu-permanent-residence-netherlands.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 5 | `articles/family-reunification-mvv-ind.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 6 | `articles/permanent-residence-asylum-route.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 7 | `articles/permanent-residence-regular-route.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 8 | `articles/toeslagen-income-update.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 0 days (2027-01-01): prepare the update |
+| 9 | `nl/articles/eu-permanent-residence-netherlands.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 10 | `nl/articles/family-reunification-mvv-ind.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 11 | `nl/articles/permanent-residence-asylum-route.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 12 | `nl/articles/permanent-residence-regular-route.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 13 | `nl/articles/toeslagen-income-update.html` | 78 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 0 days (2027-01-01): prepare the update |
+| 14 | `articles/year-end-checklist-2026.html` | 70 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>milestone in 31 days (2027-02-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 15 | `nl/articles/year-end-checklist-2026.html` | 70 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 0 days (2027-01-01): prepare the update<br>milestone in 31 days (2027-02-01): prepare the update |
+| 16 | `articles/annual-tax-return-2026.html` | 65 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 17 | `articles/employment-contracts-labor-law-2026.html` | 65 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 18 | `articles/health-insurance-2027.html` | 65 | date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 31 days (2027-02-01): prepare the update<br>milestone in 0 days (2027-01-01): prepare the update |
+| 19 | `articles/housing-rent-allowance-2026.html` | 65 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 20 | `nl/articles/annual-tax-return-2026.html` | 65 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 21 | `nl/articles/employment-contracts-labor-law-2026.html` | 65 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 22 | `nl/articles/health-insurance-2027.html` | 65 | date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 31 days (2027-02-01): prepare the update<br>milestone in 0 days (2027-01-01): prepare the update |
+| 23 | `nl/articles/housing-rent-allowance-2026.html` | 65 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 24 | `articles/temporary-agency-work-rights.html` | 60 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 25 | `nl/articles/temporary-agency-work-rights.html` | 60 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 26 | `articles/kinderbijslag-guide.html` | 52 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 3 days (2027-01-04): prepare the update<br>milestone in 0 days (2027-01-01): prepare the update |
+| 27 | `articles/municipal-taxes-exemption-kwijtschelding.html` | 52 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>milestone in 3 days (2027-01-04): prepare the update |
+| 28 | `nl/articles/energy-contracts-saving-2026.html` | 52 | milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 29 | `nl/articles/kinderbijslag-guide.html` | 52 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 3 days (2027-01-04): prepare the update<br>milestone in 0 days (2027-01-01): prepare the update |
+| 30 | `nl/articles/municipal-taxes-exemption-kwijtschelding.html` | 52 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 0 days (2027-01-01): prepare the update<br>milestone in 3 days (2027-01-04): prepare the update |
+| 31 | `nl/articles/adult-learning-finance.html` | 50 | title only mentions 2026; check whether a 2027 version is due<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 32 | `articles/changes-1-january-2027.html` | 40 | date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 0 days (2027-01-01): prepare the update |
+| 33 | `articles/dutch-school-system-basisschool.html` | 40 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 42 days (2027-02-12): prepare the update<br>milestone in 30 days (2027-01-31): prepare the update |
+| 34 | `articles/ind-income-requirement-bruto-netto.html` | 40 | milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 35 | `articles/nt2-b1-exam-guide.html` | 40 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 15 days (2027-01-16): prepare the update<br>milestone in 43 days (2027-02-13): prepare the update |
+| 36 | `articles/solar-panels-after-2027.html` | 40 | date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 0 days (2027-01-01): prepare the update |
+| 37 | `articles/zero-hours-contract.html` | 40 | milestone in 0 days (2027-01-01): prepare the update<br>date passed 1 days ago (2026-12-31): rewrite tense and check the new rule |
+| 38 | `nl/articles/changes-1-january-2027.html` | 40 | date passed 1 days ago (2026-12-31): rewrite tense and check the new rule<br>milestone in 0 days (2027-01-01): prepare the update |
+| 39 | `nl/articles/dutch-school-system-basisschool.html` | 40 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 42 days (2027-02-12): prepare the update<br>milestone in 30 days (2027-01-31): prepare the update |
+| 40 | `nl/articles/nt2-b1-exam-guide.html` | 40 | title only mentions 2026; check whether a 2027 version is due<br>milestone in 15 days (2027-01-16): prepare the update<br>milestone in 43 days (2027-02-13): prepare the update |
 
 Work through the queue with docs/freshness/PLAYBOOK.md. Never change a fact without an official source.
