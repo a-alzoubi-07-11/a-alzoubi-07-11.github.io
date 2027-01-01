@@ -152,6 +152,22 @@
         "https://gidsnederland.nl/articles/work-pension-netherlands.html"
       ],
       "submitted_at": "2026-12-31T17:32:24+00:00"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "waiting_for_deploy",
+      "urls": [
+        "https://gidsnederland.nl/articles/working-hours-breaks-nights.html",
+        "https://gidsnederland.nl/articles/woz-value-objection-2027.html",
+        "https://gidsnederland.nl/articles/youth-help-jeugdhulp.html",
+        "https://gidsnederland.nl/articles/youth-jobs-internship-stage.html",
+        "https://gidsnederland.nl/nl/calculators/aanvraag-versturen.html",
+        "https://gidsnederland.nl/nl/calculators/autoverzekering.html",
+        "https://gidsnederland.nl/nl/calculators/bezwaartermijn.html",
+        "https://gidsnederland.nl/nl/calculators/brief-ontvangen.html",
+        "https://gidsnederland.nl/nl/calculators/contract-check.html",
+        "https://gidsnederland.nl/nl/calculators/mijn-agenda.html"
+      ]
     }
   ]
 }
