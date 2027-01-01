@@ -20,7 +20,7 @@ For those hosts an agent may:
 
 ## Rules
 
-1. Only hosts listed in `docs/approved-sources.json` (`categories`). Anything else needs the owner's explicit approval first, and then it is added to that file. The `not_approved_yet` list is not approved.
+1. Only hosts listed in `docs/approved-sources.json` (`categories`). Anything else needs the owner's explicit approval first, and then it is added to that file. Standing exception (1 January 2027): organisations that correspond with the site are added to `correspondents` without asking; never the owner's personal providers, because the repository is public. In that category `www.` is included. The `not_approved_yet` list is not approved.
 2. Never log in, submit forms, or send personal data (including BSN, name, address, email) to any site. Read public pages only.
 3. Be polite: space requests (no bursts), and back off on HTTP 429 or 403. Stop for the day rather than retry in a loop.
 4. Record what you took and when (URL, date checked, what changed), so the next check can compare.

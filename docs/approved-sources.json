@@ -380,6 +380,1484 @@
         "host": "www.dutchnews.nl",
         "use": "DutchNews.nl: news in English (not /feed/)"
       }
+    ],
+    "correspondents": [
+      {
+        "host": "vng.nl",
+        "use": "VNG"
+      },
+      {
+        "host": "coa.nl",
+        "use": "COA"
+      },
+      {
+        "host": "divosa.nl",
+        "use": "Divosa"
+      },
+      {
+        "host": "refugeecompany.com",
+        "use": "Refugee Company"
+      },
+      {
+        "host": "new-bees.org",
+        "use": "New Bees"
+      },
+      {
+        "host": "openembassy.nl",
+        "use": "Open Embassy"
+      },
+      {
+        "host": "nidos.nl",
+        "use": "Nidos"
+      },
+      {
+        "host": "adviesraadmigratie.nl",
+        "use": "Adviesraad Migratie"
+      },
+      {
+        "host": "bibliotheekenschede.nl",
+        "use": "Library Enschede"
+      },
+      {
+        "host": "idw.nl",
+        "use": "IDW (diploma evaluation)"
+      },
+      {
+        "host": "noodfondsenergie.nl",
+        "use": "Energy emergency fund"
+      },
+      {
+        "host": "zaffier.nl",
+        "use": "Zaffier"
+      },
+      {
+        "host": "vizita.nl",
+        "use": "Vizita"
+      },
+      {
+        "host": "avres.nl",
+        "use": "Avres"
+      },
+      {
+        "host": "meerinzicht.nl",
+        "use": "Meerinzicht"
+      },
+      {
+        "host": "hltsamen.nl",
+        "use": "HLTsamen"
+      },
+      {
+        "host": "baanbrekers.org",
+        "use": "Baanbrekers"
+      },
+      {
+        "host": "isd-kompas.nl",
+        "use": "ISD Kompas"
+      },
+      {
+        "host": "isdbollenstreek.nl",
+        "use": "ISD Bollenstreek"
+      },
+      {
+        "host": "wpda.nl",
+        "use": "Werkplein Drentsche Aa"
+      },
+      {
+        "host": "rsdkrh.nl",
+        "use": "RSD Kromme Rijn Heuvelrug"
+      },
+      {
+        "host": "amfors.nl",
+        "use": "Amfors"
+      },
+      {
+        "host": "caparis.nl",
+        "use": "Caparis"
+      },
+      {
+        "host": "concernvoorwerk.nl",
+        "use": "Concern voor Werk"
+      },
+      {
+        "host": "ibn.nl",
+        "use": "IBN"
+      },
+      {
+        "host": "kempenplus.com",
+        "use": "KempenPlus"
+      },
+      {
+        "host": "midzuid.nl",
+        "use": "Midzuid"
+      },
+      {
+        "host": "spaarnewerkt.nl",
+        "use": "Spaarne Werkt"
+      },
+      {
+        "host": "tomingroep.nl",
+        "use": "Tomingroep"
+      },
+      {
+        "host": "waagroep.nl",
+        "use": "WAA Groep"
+      },
+      {
+        "host": "werkom.nl",
+        "use": "Werkom"
+      },
+      {
+        "host": "werksaamwf.nl",
+        "use": "WerkSaam Westfriesland"
+      },
+      {
+        "host": "werkzaakrivierenland.nl",
+        "use": "Werkzaak Rivierenland"
+      },
+      {
+        "host": "wil-lekstroom.nl",
+        "use": "WIL Lekstroom"
+      },
+      {
+        "host": "wspparkstad.nl",
+        "use": "WSP Parkstad"
+      },
+      {
+        "host": "joulyan.nl",
+        "use": "Joulyan driving theory"
+      },
+      {
+        "host": "bloosem.nl",
+        "use": "Bloosem (Simyo affiliate)"
+      },
+      {
+        "host": "translayte.com",
+        "use": "Translayte translations"
+      },
+      {
+        "host": "rwub.nl",
+        "use": "Refugees Uitzendbureau"
+      },
+      {
+        "host": "rentbird.nl",
+        "use": "Rentbird"
+      },
+      {
+        "host": "daisycon.com",
+        "use": "Daisycon"
+      },
+      {
+        "host": "awin.com",
+        "use": "Awin"
+      },
+      {
+        "host": "globaltheorie.nl",
+        "use": "Driving theory"
+      },
+      {
+        "host": "theorie.nl",
+        "use": "Driving theory"
+      },
+      {
+        "host": "taalpro.nl",
+        "use": "Taalpro language"
+      },
+      {
+        "host": "overstappen.nl",
+        "use": "Comparison site"
+      },
+      {
+        "host": "gaslicht.com",
+        "use": "Energy comparison"
+      },
+      {
+        "host": "huurwoningen.nl",
+        "use": "Rental listings"
+      },
+      {
+        "host": "aaenhunze.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "aalten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "achtkarspelen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "alblasserdam.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "albrandswaard.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "alkmaar.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "almelo.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "almere.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "alphen-chaam.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "alphenaandenrijn.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ameland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "amersfoort.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "apeldoorn.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "assen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "asten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "baarle-nassau.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "barendrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "barneveld.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "beekdaelen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "beesel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bergeijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bergen-nh.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bergen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bergendal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bergenopzoom.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bernheze.org",
+        "use": "Municipality"
+      },
+      {
+        "host": "beuningen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "beverwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bladel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "blaricum.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bloemendaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bodegraven-reeuwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "boekel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "borger-odoorn.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "borne.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "borsele.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "boxtel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bronckhorst.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "brummen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "brunssum.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "bunnik.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "buren.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "capelleaandenijssel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "castricum.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "coevorden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "cranendonck.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "culemborg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dalfsen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dantumadiel.frl",
+        "use": "Municipality"
+      },
+      {
+        "host": "debilt.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "defryskemarren.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "denhelder.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "derondevenen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "deurne.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "deventer.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dewolden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "diemen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dijkenwaard.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dinkelland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "doesburg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "doetinchem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dongen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dordrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "drechterland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "drimmelen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "dronten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "druten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "duiven.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "echt-susteren.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "edam-volendam.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "eemnes.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "eemsdelta.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "eersel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "eijsden-margraten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "eindhoven.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "elburg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "emmen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "enkhuizen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "enschede.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "epe.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ermelo.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "etten-leur.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "geertruidenberg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "geldrop-mierlo.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeente-oldambt.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeente-steenbergen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentealtena.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentebeek.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeenteberkelland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentebest.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentehulst.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentehw.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentemaasgouw.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentemaashorst.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentesluis.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentestein.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentesudwestfryslan.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentewesterveld.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemeentewestland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gemert-bakel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gennep.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gilzerijen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "goeree-overflakkee.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "goes.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "goirle.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gorinchem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gouda.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "groningen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "gulpen-wittem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "h-i-ambacht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "haaksbergen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "haarlem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "haarlemmermeer.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "halderberge.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hardenberg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "harderwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hardinxveld-giessendam.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "harlingen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hattem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heemskerk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heemstede.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heerde.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heerenveen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heerlen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heeze-leende.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heiloo.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hellendoorn.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "helmond.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hengelo.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hethogeland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heumen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heusden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "heuvelrug.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hillegom.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hilvarenbeek.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hilversum.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hofvantwente.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hollandskroon.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hoogeveen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "hoorn.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "horstaandemaas.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "houten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "huizen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ijsselstein.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "jouwgemeente.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "kaagenbraassem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "kampen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "kapelle.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "katwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "kerkrade.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "koggenland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "krimpenaandenijssel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "krimpenerwaard.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "landgraaf.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "landsmeer.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "landvancuijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "lansingerland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "laren.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "leeuwarden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "leiderdorp.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "leidschendam-voorburg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "lelystad.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "leudal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "leusden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "lingewaard.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "lisse.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "lochem.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "loonopzand.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "lopik.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "losser.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "maasdriel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "maassluis.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "maastricht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "medemblik.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "meerssen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "meierijstad.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "meppel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "middelburg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "midden-groningen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "middendelfland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "middendrenthe.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "moerdijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "molenlanden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "montferland.info",
+        "use": "Municipality"
+      },
+      {
+        "host": "montfoort.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "mookenmiddelaar.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nederbetuwe.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nederweert.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nieuwegein.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nieuwkoop.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nijkerk.eu",
+        "use": "Municipality"
+      },
+      {
+        "host": "nijmegen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nissewaard.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "noardeast-fryslan.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "noord-beveland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "noordenveld.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "noordoostpolder.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "noordwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nuenen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "nunspeet.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oegstgeest.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oirschot.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oisterwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oldebroek.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oldenzaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "olst-wijhe.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ommen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oostgelre.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ooststellingwerf.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oostzaan.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "opmeer.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "opsterland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oss.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oude-ijsselstreek.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ouder-amstel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "oudewater.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "overbetuwe.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "papendrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "peelenmaas.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "pekela.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "pijnacker-nootdorp.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "purmerend.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "putten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "raalte.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "reimerswaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "renkum.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "renswoude.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "reuseldemierden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "rheden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "rhenen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "ridderkerk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "rijssen-holten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "rijswijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "roerdalen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "roermond.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "roosendaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "rozendaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "rucphen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "s-hertogenbosch.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "schagen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "scherpenzeel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "schiedam.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "schiermonnikoog.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "schouwen-duiveland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "simpelveld.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "sint-michielsgestel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "sliedrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "smallingerland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "someren.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "sonenbreugel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "stadskanaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "staphorst.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "stedebroec.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "steenwijkerland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "stichtsevecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "t-diel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "terneuzen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "terschelling.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "texel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "teylingen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "tholen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "tiel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "tilburg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "tubbergen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "twenterand.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "tynaarlo.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "uitgeest.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "uithoorn.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "urk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "utrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "vaals.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "valkenburg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "valkenswaard.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "veendam.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "veere.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "veldhoven.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "velsen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "venray.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "vijfheerenlanden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "vlieland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "vlissingen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "voerendaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "voorneaanzee.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "voorschoten.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "voorst.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "vught.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "waadhoeke.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "waalre.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "waalwijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "waddinxveen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "wageningen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "wassenaar.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "waterland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "weert.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "westbetuwe.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "westerkwartier.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "westervoort.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "westerwolde.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "westmaasenwaal.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "weststellingwerf.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "wierden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "wijchen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "wijkbijduurstede.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "winterswijk.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "woensdrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "woerden.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "wormerland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "woudenberg.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zaltbommel.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zandvoort.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zeewolde.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zeist.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zevenaar.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zoetermeer.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zoeterwoude.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zuidplas.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zundert.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zutphen.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zwartewaterland.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zwijndrecht.nl",
+        "use": "Municipality"
+      },
+      {
+        "host": "zwolle.nl",
+        "use": "Municipality"
+      }
     ]
   }
 }
