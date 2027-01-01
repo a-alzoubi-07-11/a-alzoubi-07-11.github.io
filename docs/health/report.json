@@ -1,31 +1,9 @@
 {
- "checked_at": "2026-12-31T11:17Z",
+ "checked_at": "2027-01-01T11:27Z",
  "external": {
-  "total": 2058,
+  "total": 2062,
   "broken": [],
   "blocked": [
-   {
-    "url": "https://aedes.nl/aandachtsgroepen",
-    "code": 403,
-    "final": "https://aedes.nl/aandachtsgroepen",
-    "soft404": false,
-    "pages": [
-     "articles/social-housing-sociale-huurwoning.html",
-     "en/articles/social-housing-sociale-huurwoning.html",
-     "nl/articles/social-housing-sociale-huurwoning.html"
-    ]
-   },
-   {
-    "url": "https://gblt.nl/regels-voorwaarden-kwijtschelding",
-    "code": 0,
-    "final": null,
-    "error": "ConnectionError",
-    "pages": [
-     "articles/municipal-taxes-exemption-kwijtschelding.html",
-     "en/articles/municipal-taxes-exemption-kwijtschelding.html",
-     "nl/articles/municipal-taxes-exemption-kwijtschelding.html"
-    ]
-   },
    {
     "url": "https://help.surfspot.nl/hc/en-us/articles/23140659558812-Where-is-Microsoft-Office-365-for-4-99",
     "code": 403,
@@ -82,25 +60,14 @@
     ]
    },
    {
-    "url": "https://lbio.nl/indexering-alimentatie/",
+    "url": "https://mymemory.translated.net/terms-and-conditions",
     "code": 403,
-    "final": "https://lbio.nl/indexering-alimentatie/",
+    "final": "https://mymemory.translated.net/terms-and-conditions",
     "soft404": false,
     "pages": [
-     "articles/changes-1-january-2027.html",
-     "en/articles/changes-1-january-2027.html",
-     "nl/articles/changes-1-january-2027.html"
-    ]
-   },
-   {
-    "url": "https://support.apple.com/en-us/118586",
-    "code": 429,
-    "final": "https://support.apple.com/en-us/118586",
-    "soft404": false,
-    "pages": [
-     "calculators/studentensoftware.html",
-     "en/calculators/studentensoftware.html",
-     "nl/calculators/studentensoftware.html"
+     "en/privacy.html",
+     "nl/privacy.html",
+     "privacy.html"
     ]
    },
    {
@@ -858,50 +825,6 @@
      "articles/ing-bank-app-card-guide.html",
      "en/articles/ing-bank-app-card-guide.html",
      "nl/articles/ing-bank-app-card-guide.html"
-    ]
-   },
-   {
-    "url": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/luchtvaartdienstverlener/",
-    "code": 429,
-    "final": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/luchtvaartdienstverlener/",
-    "soft404": false,
-    "pages": [
-     "en/mbo-beroepen.html",
-     "mbo-beroepen.html",
-     "nl/mbo-beroepen.html"
-    ]
-   },
-   {
-    "url": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/machinist-railvervoer/",
-    "code": 429,
-    "final": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/machinist-railvervoer/",
-    "soft404": false,
-    "pages": [
-     "en/mbo-beroepen.html",
-     "mbo-beroepen.html",
-     "nl/mbo-beroepen.html"
-    ]
-   },
-   {
-    "url": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/medewerker-havenoperaties/",
-    "code": 429,
-    "final": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/medewerker-havenoperaties/",
-    "soft404": false,
-    "pages": [
-     "en/mbo-beroepen.html",
-     "mbo-beroepen.html",
-     "nl/mbo-beroepen.html"
-    ]
-   },
-   {
-    "url": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/medewerker-internationale-havenlogistiek/",
-    "code": 429,
-    "final": "https://www.kiesmbo.nl/opleidingen/maritiem-en-techniek/transport-en-logistiek-maritiem/medewerker-internationale-havenlogistiek/",
-    "soft404": false,
-    "pages": [
-     "en/mbo-beroepen.html",
-     "mbo-beroepen.html",
-     "nl/mbo-beroepen.html"
     ]
    },
    {
@@ -2841,230 +2764,6 @@
     ]
    },
    {
-    "url": "https://www.rdw.nl",
-    "code": 403,
-    "final": "https://www.rdw.nl/",
-    "soft404": false,
-    "pages": [
-     "articles/dutch-websites-social-media-guide.html",
-     "en/articles/dutch-websites-social-media-guide.html",
-     "nl/articles/dutch-websites-social-media-guide.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/apk/wanneer-en-hoe-vaak-apk-keuren",
-    "code": 403,
-    "final": "https://www.rdw.nl/apk/wanneer-en-hoe-vaak-apk-keuren",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
-    "code": 403,
-    "final": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
-    "soft404": false,
-    "pages": [
-     "articles/cbr-driving-license-netherlands.html",
-     "articles/foreign-driving-license-exchange.html",
-     "calculators/rijbewijs-omwisselen.html",
-     "en/articles/cbr-driving-license-netherlands.html",
-     "en/articles/foreign-driving-license-exchange.html",
-     "en/calculators/rijbewijs-omwisselen.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/gezondheidsverklaring-aanvragen",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/gezondheidsverklaring-aanvragen",
-    "soft404": false,
-    "pages": [
-     "articles/renew-manage-driving-licence.html",
-     "en/articles/renew-manage-driving-licence.html",
-     "nl/articles/renew-manage-driving-licence.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/rijbewijs-online-verlengen",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/rijbewijs-online-verlengen",
-    "soft404": false,
-    "pages": [
-     "articles/renew-manage-driving-licence.html",
-     "en/articles/renew-manage-driving-licence.html",
-     "nl/articles/renew-manage-driving-licence.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/verklaring-van-vakbekwaamheid",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/verklaring-van-vakbekwaamheid",
-    "soft404": false,
-    "pages": [
-     "articles/professional-driver-taxi-truck-bus.html",
-     "en/articles/professional-driver-taxi-truck-bus.html",
-     "nl/articles/professional-driver-taxi-truck-bus.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/buitenlands-rijbewijs/buitenlands-rijbewijs-kwijt",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/buitenlands-rijbewijs/buitenlands-rijbewijs-kwijt",
-    "soft404": false,
-    "pages": [
-     "articles/foreign-driving-license-exchange.html",
-     "en/articles/foreign-driving-license-exchange.html",
-     "nl/articles/foreign-driving-license-exchange.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/buitenlands-rijbewijs/buitenlands-rijbewijs-omwisselen",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/buitenlands-rijbewijs/buitenlands-rijbewijs-omwisselen",
-    "soft404": false,
-    "pages": [
-     "articles/cbr-driving-license-netherlands.html",
-     "articles/foreign-driving-license-exchange.html",
-     "calculators/rijbewijs-omwisselen.html",
-     "en/articles/cbr-driving-license-netherlands.html",
-     "en/articles/foreign-driving-license-exchange.html",
-     "en/calculators/rijbewijs-omwisselen.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/buitenlands-rijbewijs/rijden-met-een-buitenlands-rijbewijs",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/buitenlands-rijbewijs/rijden-met-een-buitenlands-rijbewijs",
-    "soft404": false,
-    "pages": [
-     "articles/cbr-driving-license-netherlands.html",
-     "articles/foreign-driving-license-exchange.html",
-     "calculators/autoverzekering.html",
-     "calculators/rijbewijs-omwisselen.html",
-     "en/articles/cbr-driving-license-netherlands.html",
-     "en/articles/foreign-driving-license-exchange.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/rijbewijs-halen/hoe-werkt-het-halen-van-een-rijbewijs",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/rijbewijs-halen/hoe-werkt-het-halen-van-een-rijbewijs",
-    "soft404": false,
-    "pages": [
-     "articles/cbr-driving-license-netherlands.html",
-     "en/articles/cbr-driving-license-netherlands.html",
-     "nl/articles/cbr-driving-license-netherlands.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/het-rijbewijs/rijbewijs-kwijt-of-gestolen",
-    "code": 403,
-    "final": "https://www.rdw.nl/het-rijbewijs/rijbewijs-kwijt-of-gestolen",
-    "soft404": false,
-    "pages": [
-     "articles/renew-manage-driving-licence.html",
-     "en/articles/renew-manage-driving-licence.html",
-     "nl/articles/renew-manage-driving-licence.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/invoeren-exporteren-doorvoeren/verhuizen-naar-nederland-en-uw-voertuig-meenemen",
-    "code": 403,
-    "final": "https://www.rdw.nl/invoeren-exporteren-doorvoeren/verhuizen-naar-nederland-en-uw-voertuig-meenemen",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/kopen-of-verkopen/een-voertuig-erven",
-    "code": 403,
-    "final": "https://www.rdw.nl/kopen-of-verkopen/een-voertuig-erven",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/kopen-of-verkopen/een-voertuig-verkopen",
-    "code": 403,
-    "final": "https://www.rdw.nl/kopen-of-verkopen/een-voertuig-verkopen",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/kopen-of-verkopen/kenteken-overschrijven-op-naam-van-een-persoon",
-    "code": 403,
-    "final": "https://www.rdw.nl/kopen-of-verkopen/kenteken-overschrijven-op-naam-van-een-persoon",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/kopen-of-verkopen/tips-bij-aankoop-van-een-voertuig",
-    "code": 403,
-    "final": "https://www.rdw.nl/kopen-of-verkopen/tips-bij-aankoop-van-een-voertuig",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/over-rdw/nieuws/2026/rdw-tarieven-2027",
-    "code": 403,
-    "final": "https://www.rdw.nl/over-rdw/nieuws/2026/rdw-tarieven-2027",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "nl/articles/car-rdw-apk-buy-register.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/paginas/boetebedragen",
-    "code": 403,
-    "final": "https://www.rdw.nl/paginas/boetebedragen",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "articles/liability-home-insurance.html",
-     "calculators/autoverzekering.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "en/articles/liability-home-insurance.html",
-     "en/calculators/autoverzekering.html"
-    ]
-   },
-   {
-    "url": "https://www.rdw.nl/schorsen/schorsing-aanvragen",
-    "code": 403,
-    "final": "https://www.rdw.nl/schorsen/schorsing-aanvragen",
-    "soft404": false,
-    "pages": [
-     "articles/car-rdw-apk-buy-register.html",
-     "calculators/autoverzekering.html",
-     "en/articles/car-rdw-apk-buy-register.html",
-     "en/calculators/autoverzekering.html",
-     "nl/articles/car-rdw-apk-buy-register.html",
-     "nl/calculators/autoverzekering.html"
-    ]
-   },
-   {
     "url": "https://www.rechtspraak.nl/naar-de-rechter/kosten-rechtszaak/griffierecht/griffierecht-bestuursrecht",
     "code": 403,
     "final": "https://www.rechtspraak.nl/naar-de-rechter/kosten-rechtszaak/griffierecht/griffierecht-bestuursrecht",
@@ -3104,6 +2803,28 @@
     ]
    },
    {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/welke-contracten-zijn-er-voor-oproepkrachten",
+    "code": 403,
+    "final": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/welke-contracten-zijn-er-voor-oproepkrachten",
+    "soft404": false,
+    "pages": [
+     "articles/zero-hours-contract.html",
+     "en/articles/zero-hours-contract.html",
+     "nl/articles/zero-hours-contract.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/energie-thuis/kan-mijn-energieleverancier-de-levering-van-energie-afsluiten-als-ik-niet-betaal",
+    "code": 403,
+    "final": "https://www.rijksoverheid.nl/vraag-en-antwoord/energie-thuis/kan-mijn-energieleverancier-de-levering-van-energie-afsluiten-als-ik-niet-betaal",
+    "soft404": false,
+    "pages": [
+     "articles/energy-contracts-saving-2026.html",
+     "en/articles/energy-contracts-saving-2026.html",
+     "nl/articles/energy-contracts-saving-2026.html"
+    ]
+   },
+   {
     "url": "https://www.solidworks.com/product/students",
     "code": 0,
     "final": null,
@@ -3115,21 +2836,10 @@
     ]
    },
    {
-    "url": "https://www.surfspot.nl/en/software/operating-systems.html",
-    "code": 0,
-    "final": null,
-    "error": "ConnectTimeout",
-    "pages": [
-     "calculators/studentensoftware.html",
-     "en/calculators/studentensoftware.html",
-     "nl/calculators/studentensoftware.html"
-    ]
-   },
-   {
     "url": "https://www.surfspot.nl/software.html",
-    "code": 0,
-    "final": null,
-    "error": "ConnectTimeout",
+    "code": 429,
+    "final": "https://www.surfspot.nl/software.html",
+    "soft404": false,
     "pages": [
      "calculators/studentensoftware.html",
      "en/calculators/studentensoftware.html",
@@ -3432,18 +3142,65 @@
     ]
    },
    {
-    "url": "https://www.werkgeversservicepunten.nl/",
-    "code": 0,
-    "final": null,
-    "error": "ConnectionError",
+    "url": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/maximale-huurprijsgrenzen",
+    "code": 403,
+    "final": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/maximale-huurprijsgrenzen",
+    "soft404": false,
     "pages": [
-     "calculators/werk-route.html",
-     "en/calculators/werk-route.html",
-     "nl/calculators/werk-route.html"
+     "articles/social-housing-sociale-huurwoning.html",
+     "articles/tenant-rights-netherlands.html",
+     "en/articles/social-housing-sociale-huurwoning.html",
+     "en/articles/tenant-rights-netherlands.html",
+     "nl/articles/social-housing-sociale-huurwoning.html",
+     "nl/articles/tenant-rights-netherlands.html"
+    ]
+   },
+   {
+    "url": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/woningtoewijzing",
+    "code": 403,
+    "final": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/woningtoewijzing",
+    "soft404": false,
+    "pages": [
+     "articles/social-housing-sociale-huurwoning.html",
+     "en/articles/social-housing-sociale-huurwoning.html",
+     "nl/articles/social-housing-sociale-huurwoning.html"
+    ]
+   },
+   {
+    "url": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/wet-goed-verhuurderschap/landelijke-regels-van-goed-verhuurderschap",
+    "code": 403,
+    "final": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/wet-goed-verhuurderschap/landelijke-regels-van-goed-verhuurderschap",
+    "soft404": false,
+    "pages": [
+     "articles/tenant-rights-netherlands.html",
+     "en/articles/tenant-rights-netherlands.html",
+     "nl/articles/tenant-rights-netherlands.html"
+    ]
+   },
+   {
+    "url": "https://www.volkshuisvestingnederland.nl/wat-betekent-de-wet-betaalbare-huur-voor-mij/info/over-de-wet-betaalbare-huur",
+    "code": 403,
+    "final": "https://www.volkshuisvestingnederland.nl/wat-betekent-de-wet-betaalbare-huur-voor-mij/info/over-de-wet-betaalbare-huur",
+    "soft404": false,
+    "pages": [
+     "articles/social-housing-sociale-huurwoning.html",
+     "en/articles/social-housing-sociale-huurwoning.html",
+     "nl/articles/social-housing-sociale-huurwoning.html"
     ]
    }
   ],
   "redirected": [
+   {
+    "url": "https://gblt.nl/regels-voorwaarden-kwijtschelding",
+    "code": 200,
+    "final": "https://gblt.nl/kwijtschelding",
+    "soft404": false,
+    "pages": [
+     "articles/municipal-taxes-exemption-kwijtschelding.html",
+     "en/articles/municipal-taxes-exemption-kwijtschelding.html",
+     "nl/articles/municipal-taxes-exemption-kwijtschelding.html"
+    ]
+   },
    {
     "url": "https://ind.nl",
     "code": 200,
@@ -3517,6 +3274,128 @@
     ]
    },
    {
+    "url": "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op",
+    "soft404": false,
+    "pages": [
+     "articles/changes-1-january-2027.html",
+     "articles/energy-contracts-saving-2026.html",
+     "articles/prinsjesdag-2026-changes.html",
+     "articles/solar-panels-after-2027.html",
+     "calculators/energiecontract-vergelijken.html",
+     "en/articles/changes-1-january-2027.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/wanneer-verandert-mijn-oproepcontract-in-een-vast-dienstverband",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/wanneer-verandert-mijn-oproepcontract-in-een-vast-dienstverband",
+    "soft404": false,
+    "pages": [
+     "articles/zero-hours-contract.html",
+     "en/articles/zero-hours-contract.html",
+     "nl/articles/zero-hours-contract.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/wat-staat-er-in-een-arbeidsovereenkomst",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/wat-staat-er-in-een-arbeidsovereenkomst",
+    "soft404": false,
+    "pages": [
+     "articles/zero-hours-contract.html",
+     "en/articles/zero-hours-contract.html",
+     "nl/articles/zero-hours-contract.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/worden-nulurencontracten-verboden",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/worden-nulurencontracten-verboden",
+    "soft404": false,
+    "pages": [
+     "articles/zero-hours-contract.html",
+     "en/articles/zero-hours-contract.html",
+     "nl/articles/zero-hours-contract.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/energie-thuis/opbouw-energierekening",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/opbouw-energierekening",
+    "soft404": false,
+    "pages": [
+     "articles/energy-contracts-saving-2026.html",
+     "en/articles/energy-contracts-saving-2026.html",
+     "nl/articles/energy-contracts-saving-2026.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/koopkracht/hoe-krijg-ik-ondersteuning-bij-een-hoge-energierekening",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/koopkracht/hoe-krijg-ik-ondersteuning-bij-een-hoge-energierekening",
+    "soft404": false,
+    "pages": [
+     "articles/energy-contracts-saving-2026.html",
+     "en/articles/energy-contracts-saving-2026.html",
+     "nl/articles/energy-contracts-saving-2026.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/vakantiedagen-en-vakantiegeld/hoe-hoog-is-mijn-vakantiegeld",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/vakantiedagen-en-vakantiegeld/hoe-hoog-is-mijn-vakantiegeld",
+    "soft404": false,
+    "pages": [
+     "articles/zero-hours-contract.html",
+     "en/articles/zero-hours-contract.html",
+     "nl/articles/zero-hours-contract.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/woning-huren/waarom-betaal-ik-servicekosten-en-kosten-voor-gas-water-en-elektriciteit",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/waarom-betaal-ik-servicekosten-en-kosten-voor-gas-water-en-elektriciteit",
+    "soft404": false,
+    "pages": [
+     "articles/energy-contracts-saving-2026.html",
+     "en/articles/energy-contracts-saving-2026.html",
+     "nl/articles/energy-contracts-saving-2026.html"
+    ]
+   },
+   {
+    "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/ziekteverzuim-van-het-werk/krijg-ik-als-oproepkracht-ook-loon-als-ik-ziek-ben",
+    "code": 200,
+    "final": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/ziekteverzuim-van-het-werk/krijg-ik-als-oproepkracht-ook-loon-als-ik-ziek-ben",
+    "soft404": false,
+    "pages": [
+     "articles/zero-hours-contract.html",
+     "en/articles/zero-hours-contract.html",
+     "nl/articles/zero-hours-contract.html"
+    ]
+   },
+   {
+    "url": "https://www.sociaalwerknederland.nl/sociaal-raadslieden",
+    "code": 200,
+    "final": "https://ledenkaart.sociaalwerknederland.nl/?sociaalraadswerk=1",
+    "soft404": false,
+    "pages": [
+     "en/articles/asylum-residence-hub.html"
+    ]
+   },
+   {
+    "url": "https://www.thuisarts.nl/spoed-wie-bel-je",
+    "code": 200,
+    "final": "https://www.thuisarts.nl/spoed",
+    "soft404": false,
+    "pages": [
+     "articles/huisartsenpost-hap-out-of-hours-care.html",
+     "en/articles/huisartsenpost-hap-out-of-hours-care.html",
+     "nl/articles/huisartsenpost-hap-out-of-hours-care.html"
+    ]
+   },
+   {
     "url": "https://www.toeslagen.nl",
     "code": 200,
     "final": "https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/toeslagen",
@@ -3550,8 +3429,19 @@
     ]
    },
    {
+    "url": "https://www.werkgeversservicepunten.nl/",
+    "code": 200,
+    "final": "https://www.werkcentrum.nl/jouw-werkcentrum/",
+    "soft404": false,
+    "pages": [
+     "calculators/werk-route.html",
+     "en/calculators/werk-route.html",
+     "nl/calculators/werk-route.html"
+    ]
+   },
+   {
     "url": "https://youtu.be/SDaK07gPyV0",
-    "code": 204,
+    "code": 200,
     "final": "https://www.youtube.com/watch?v=SDaK07gPyV0&feature=youtu.be",
     "soft404": false,
     "pages": [
@@ -3578,7 +3468,7 @@
     {
      "url": "https://gidsnederland.nl/articles/legal-aid-lawyer-toevoeging.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "NEUTRAL",
      "state": "Crawled - currently not indexed",
      "last_crawl": "2026-10-12T07:46:03Z",
@@ -3587,12 +3477,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GT7tqAXyBlWBWVEKTE5PDg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ZrmyVdJGOVePK2vLVnrEVg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "NEUTRAL",
      "state": "Crawled - currently not indexed",
      "last_crawl": "2026-10-08T11:57:34Z",
@@ -3601,12 +3491,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=n0Nj5MGCDZwDtisr56TO3A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Dp8pcZkLafnNMnaGlN4XSw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "NEUTRAL",
      "state": "Crawled - currently not indexed",
      "last_crawl": "2026-10-12T07:38:35Z",
@@ -3615,26 +3505,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=w7wUlgVOmBU7SDBEKLhTgQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AUwbRrtVGYpdY98jZYyMpw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
-     "verdict": "NEUTRAL",
-     "state": "URL is unknown to Google",
-     "last_crawl": null,
-     "google_canonical": null,
-     "user_canonical": null,
-     "robots_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
-     "indexing_state": "INDEXING_STATE_UNSPECIFIED",
-     "fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VoaiFHqXB6CIbklGqlEc0w&utm_medium=link&utm_source=api"
-    },
-    {
-     "url": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
-     "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "NEUTRAL",
      "state": "Discovered - currently not indexed",
      "last_crawl": null,
@@ -3643,7 +3519,21 @@
      "robots_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
      "fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=V4zHjM0sBkcGpJirDVznLA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=H5nuRJG0CSSopsVo-WWMYQ&utm_medium=link&utm_source=api"
+    },
+    {
+     "url": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
+     "status": "not_indexed",
+     "checked_at": "2027-01-01T11:35:51+00:00",
+     "verdict": "NEUTRAL",
+     "state": "URL is unknown to Google",
+     "last_crawl": null,
+     "google_canonical": null,
+     "user_canonical": null,
+     "robots_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+     "fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5rGIUNExz6jvgmsLYSFPgw&utm_medium=link&utm_source=api"
     }
    ],
    "errors": [
@@ -5607,7 +5497,7 @@
     {
      "url": "https://gidsnederland.nl/about.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T21:15:37Z",
@@ -5616,12 +5506,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GFv_5_OHbAq7HUhsyCpDqQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Rprwaa55wvIme19CHRNtaQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/annual-tax-return-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-24T20:03:40Z",
@@ -5630,12 +5520,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=EeAfuV2npXkrolfskjCvmQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=PVyE5EtI1OzgMVBJfUY4Gg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/asylum-family-reunification.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T20:51:01Z",
@@ -5644,12 +5534,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Idjo0hsonsGbXxDvkGn0Fw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=DmOCk_ZEWIqOGmDLKnFhJw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/bol-bbl-comparison.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T06:05:37Z",
@@ -5658,12 +5548,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=mAeremOX-QYOVRSxvKrSBw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bP_rnC3jFESvxIG5TdzMaw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/bsn-municipality-registration.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T05:44:54Z",
@@ -5672,12 +5562,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Ogz4qkosFD3flab8qWFs4w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=488w0jT5hprGl0AfI_EVHA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/change-address-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T16:05:49Z",
@@ -5686,12 +5576,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=6rONJwJAPbvVzkk6gl0gvw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ADhrPMdR4xMfNR2Xnjsdhg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/childcare-allowance-kinderopvangtoeslag.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T17:59:57Z",
@@ -5700,12 +5590,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=CpbLsnt1bDb4Gpt9vXZnwQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9jvByTVS-jlVUVEd1ALPLw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/digid-registration-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:03+00:00",
+     "checked_at": "2027-01-01T11:33:24+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-16T07:00:44Z",
@@ -5714,12 +5604,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Q0jKnVeNKPKTZ2DBPArf-A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=u31oua5EfUmmaKlGYUGFHw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/diploma-evaluation-sbb.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T21:09:28Z",
@@ -5728,12 +5618,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9bi0nkYDeBw_cP0UuRWkQg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=HpNeBH7j5cv_FMjTVQJWhg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/dutch-naturalisation-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T19:27:22Z",
@@ -5742,12 +5632,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NzI3XzWyIItFexIE3IH9YQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=MyJLgounGATuguN-npHSiw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/dutch-payslip-explained.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-23T16:49:46Z",
@@ -5756,12 +5646,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=U3TJaDnembaq5rGG82Zrvw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NcBI3fSONHgEND6eWQnENA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/dutch-school-system-basisschool.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T15:17:14Z",
@@ -5770,12 +5660,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=B-ZuoAZD5uzvCi7Ih81lfg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9Hl8_n-Kk_ztrvv1jZtFKg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/employment-contracts-labor-law-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T02:18:19Z",
@@ -5784,12 +5674,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=_bsBwMBBqZFr_LuDWbRGUg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=KkX88oVOML63z7ZEY3o_uQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/eu-permanent-residence-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-31T01:01:20Z",
@@ -5798,12 +5688,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=L5u6IZ1RLP1GyZ7o1x8fGg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=J4qHCMuEbfFp0f-zurkLog&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/family-reunification-mvv-ind.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T19:02:50Z",
@@ -5812,12 +5702,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VZGNiCtAMQFgNybBkzeRQA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=duuhZRJHkAcXbl8UxN5nyw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/health-insurance-newcomers.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:10+00:00",
+     "checked_at": "2027-01-01T11:33:30+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-24T04:30:55Z",
@@ -5826,12 +5716,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GYD7SXDzQJNVUMtprEAm6Q&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=EVl15e86d79l-GBKC_uogw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/housing-rent-allowance-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-23T05:49:25Z",
@@ -5840,12 +5730,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=WdBb03Wx0wscTcAje6JoiA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=PRFgC_DpaZQDw6VphLA69A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/huisarts-registration.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T17:19:09Z",
@@ -5854,12 +5744,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=C_LkvuE13wsCw9SePaR7GA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-I-3DysU6ZIKrJBZ44_pHA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/kinderbijslag-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T13:05:29Z",
@@ -5868,12 +5758,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=u982fCCpdSQTj2f8ny5LWQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bqTP1AQTIdpPDuBLw4z0QQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/kindgebonden-budget-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T09:55:14Z",
@@ -5882,12 +5772,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1eMObvOmBLAuJk8aRLfWYA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=cfe32ZpLtL1TO12EvCkBKA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/mbo-conditions.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-20T12:58:34Z",
@@ -5896,12 +5786,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=awgWYyIpUilXG7-yfgw3xg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=lramujXW--xi5RfSsBqzMg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/mbo-dutch-language-options.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T17:59:53Z",
@@ -5910,12 +5800,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=E4Gv5JDHT6Ny2MXI5qO-NQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5I0KOXZgQWCBqJaRmwTDRQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/mbo-hbo-wo-comparison.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T21:45:37Z",
@@ -5924,12 +5814,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=DfRmXNyOcQ6htx5jvlOCDw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NqZ2aeukK4mqyN83vGXGkg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/minimum-wage-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:16+00:00",
+     "checked_at": "2027-01-01T11:33:37+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T20:01:41Z",
@@ -5938,12 +5828,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NI7Inc0Izwbvx5ix7U1N4w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Pu038iVaDurcPDeax59WXA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/nt2-b1-exam-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T12:05:35Z",
@@ -5952,12 +5842,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=6v2QI72fB_VFzaGEOTG1MQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-8BlaQ8Vb0u2rGT0R_z5-w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/student-finance.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T15:20:49Z",
@@ -5966,12 +5856,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3yY04agxiJq4-kjxJhMXBg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=mfH5EcjKGHYlxPFGSiLWnw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/temporary-agency-work-rights.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-24T23:52:53Z",
@@ -5980,12 +5870,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=fqYUpFSu6oIxXj7ggNSqUA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=a3ICSJ_mAGl2mCRbWZ0Vtw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/toeslagen-income-update.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T02:46:31Z",
@@ -5994,12 +5884,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Zcrnxd-JcB6W7zFmc9i4jQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=d7m2Bxl26GTdQlZuWZg8KA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/toeslagpartner-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-15T01:47:44Z",
@@ -6008,12 +5898,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=n8k7qDVT1ss33Vb4KEsmVA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=8Dz9dbj20r5K4vPBpWdBpw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/zero-hours-contract.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-24T15:06:01Z",
@@ -6022,12 +5912,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VRTL1o2KZ6C_ubGRjWlJ2Q&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=elO638U5HmNWKl85fk5D3Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/zorgtoeslag-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T18:36:18Z",
@@ -6036,26 +5926,26 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=aLo1aY78ht7M4GS-zyp2Mg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=4AP1G3_jnAGknbJrF9kdDg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:23+00:00",
+     "checked_at": "2027-01-01T11:33:43+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
-     "last_crawl": "2026-12-09T17:24:10Z",
+     "last_crawl": "2027-01-01T00:58:52Z",
      "google_canonical": "https://gidsnederland.nl/articles.html",
      "user_canonical": "https://gidsnederland.nl/articles.html",
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xz2l_DedMz9CQVS5cwcFaQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=uMZnqZ5pNWkieXfxaJ2DwA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/contact.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T12:21:11Z",
@@ -6064,12 +5954,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=tWBR6fchBHJMxwvs96OHug&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=yvx37gUwPXKf5UgcBtIQFA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/cv.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T05:24:01Z",
@@ -6078,12 +5968,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bZGMIXENEjN6G_CICK1Wpg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=brWDCLplOBCml5VHpkzIyA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/editorial-policy.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T21:29:21Z",
@@ -6092,12 +5982,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Wh2OtQc1W7zNwyLScP_PqQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=taDwlbcnI5h-r2ry-AZccQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T21:16:15Z",
@@ -6106,12 +5996,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=HrbxM7XIxSVigpL4Bssy1w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gAMeYoJ6GVAfUAqbXhxd3g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/about.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T15:33:33Z",
@@ -6120,12 +6010,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=EolUHJXG7AsUXIU56SBx7w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=io2Ud1CF7lHw1G1A0JTDiA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/annual-tax-return-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-11T16:53:22Z",
@@ -6134,12 +6024,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bl6zkBQMb-AaCgkn4DKcjw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=esXEtbMzDTCi3U24ShoLNQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/asylum-family-reunification.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-23T06:13:07Z",
@@ -6148,12 +6038,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=b24IlFZWMyna_pVt7ly4Bg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=sOY3FbpvuyiwgJyo-xdHpQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/bol-bbl-comparison.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:31+00:00",
+     "checked_at": "2027-01-01T11:33:50+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T04:56:18Z",
@@ -6162,12 +6052,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=F2exaAXocc2JzUcl-YFDVw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=orOESC6s1Fzoyc8F7Mfn5Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/bsn-municipality-registration.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T23:27:54Z",
@@ -6176,12 +6066,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=OLSizYEi_fzUwaYW0fkOeg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=tqtVz20kVP3N0ODSXpn6Sg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/change-address-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T15:59:22Z",
@@ -6190,12 +6080,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=l8JnmwDYNDB7o_kmLuZskw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Kh_xe20eOIrX7i2ko3xifw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/childcare-allowance-kinderopvangtoeslag.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T16:55:38Z",
@@ -6204,12 +6094,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=2RCio5jn8JnR3DyWzmfTlg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=s9KPX-K4aZsFITGOXaSW0g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/digid-registration-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-16T16:18:31Z",
@@ -6218,12 +6108,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-BSFsdJhD7hPa_dKXotEdQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9N2ByiSM4JDF5cV4s--m_w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/diploma-evaluation-sbb.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T10:14:40Z",
@@ -6232,12 +6122,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=XL0luY0bcARgqKInPgkMtg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bh7KxQnuiwrkmBwTqmO7Mw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/dutch-naturalisation-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T02:36:09Z",
@@ -6246,12 +6136,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gysepNVwdgjmWqMCZ-qcOA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=vsMIndKb69joGtPauEDwZw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/dutch-payslip-explained.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-24T14:29:11Z",
@@ -6260,12 +6150,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=EXz2AgBA96hgRCqqs2AWRw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=x2721KG204ZCSFKMpW7Iug&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/dutch-school-system-basisschool.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:37+00:00",
+     "checked_at": "2027-01-01T11:33:56+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T01:17:07Z",
@@ -6274,12 +6164,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jpqBbIlnIDJhSnOh6C45TA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9EahsH3FwC3S4LgqcSVs1w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/employment-contracts-labor-law-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T01:34:29Z",
@@ -6288,26 +6178,26 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=smbqJmtEEJYIyh2-GupEBw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=E4ohOH-WLfdoSz4zmM3qpw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/eu-permanent-residence-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
-     "last_crawl": "2026-12-10T22:33:24Z",
+     "last_crawl": "2026-12-31T21:55:45Z",
      "google_canonical": "https://gidsnederland.nl/nl/articles/eu-permanent-residence-netherlands.html",
      "user_canonical": "https://gidsnederland.nl/nl/articles/eu-permanent-residence-netherlands.html",
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=s5nXSQVqK4bVnF760Mok2g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=RnZIVoVDT9s9QhKG6xb-pw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/family-reunification-mvv-ind.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-08T23:04:20Z",
@@ -6316,12 +6206,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=fs4IR-Ji6EyTHFNqb1UIPw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=r30fTW3W8_LcDoqUuwnKGw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/health-insurance-newcomers.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T01:39:01Z",
@@ -6330,12 +6220,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=feipvf-i0NUzbsMWrYfLNQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ODxdX1PvtuAb2POMwa3CDA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/housing-rent-allowance-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T15:17:18Z",
@@ -6344,12 +6234,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=p0G-jUgj7GqoXGD8OQsluA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=QUC2su6lE_WBaXgiUmylWQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/huisarts-registration.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-08T22:54:10Z",
@@ -6358,12 +6248,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Fz3U8n-iRLZCqcp1JN_1Wg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=sDYPDUyG13V23GtIUmtJXg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/kinderbijslag-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T07:03:54Z",
@@ -6372,12 +6262,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ypZscS-b8OEBfT-DhwTGBw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BBBn7j9wBn3BZbUacvaiSA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/kindgebonden-budget-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:52+00:00",
+     "checked_at": "2027-01-01T11:34:02+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-08T21:32:55Z",
@@ -6386,12 +6276,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0YQUGttcvkw0sUJxddVpkg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ba03kfGKxsFSGNIPblxKvg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/mbo-conditions.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T08:24:25Z",
@@ -6400,12 +6290,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=yE-Q1hUFqaRc9Rmxp2nAAw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0VMzgkl7x5Y3U5iVksMrCQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/mbo-dutch-language-options.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T17:47:35Z",
@@ -6414,12 +6304,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BTA8jkve2yU64chQeb2q8g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=akoLgNGvF7M6mV1Wen2P6w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/mbo-hbo-wo-comparison.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T06:49:06Z",
@@ -6428,12 +6318,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3Yw1me2uevBg9C14weE84A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=4CIjaXAYVWSpLcg2hZX7XQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/minimum-wage-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T06:02:18Z",
@@ -6442,12 +6332,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=284HaM2QnqCW3gH_0WwyCw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AiZQ6HHyeGJsQLLWrmdj_Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/nt2-b1-exam-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T11:04:26Z",
@@ -6456,12 +6346,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=oErLV8vf76xsjJS8BxAJXw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-ldzeP-jT7dMouWNEtOdsA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/student-finance.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-25T08:55:39Z",
@@ -6470,12 +6360,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=l3msXt7v2M4cbJIJGoyB5w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=KujlIdFZgLUe6EMvF6Q6Ow&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/temporary-agency-work-rights.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T12:19:43Z",
@@ -6484,12 +6374,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=_YGBxDGnXznLTEwzT8Q2dg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bZxY9n-ROqMuJaB0y8rQ8w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/toeslagen-income-update.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:23:59+00:00",
+     "checked_at": "2027-01-01T11:34:09+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-16T23:40:02Z",
@@ -6498,12 +6388,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=u8Rf96fJLGCf0o2K39r5UA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0ov9cRsApwNA-qt-mNEQ_w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/toeslagpartner-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T22:44:32Z",
@@ -6512,12 +6402,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=pv2lXSI8NTeSnpMKkBalhA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0xRXd3zn1iI_s_n_jBXBZw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/zero-hours-contract.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T21:57:11Z",
@@ -6526,12 +6416,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=H5uL5TAdBLEJSxY3yUrOjw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=et_IuYNcWTHaU27mMgXxKA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/zorgtoeslag-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T06:53:16Z",
@@ -6540,12 +6430,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=B8706ZlOeGMK55C5cgLC8g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gfhgLSshwK0e1jEvN-Hzrg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-25T03:40:49Z",
@@ -6554,12 +6444,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=F1HM-4RVWu9fmRHjkwZuzg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=8jRjw_5FRuobSTclosJ6sw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/contact.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T15:57:43Z",
@@ -6568,12 +6458,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=w24wX1bE9hiVy8jCIFbKPQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=auRwERuwAHLVdPfzGfTUmA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/cv.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T11:30:03Z",
@@ -6582,12 +6472,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3NMCIwUYXHul0JfhZTs7hg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=eGSZT3lzvc6eCRQV69jnMg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/editorial-policy.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T12:51:45Z",
@@ -6596,12 +6486,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FMbggehz9Cm9kt-lkIlUSw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xkEa-DuJbFdO2t_YexXWhg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:05+00:00",
+     "checked_at": "2027-01-01T11:34:15+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T20:57:49Z",
@@ -6610,12 +6500,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=JQU1KRPTTguQwkz3FRKO9A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=kw3rzodSjdCcjWL9v5oBCA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/privacy.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-29T15:32:37Z",
@@ -6624,12 +6514,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=UTXvKSHfvvZoxSIKJLysfA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=hDmp6Tf3MNJK8_3TErNOHA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/tools.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T01:54:13Z",
@@ -6638,12 +6528,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=sHP-enC03PNmij_cwiUgPA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=tErdI2ZrsA7-k7ufzdORQA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/privacy.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T00:01:24Z",
@@ -6652,12 +6542,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=B2symWGewk3oyiv8yeESAw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bBIKUAEcDsjaHjLa4sfXOg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/tools.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T02:08:51Z",
@@ -6666,12 +6556,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=T4s0shk8DdTpMnEJw9_iTg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AH8NZ1oQNbsU_eVIyvuFMQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/categories/benefits.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T20:19:30Z",
@@ -6680,12 +6570,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BInkTmvIpd8-Bx4ZWFpuKA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=nOFmucX8dfVshL4CQMso9w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/categories/education.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T05:08:28Z",
@@ -6694,12 +6584,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=geU3ncbmEVH6KOo_3rS2Ew&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gFLF1XWGrdRDNIN-xW0APg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/categories/housing.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T11:30:50Z",
@@ -6708,12 +6598,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Mfv5MGdoocCj5VBDgdtabA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=8Zedz-YP6YPS5qb11FXuvQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/categories/money.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:11+00:00",
+     "checked_at": "2027-01-01T11:34:22+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T12:21:41Z",
@@ -6722,12 +6612,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Rp2CY-MqgRtEEEbVDmmanA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bL57jIc6Abp5JxXcksNK6Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/categories/residence.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T21:46:45Z",
@@ -6736,12 +6626,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=SuhY4XQFpr9phP5tG5LXXg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gyayztWM6w2TjEGtlzy_Mg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/categories/work.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T10:07:34Z",
@@ -6750,12 +6640,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=wz1WQdyYJ0ZZ7RN_hqXYQg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=eTozyMnXCsOX-bmbVE3JOQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/categories/benefits.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T11:23:26Z",
@@ -6764,12 +6654,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=_IQVQoi2P0mltvGfjsLT7g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=PJB3Gm6s8zyE3gPyKI8iRw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/categories/education.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T20:26:37Z",
@@ -6778,12 +6668,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Zmu44yVtW3bKciRJ0yXekQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=N2Pb8rkVL1XfBaKuPjQ3Gg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/categories/housing.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-25T10:50:12Z",
@@ -6792,12 +6682,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=czcmWoBZDigkh2YR9KyYng&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=D0cFqSWl5Be_e1x9vT4aaQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/categories/money.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T21:41:21Z",
@@ -6806,12 +6696,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AgdEK5fy7Rj8-VYWXaZ9qw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FdSiNEu5M3pUoTznSjle4A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/categories/residence.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T12:58:22Z",
@@ -6820,12 +6710,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=qJXVp9GS2dwCDXZ1Mc6xWg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=TzMUU-8AZhUu4StheCpVHQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/categories/work.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:18+00:00",
+     "checked_at": "2027-01-01T11:34:28+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T07:11:36Z",
@@ -6834,12 +6724,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=qIYYlHJSD32lAiQCwghOZQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=wS0o-BpfukZ_BbtrEbi2Qg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/prinsjesdag-2026-changes.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T15:44:04Z",
@@ -6848,12 +6738,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=qnauATJfvUBDje5QCjurww&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NB5CuokpMEHWlaOUZdhwag&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/prinsjesdag-2026-changes.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T04:10:56Z",
@@ -6862,12 +6752,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=lFaCP6_bv9DgTwxWE_Tz4A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=J0SjwrFsDpqWuOPzsaPgnw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/health-insurance-2027.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T03:41:32Z",
@@ -6876,12 +6766,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NMQ2YorDul5TNVR9DxdSrw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=YX1KgRXsUXzIKYjF4aY9Vw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/health-insurance-2027.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T03:50:36Z",
@@ -6890,12 +6780,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=aarn8UApgm-Ht9GlsEeKfA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=6BW__G8L4CI5I-K59dCMJQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/municipal-taxes-exemption-kwijtschelding.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-24T22:29:35Z",
@@ -6904,12 +6794,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=WMP7Ga3zpcOkYEMt1gLV6g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=tthMWfAfCZosT0vKSqemWQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/municipal-taxes-exemption-kwijtschelding.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-29T10:36:44Z",
@@ -6918,12 +6808,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=L6jRJGGGyFUQ9EaNiMVnTA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Dg2EAyXv3-VMy8YVIW7ojQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/energy-contracts-saving-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T17:11:24Z",
@@ -6932,12 +6822,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1LK5VU20rCYS9LpUU0BQFg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=m8sQJjOISGCSVvdlBoEgDQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/energy-contracts-saving-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:24+00:00",
+     "checked_at": "2027-01-01T11:34:34+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-16T17:11:21Z",
@@ -6946,12 +6836,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=cMyhVcR54-Qye-tf7KFskQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=qmPaccSOgjeskr-kTT-gAQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/cbr-driving-license-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-15T19:57:36Z",
@@ -6960,12 +6850,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=_CXJyPfSMTK_kpmTY8PB-A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5gdK6Fs6Ne_3FpgIXn4b7w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/cbr-driving-license-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-31T05:14:21Z",
@@ -6974,12 +6864,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ZRy_D1eKdCSHlsp5FDUSfw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=tAR8dYGLRyXIiKvbTvIQ5w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/kvk-zzp-business-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T19:35:02Z",
@@ -6988,12 +6878,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VDHdrjhnou69r9quver4OQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BHqF-1jUyKMLNoCgBijxKQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/kvk-zzp-business-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T08:25:30Z",
@@ -7002,12 +6892,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=NYsc8iyCivzUkrntavED9w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-VRU4pWtovs2ppyKAzl7Dg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/inburgering-integration-law-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-16T08:00:59Z",
@@ -7016,12 +6906,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=_1hPAq_lM7t213PIhb6KpQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=LchdfQ87Ik1cZ2BhuMeypg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/inburgering-integration-law-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-07T03:38:05Z",
@@ -7030,12 +6920,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=lF94SSHhFe_yLLN5F-qLiw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=6M-ZzrbFXkVVKxu-IZtbEA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/trending-jobs-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T07:44:32Z",
@@ -7044,12 +6934,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ZhX4UzDgOt7FJWsnh2TOiQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0P4c_ha7_brETP97ayJSRQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/trending-jobs-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:30+00:00",
+     "checked_at": "2027-01-01T11:34:41+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T17:31:06Z",
@@ -7058,12 +6948,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=m8ne-MrC1DSNDWYYUlfFXw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=oEORuXgMwJh3V9b4T0FJVw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/social-assistance-bijstand.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-28T15:25:29Z",
@@ -7072,12 +6962,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9BSjeiLLtyCIutZVirE-7w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0IR50Hx1PxnP6VIoZKE2sg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/social-assistance-bijstand.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-21T12:02:15Z",
@@ -7086,12 +6976,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xjNXB9_zDhs01PpBfUSiSA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=8OXi0jfdJlRFDqqYz0LMGw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/special-assistance-bijzondere-bijstand.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-17T12:16:37Z",
@@ -7100,12 +6990,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=CMtyYsi81fWppNZiYIYsYg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=OKuAaiQMnjQoLfIvele7sA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/special-assistance-bijzondere-bijstand.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T12:40:04Z",
@@ -7114,26 +7004,26 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=SS2MfZKCijl7RFsgm8cKDQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1O1vrEHn6ltrs492887sTQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/debt-help-schuldhulp.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
-     "last_crawl": "2026-10-07T02:55:30Z",
+     "last_crawl": "2027-01-01T07:49:16Z",
      "google_canonical": "https://gidsnederland.nl/articles/debt-help-schuldhulp.html",
      "user_canonical": "https://gidsnederland.nl/articles/debt-help-schuldhulp.html",
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=WzZcWc1Ypd7c73SD6pMRwQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=zSTwYk4NMtrc5A0Qls9Gfw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/debt-help-schuldhulp.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-29T05:11:00Z",
@@ -7142,12 +7032,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=E1ns6lFECkyrVicTSJZKWQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3H4IDLx16A8hc2F2m4L4dQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/unemployment-benefit-ww.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-10T09:22:56Z",
@@ -7156,12 +7046,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=t1g_qVU07mz3YH9jDDZSLw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=aVguG8Me4m3US9Bg42UVJg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/unemployment-benefit-ww.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:37+00:00",
+     "checked_at": "2027-01-01T11:34:47+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-25T05:34:20Z",
@@ -7170,12 +7060,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=s1N8e8JlpOakvl_wHK14lQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-6tNSaq59DtgTfRS57vhcA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/aow-aio-pension.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:38:57Z",
@@ -7184,12 +7074,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=dA8jBMPJPXCE4PCKC6dGYQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=brs_FrlYvIEr_CwULjlSbA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/aow-aio-pension.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T23:19:13Z",
@@ -7198,12 +7088,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=D--Fi5smPBVYB65Tq_KroQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=EeK4gLqo-bwG8JcpLXnt9Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/wmo-home-support.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T04:30:35Z",
@@ -7212,12 +7102,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=8hDjUqIK8AOcwwUKIcHfEA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=h3c6JcaL-Iwdv4q5XbcGMA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/wmo-home-support.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-29T12:45:54Z",
@@ -7226,12 +7116,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=z8tBnsRN_e0JjqagIWdOqQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Lw9cdEP-6ajwDiVPtNq1Nw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/single-parent-support.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-30T11:57:20Z",
@@ -7240,12 +7130,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=A0xDtYSh6oLSSCBz_dAhgg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=73bm5R71WdxWFWJQLIfz8A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/single-parent-support.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T04:14:19Z",
@@ -7254,12 +7144,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=JVqfulQXUxpKa_k5_VBo7w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=6Q6PlzX8FRB3cOt7BdwpgQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/birth-parental-leave.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T23:34:05Z",
@@ -7268,12 +7158,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5nmulKt7C_OjYXbjAsah7g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=YBH9socv4zUPOpP8K5Po0w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/birth-parental-leave.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:43+00:00",
+     "checked_at": "2027-01-01T11:34:54+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T23:02:21Z",
@@ -7282,12 +7172,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1st3-2D0dqmJliuCCkMEjg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Db4etsTKDxUgGg_iX1ezcA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/energy-emergency-fund-2027.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T10:03:16Z",
@@ -7296,12 +7186,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BqNryZ5YcPll7KxaAMTQqA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=QLEJSYhJmNy0HPFtDRfaTw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/energy-emergency-fund-2027.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-29T12:06:11Z",
@@ -7310,12 +7200,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=b3yncRNdYS5aA5l4DNs2XQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=I8nn7174E3rfjK_lWRlIxA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/sick-pay-ziektewet-wia.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T23:01:06Z",
@@ -7324,12 +7214,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=uEI02cGZWoPLsJRm1fRDOg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gobxptvClRGqE5mwk37wOg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/sick-pay-ziektewet-wia.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-07T03:32:57Z",
@@ -7338,12 +7228,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=IZNOTY_Fxt2hXWvRqCOblw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=fXGsmzvi5gbeFsVkGHj_Gg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/adult-learning-finance.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T23:02:20Z",
@@ -7352,12 +7242,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=eHzcquBPbNRZuk3kNFJTtQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GQpldnB-nyrf8ofCYYuc8w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/adult-learning-finance.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T09:24:43Z",
@@ -7366,12 +7256,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=HEwA9ji8j3crNbBu0BlB5Q&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9E0q09g_4vy-nFGtCja0OA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/social-housing-sociale-huurwoning.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-09T09:56:56Z",
@@ -7380,12 +7270,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=lTiVFjBm_141qKSIqRYePw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BQPqPklOQBclWT9mcydnHQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/social-housing-sociale-huurwoning.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:49+00:00",
+     "checked_at": "2027-01-01T11:35:00+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T00:58:01Z",
@@ -7394,12 +7284,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=x4HaxuIfq5PieGTIuoQRBA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=E6oRASSXT1U4im5ZYdsEMg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/tenant-rights-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-25T02:49:23Z",
@@ -7408,12 +7298,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=sXpySC422PJyMPkcifKNYg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=MzmP4FWa2alGF8i-m99t9A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/tenant-rights-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-06T18:23:26Z",
@@ -7422,12 +7312,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9gEvboe9ed9EkdE0hyfnvQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=B86TIvYs_fXfxz4wRjBFlg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/year-end-checklist-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-17T07:29:07Z",
@@ -7436,12 +7326,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1_0swA9F-5zmvDt5oPRMvw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=rOkJT-BIz2QXCT1CcOHfVA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/year-end-checklist-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T18:19:16Z",
@@ -7450,12 +7340,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=foNpiKM5zuTbg4hOPCBM2g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=SuBCSWwJt_IEa4R0bQG41A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/foreign-driving-license-exchange.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-08T21:14:03Z",
@@ -7464,12 +7354,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BqfS4pymSQGWHQZ5w-PfMg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bY9SC-xt8sPA4aooiNOE7g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/foreign-driving-license-exchange.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-17T00:19:56Z",
@@ -7478,12 +7368,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=UgqNADXkJR-EyVHN5HSyIQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VB6wzKDMp4H7jx1NkhiO9Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/traffic-fines-cjib.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T23:02:21Z",
@@ -7492,12 +7382,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=7bpiLkaft1xCCQKI8vWY-A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Z01lDpl8lRtzVw4lpDAifQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/traffic-fines-cjib.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:24:56+00:00",
+     "checked_at": "2027-01-01T11:35:06+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-17T00:04:18Z",
@@ -7506,12 +7396,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=WSpGOkbPrvu96GhFl3Ie6A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=gCxrY5BlLEVsUL0JCozdkg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/bezwaar-objection-letter.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:30:09Z",
@@ -7520,12 +7410,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=bmwWxarBhD5JQcg0THcnQQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ldjmcnxRc4Y6fM7xJ3gZUA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/bezwaar-objection-letter.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-17T00:42:51Z",
@@ -7534,12 +7424,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Et4-QC4I7sNgXqIFSLcvww&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AEQg3zfJ_bbPo9dHy2pZkA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/legal-aid-lawyer-toevoeging.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "NEUTRAL",
      "state": "Crawled - currently not indexed",
      "last_crawl": "2026-10-12T07:46:03Z",
@@ -7548,12 +7438,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GT7tqAXyBlWBWVEKTE5PDg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ZrmyVdJGOVePK2vLVnrEVg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/legal-aid-lawyer-toevoeging.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-16T23:54:13Z",
@@ -7562,12 +7452,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-FFJmgCvjRdq3V2so2Pc_g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=cbZL40gWypR09yLCWLneBg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/scams-phishing-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:04:53Z",
@@ -7576,12 +7466,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=XkU6TkrJ8Oxjp7siV7LYUg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=rau4-7a3rO3PXvMhRIPv_Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/scams-phishing-netherlands.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-16T23:28:31Z",
@@ -7590,12 +7480,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=v0PbQCsJMhNayfzoAjhNeg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=7u-LyKXgpIHUH9hkPi1r1g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/pregnancy-newborn-care.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T20:58:16Z",
@@ -7604,12 +7494,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FHYV-jN9MNfsmQWmgKyycQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xzobbSasX0aEkGuM3Gh5Ag&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/pregnancy-newborn-care.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:02+00:00",
+     "checked_at": "2027-01-01T11:35:13+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-17T01:09:43Z",
@@ -7618,12 +7508,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Q872ShRWbaVoE5XTOlpfKg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=KztgXZbuiZ4wmXNpSb611A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/asylum-two-status-system-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T20:59:51Z",
@@ -7632,12 +7522,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=rqhjKOx_Uy5IWneCiV9Ymw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AW3xzyaUYt2bcCelNR1o_Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/asylum-two-status-system-2026.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-08T20:15:03Z",
@@ -7646,12 +7536,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xOFv82_8HIzWXZ1YY3ewDg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=uoIuF8fx2Puqkah6eYkO7g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/syrian-documents-legalisation-translation.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-27T16:36:01Z",
@@ -7660,12 +7550,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=fekyCg2wOK7k1uOve-0sfA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=m4HM9zv5VxtR7Ud11GkoSQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/syrian-documents-legalisation-translation.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-25T00:56:48Z",
@@ -7674,12 +7564,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BzXDP6TA8m_By0Z1VhwpaA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Jqpj46pUY43AyzipH4FIVA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/asylum-residence-hub.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-17T03:27:50Z",
@@ -7688,12 +7578,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jkSgbD-Y9Mla4Sdl8nNcbA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=mpIIXId8CfZTPuUP_4RAEg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/asylum-residence-hub.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-17T12:49:31Z",
@@ -7702,12 +7592,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=owlsGHsEHtPLeoipChyd0w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=r9ZLAQa-gNV3NLeTsU0-rw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/energiecontract-vergelijken.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T20:58:32Z",
@@ -7716,12 +7606,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=caj9wSEhDVK_9VIZkuom1Q&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Tne7y76TzvS2i9c3y4bO-g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/energiecontract-vergelijken.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:09+00:00",
+     "checked_at": "2027-01-01T11:35:19+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:32:10Z",
@@ -7730,12 +7620,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=j1VvvnqwQr7sEze7T4AZ-g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=reKYap36CrodKq40R8PvaQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/zorgverzekering-2027.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:32:48Z",
@@ -7744,12 +7634,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=4FLQnIgrmHcovfMZPMdMPw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=DtL7q4bjtaoa1sxzaiZsLQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/zorgverzekering-2027.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:35:35Z",
@@ -7758,12 +7648,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=QG1hZgxJRgC0VHkTf9pG4g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=QDAAFktx9S8Qd8CtbrIpuA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/maandbudget.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-31T03:53:59Z",
@@ -7772,12 +7662,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=wJwnaDsHHUWgu1yW6wONOg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=UsNaFE4L3o1hIIbhIKvk2g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/maandbudget.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T19:51:21Z",
@@ -7786,12 +7676,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jUYsQ4fylOarNy8L-5I41Q&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FkR_mLIbTewH-aNK97BjLA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/studentensoftware.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:30:13Z",
@@ -7800,12 +7690,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FMm_7Ecvz4UpnQJuD_r-aw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=o5t8fpdqFwvV671alZkJ-Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/studentensoftware.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:30:13Z",
@@ -7814,12 +7704,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Sm55ZjT3Svn9uYdhLEFmcQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=kw8hM3JsQMU_-z9XlNbvoQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/schoolvakanties.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:00:11Z",
@@ -7828,12 +7718,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=4S3K561QxtLI76LYcVBhyQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FmltIbhq89f2TNzlq1Xxzg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/schoolvakanties.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:15+00:00",
+     "checked_at": "2027-01-01T11:35:26+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T19:51:35Z",
@@ -7842,12 +7732,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ACVbcaeG_qmQPtOGrvbRUw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1KFmQc-D4Umia19HhTVU1g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/stroomprijs-vandaag.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:30:13Z",
@@ -7856,12 +7746,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3IJQY2chaJtSlRt8GOS_Zw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jpdpn0IS4NYuWZlJ5TIo_Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/stroomprijs-vandaag.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:34:44Z",
@@ -7870,12 +7760,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=XCY865vUrwSUQtiGA6CShg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jdRZUFf6baGx8NeE4owHuQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/mijn-gemeente.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T22:34:11Z",
@@ -7884,12 +7774,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=IoGUWIvJk2D6U7jqObfUdw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=OxQLLj6vuUR9qM1M0Ha5rg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/mijn-gemeente.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T20:59:43Z",
@@ -7898,12 +7788,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Uw6y71XsWdkhyRWvRguTKA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=K72Scgmf2QkbvafzWu384w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/kenteken-check.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:01:47Z",
@@ -7912,26 +7802,26 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=9rX-ksGwbno9UU0a5gt6iQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=S58sbhN-i-HPuhQQAc1SAA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
-     "last_crawl": "2026-12-14T22:34:27Z",
+     "last_crawl": "2027-01-01T09:17:35Z",
      "google_canonical": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
      "user_canonical": "https://gidsnederland.nl/nl/calculators/kenteken-check.html",
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VAYz9MeIw5mdMrMUMyKpNQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=38DhMb91a5W9bEt9782_Vg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/ov-reiskosten.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-22T12:21:21Z",
@@ -7940,12 +7830,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GNVmwFzuD5m3KJH5wSvkbg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5ebkCxWc8AVrjrbgw4Ol3g&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/ov-reiskosten.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:21+00:00",
+     "checked_at": "2027-01-01T11:35:32+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T21:00:13Z",
@@ -7954,12 +7844,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=GREzh8yz53SgXujWotpOgA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=QkZxrvbtTVK_0n0HUJhbOw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/zorgtoeslag.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-17T07:22:20Z",
@@ -7968,12 +7858,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=_LPy2-GNfPigS7g-dCYmfQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=BT4XAq5v10DstmmJ_6xksQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/zorgtoeslag.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-12T07:43:30Z",
@@ -7982,12 +7872,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=PBJRjG2x9MBVzBLEpngsPw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3sxv_JdJGkGEEkHWuf_sQg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/kindgebonden-budget.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-10-26T16:16:57Z",
@@ -7996,12 +7886,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jA-hBSrHfWnmkC53W9l7oA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=MAQacF6LQp4mytwYLMlS-w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/kindgebonden-budget.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-23T21:32:14Z",
@@ -8010,12 +7900,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=kxpnSpc3eN7ecRYT8N-RnQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=mFLycFHcPvWulwobhBb5eQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/dutch-government-terms-glossary.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T21:00:45Z",
@@ -8024,12 +7914,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=eMsqFPz4j3FQ3BKwsj3g7A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=lxSqoxTN6E01YZG5a7-ehg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/dutch-government-terms-glossary.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "NEUTRAL",
      "state": "Crawled - currently not indexed",
      "last_crawl": "2026-10-08T11:57:34Z",
@@ -8038,12 +7928,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=n0Nj5MGCDZwDtisr56TO3A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Dp8pcZkLafnNMnaGlN4XSw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/diploma-recognition-by-education-level.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T20:58:30Z",
@@ -8052,12 +7942,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Rp7c3T71ENAKXhz22kJsuw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AVFIPNOpu-FVvKxiAzbqFw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/diploma-recognition-by-education-level.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:28+00:00",
+     "checked_at": "2027-01-01T11:35:38+00:00",
      "verdict": "NEUTRAL",
      "state": "Crawled - currently not indexed",
      "last_crawl": "2026-10-12T07:38:35Z",
@@ -8066,12 +7956,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=w7wUlgVOmBU7SDBEKLhTgQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=AUwbRrtVGYpdY98jZYyMpw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/permanent-residence-asylum-route.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-17T20:59:11Z",
@@ -8080,12 +7970,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=tW5tsANW_absMUv073ENCA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=dfx1WhBzAcY0ZQggpIyRWg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/permanent-residence-asylum-route.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:33:44Z",
@@ -8094,12 +7984,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=htTGJJ7zyZw02mkF_7yZgA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Fi2sDahkugT5bD4gJmJcUA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/permanent-residence-regular-route.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:03:58Z",
@@ -8108,12 +7998,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=sJeIX3y2HbDyOgvw64enNQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3THQxQFa5eAL-sBDHENk3w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/permanent-residence-regular-route.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:34:39Z",
@@ -8122,12 +8012,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=sF4MTuievH2JiF-QkWtQqQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0EyXqhA_ELY6JSy9A3YH_w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/calculators/permanent-residence-check.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-11T08:48:43Z",
@@ -8136,12 +8026,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=jge-Ef_q0VupFQI7r2T3fg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=3EjT29D98Wo60EPSCiYzXw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/liability-home-insurance.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:44:13Z",
@@ -8150,12 +8040,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=y1L8A8KXoiM2SEws5-Fs6g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=eLvgYcFvdZmVcJqIhzPRkQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/liability-home-insurance.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:34:53Z",
@@ -8164,12 +8054,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FHyOPd69mk6oy7WTJqC0TQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=6FvY98OZMfRhWJwCa2pReA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/beroep/",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:34+00:00",
+     "checked_at": "2027-01-01T11:35:45+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:01:53Z",
@@ -8178,12 +8068,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=g7YIKSidopHxYfuOIQW__w&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=J4rYYG5gpxaqmc0ePpwI1Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/beroep/",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T22:36:30Z",
@@ -8192,12 +8082,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=FFsWso-ZxoKx2GxHKaIeOw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=la0_b3Wwz2EXF3_amG0H7w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/ing-bank-app-card-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-03T15:23:19Z",
@@ -8206,12 +8096,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=hwDtZCO8SmV8dJ518KFtpw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=a93aBUFAG7-oTwgiy2nn8A&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/ing-bank-app-card-guide.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-15T03:41:16Z",
@@ -8220,26 +8110,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=0QN_o5rp5pvUJ-sqt2xIPg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=C1TuUTzU5YogfkGXpO6Ttg&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/internet-phone-contract-cancel.html",
      "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
-     "verdict": "NEUTRAL",
-     "state": "URL is unknown to Google",
-     "last_crawl": null,
-     "google_canonical": null,
-     "user_canonical": null,
-     "robots_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
-     "indexing_state": "INDEXING_STATE_UNSPECIFIED",
-     "fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=VoaiFHqXB6CIbklGqlEc0w&utm_medium=link&utm_source=api"
-    },
-    {
-     "url": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
-     "status": "not_indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "NEUTRAL",
      "state": "Discovered - currently not indexed",
      "last_crawl": null,
@@ -8248,12 +8124,26 @@
      "robots_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
      "fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=V4zHjM0sBkcGpJirDVznLA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=H5nuRJG0CSSopsVo-WWMYQ&utm_medium=link&utm_source=api"
+    },
+    {
+     "url": "https://gidsnederland.nl/nl/articles/internet-phone-contract-cancel.html",
+     "status": "not_indexed",
+     "checked_at": "2027-01-01T11:35:51+00:00",
+     "verdict": "NEUTRAL",
+     "state": "URL is unknown to Google",
+     "last_crawl": null,
+     "google_canonical": null,
+     "user_canonical": null,
+     "robots_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+     "fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5rGIUNExz6jvgmsLYSFPgw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/ns-train-ov-chipkaart-ovpay.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:03:39Z",
@@ -8262,12 +8152,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Kb6SRFpQ_gHXXFKdTYvKGA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xmpvkc0-NgSUos7CV3d_oQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/ns-train-ov-chipkaart-ovpay.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-13T21:37:41Z",
@@ -8276,12 +8166,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=EOozQFnAaI2l0B8Vn6f3Ow&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=TvISfSanwqxFqEYgBOzpzw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/affiliate-disclosure.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:40+00:00",
+     "checked_at": "2027-01-01T11:35:51+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-19T22:17:55Z",
@@ -8290,12 +8180,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=F-bO80KqrA2btabhi0717A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=xVJ32ju05-8HZVCLlSGiHQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/affiliate-disclosure.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-19T22:58:32Z",
@@ -8304,12 +8194,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=5rwVgSgSbVrCr6Bz7A68dg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=YxCStquXkoLA1nqJrCxQ-Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/calculators/permanent-residence-check.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-31T03:46:47Z",
@@ -8318,12 +8208,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=KcISgpIMED_D2ZGvlAlbaA&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=-BGKLGisIPs-4jXbVd_yCw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/templates.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-11T08:48:43Z",
@@ -8332,12 +8222,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=XS3NWeKNh0KbB9xsWzrJhQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=KRxfpIcm4XpBnFjYBPXg7w&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/templates.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-16T07:38:28Z",
@@ -8346,12 +8236,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=cFWhAcaY6-McodVdk8fi9g&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=K5OxvviUG41RKrW3c-aZSw&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/knm-oefenen.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-14T08:15:26Z",
@@ -8360,12 +8250,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ffnbJPBNLwi9nanwbWcZyg&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ulQQUe3pExXtBYJwPvGbQQ&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/knm-oefenen.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-11-14T08:18:48Z",
@@ -8374,12 +8264,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=1CJVRAWjsbZZu-TsjR_q4A&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=Ut2jC-9tuwm82xOQrhvy4Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/hbo-wo-university-newcomers.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-14T22:58:23Z",
@@ -8388,12 +8278,12 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=UzgTAnChQGYwnrYfx2orGw&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=ZAuNXhNmN1d4PD7YMNvD9Q&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/nl/articles/hbo-wo-university-newcomers.html",
      "status": "indexed",
-     "checked_at": "2026-12-31T11:25:47+00:00",
+     "checked_at": "2027-01-01T11:35:58+00:00",
      "verdict": "PASS",
      "state": "Submitted and indexed",
      "last_crawl": "2026-12-18T21:04:30Z",
@@ -8402,7 +8292,7 @@
      "robots_state": "ALLOWED",
      "indexing_state": "INDEXING_ALLOWED",
      "fetch_state": "SUCCESSFUL",
-     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=a1nil8EfJ3q2d_snLfoTTQ&utm_medium=link&utm_source=api"
+     "inspection_link": "https://search.google.com/search-console/inspect?resource_id=https://gidsnederland.nl/&id=o21z-kVbW2m13QM2e37uyA&utm_medium=link&utm_source=api"
     },
     {
      "url": "https://gidsnederland.nl/articles/essential-apps-netherlands.html",
