@@ -155,7 +155,7 @@
     },
     {
       "date": "2027-01-01",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/articles/working-hours-breaks-nights.html",
         "https://gidsnederland.nl/articles/woz-value-objection-2027.html",
@@ -167,7 +167,8 @@
         "https://gidsnederland.nl/nl/calculators/brief-ontvangen.html",
         "https://gidsnederland.nl/nl/calculators/contract-check.html",
         "https://gidsnederland.nl/nl/calculators/mijn-agenda.html"
-      ]
+      ],
+      "submitted_at": "2027-01-01T17:46:16+00:00"
     }
   ]
 }
