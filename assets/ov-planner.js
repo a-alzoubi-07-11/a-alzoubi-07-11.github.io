@@ -5,29 +5,28 @@
  *  2. Picks the nearest train stations and the shortest rail route over real track distances
  *     (assets/ov/rail.json, built by tools/pages/make_ov_data.py from the OVapi GTFS feed, CC0).
  *  3. Names the bus/tram/metro operators that stop near each end (assets/ov/local.json, same source).
- *  4. Estimates fares with the official 2026 tariffs and compares NS subscriptions.
+ *  4. Estimates fares with the official 2027 tariffs and compares NS subscriptions.
  * No route-planning API is called and nothing is stored. Sources for every number are in P.src.
  */
 (function () {
   'use strict';
 
   var P = {
-    year: 2026,
-    // NS "Tarieven Consumenten, geldig per 1 januari 2026", p. 6-10: vol tarief 2e klas per tariefeenheid (index = TE, 0..200; above 200 = max).
-    nsSingle: [3,3,3,3,3,3,3,3,3,3.3,3.5,3.7,4,4.2,4.4,4.6,4.9,5.1,5.3,5.5,5.8,6,6.2,6.4,6.6,6.9,7.1,7.3,7.5,7.8,8,8.2,8.4,8.7,8.9,9.1,9.3,9.6,9.8,10,10.2,10.5,10.7,10.9,11.1,11.3,11.6,11.8,12,12.2,12.4,12.7,12.9,13.1,13.3,13.6,13.8,14,14.2,14.4,14.7,14.9,15.1,15.3,15.7,15.9,16.2,16.4,16.6,16.8,16.9,17.1,17.3,17.5,17.8,18,18.2,18.4,18.7,18.9,19.1,19.3,19.5,19.7,19.8,20,20.2,20.4,20.6,20.8,21,21.1,21.3,21.5,21.6,21.8,22,22.1,22.3,22.5,22.7,22.8,23,23.1,23.3,23.4,23.6,23.8,23.9,24.1,24.2,24.4,24.5,24.7,24.8,25,25.2,25.3,25.5,25.6,25.8,25.9,26,26.1,26.2,26.3,26.4,26.5,26.6,26.7,26.8,26.9,27,27.1,27.2,27.3,27.4,27.5,27.6,27.7,27.8,27.9,28,28.1,28.2,28.3,28.4,28.5,28.6,28.7,28.8,28.9,29,29.1,29.2,29.3,29.3,29.4,29.5,29.6,29.7,29.8,29.9,30,30.1,30.2,30.2,30.3,30.4,30.5,30.6,30.7,30.8,30.9,31,31,31.1,31.2,31.3,31.4,31.5,31.6,31.7,31.8,31.9,31.9,32,32.1,32.2,32.3,32.4,32.5,32.6,32.7,32.8,32.8,32.9,33,33.1,33.2,33.3],
+    year: 2027,
+    // NS "Tarieven Consumenten, geldig per 1 januari 2027", p. 6-10: vol tarief 2e klas per tariefeenheid (index = TE, 0..200; above 200 = max).
+    nsSingle: [3.1,3.1,3.1,3.1,3.1,3.1,3.1,3.1,3.1,3.4,3.7,3.9,4.1,4.4,4.6,4.9,5.1,5.3,5.6,5.8,6,6.3,6.5,6.7,7,7.2,7.4,7.7,7.9,8.1,8.4,8.6,8.8,9.1,9.3,9.5,9.8,10,10.2,10.5,10.7,10.9,11.2,11.4,11.6,11.9,12.1,12.3,12.6,12.8,13,13.3,13.5,13.7,14,14.2,14.4,14.7,14.9,15.1,15.4,15.6,15.8,16,16.4,16.6,16.9,17.2,17.4,17.5,17.7,17.9,18.1,18.4,18.6,18.8,19.1,19.3,19.5,19.8,20,20.2,20.4,20.6,20.8,21,21.2,21.4,21.5,21.7,21.9,22.1,22.3,22.5,22.6,22.8,23,23.2,23.4,23.5,23.7,23.9,24,24.2,24.4,24.5,24.7,24.9,25,25.2,25.4,25.5,25.7,25.9,26,26.2,26.3,26.5,26.7,26.8,27,27.1,27.2,27.3,27.4,27.5,27.6,27.7,27.8,27.9,28.1,28.2,28.3,28.4,28.5,28.6,28.7,28.8,28.9,29,29.1,29.2,29.3,29.4,29.5,29.6,29.7,29.8,30,30.1,30.2,30.3,30.4,30.4,30.5,30.6,30.7,30.8,30.9,31,31.1,31.2,31.3,31.4,31.5,31.6,31.7,31.8,31.9,31.9,32,32.1,32.2,32.3,32.4,32.5,32.6,32.7,32.8,32.9,33,33.1,33.2,33.3,33.4,33.4,33.5,33.6,33.7,33.8,33.9,34,34.1,34.2,34.3,34.4,34.5,34.6,34.7,34.8,34.9],
     // Same document p. 17-18: Traject Vrij, NS Flex, 2e klas, per maand (index = TE, 0..80; above 80 = max).
-    nsTraject: [68.3,68.3,68.3,68.3,68.3,68.3,68.3,68.3,68.3,75.3,80,85.7,89.3,93.8,100.8,106.5,112.4,117.1,124,129.7,137.8,143.6,149.4,153,157.4,163.3,171.4,176.1,181.8,187.6,192.4,199.3,203.8,207.3,213.1,217.7,223.6,229.4,235.1,242,246.8,250.2,257.1,261.8,265.2,271,275.8,279.1,285,290.8,294.3,300,305.8,310.5,315,320.8,324.4,330.1,333.5,339.4,344.1,347.6,353.3,357.8,361.4,367.3,374,374,380,385.8,389.1,395,395,395,397.2,399.7,399.7,399.7,399.95,399.95,399.95],
+    nsTraject: [71.5,71.5,71.5,71.5,71.5,71.5,71.5,71.5,71.5,78.8,83.8,89.7,93.5,98.2,105.5,111.5,117.7,122.6,129.8,135.8,144.3,150.4,156.4,160.2,164.8,171,179.5,184.4,190.3,196.4,201.4,208.7,213.4,217,223.1,227.9,234.1,240.2,246.2,253.4,258.4,262,269.2,274.1,277.7,283.7,288.8,292.2,298.4,304.5,308.1,314.1,320.2,325.1,329.8,335.9,339.6,345.6,349.2,355.4,360.3,363.9,369.9,374.6,378.4,384.6,391.6,391.6,397.9,403.9,407.4,413.6,413.6,413.6,415.9,418.5,418.5,418.5,418.7,418.7,418.7],
     // Same document p. 4 (NS Flex, 2e klas, per maand).
-    dalVoordeel: 6.35, dalVoordeelDiscount: 0.40, dalVrij: 127.95, altijdVrij: 399.95, weekendVrij: 39.50,
-    // Regional bus/tram/metro 2026: national basistarief € 1,16; kilometertarief per concession, e.g. U-OV and HTM € 0,201,
-    // allGo € 0,192, EBS Waterland € 0,215. We use € 0,20 and show it as an estimate.
-    busBase: 1.16, busKm: 0.20,
-    ns2027: 0.047,           // NS: average +4,7% from 1 January 2027 (announced 20 October 2026)
+    dalVoordeel: 6.65, dalVoordeelDiscount: 0.40, dalVrij: 134.00, altijdVrij: 418.70, weekendVrij: 41.50,
+    // Regional bus/tram/metro 2027: national basistarief € 1,21; kilometertarief per concession, e.g. U-OV € 0,209 and GVB € 0,227,
+    // We use € 0,21 and show it as an estimate.
+    busBase: 1.21, busKm: 0.21,
     roadFactor: 1.3,         // road/route distance vs straight line
     walkMaxKm: 1.2,          // up to this straight-line distance we assume walking to/from the station
     weeksPerMonth: 4.33,
     src: {
-      ns: 'https://ocp.ns.nl/caas/v1/media/92530/data/fa92c1f442da6fc8e87bd9b6773ddfbc/ns-prijslijst-2026-nl.pdf',
+      ns: 'https://ocp.ns.nl/caas/v1/media/192038/data/95e89d147abef97624486789c954c52c/ns-prijslijst-2027-nl.pdf',
       uov: 'https://www.u-ov.nl/tarieven',
       htm: 'https://www.htm.nl/reisproducten/producten-tarieven/',
       gtfs: 'https://gtfs.ovapi.nl/',
@@ -56,9 +55,9 @@
       youth: 'عمرك بين 12 و18 سنة؟ اشتراك NS Dal Voordeel مجاني للشباب (خصم 40% خارج الذروة)، وكثير من شركات الباص لديها خصم للشباب.',
       kid: 'الأطفال من 4 إلى 11 سنة يسافرون مجاناً بالقطار مع بالغ يدفع (Kids Vrij)، ويدفعون أقل في الباص والترام. تحت 4 سنوات مجاناً.',
       senior: '65 سنة فأكثر؟ أغلب شركات الباص تعطي خصماً للمتقاعدين، ولدى NS اشتراكات أرخص لهذه الفئة.',
-      note2027: 'أسعار NS ترتفع بمتوسط 4.7% من 1 يناير 2027؛ ارتفاع الباص والترام لعام 2027 لم يُنشر بعد.',
+      note2027: 'أسعار القطار من قائمة NS لعام 2027. الباص والترام: تعرفة البداية 1.21 يورو، وسعر الكيلومتر يختلف حسب المنطقة.',
       exact: 'افتح المسار الدقيق مع المواعيد', gmaps: 'خرائط Google', ns: 'مخطط رحلات NS', n9292: '9292',
-      share: 'شارك النتيجة', copied: 'تم نسخ الرابط', est: 'الأسعار تقديرية بتعرفة 2026 الرسمية. السعر الدقيق يظهر في تطبيق NS أو 9292 أو عند تسجيل الخروج.',
+      share: 'شارك النتيجة', copied: 'تم نسخ الرابط', est: 'الأسعار تقديرية بتعرفة 2027 الرسمية. السعر الدقيق يظهر في تطبيق NS أو 9292 أو عند تسجيل الخروج.',
       peak_warn: 'خصم Dal Voordeel لا ينطبق في أوقات الذروة (أيام العمل 06:30–09:00 و16:00–18:30).',
       none_rail: 'لا توجد محطة قطار قريبة مفيدة لهذه الرحلة؛ الأفضل باص أو ترام مباشرة.',
       long_access: 'المحطة الأقرب بعيدة عن نقطة الانطلاق؛ قد تكون الدراجة أو سيارة الأقارب للوصول إلى المحطة أوفر.',
@@ -82,9 +81,9 @@
       youth: 'Aged 12 to 18? The NS Dal Voordeel subscription is free for young people (40% off outside peak hours) and many bus operators have youth discounts.',
       kid: 'Children aged 4 to 11 travel free by train with a paying adult (Kids Vrij) and pay less on bus and tram. Under 4 is free.',
       senior: '65 or older? Most bus operators give senior discounts, and NS has cheaper subscriptions for people aged 65 and over.',
-      note2027: 'NS fares rise by an average of 4.7% on 1 January 2027; the bus increase for 2027 is not yet known.',
+      note2027: 'Train fares come from the NS 2027 price list. Bus and tram: boarding fare €1.21; the price per km differs by region.',
       exact: 'See the exact trip with departure times', gmaps: 'Google Maps', ns: 'NS Journey Planner', n9292: '9292',
-      share: 'Share the result', copied: 'Link copied', est: 'Prices are estimates using the official 2026 fares. You see the exact price in the NS app, at 9292 or when you check out.',
+      share: 'Share the result', copied: 'Link copied', est: 'Prices are estimates using the official 2027 fares. You see the exact price in the NS app, at 9292 or when you check out.',
       peak_warn: 'The Dal Voordeel discount does not apply in peak hours (weekdays 06:30–09:00 and 16:00–18:30).',
       none_rail: 'There is no useful train station nearby for this trip; bus or tram is the best choice.',
       long_access: 'The nearest station is far from your start point; cycling to the station is often cheaper.',
@@ -108,9 +107,9 @@
       youth: '12 t/m 18 jaar? Het NS Dal Voordeel-abonnement is gratis voor jongeren (40% korting buiten de spits) en veel busvervoerders hebben jongerenkorting.',
       kid: 'Kinderen van 4 t/m 11 reizen gratis met de trein met een betalende volwassene (Kids Vrij) en betalen minder in bus en tram. Onder de 4 jaar gratis.',
       senior: '65 of ouder? De meeste busvervoerders geven ouderenkorting, en NS heeft goedkopere abonnementen voor 65-plussers.',
-      note2027: 'NS-tarieven stijgen per 1 januari 2027 gemiddeld 4,7%; de busverhoging voor 2027 is nog niet bekend.',
+      note2027: 'Treinprijzen komen uit de NS-prijslijst 2027. Bus en tram: instaptarief € 1,21; de kilometerprijs verschilt per regio.',
       exact: 'Bekijk de exacte reis met vertrektijden', gmaps: 'Google Maps', ns: 'NS Reisplanner', n9292: '9292',
-      share: 'Deel de uitkomst', copied: 'Link gekopieerd', est: 'Prijzen zijn schattingen met de officiële tarieven van 2026. De exacte prijs ziet u in de NS-app, bij 9292 of bij het uitchecken.',
+      share: 'Deel de uitkomst', copied: 'Link gekopieerd', est: 'Prijzen zijn schattingen met de officiële tarieven van 2027. De exacte prijs ziet u in de NS-app, bij 9292 of bij het uitchecken.',
       peak_warn: 'Dal Voordeel-korting geldt niet in de spits (werkdagen 06:30–09:00 en 16:00–18:30).',
       none_rail: 'Er is geen nuttig treinstation in de buurt voor deze reis; bus of tram is de beste keuze.',
       long_access: 'Het dichtstbijzijnde station ligt ver van uw vertrekpunt; met de fiets naar het station is vaak voordeliger.',

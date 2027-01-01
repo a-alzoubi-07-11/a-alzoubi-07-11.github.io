@@ -86,12 +86,12 @@
       }
     },
     "rdw.fine.uninsured": {
-      "year": 2026,
-      "verifiedAt": "2026-12-23",
+      "year": 2027,
+      "verifiedAt": "2027-01-01",
       "source": "https://www.rdw.nl/paginas/boetebedragen",
       "values": {
-        "car": 500,
-        "moped": 480
+        "car": 550,
+        "moped": 490
       }
     }
   }

@@ -15,16 +15,13 @@ AR_PATH = f'calculators/{SLUG}.html'
 NL_PATH = f'nl/calculators/{SLUG}.html'
 HEAD = ('<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/ov-planner.css?v=2">'
         '<link rel="preconnect" href="https://api.pdok.nl" crossorigin>'
-        '<script src="/assets/ov-planner.js?v=4" defer></script>')
+        '<script src="/assets/ov-planner.js?v=5" defer></script>')
 
-NS_PDF = 'https://ocp.ns.nl/caas/v1/media/92530/data/fa92c1f442da6fc8e87bd9b6773ddfbc/ns-prijslijst-2026-nl.pdf'
+NS_PDF = 'https://ocp.ns.nl/caas/v1/media/192038/data/95e89d147abef97624486789c954c52c/ns-prijslijst-2027-nl.pdf'
 SOURCES = [
-    ('NS · Tarieven Consumenten, geldig per 1 januari 2026 (pdf)', NS_PDF),
-    ('U-OV · Tarieven 2026 (basistarief en kilometertarief)', 'https://www.u-ov.nl/tarieven'),
-    ('HTM · Producten en tarieven 2026', 'https://www.htm.nl/reisproducten/producten-tarieven/'),
-    ('allGo · Tarieven 2026 Almere', 'https://www.allgobus.nl/nieuws/tarieven-2026/'),
-    ('EBS · Tarieven 2026 per concessie (basistarief, km-tarief Zaanstreek-Waterland)', 'https://www.ebs-ov.nl/contact/algemenevoorwaarden/resellovpay/'),
-    ('NL Times · NS raises ticket prices 4.7% from January 2027', 'https://nltimes.nl/2026/10/20/dutch-rail-operator-ns-raise-ticket-prices-47-starting-january-2027'),
+    ('NS · Tarieven Consumenten, geldig per 1 januari 2027 (pdf)', NS_PDF),
+    ('U-OV · Tarieven 2027', 'https://u-ov.nl/nieuws/tarieven-2027'),
+    ('GVB · Tarieven 2027', 'https://gvb.nl/tarieven'),
     ('OVpay · Betalen met bankpas of telefoon', 'https://www.ovpay.nl/'),
     ('DUO · Studentenreisproduct', 'https://duo.nl/particulier/studentenreisproduct/'),
     ('OVapi · Dienstregeling (GTFS, NDOV open data)', 'https://gtfs.ovapi.nl/'),
@@ -67,7 +64,7 @@ AR = dict(
     lang='ar', home='/', home_t='الرئيسية', tools='/tools.html', tools_t='أدوات عملية للحياة في هولندا',
     title='حاسبة المواصلات في هولندا',
     page_title='حاسبة المواصلات في هولندا: كم تكلّفك رحلتك بالقطار والباص، وأي اشتراك يوفّر لك؟',
-    desc='اكتب عنوان البيت والعمل أو المدرسة: قطار أم باص أم ترام، أي شركة، سعر الرحلة بتعرفة NS الرسمية 2026، والاشتراك الذي يوفّر عليك.',
+    desc='اكتب عنوان البيت والعمل أو المدرسة: قطار أم باص أم ترام، أي شركة، سعر الرحلة بتعرفة NS الرسمية 2027، والاشتراك الذي يوفّر عليك.',
     summary='اكتب من أين تنطلق وإلى أين تذهب (البيت، المدرسة، العمل، أو أي محطة). الأداة تبيّن لك كل جزء من الطريق: مشي أو باص أو ترام أو مترو أو قطار، واسم الشركة، والسعر التقريبي، ثم تقارن الدفع لكل رحلة مع اشتراكات NS لتعرف كم توفّر.',
     form_h='احسب رحلتك',
     noscript='الأداة تحتاج JavaScript. يمكنك استخدام جدول الأسعار أدناه أو مخطط رحلات NS أو 9292.',
@@ -85,7 +82,7 @@ NL = dict(
     lang='nl', home='/nl/', home_t='Home', tools='/nl/tools.html', tools_t='Praktische hulpmiddelen voor Nederland',
     title='OV-reiskosten berekenen',
     page_title='OV-reiskosten berekenen: wat kost uw reis met trein en bus, en welk abonnement is goedkoper?',
-    desc='Vul uw adres en school of werk in: welke trein, bus, tram of metro, welke vervoerder, het officiële NS-tarief 2026 en een voordelig abonnement.',
+    desc='Vul uw adres en school of werk in: welke trein, bus, tram of metro, welke vervoerder, het officiële NS-tarief 2027 en een voordelig abonnement.',
     summary='Vul in waar u vertrekt en waar u naartoe gaat (huis, school, werk of een station). U ziet elk deel van de reis: lopen, bus, tram, metro of trein, de vervoerder en een prijsschatting. Daarna vergelijken we betalen per reis met NS-abonnementen, zodat u ziet wat u bespaart.',
     form_h='Bereken uw reis',
     noscript='Deze rekenhulp vraagt JavaScript. Gebruik de tarieventabel hieronder, de NS Reisplanner of 9292.',
@@ -112,23 +109,23 @@ AR_BODY = f'''
 </section>
 <section><h2>كيف تحسب الأداة السعر؟</h2>
 <ul>
-<li><b>القطار:</b> نحسب طول السكة الحقيقي بين المحطات من جدول المواعيد الرسمي المفتوح، ثم نطبّق جدول NS الرسمي لسنة 2026 لكل وحدة تعرفة (tariefeenheid). مثال: 0 إلى 8 وحدات = {eur(3.00)}، و50 وحدة = {eur(12.40)}، و200 وحدة فأكثر = {eur(33.30)}.</li>
-<li><b>الباص والترام والمترو:</b> تعرفة البداية الوطنية {eur(1.16)} في 2026، زائد نحو {eur(0.20)} لكل كيلومتر. سعر الكيلومتر يختلف قليلاً حسب المنطقة: بين {eur(0.192)} و{eur(0.215)}.</li>
+<li><b>القطار:</b> نحسب طول السكة الحقيقي بين المحطات من جدول المواعيد الرسمي المفتوح، ثم نطبّق جدول NS الرسمي لسنة 2027 لكل وحدة تعرفة (tariefeenheid). مثال: 0 إلى 8 وحدات = {eur(3.10)}، و50 وحدة = {eur(13.00)}، و200 وحدة فأكثر = {eur(34.90)}.</li>
+<li><b>الباص والترام والمترو:</b> تعرفة البداية الوطنية {eur(1.21)} في 2027، زائد نحو {eur(0.21)} لكل كيلومتر. سعر الكيلومتر يختلف قليلاً حسب المنطقة: بين {eur(0.209)} و{eur(0.23)}.</li>
 <li><b>الشركات:</b> نعرف أي شركة تقف قرب عنوانك وقرب المحطة من بيانات المواعيد الرسمية (NDOV)، ونعرض الأرجح.</li>
 <li><b>عند تغيير الشركة في القطار</b> (مثلاً Arriva ثم NS) تدفع تعرفة بداية جديدة، ونضيفها للتقدير.</li>
 </ul>
 <p>النتيجة تقدير قريب من السعر الحقيقي، وليست تذكرة. للمواعيد والسعر الدقيق افتح المسار في تطبيق NS أو 9292 أو خرائط Google من زر النتيجة.</p>
 </section>
-<section><h2>اشتراكات NS لعام 2026: متى تستحق؟</h2>
-<table><thead><tr><th>الاشتراك (NS Flex، الدرجة الثانية)</th><th>السعر الشهري 2026</th><th>يناسب من؟</th></tr></thead><tbody>
-<tr><td>Dal Voordeel: خصم 40% خارج الذروة وفي العطلة</td><td>{eur(6.35)}</td><td>من يسافر بعد التاسعة صباحاً أو في العطلة. مجاني للشباب.</td></tr>
-<tr><td>Traject Vrij: سفر غير محدود بين محطتين</td><td>من {eur(68.30)} (حتى 8 وحدات) إلى {eur(399.95)}</td><td>من يذهب للمدرسة أو العمل كل يوم على المسار نفسه.</td></tr>
-<tr><td>Dal Vrij: كل القطارات مجاناً خارج الذروة</td><td>{eur(127.95)}</td><td>من يسافر كثيراً خارج الذروة.</td></tr>
-<tr><td>Weekend Vrij: مجاناً في العطلة</td><td>{eur(39.50)}</td><td>رحلات العطلة إلى العائلة.</td></tr>
-<tr><td>Altijd Vrij: كل القطارات بلا حدود</td><td>{eur(399.95)}</td><td>من يسافر مسافات طويلة يومياً.</td></tr>
+<section><h2>اشتراكات NS لعام 2027: متى تستحق؟</h2>
+<table><thead><tr><th>الاشتراك (NS Flex، الدرجة الثانية)</th><th>السعر الشهري 2027</th><th>يناسب من؟</th></tr></thead><tbody>
+<tr><td>Dal Voordeel: خصم 40% خارج الذروة وفي العطلة</td><td>{eur(6.65)}</td><td>من يسافر بعد التاسعة صباحاً أو في العطلة. مجاني للشباب.</td></tr>
+<tr><td>Traject Vrij: سفر غير محدود بين محطتين</td><td>من {eur(71.50)} (حتى 8 وحدات) إلى {eur(418.70)}</td><td>من يذهب للمدرسة أو العمل كل يوم على المسار نفسه.</td></tr>
+<tr><td>Dal Vrij: كل القطارات مجاناً خارج الذروة</td><td>{eur(134.00)}</td><td>من يسافر كثيراً خارج الذروة.</td></tr>
+<tr><td>Weekend Vrij: مجاناً في العطلة</td><td>{eur(41.50)}</td><td>رحلات العطلة إلى العائلة.</td></tr>
+<tr><td>Altijd Vrij: كل القطارات بلا حدود</td><td>{eur(418.70)}</td><td>من يسافر مسافات طويلة يومياً.</td></tr>
 </tbody></table>
 <p>أوقات الذروة: أيام العمل من 06:30 إلى 09:00 ومن 16:00 إلى 18:30. لشركات الباص والترام اشتراكات شهرية خاصة بالمنطقة؛ الأداة تخبرك باسم الشركة لتسألها إذا كانت مصاريفك عالية.</p>
-<p><b>2027:</b> أعلنت NS زيادة متوسطة 4.7% من 1 يناير 2027، مع خصومات أكبر في بعض الرحلات خارج الذروة. سنحدّث الأرقام عند نشر قائمة الأسعار الرسمية الجديدة.</p>
+<p><b>2027:</b> الأرقام أعلاه من قائمة أسعار NS السارية من 1 يناير 2027. وفي الباص والترام والمترو تتوقف من 2027 خصومات العمر الوطنية 34% لمن عمره 65 سنة فأكثر (بحسب U-OV وGVB)، فاسأل شركتك عن البديل.</p>
 </section>
 <section><h2>أكبر توفير: الطلاب والشباب والأطفال</h2>
 <ul>
@@ -153,23 +150,23 @@ NL_BODY = f'''
 </section>
 <section><h2>Hoe berekent de rekenhulp de prijs?</h2>
 <ul>
-<li><b>Trein:</b> we nemen de echte spoorafstand tussen de stations uit de officiële open dienstregeling en passen de officiële NS-tabel 2026 per tariefeenheid toe. Voorbeeld: 0 t/m 8 eenheden = {eur(3.00)}, 50 eenheden = {eur(12.40)}, 200 of meer = {eur(33.30)}.</li>
-<li><b>Bus, tram en metro:</b> landelijk basistarief {eur(1.16)} in 2026 plus ongeveer {eur(0.20)} per kilometer. Het kilometertarief verschilt per regio, van {eur(0.192)} tot {eur(0.215)}.</li>
+<li><b>Trein:</b> we nemen de echte spoorafstand tussen de stations uit de officiële open dienstregeling en passen de officiële NS-tabel 2027 per tariefeenheid toe. Voorbeeld: 0 t/m 8 eenheden = {eur(3.10)}, 50 eenheden = {eur(13.00)}, 200 of meer = {eur(34.90)}.</li>
+<li><b>Bus, tram en metro:</b> landelijk basistarief {eur(1.21)} in 2027 plus ongeveer {eur(0.21)} per kilometer. Het kilometertarief verschilt per regio, van {eur(0.209)} tot {eur(0.23)}.</li>
 <li><b>Vervoerders:</b> welke vervoerder bij uw adres en bij het station stopt, halen we uit de officiële dienstregelingsdata (NDOV).</li>
 <li><b>Wisselt u van treinvervoerder</b> (bijvoorbeeld Arriva en daarna NS), dan betaalt u opnieuw een starttarief; dat tellen we mee.</li>
 </ul>
 <p>De uitkomst is een goede schatting, geen kaartje. Voor vertrektijden en de exacte prijs opent u de reis in de NS-app, bij 9292 of in Google Maps via de knop bij de uitkomst.</p>
 </section>
-<section><h2>NS-abonnementen 2026: wanneer lonen ze?</h2>
-<table><thead><tr><th>Abonnement (NS Flex, 2e klas)</th><th>Prijs per maand 2026</th><th>Voor wie?</th></tr></thead><tbody>
-<tr><td>Dal Voordeel: 40% korting buiten de spits en in het weekend</td><td>{eur(6.35)}</td><td>Wie na 9 uur of in het weekend reist. Gratis voor jongeren.</td></tr>
-<tr><td>Traject Vrij: onbeperkt tussen twee stations</td><td>van {eur(68.30)} (t/m 8 eenheden) tot {eur(399.95)}</td><td>Wie elke dag hetzelfde traject naar school of werk reist.</td></tr>
-<tr><td>Dal Vrij: gratis met alle treinen buiten de spits</td><td>{eur(127.95)}</td><td>Wie veel buiten de spits reist.</td></tr>
-<tr><td>Weekend Vrij: gratis in het weekend</td><td>{eur(39.50)}</td><td>Weekendbezoek aan familie.</td></tr>
-<tr><td>Altijd Vrij: onbeperkt met alle treinen</td><td>{eur(399.95)}</td><td>Wie dagelijks lange afstanden reist.</td></tr>
+<section><h2>NS-abonnementen 2027: wanneer lonen ze?</h2>
+<table><thead><tr><th>Abonnement (NS Flex, 2e klas)</th><th>Prijs per maand 2027</th><th>Voor wie?</th></tr></thead><tbody>
+<tr><td>Dal Voordeel: 40% korting buiten de spits en in het weekend</td><td>{eur(6.65)}</td><td>Wie na 9 uur of in het weekend reist. Gratis voor jongeren.</td></tr>
+<tr><td>Traject Vrij: onbeperkt tussen twee stations</td><td>van {eur(71.50)} (t/m 8 eenheden) tot {eur(418.70)}</td><td>Wie elke dag hetzelfde traject naar school of werk reist.</td></tr>
+<tr><td>Dal Vrij: gratis met alle treinen buiten de spits</td><td>{eur(134.00)}</td><td>Wie veel buiten de spits reist.</td></tr>
+<tr><td>Weekend Vrij: gratis in het weekend</td><td>{eur(41.50)}</td><td>Weekendbezoek aan familie.</td></tr>
+<tr><td>Altijd Vrij: onbeperkt met alle treinen</td><td>{eur(418.70)}</td><td>Wie dagelijks lange afstanden reist.</td></tr>
 </tbody></table>
 <p>Spits: werkdagen van 06:30 tot 09:00 en van 16:00 tot 18:30. Bus- en tramvervoerders hebben eigen maand- of regioabonnementen; de rekenhulp noemt de vervoerder, zodat u kunt navragen of dat goedkoper is.</p>
-<p><b>2027:</b> NS verhoogt de prijzen per 1 januari 2027 gemiddeld 4,7%, met meer korting op sommige reizen buiten de spits. We passen de cijfers aan zodra de nieuwe officiële prijslijst verschijnt.</p>
+<p><b>2027:</b> de bedragen hierboven komen uit de NS-prijslijst die geldt vanaf 1 januari 2027. In bus, tram en metro stopt vanaf 2027 de landelijke leeftijdskorting van 34% voor 65-plussers (volgens U-OV en GVB); vraag uw vervoerder naar het alternatief.</p>
 </section>
 <section><h2>De grootste besparing: studenten, jongeren en kinderen</h2>
 <ul>
