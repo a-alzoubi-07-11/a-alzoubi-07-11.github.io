@@ -43,7 +43,7 @@
     reg: 'الإقامة الدائمة العادية', regSub: 'regulier onbepaalde tijd · النوع II',
     nat: 'الجنسية الهولندية', natSub: 'naturalisatie',
     stars: 'من 5', today: 'اليوم', now: 'متاح الآن', from: 'من', closed: 'ليس بعد', unavail: 'غير متاح', have: 'لديك بالفعل',
-    upgrade: 'تستوفي شروط الإقامة الأوروبية: يمكنك ترقية إقامتك الدائمة إليها (254 يورو) لتحصل على حقوق إضافية داخل الاتحاد الأوروبي. هذا اختياري.',
+    upgrade: 'تستوفي شروط الإقامة الأوروبية: يمكنك ترقية إقامتك الدائمة إليها (263 يورو) لتحصل على حقوق إضافية داخل الاتحاد الأوروبي. هذا اختياري.',
     years: 'سنوات محسوبة', ref: 'رقم المرجع', date: 'التاريخ',
     permit: {
       asiel_bt: { t: 'إقامة لجوء محددة المدة', code: 'verblijfsvergunning asiel bepaalde tijd · النوع III', d: 'إقامة على أساس الحماية. منذ 12 يونيو 2026 تُمنح وتُجدَّد لـ 3 سنوات، والتجديد مجاني. لم يعد ممكناً طلب asiel onbepaalde tijd، فطريقك إلى الإقامة الدائمة هو الإقامة الأوروبية (6011)، ولا تُطلب الجنسية بهذه الإقامة المؤقتة إلا في استثناءات.', work: 'العمل حر دون تصريح عمل (TWV).' },
@@ -210,7 +210,7 @@
     ready: 'Almost ready to apply', close: 'Close: fix the yellow points', notyet: 'Not yet: fix the red points first',
     eu: 'EU long-term resident', euSub: 'type V', reg: 'Regular indefinite residence', regSub: 'type II', nat: 'Dutch nationality', natSub: 'naturalisation',
     stars: 'out of 5', today: 'Today', now: 'Possible now', from: 'From', closed: 'Not yet', unavail: 'Not possible', have: 'You already have',
-    upgrade: 'You meet the EU long-term conditions: you can convert your permanent permit to it (€254) for extra EU rights. That is optional.',
+    upgrade: 'You meet the EU long-term conditions: you can convert your permanent permit to it (€263) for extra EU rights. That is optional.',
     years: 'years count', ref: 'Reference', date: 'Date',
     permit: {
       asiel_bt: { t: 'Asylum, fixed term', code: 'type III', d: 'Residence on the ground of protection. Since 12 June 2026 granted and extended for 3 years, free of charge. Applying for indefinite asylum is no longer possible; your route to permanent residence is EU long-term (6011), and you cannot apply for Dutch nationality on this temporary permit, apart from a few exceptions.', work: 'Work freely allowed, no TWV needed.' },
@@ -355,7 +355,7 @@
     ready: 'Bijna klaar om aan te vragen', close: 'Dichtbij: los de gele punten op', notyet: 'Nog niet: los eerst de rode punten op',
     eu: 'EU-langdurig ingezetene', euSub: 'type V', reg: 'Regulier onbepaalde tijd', regSub: 'type II', nat: 'Nederlanderschap', natSub: 'naturalisatie',
     stars: 'van 5', today: 'Vandaag', now: 'Nu mogelijk', from: 'Vanaf', closed: 'Nog niet', unavail: 'Niet mogelijk', have: 'Heb je al',
-    upgrade: 'Je voldoet aan EU-langdurig: je kunt je permanente vergunning daarnaar omzetten (€ 254) voor extra EU-rechten. Dat is optioneel.',
+    upgrade: 'Je voldoet aan EU-langdurig: je kunt je permanente vergunning daarnaar omzetten (€ 263) voor extra EU-rechten. Dat is optioneel.',
     years: 'jaar telt', ref: 'Kenmerk', date: 'Datum',
     permit: {
       asiel_bt: { t: 'Asiel bepaalde tijd', code: 'type III', d: 'Verblijf op grond van bescherming. Sinds 12 juni 2026 voor 3 jaar verleend en verlengd, gratis. Asiel onbepaalde tijd aanvragen kan niet meer; je route naar permanent verblijf is EU-langdurig (6011), en met deze tijdelijke vergunning kun je niet naturaliseren, op enkele uitzonderingen na.', work: 'Arbeid vrij toegestaan, geen TWV nodig.' },
