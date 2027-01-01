@@ -96,7 +96,7 @@
   /* ---- result ---- */
   function why(kind, r) {
     if (r.reason === 'assets') return t('مدخراتك فوق الحد: ', 'Je vermogen is hoger dan de grens: ', 'Your savings are above the limit: ') + eur(r.limit) + '.';
-    if (r.reason === 'room') return t('الغرفة غالباً ما إلها بدل سكن. الاستثناء: سكنات محددة مثل بعض سكنات الطلاب.', 'Voor een kamer krijg je meestal geen huurtoeslag. Uitzondering: aangewezen gebouwen, zoals sommige studentenhuizen.', 'A room usually gives no rent allowance. The exception: designated buildings, such as some student housing.');
+    if (r.reason === 'room') return t('الغرفة غالباً ما إلها مرتجعات ضريبية للإيجار. الاستثناء: سكنات محددة مثل بعض سكنات الطلاب.', 'Voor een kamer krijg je meestal geen huurtoeslag. Uitzondering: aangewezen gebouwen, zoals sommige studentenhuizen.', 'A room usually gives no rent allowance. The exception: designated buildings, such as some student housing.');
     if (r.reason === 'own') return t('هالمرتجع الضريبي للمستأجرين فقط.', 'Deze toeslag is alleen voor huurders.', 'This allowance is only for tenants.');
     if (r.reason === 'rent') return t('إيجارك أقل من الجزء اللي بيدفعه كل مستأجر بنفسه: ', 'Je huur is lager dan het deel dat iedereen zelf betaalt: ', 'Your rent is below the part every tenant pays: ') + eur(r.limit) + '.';
     return t((S.partner ? 'دخلكم' : 'دخلك') + ' أعلى من الحد لوضعك. الحد تقريباً ', (S.partner ? 'Jullie' : 'Je') + ' inkomen is te hoog. De grens is ongeveer ', 'Your income is too high. The limit is about ') + eur(r.limit) + t(' بالسنة.', ' per jaar.', ' per year.');
@@ -123,8 +123,8 @@
       : '<span>' + t('على هالأرقام ما في بدل شهري. شوف السبب تحت كل بدل.', 'Met deze gegevens krijg je geen toeslag. De reden staat per toeslag.', 'With these details there is no monthly allowance. See the reason for each one.') + '</span>';
 
     var h = '<ul>'
-      + card('health', t('بدل التأمين الصحي', 'Zorgtoeslag', 'Healthcare allowance'), 'zorgtoeslag', r.zorg, t('<bdi>zorgtoeslag</bdi>: بيساعدك بقسط التأمين الصحي.', 'Bijdrage voor je zorgverzekering.', '<bdi>zorgtoeslag</bdi>: helps to pay your health insurance.'), pre + '/calculators/zorgtoeslag.html')
-      + card('home', t('بدل السكن', 'Huurtoeslag', 'Rent allowance'), 'huurtoeslag', r.huur, t('<bdi>huurtoeslag</bdi>: بيرجّعلك جزء من الإيجار.', 'Bijdrage voor je huur.', '<bdi>huurtoeslag</bdi>: pays part of your rent.'), A('housing-rent-allowance-2026'))
+      + card('health', t('المرتجعات الضريبية للتأمين الصحي', 'Zorgtoeslag', 'Healthcare allowance'), 'zorgtoeslag', r.zorg, t('<bdi>zorgtoeslag</bdi>: بيساعدك بقسط التأمين الصحي.', 'Bijdrage voor je zorgverzekering.', '<bdi>zorgtoeslag</bdi>: helps to pay your health insurance.'), pre + '/calculators/zorgtoeslag.html')
+      + card('home', t('المرتجعات الضريبية للإيجار', 'Huurtoeslag', 'Rent allowance'), 'huurtoeslag', r.huur, t('<bdi>huurtoeslag</bdi>: بيرجّعلك جزء من الإيجار.', 'Bijdrage voor je huur.', '<bdi>huurtoeslag</bdi>: pays part of your rent.'), A('housing-rent-allowance-2026'))
       + (r.kind ? card('child', t('بدل الأطفال حسب الدخل', 'Kindgebonden budget', 'Child-related budget'), 'kindgebonden budget', r.kind, t('<bdi>kindgebonden budget</bdi>: فوق الـ kinderbijslag.', 'Komt boven op de kinderbijslag.', '<bdi>kindgebonden budget</bdi>: on top of kinderbijslag.'), pre + '/calculators/kindgebonden-budget.html') : '')
       + '</ul>';
     if (r.total) h += '<p class="tc-do"><a class="tc-go" href="' + BD + 'toeslagen/content/inloggen-op-mijn-toeslagen" target="_blank" rel="noopener">' + t('قدّم الطلب عند Dienst Toeslagen', 'Vraag aan bij Dienst Toeslagen', 'Apply at Dienst Toeslagen') + '</a><small>' + t('الطلب مجاني وبالـ DigiD. إذا بتاخد المرتجع الضريبي أصلاً، بس تأكد إن دخلك المسجّل عندهم صح.', 'Aanvragen is gratis en gaat met DigiD. Krijg je de toeslag al? Controleer dan alleen je inkomen.', 'Applying is free and uses DigiD. Already receiving it? Just check that they have your correct income.') + '</small></p>';
@@ -139,7 +139,7 @@
     more.push([t('مصروف ضروري وما معك تدفعه؟', 'Noodzakelijke kosten die je niet kunt betalen?', 'Necessary costs you cannot pay?'), 'bijzondere bijstand', 'special-assistance-bijzondere-bijstand']);
     more.push([t('فاتورة الكهربا والغاز عالية؟', 'Hoge energierekening?', 'High energy bill?'), t('صندوق الطاقة', 'energiefonds', 'energy fund'), 'energy-emergency-fund-2027']);
     h += '<div class="tc-more"><h3>' + t('ممكن يطلعلك كمان', 'Misschien heb je ook recht op', 'You may also be entitled to') + '</h3><ul>' + more.map(function (m) { return '<li><a href="' + A(m[2]) + '"><span>' + m[0] + '</span><b><bdi>' + m[1] + '</bdi></b></a></li>'; }).join('') + '</ul></div>'
-      + '<p class="tc-disc">' + t('هاد تقدير مو قرار. إذا ساكن معك بالغين غيرك وغير شريكك، بيتغيّر بدل السكن. ', 'Dit is een schatting, geen besluit. Wonen er nog andere volwassenen bij je, dan verandert de huurtoeslag. ', 'This is an estimate, not a decision. If other adults live with you, the rent allowance changes. ')
+      + '<p class="tc-disc">' + t('هاد تقدير مو قرار. إذا ساكن معك بالغين غيرك وغير شريكك، بتتغيّر المرتجعات الضريبية للإيجار. ', 'Dit is een schatting, geen besluit. Wonen er nog andere volwassenen bij je, dan verandert de huurtoeslag. ', 'This is an estimate, not a decision. If other adults live with you, the rent allowance changes. ')
       + '<a href="' + BD + 'toeslagen/content/hulpmiddel-proefberekening-toeslagen" target="_blank" rel="noopener">' + t('تأكد بالحاسبة الرسمية', 'Controleer het met de officiële proefberekening', 'Check it with the official calculator') + '</a></p>';
     cards.innerHTML = h;
   }

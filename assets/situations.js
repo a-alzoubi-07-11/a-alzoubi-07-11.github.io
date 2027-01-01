@@ -46,7 +46,7 @@
           ['BSN', t('رقم حساب بنكي IBAN', 'IBAN-rekeningnummer')], t('شركة التأمين الصحي', 'Zorgverzekeraar'), A('health-insurance-newcomers')),
         S(t('سجّل عند طبيب العائلة', 'Inschrijven bij een huisarts'), t('بوابتك لكل الخدمات الصحية.', 'Je eerste stap voor alle zorg.'),
           [t('بيانات التأمين الصحي', 'Gegevens zorgverzekering'), t('وثيقة هوية', 'Identiteitsbewijs')], t('عيادة طبيب العائلة', 'Huisartsenpraktijk'), A('huisarts-registration')),
-        S(t('افحص المرتجعات الضريبية', 'Toeslagen checken'), t('بدل التأمين الصحي وبدل السكن قد يوفران كثيراً.', 'Zorgtoeslag en huurtoeslag kunnen veel schelen.'),
+        S(t('افحص المرتجعات الضريبية', 'Toeslagen checken'), t('المرتجعات الضريبية للتأمين الصحي والمرتجعات الضريبية للإيجار قد يوفران كثيراً.', 'Zorgtoeslag en huurtoeslag kunnen veel schelen.'),
           ['DigiD', t('تقدير دخلك السنوي', 'Schatting van je jaarinkomen'), 'IBAN'], 'Dienst Toeslagen', C('toeslagen-check'))
       ],
       maybe: [[t('حساب بنكي وتطبيق البنك', 'Bankrekening en bank-app'), A('ing-bank-app-card-guide')], [t('المواصلات وبطاقة OV', 'Reizen met de ov-chipkaart'), A('ns-train-ov-chipkaart-ovpay')], [t('تطبيقات لازم تنزّلها', 'Handige apps'), A('essential-apps-netherlands')]],
@@ -142,7 +142,7 @@
         S(t('kindgebonden budget', 'Kindgebonden budget'), t('مبلغ شهري إضافي حسب الدخل.', 'Extra per maand, afhankelijk van je inkomen.'), ['DigiD', t('تقدير الدخل', 'Inkomensschatting')], 'Dienst Toeslagen', A('kindgebonden-budget-guide')),
         S(t('سجّل طفلك في المدرسة الابتدائية', 'Kind inschrijven op de basisschool'), t('من عمر 4 سنوات؛ إلزامية من 5.', 'Vanaf 4 jaar; leerplichtig vanaf 5.'), [t('BSN الطفل', 'BSN van je kind')], t('المدرسة', 'School'), A('dutch-school-system-basisschool'))
       ],
-      maybe: [[t('الحمل والولادة', 'Zwanger en bevallen'), A('pregnancy-newborn-care')], [t('بدل الحضانة إن كنت تعمل أو تدرس', 'Kinderopvangtoeslag als je werkt of studeert'), A('childcare-allowance-kinderopvangtoeslag')], [t('والد وحيد', 'Alleenstaande ouder'), A('single-parent-support')]],
+      maybe: [[t('الحمل والولادة', 'Zwanger en bevallen'), A('pregnancy-newborn-care')], [t('المرتجعات الضريبية للحضانة إن كنت تعمل أو تدرس', 'Kinderopvangtoeslag als je werkt of studeert'), A('childcare-allowance-kinderopvangtoeslag')], [t('والد وحيد', 'Alleenstaande ouder'), A('single-parent-support')]],
       tool: [t('شو بيطلعلك من مرتجعات ضريبية؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] },
 
     { id: 'study', ico: 'grad', tone: 'orange', t: t('أريد الدراسة', 'Ik wil studeren'), s: t('الشهادة، اللغة، التمويل', 'Diploma, taal en DUO'),
@@ -161,7 +161,7 @@
       steps: [
         S(t('سجّل للسكن الاجتماعي', 'Inschrijven voor een sociale huurwoning'), t('التسجيل ومدة الانتظار في منطقتك.', 'Inschrijven en wachttijd in jouw regio.'), [t('وثيقة هوية', 'Identiteitsbewijs'), t('إثبات الدخل', 'Inkomensgegevens')], t('موقع السكن في منطقتك', 'Woningsite in je regio'), A('social-housing-sociale-huurwoning')),
         S(t('اعرف حقوقك كمستأجر', 'Ken je rechten als huurder'), t('الإيجار والصيانة والإنهاء.', 'Huurprijs, onderhoud en opzegging.'), [t('عقد الإيجار', 'Huurcontract')], 'Huurcommissie', A('tenant-rights-netherlands')),
-        S(t('افحص بدل السكن', 'Huurtoeslag checken'), t('كم يمكن أن تسترد من الإيجار.', 'Hoeveel je terug kunt krijgen.'), ['DigiD', t('عقد الإيجار', 'Huurcontract')], 'Dienst Toeslagen', A('housing-rent-allowance-2026'))
+        S(t('افحص المرتجعات الضريبية للإيجار', 'Huurtoeslag checken'), t('كم يمكن أن تسترد من الإيجار.', 'Hoeveel je terug kunt krijgen.'), ['DigiD', t('عقد الإيجار', 'Huurcontract')], 'Dienst Toeslagen', A('housing-rent-allowance-2026'))
       ],
       maybe: [[t('انتقلت؟ غيّر عنوانك', 'Verhuisd? Adres wijzigen'), A('change-address-netherlands')], [t('عقد الكهرباء والغاز', 'Energiecontract'), A('energy-contracts-saving-2026')]],
       tool: [t('شو بيطلعلك من مرتجعات ضريبية؟', 'Welke toeslagen krijg je?'), C('toeslagen-check')] }

@@ -25,10 +25,10 @@
         ['bsn-municipality-registration', 'سجّل بالبلدية وخذ رقم المواطن (BSN)', 'أول خطوة لكل شي: الشغل والبنك والتأمين.'],
         ['digid-registration-guide', 'اطلب DigiD وفعّل التطبيق', 'مفتاحك لكل مواقع الحكومة.'],
         ['health-insurance-newcomers', 'اعمل التأمين الصحي', 'إلزامي، والمهلة عادة 4 أشهر حسب وضعك.'],
-        ['zorgtoeslag-guide', 'اطلب بدل التأمين الصحي (zorgtoeslag)', 'احسب أولاً بالحاسبة.', '/calculators/zorgtoeslag.html'],
+        ['zorgtoeslag-guide', 'اطلب المرتجعات الضريبية للتأمين الصحي (zorgtoeslag)', 'احسب أولاً بالحاسبة.', '/calculators/zorgtoeslag.html'],
         ['huisarts-registration', 'سجّل عند طبيب العائلة', 'قبل ما تحتاجه.'],
         ['ing-bank-app-card-guide', 'افتح حساب بنكي وفعّل التطبيق', 'لاستلام الراتب والمرتجعات الضريبية.'],
-        ['housing-rent-allowance-2026', 'إذا بتدفع إيجار: بدل الإيجار (huurtoeslag)', 'تحقق من الشروط.'],
+        ['housing-rent-allowance-2026', 'إذا بتدفع إيجار: المرتجعات الضريبية للإيجار (huurtoeslag)', 'تحقق من الشروط.'],
         ['kinderbijslag-guide', 'إذا عندك ولاد: kinderbijslag والمدرسة', 'سجّل الولاد بالمدرسة كمان.', null, 'dutch-school-system-basisschool'],
         ['inburgering-integration-law-2026', 'الاندماج (inburgering)', 'البلدية بتعمللك خطة اندماج.'],
         ['essential-apps-netherlands', 'نزّل التطبيقات الأساسية', 'DigiD و9292 والتأمين والبنك.']
