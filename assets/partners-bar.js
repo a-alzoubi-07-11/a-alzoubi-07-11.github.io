@@ -71,6 +71,7 @@ function render(items){
   bar.innerHTML=`<span class="pt-ad">${T.ad}</span><div class="pt-view"><div class="pt-track"><div class="pt-copy">${one}</div></div></div>`
     +`<button type="button" class="pt-p" aria-pressed="false" aria-label="${T.pause}">${PAUSE}</button>`
     +`<button type="button" class="pt-x" aria-label="${T.close}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>`;
+  bar.addEventListener("click",e=>{const a=e.target.closest(".pt-item");if(a&&window.gtag)window.gtag("event","partner_click",{partner:a.querySelector(".pt-name").textContent})});
   bar.querySelector(".pt-x").addEventListener("click",()=>{bar.remove();try{sessionStorage.setItem(KEY,"1")}catch(_){}});
   // right under the site header (same header site-chrome.js makes sticky); fall back to the top of <main>/<body>
   const header=["header.topbar","header.site-header","header.top","header.site-head","body > nav","body > header"].map(s=>document.querySelector(s)).find(Boolean);

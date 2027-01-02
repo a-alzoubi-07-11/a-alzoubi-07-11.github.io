@@ -1,0 +1,14 @@
+{
+  "_help": "Data of /calculators/rijschool-vinden.html. theory: any provider with its own Arabic course page; discount and code only with the partner's written OK. Order is always by name. instructors: only after the instructor asked for it and the WRM pass was checked at IBKI. Fields: name, school, cities (list), car ('manual','automatic','both'), languages, phone, website.",
+  "updated": "2027-01-02",
+  "theory": [
+    {"name": "Alrawi Theorie", "url": "https://alrawitheorie.nl/"},
+    {"name": "ChauffeurKlaar", "url": "https://chauffeurklaar.nl/ar/auto"},
+    {"name": "EDU4U", "url": "https://edu4u.nl/theorie-rijbewijs-b"},
+    {"name": "Joulyan Theorie", "url": "https://theorie.joulyan.nl/ar/pricing?code=AHMAD", "urls": {"nl": "https://theorie.joulyan.nl/nl/pricing?code=AHMAD", "en": "https://theorie.joulyan.nl/en/pricing?code=AHMAD"}, "discount": "10%", "code": "AHMAD"},
+    {"name": "RijSim", "url": "https://theorie.rijsim.nl/ar"},
+    {"name": "Theorie1x", "url": "https://theorie1x.nl/taal/ar"},
+    {"name": "TheorieTaal", "url": "https://theorietaal.nl/dutch-theory-exam-in/arabic"}
+  ],
+  "instructors": []
+}

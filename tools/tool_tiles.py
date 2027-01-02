@@ -27,6 +27,8 @@ TILES = [
      "/nl/exam-samples.html", "Officiële oefenexamens", "A2, Nt2, KNM, rijinstructeur en zorg", False),
     ("<i class=gi-check aria-hidden=true></i>", "orange", "/calculators/rijbewijs-omwisselen.html", "رخصتي: تبديل أم امتحان؟", "آخر يوم تقود فيه برخصتك، والتكلفة والخطوات",
      "/nl/calculators/rijbewijs-omwisselen.html", "Rijbewijs: omwisselen of examen?", "Tot welke dag je mag rijden, kosten en stappen", False),
+    ("<i class=gi-car aria-hidden=true></i>", "blue", "/calculators/rijschool-vinden.html", "دوّر على مدرّب قيادة", "دورات نظري بالعربي ومدرّبين عملي بمدينتك",
+     "/nl/calculators/rijschool-vinden.html", "Rijschool vinden", "Theorie in het Arabisch en instructeurs in je plaats", True),
     ("<i class=gi-home aria-hidden=true></i>", "green", "/organisations.html", "منظمات تساعدك", "UAF وVluchtelingenWerk وغيرها: الدراسة والعمل واللجوء",
      "/nl/organisations.html", "Organisaties die helpen", "UAF, VluchtelingenWerk en meer: studie, werk, asiel", False),
     ("<i class=gi-briefcase aria-hidden=true></i>", "orange", "/calculators/werk-route.html", "طريقك للشغل", "خطوتك الجاية والبرامج والدعم، ورسالة جاهزة بالهولندي",
@@ -98,6 +100,7 @@ EN = {
     "/nl/taal-oefenen.html": ("Dutch practice A1–C1", "All skills, every mistake explained (in Dutch)"),
     "/nl/careers.html": ("Career roadmaps", "Doctor, nurse, teacher, driving instructor: steps, costs, PDF"),
     "/nl/exam-samples.html": ("Official practice exams", "A2, NT2, KNM, driving instructor and health care"),
+    "/nl/calculators/rijschool-vinden.html": ("Find a driving school", "Theory courses in Arabic and instructors in your town"),
     "/nl/calculators/rijbewijs-omwisselen.html": ("Licence: exchange or exam?", "Your last driving day, the cost and the steps"),
     "/nl/organisations.html": ("Organisations that help", "UAF, VluchtelingenWerk and more: study, work, asylum"),
     "/nl/calculators/netto-salaris.html": ("Net salary calculator", "From gross to net, 2026 and 2027"),
@@ -141,7 +144,7 @@ GROUPS = [
     ("home", "gi-home", ("البيت والعيلة", "Huis en gezin", "Home and family"),
      [_C + "mijn-gemeente.html", _C + "energiecontract-vergelijken.html", _C + "stroomprijs-vandaag.html", _C + "zorgverzekering-2027.html", _C + "schoolvakanties.html"]),
     ("car", "gi-car", ("السيارة والمواصلات", "Auto en ov", "Car and transport"),
-     [_C + "rijbewijs-omwisselen.html", _C + "autoverzekering.html", _C + "kenteken-check.html", _C + "ov-reiskosten.html"]),
+     [_C + "rijbewijs-omwisselen.html", _C + "rijschool-vinden.html", _C + "autoverzekering.html", _C + "kenteken-check.html", _C + "ov-reiskosten.html"]),
 ]
 BY = {t[5]: t for t in TILES}
 assert sorted(h for g in GROUPS for h in g[3]) == sorted(BY) == sorted(EN), "every tool needs one group and one English text"

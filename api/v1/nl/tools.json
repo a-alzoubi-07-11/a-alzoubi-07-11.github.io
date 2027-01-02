@@ -1,6 +1,6 @@
 {
  "language": "nl",
- "count": 36,
+ "count": 37,
  "terms": "Free to show, also on commercial sites, with a visible link to gidsnederland.nl. Show titles and summaries only; do not copy full pages.",
  "items": [
   {
@@ -397,6 +397,18 @@
     "ar": "https://gidsnederland.nl/calculators/rijbewijs-omwisselen.html",
     "nl": "https://gidsnederland.nl/nl/calculators/rijbewijs-omwisselen.html",
     "en": "https://gidsnederland.nl/en/calculators/rijbewijs-omwisselen.html"
+   }
+  },
+  {
+   "id": "rijschool-vinden",
+   "title": "Rijschool vinden",
+   "summary": "Theorie in het Arabisch en instructeurs in je plaats",
+   "url": "https://gidsnederland.nl/nl/calculators/rijschool-vinden.html",
+   "group": "Auto en ov",
+   "languages": {
+    "ar": "https://gidsnederland.nl/calculators/rijschool-vinden.html",
+    "nl": "https://gidsnederland.nl/nl/calculators/rijschool-vinden.html",
+    "en": "https://gidsnederland.nl/en/calculators/rijschool-vinden.html"
    }
   },
   {
