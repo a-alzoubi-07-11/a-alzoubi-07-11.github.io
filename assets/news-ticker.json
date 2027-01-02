@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:13:55+01:00",
-  "validUntil": "2027-01-02T06:13:55+01:00",
+  "updatedAt": "2027-01-02T18:13:49+01:00",
+  "validUntil": "2027-01-03T06:13:49+01:00",
   "items": [
     {
       "source": "RECHT",
@@ -294,31 +294,31 @@
   "checkedSources": [
     {
       "source": "BZK",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "SZW",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "OCW",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "RIJK",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://www.rijksoverheid.nl/sitemap/1.xml",
       "result": "no-change"
     },
     {
       "source": "IND",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://ind.nl/nl/nieuws",
       "result": "no-change"
     },
@@ -342,9 +342,9 @@
     },
     {
       "source": "TOESLAGEN",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/productenoverzicht-nieuws.json",
-      "result": "error"
+      "result": "no-change"
     },
     {
       "source": "TK",
@@ -360,7 +360,7 @@
     },
     {
       "source": "RECHT",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://www.rechtspraak.nl/sitemap-news.xml",
       "result": "no-change"
     },
@@ -372,7 +372,7 @@
     },
     {
       "source": "NOS",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "listingUrl": "https://feeds.nos.nl/nosnieuwspolitiek",
       "result": "no-change"
     },
