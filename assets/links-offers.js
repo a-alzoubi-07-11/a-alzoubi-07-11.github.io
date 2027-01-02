@@ -13,7 +13,7 @@ const okUrl=u=>/^https:\/\/[^\s"'<>]+$/i.test(u||"");const tag=(u,ref)=>/^https:
 const fmt=d=>{try{return new Date(d+"T12:00:00").toLocaleDateString(en?"en-GB":nl?"nl-NL":"ar-u-nu-latn",{day:"numeric",month:"long"})}catch(_){return d}};
 const TAG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></svg>';
 const GO='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
-function live(items){return (items||[]).filter(o=>o&&o.active===true&&okUrl(o.url)&&(!o.start||o.start<=today)&&(!o.end||o.end>=today)
+function live(items){return (items||[]).map(o=>o&&o.urls&&o.urls[L]?{...o,url:o.urls[L]}:o).filter(o=>o&&o.active===true&&okUrl(o.url)&&(!o.start||o.start<=today)&&(!o.end||o.end>=today)
   &&(!Array.isArray(o.topics)||!o.topics.length||o.topics.map(String).includes("links")))
   .sort((a,b)=>(!!b.code-!!a.code)||((a.end||"9999")<(b.end||"9999")?-1:1));} // codes first, then the soonest to expire
 function card(o){
