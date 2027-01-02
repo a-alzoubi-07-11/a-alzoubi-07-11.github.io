@@ -172,7 +172,7 @@
     },
     {
       "date": "2027-01-02",
-      "status": "waiting_for_deploy",
+      "status": "submitted",
       "urls": [
         "https://gidsnederland.nl/calculators/rijschool-vinden.html",
         "https://gidsnederland.nl/nl/calculators/netto-salaris.html",
@@ -184,7 +184,8 @@
         "https://gidsnederland.nl/nl/calculators/werk-route.html",
         "https://gidsnederland.nl/nl/careers.html",
         "https://gidsnederland.nl/nl/careers/doctor.html"
-      ]
+      ],
+      "submitted_at": "2027-01-02T16:36:22+00:00"
     }
   ]
 }
