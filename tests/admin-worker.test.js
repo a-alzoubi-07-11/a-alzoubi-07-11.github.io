@@ -22,6 +22,16 @@ const fs = require('node:fs');
   await call('/file?path=assets/partners.json', { method: 'PUT', headers: auth, body: JSON.stringify({ sha: 's1', doc: { items: [{ t: 'عربي' }] } }) });
   assert.equal(JSON.parse(Buffer.from(put.body.content, 'base64').toString()).items[0].t, 'عربي');
   assert.equal(put.body.branch, 'main');
+  // statistics: a real RSA key signs, Google is faked
+  const pem = require('node:crypto').generateKeyPairSync('rsa', { modulusLength: 2048 }).privateKey.export({ type: 'pkcs8', format: 'pem' });
+  global.fetch = async (url) => new Response(JSON.stringify(url.includes('oauth2') ? { access_token: 't' } : url.includes('searchConsole') || url.includes('searchconsole') ? { rows: [{ keys: ['2027-01-01'], clicks: 3, impressions: 9 }] } : { rows: [{ dimensionValues: [], metricValues: [{ value: '5' }, { value: '7' }] }] }));
+  const full = { ...env, COUNTERS: { get: async () => '42' }, Google_key: JSON.stringify({ client_email: 'a@b.c', private_key: pem }), GA4_PROPERTY: '1' };
+  const st = await (await m.default.fetch(new Request('https://a.test/stats', { headers: auth }), full)).json();
+  assert.equal(st.visits, 42);
+  assert.deepEqual(st.search.days, [['2027-01-01', 3, 9]]);
+  assert.deepEqual(st.analytics.total, ['5', '7']);
+  const off = await (await m.default.fetch(new Request('https://a.test/stats', { headers: auth }), { ...env, COUNTERS: full.COUNTERS })).json();
+  assert.equal(off.search.error, 'off');
   const page = await (await call('/')).text();
   new Function(page.split('<script>')[1].split('</script>')[0]); // the dashboard script parses
   console.log('admin worker: auth, allowed files, save and page script ok');
