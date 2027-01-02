@@ -28,7 +28,7 @@ export default {
   async fetch(request, env) {
     const u = new URL(request.url), route = request.method + " " + u.pathname, path = u.searchParams.get("path") || "";
     if (route === "GET /") return new Response(PAGE, { headers: { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex", "Referrer-Policy": "no-referrer",
-      "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'" } });
+      "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src https://gidsnederland.nl; connect-src 'self'; frame-ancestors 'none'" } });
     if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("CF-Connecting-IP") || "unknown" })).success) return json({ error: "Too many requests" }, 429);
     if (!(await allowed(request, env))) return json({ error: "Unauthorized" }, 401);
     try {
@@ -52,9 +52,11 @@ export default {
 };
 // The page holds no data. Everything from files and visitors is written with textContent or as input values only.
 const PAGE = `<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة تحكم دليل هولندا</title>
-<style>body{font:16px system-ui;max-width:780px;margin:auto;padding:16px;background:#f5f5f7}.c{background:#fff;border-radius:14px;padding:14px;margin:10px 0}
+<style>@font-face{font-family:Cairo;font-weight:200 1000;font-display:swap;src:url(https://gidsnederland.nl/assets/fonts/cairo-arabic-wght-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Cairo;font-weight:200 1000;font-display:swap;src:url(https://gidsnederland.nl/assets/fonts/cairo-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+body{font:16px Cairo,system-ui,sans-serif;max-width:780px;margin:auto;padding:16px;background:#f5f5f7}.c{background:#fff;border-radius:14px;padding:14px;margin:10px 0}
 button,input,textarea{font:inherit;padding:9px 14px;border-radius:10px;border:1px solid #ccc;margin:3px}button{background:#15803d;color:#fff;border:0}button.x{background:#9b1c31}nav button{background:#333}nav button[aria-current=true]{background:#15803d}
-input,textarea{width:100%;box-sizing:border-box}label{display:block;font-size:13px;color:#555}pre{white-space:pre-wrap;word-break:break-word;font:inherit}a{color:#0b5cad}</style>
+input,textarea{width:100%;box-sizing:border-box}label{display:block;font-size:13px;color:#555}pre{white-space:pre-wrap;word-break:break-word;font:inherit}h1,h2{font-family:inherit}a{color:#0b5cad}</style>
 <h1>لوحة تحكم دليل هولندا</h1>
 <form id="login"><input id="key" type="password" placeholder="كلمة السر" autocomplete="current-password" required><button>دخول</button></form>
 <nav id="nav" hidden></nav><p id="st" role="status"></p><main id="app"></main>
