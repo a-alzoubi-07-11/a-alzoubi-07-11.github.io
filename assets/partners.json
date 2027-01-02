@@ -3,41 +3,6 @@
   "updated": "2027-01-02",
   "items": [
     {
-      "id": "wolky-tolky-2026",
-      "active": true,
-      "partner": "Wolky Tolky",
-      "partner_nl": "Wolky Tolky",
-      "url": "https://www.wolky-tolky.nl/",
-      "whatsapp": "31684746617",
-      "start": "2026-11-02",
-      "end": "2026-12-31",
-      "title": {
-        "ar": "خصم 10% لزوار دليل هولندا",
-        "nl": "10% korting voor bezoekers van Gids Nederland",
-        "en": "10% off for Gids Nederland visitors"
-      },
-      "code": "Ahmad10",
-      "topics": [
-        "home",
-        "diploma",
-        "syrian-documents",
-        "naturalisation",
-        "reunification",
-        "asylum",
-        "permanent-residence",
-        "inburgering",
-        "glossary",
-        "partners",
-        "links"
-      ],
-      "kind": {
-        "ar": "مكتب ترجمة أوراق",
-        "nl": "Vertaalbureau voor documenten",
-        "en": "Document translation agency"
-      },
-      "strip_link": "whatsapp"
-    },
-    {
       "id": "fcrl-plus-eu-guide",
       "active": true,
       "partner": "FCRL Plus",
