@@ -4,6 +4,7 @@
 |-|-|-|
 | `chat-worker.js` | `gidsnederland` | Workers AI binding |
 | `visitor-counter-worker.js` | `gidsnederland-counter` | KV namespace bound as `COUNTERS` |
+| `admin-worker.js` | `gidsnederland-admin` (owner dashboard, not deployed yet) | KV `gidsnederland-messages` as `MESSAGES`, rate limit `LIMIT`, secrets `ADMIN_KEY` (16+ characters) and `GITHUB_TOKEN` (fine-grained, this repository only, Contents read and write) |
 | `jobs-contact-worker.js` | `gidsnederland-jobs` | KV `gidsnederland-jobs` as `CONTACTS`, KV `gidsnederland-messages` as `MESSAGES` (contact form), rate limits `LIMIT` (10/min per IP) and `FORM_LIMIT` (3/min per IP), request logs off |
 
 Counter Worker deployed on 24 December 2026 from `visitor-counter-worker.js`, with a KV namespace

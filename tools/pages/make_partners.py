@@ -8,7 +8,7 @@ import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from build_page import page, REPO  # noqa: E402
 
-LIST_JS = '<script src="/assets/partners-page.js?v=5" defer></script>'
+LIST_JS = '<script src="/assets/partners-page.js?v=5" defer></script><script src="/assets/offer-form.js?v=1" defer></script>'
 
 AR = dict(
     title='عروض الشركاء وأكواد الخصم',
@@ -39,7 +39,7 @@ NL = dict(
 if __name__ == '__main__':
     for lang, L, path, twin in (('ar', AR, 'partners.html', 'nl/partners.html'), ('nl', NL, 'nl/partners.html', 'partners.html')):
         out = page(lang=lang, path=path, twin=twin, title=L['title'], desc=L['desc'], main=L['main'],
-                   head_extra='<link rel="stylesheet" href="/assets/tools.css?v=1">')
+                   head_extra='<link rel="stylesheet" href="/assets/tools.css?v=1"><link rel="stylesheet" href="/assets/vacature.css?v=1">')
         s = open(out, encoding='utf-8').read()
         # offers change often and are advertising: keep this page out of Google's index, links still followed
         s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,follow">', s, count=1)
