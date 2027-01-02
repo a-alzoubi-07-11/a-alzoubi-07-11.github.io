@@ -111,7 +111,7 @@ window.gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_p
 <style>{icons}</style>
 <script src="/assets/site-config.js?v=3" defer></script>
 <script src="/assets/consent.js?v=9" defer></script>
-<script src="/assets/links-offers.js?v=3" defer></script>
+<script src="/assets/links-offers.js?v=4" defer></script>
 </head>
 <body>
 <main class="lk">

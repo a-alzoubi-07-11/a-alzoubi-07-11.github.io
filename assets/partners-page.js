@@ -1,7 +1,7 @@
 /* Renders /partners.html from assets/partners.json (same data as the partners bar). */
 (()=>{const lg=(document.documentElement.lang||'ar').slice(0,2),L=lg==='nl'||lg==='en'?lg:'ar',W=(nl,ar,en)=>({nl,ar,en})[L],box=document.getElementById('partner-list'),today=new Date().toISOString().slice(0,10);
 const tag=(u,ref)=>/^https:\/\/www\.awin1\.com\//.test(u)&&!/[?&]clickref=/.test(u)?u+'&clickref='+ref+'-'+L:u;const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-fetch('/assets/partners.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const items=(d.items||[]).filter(o=>o.active===true&&/^https:\/\//.test(o.url||'')&&(!o.start||o.start<=today)&&(!o.end||o.end>=today));
+fetch('/assets/partners.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const items=(d.items||[]).map(o=>o.urls&&o.urls[L]?{...o,url:o.urls[L]}:o).filter(o=>o.active===true&&/^https:\/\//.test(o.url||'')&&(!o.start||o.start<=today)&&(!o.end||o.end>=today));
 if(!items.length){box.innerHTML='<p class="muted">'+W('Er zijn op dit moment geen actieve aanbiedingen.','لا توجد عروض فعّالة حالياً.','There are no active offers right now.')+'</p>';return}
 box.innerHTML=items.map(o=>{const name=L!=='ar'&&o.partner_nl?o.partner_nl:o.partner,t=(o.title&&(o.title[L]||o.title.nl||o.title.ar))||'';
 return '<article class="tool-section"><h2>'+esc(name)+'</h2><p>'+esc(t)+'</p>'+(o.code?'<p>'+W('Kortingscode: ','كود الخصم: ','Discount code: ')+'<code dir="ltr">'+esc(o.code)+'</code></p>':'')

@@ -1,6 +1,6 @@
 {
-  "_help": "Partner offers shown in the 'partners' bar on every page and on /partners.html. To add an offer copy one item, fill it in and set active to true. Dates are YYYY-MM-DD (the offer shows from start until the end of the end day). topics (optional) = words from the page address, e.g. [\"diploma\", \"syrian-documents\"]; leave it out to show the offer on all pages; \"home\" = the Arabic and Dutch homepages. code is optional. Never publish an offer without the partner's written OK. whatsapp (optional) = number with country code, digits only, e.g. 31612345678. kind (optional) = what the partner does, shown after the name, e.g. {\"ar\": \"مكتب ترجمة أوراق\", \"nl\": \"Vertaalbureau\"}. strip_link (optional) = \"whatsapp\" makes the moving strip open a WhatsApp chat (needs whatsapp) instead of the website. network (optional) = the affiliate network. Awin links use https://www.awin1.com/cread.php?awinmid=<advertiser id>&awinaffid=3113967&ued=<encoded page>. Only add affiliate offers for programmes that approved us, and only claims taken from the advertiser's own briefing.",
-  "updated": "2026-11-19",
+  "_help": "Partner offers shown in the 'partners' bar on every page and on /partners.html. To add an offer copy one item, fill it in and set active to true. Dates are YYYY-MM-DD (the offer shows from start until the end of the end day). urls (optional) = a different link per language, e.g. {\"nl\": \"...\", \"en\": \"...\"}; url is the Arabic and fallback link. topics (optional) = words from the page address, e.g. [\"diploma\", \"syrian-documents\"]; leave it out to show the offer on all pages; \"home\" = the Arabic and Dutch homepages. code is optional. Never publish an offer without the partner's written OK. whatsapp (optional) = number with country code, digits only, e.g. 31612345678. kind (optional) = what the partner does, shown after the name, e.g. {\"ar\": \"مكتب ترجمة أوراق\", \"nl\": \"Vertaalbureau\"}. strip_link (optional) = \"whatsapp\" makes the moving strip open a WhatsApp chat (needs whatsapp) instead of the website. network (optional) = the affiliate network. Awin links use https://www.awin1.com/cread.php?awinmid=<advertiser id>&awinaffid=3113967&ued=<encoded page>. Only add affiliate offers for programmes that approved us, and only claims taken from the advertiser's own briefing.",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "wolky-tolky-2026",
@@ -753,6 +753,39 @@
         "links"
       ],
       "start": "2026-11-10"
+    },
+    {
+      "id": "joulyan-theorie",
+      "active": true,
+      "partner": "Joulyan Theorie",
+      "partner_nl": "Joulyan Theorie",
+      "kind": {
+        "ar": "تحضير امتحان النظري",
+        "nl": "Theorie-examentraining",
+        "en": "Driving theory practice"
+      },
+      "url": "https://theorie.joulyan.nl/ar/pricing?code=AHMAD",
+      "urls": {
+        "nl": "https://theorie.joulyan.nl/nl/pricing?code=AHMAD",
+        "en": "https://theorie.joulyan.nl/en/pricing?code=AHMAD"
+      },
+      "start": "2027-01-02",
+      "title": {
+        "ar": "خصم 10% على باقات النظري المدفوعة",
+        "nl": "10% korting op betaalde theoriepakketten",
+        "en": "10% off paid theory packages"
+      },
+      "code": "AHMAD",
+      "topics": [
+        "home",
+        "links",
+        "partners",
+        "cbr-",
+        "driving-licen",
+        "driving-license",
+        "rijbewijs",
+        "professional-driver"
+      ]
     }
   ]
 }

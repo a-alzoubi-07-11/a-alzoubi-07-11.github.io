@@ -21,7 +21,7 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const SPEED=30; // px per second: calm reading speed
 const LOOPS=3;  // then it stands still (moving content must not run forever)
 function live(items){const path=location.pathname.toLowerCase();
-  return (items||[]).filter(o=>o&&o.active===true&&okUrl(o.url)&&(!o.start||o.start<=today)&&(!o.end||o.end>=today)
+  return (items||[]).map(o=>o&&o.urls&&o.urls[L]?{...o,url:o.urls[L]}:o).filter(o=>o&&o.active===true&&okUrl(o.url)&&(!o.start||o.start<=today)&&(!o.end||o.end>=today)
     &&(!Array.isArray(o.topics)||!o.topics.length||o.topics.some(t=>{t=String(t).toLowerCase();return t==="home"?HOME:path.includes(t)})));}
 const css=`
 .pt{position:relative;display:flex;align-items:stretch;height:34px;width:100%;background:#1d1d1f;color:#f5f5f7;font-family:var(--ap-font,system-ui,sans-serif);font-size:13.5px;line-height:34px;overflow:hidden;z-index:5}

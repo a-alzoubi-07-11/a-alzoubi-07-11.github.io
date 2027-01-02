@@ -114,7 +114,7 @@ if(!document.querySelector('script[src*="motion.js"]')){const ms=document.create
 if(document.querySelector("main article.reader")&&!document.querySelector('script[src*="engage.js"]')){const es=document.createElement("script");es.src="/assets/engage.js?v=5";es.defer=true;document.head.append(es);}
 
 /* ---- partner offers bar (only when assets/partners.json has an active offer) ---- */
-if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=13";ps.defer=true;document.head.append(ps);}
+if(!document.querySelector('script[src*="partners-bar"]')){const ps=document.createElement("script");ps.src="/assets/partners-bar.js?v=14";ps.defer=true;document.head.append(ps);}
 })();
 /* visit counter line in the footer, on every page */
 (()=>{const s=document.createElement("script");s.src="/assets/visitor-counter.js?v=3";s.defer=true;document.head.append(s)})();
