@@ -169,6 +169,22 @@
         "https://gidsnederland.nl/nl/calculators/mijn-agenda.html"
       ],
       "submitted_at": "2027-01-01T17:46:16+00:00"
+    },
+    {
+      "date": "2027-01-02",
+      "status": "waiting_for_deploy",
+      "urls": [
+        "https://gidsnederland.nl/calculators/rijschool-vinden.html",
+        "https://gidsnederland.nl/nl/calculators/netto-salaris.html",
+        "https://gidsnederland.nl/nl/calculators/programmas-werk.html",
+        "https://gidsnederland.nl/nl/calculators/rijbewijs-omwisselen.html",
+        "https://gidsnederland.nl/nl/calculators/rijschool-vinden.html",
+        "https://gidsnederland.nl/nl/calculators/stage-vinden.html",
+        "https://gidsnederland.nl/nl/calculators/toeslagen-check.html",
+        "https://gidsnederland.nl/nl/calculators/werk-route.html",
+        "https://gidsnederland.nl/nl/careers.html",
+        "https://gidsnederland.nl/nl/careers/doctor.html"
+      ]
     }
   ]
 }
