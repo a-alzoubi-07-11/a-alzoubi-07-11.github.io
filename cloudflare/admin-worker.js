@@ -26,6 +26,8 @@ async function read(env, path) {
 }
 export default {
   async fetch(request, env) {
+    // the secrets were saved as Admin_key / Github_token; names are case sensitive, so accept both
+    env = { ...env, ADMIN_KEY: env.ADMIN_KEY || env.Admin_key, GITHUB_TOKEN: env.GITHUB_TOKEN || env.Github_token };
     const u = new URL(request.url), route = request.method + " " + u.pathname, path = u.searchParams.get("path") || "";
     if (route === "GET /") return new Response(PAGE, { headers: { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex", "Referrer-Policy": "no-referrer",
       "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src https://gidsnederland.nl; connect-src 'self'; frame-ancestors 'none'" } });

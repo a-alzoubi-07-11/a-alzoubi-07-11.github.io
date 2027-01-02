@@ -17,6 +17,8 @@ const fs = require('node:fs');
   const bad = await call('/file?path=assets/partners.json', { method: 'PUT', headers: auth, body: '{"sha":"s1","doc":{}}' });
   assert.equal(bad.status, 400);
   assert.equal((await call('/file?path=data/vacancies.json', { method: 'PUT', headers: auth, body: '{}' })).status, 404);
+  const other = await m.default.fetch(new Request('https://a.test/messages', { headers: auth }), { Admin_key: env.ADMIN_KEY, MESSAGES: env.MESSAGES });
+  assert.equal(other.status, 200);
   await call('/file?path=assets/partners.json', { method: 'PUT', headers: auth, body: JSON.stringify({ sha: 's1', doc: { items: [{ t: 'عربي' }] } }) });
   assert.equal(JSON.parse(Buffer.from(put.body.content, 'base64').toString()).items[0].t, 'عربي');
   assert.equal(put.body.branch, 'main');
